@@ -1,49 +1,96 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" fill="none">
-  <title>Office Drawing</title>
-  <desc>Vector reconstruction: traced original symbol contours with sampled colour gradients, over a folded-paper vector background. No embedded raster images.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Drawing</title>
+  <desc>Vector recreation of the reference icon, using direct editable paths and gradients. No embedded bitmap or font dependency.</desc>
   <defs>
-    <linearGradient id="paperRim" x1="384" y1="42" x2="384" y2="726" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#ffffff" />
-      <stop offset=".72" stop-color="#c4cad6" />
-      <stop offset="1" stop-color="#9caac2" />
+    <linearGradient id="rim" x1="0" y1="42" x2="0" y2="726" gradientUnits="userSpaceOnUse">
+      <stop offset="0.000000" stop-color="#f2f7ff" />
+      <stop offset="0.114035" stop-color="#e9eef8" />
+      <stop offset="0.254386" stop-color="#e2e7f1" />
+      <stop offset="0.377193" stop-color="#dadfe8" />
+      <stop offset="0.523392" stop-color="#d0d7e4" />
+      <stop offset="0.669591" stop-color="#c7cddb" />
+      <stop offset="0.815789" stop-color="#bdc6d5" />
+      <stop offset="0.894737" stop-color="#b5bdcf" />
+      <stop offset="0.982456" stop-color="#a0acc7" />
+      <stop offset="1.000000" stop-color="#9ea8be" />
     </linearGradient>
-    <linearGradient id="paper" x1="384" y1="42" x2="384" y2="714" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#ffffff" />
-      <stop offset=".06" stop-color="#ffffff" />
-      <stop offset=".23" stop-color="#fbfdff" />
-      <stop offset=".38" stop-color="#f7fbfe" />
-      <stop offset=".68" stop-color="#f3f9ff" />
-      <stop offset=".90" stop-color="#eef6ff" />
-      <stop offset=".955" stop-color="#e8f1fe" />
-      <stop offset=".98" stop-color="#dfebfd" />
-      <stop offset="1" stop-color="#c9ddfb" />
+    <linearGradient id="paper" x1="0" y1="42" x2="0" y2="714" gradientUnits="userSpaceOnUse">
+      <stop offset="0.000000" stop-color="#ffffff" />
+      <stop offset="0.056548" stop-color="#ffffff" />
+      <stop offset="0.258929" stop-color="#fbfdff" />
+      <stop offset="0.383929" stop-color="#f7fbfe" />
+      <stop offset="0.532738" stop-color="#f6faff" />
+      <stop offset="0.681548" stop-color="#f3f9ff" />
+      <stop offset="0.904762" stop-color="#eef6ff" />
+      <stop offset="0.937500" stop-color="#eef6ff" />
+      <stop offset="0.955357" stop-color="#ebf5ff" />
+      <stop offset="0.964286" stop-color="#e8f1fe" />
+      <stop offset="0.973214" stop-color="#e3eeff" />
+      <stop offset="0.982143" stop-color="#dde7fd" />
+      <stop offset="0.991071" stop-color="#d5e3fc" />
+      <stop offset="1.000000" stop-color="#ccdefb" />
     </linearGradient>
-    <clipPath id="paperClip">
-      <path d="M180 42H487L660 216V654Q660 726 588 726H180Q108 726 108 654V114Q108 42 180 42Z" />
+    <clipPath id="paper-clip">
+      <path d="M180 42H487L660 216V654Q660 726 588 726H180Q108 726 108 654V114Q108 42 180 42Z" fill="#fff" />
     </clipPath>
-    <filter id="foldShadow" x="-50%" y="-50%" width="200%" height="220%" color-interpolation-filters="sRGB">
+    <clipPath id="face-clip">
+      <path d="M180 42H487L648 216V654Q648 714 588 714H180Q120 714 120 654V114Q120 42 180 42Z" fill="#fff" />
+    </clipPath>
+    <linearGradient id="left-shade" x1="120" y1="0" x2="144" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#99aaff" stop-opacity=".12" />
+      <stop offset=".25" stop-color="#99aaff" stop-opacity=".05" />
+      <stop offset=".6" stop-color="#99aaff" stop-opacity=".01" />
+      <stop offset="1" stop-color="#99aaff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="right-shade" x1="648" y1="0" x2="624" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#99aaff" stop-opacity=".12" />
+      <stop offset=".25" stop-color="#99aaff" stop-opacity=".05" />
+      <stop offset=".6" stop-color="#99aaff" stop-opacity=".01" />
+      <stop offset="1" stop-color="#99aaff" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="lower-left-shade" cx="120" cy="714" r="80" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8bb0ef" stop-opacity=".3" />
+      <stop offset=".5" stop-color="#8bb0ef" stop-opacity=".08" />
+      <stop offset="1" stop-color="#8bb0ef" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="lower-right-shade" cx="648" cy="714" r="80" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8bb0ef" stop-opacity=".3" />
+      <stop offset=".5" stop-color="#8bb0ef" stop-opacity=".08" />
+      <stop offset="1" stop-color="#8bb0ef" stop-opacity="0" />
+    </radialGradient>
+    <filter id="fold-shadow" filterUnits="userSpaceOnUse" x="450" y="38" width="245" height="225" color-interpolation-filters="sRGB">
       <feGaussianBlur stdDeviation="12" />
     </filter>
-    <filter id="paperInset" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="12" />
-    </filter>
-    <linearGradient id="ink1" x1="0" y1="300" x2="0" y2="563" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#ba58ff" />
-      <stop offset="0.25" stop-color="#ab4aff" />
-      <stop offset="0.5" stop-color="#9c3cff" />
-      <stop offset="0.75" stop-color="#8c2eff" />
-      <stop offset="1" stop-color="#7d20ff" />
+    <linearGradient id="fold" x1="486" y1="180" x2="630" y2="140" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset=".8" stop-color="#fefefe" />
+      <stop offset="1" stop-color="#f5f8fb" />
     </linearGradient>
-    <clipPath id="contour1" transform="translate(0.000000,768.000000) scale(0.010000,-0.010000)" fill="#000">
-      <path d="M27200 46600 c-110 -110 -200 -306 -200 -436 0 -150 304 -597 832 -1225 1268 -1508 1699 -2135 2349 -3415 754 -1485 1432 -3190 1780 -4474 251 -927 271 -1150 279 -3050 8 -1816 -16 -2144 -211 -2872 -121 -452 -357 -1150 -525 -1552 -548 -1318 -1130 -2242 -2515 -4000 l-161 -204 -214 214 c-206 206 -297 214 -2514 214 -2167 0 -2312 -12 -2500 -200 -188 -188 -200 -333 -200 -2500 0 -2167 12 -2312 200 -2500 188 -188 333 -200 2500 -200 2167 0 2312 12 2500 200 162 162 200 333 200 900 l0 700 8225 -3 8225 -3 267 -441 c147 -242 459 -580 694 -749 870 -631 2042 -755 3021 -322 574 254 1230 910 1501 1503 157 343 213 662 213 1215 0 553 -56 872 -213 1215 -272 594 -924 1246 -1518 1518 -341 156 -666 213 -1215 215 -622 2 -847 -46 -1322 -279 -315 -155 -733 -469 -929 -698 -196 -229 -433 -631 -526 -894 l-170 -477 -7626 0 c-4195 0 -7627 28 -7627 62 0 34 243 324 541 646 1067 1152 2255 3197 2785 4792 137 413 334 1110 437 1550 153 656 186 1188 182 2950 -4 1841 -37 2301 -230 3200 -124 578 -385 1523 -581 2100 -630 1857 -1788 4053 -2689 5100 l-474 550 9273 50 c9033 49 9276 55 9414 244 78 107 142 411 142 675 0 348 -55 536 -200 681 -197 197 -333 200 -10600 200 -10267 0 -10403 -3 -10600 -200z m21641 -22395 c262 -262 309 -384 309 -805 0 -427 -46 -542 -327 -823 -281 -281 -396 -327 -823 -327 -427 0 -542 46 -823 327 -280 280 -327 397 -327 817 0 384 54 548 250 759 138 148 340 308 450 357 110 48 376 69 591 46 267 -28 488 -139 700 -351z m-21841 -1105 l0 -900 -900 0 -900 0 0 900 0 900 900 0 900 0 0 -900z" />
-    </clipPath>
+    <linearGradient id="ink" x1="0" y1="300" x2="0" y2="564" gradientUnits="userSpaceOnUse">
+      <stop offset="0.000000" stop-color="#ba58ff" />
+      <stop offset="0.250000" stop-color="#aa4aff" />
+      <stop offset="0.500000" stop-color="#9c3cff" />
+      <stop offset="0.750000" stop-color="#8c2eff" />
+      <stop offset="1.000000" stop-color="#7e20ff" />
+    </linearGradient>
   </defs>
-  <path d="M180 42H487L660 216V654Q660 726 588 726H180Q108 726 108 654V114Q108 42 180 42Z" fill="url(#paperRim)" />
-  <path d="M181 48H487L648 216V650Q648 714 586 714H182Q120 714 120 650V115Q120 48 181 48Z" fill="url(#paper)" />
-  <g clip-path="url(#paperClip)">
-    <path d="M181 48H487L648 216V650Q648 714 586 714H182Q120 714 120 650V115Q120 48 181 48Z" stroke="#a1bddf" stroke-opacity=".08" stroke-width="20" filter="url(#paperInset)" />
-    <path d="M488 64V169Q488 224 540 224H653" stroke="#b8bbc8" stroke-width="18" stroke-opacity=".32" filter="url(#foldShadow)" />
+  <g id="folded-paper">
+    <path d="M180 42H487L660 216V654Q660 726 588 726H180Q108 726 108 654V114Q108 42 180 42Z" fill="url(#rim)" />
+    <path d="M180 42H487L648 216V654Q648 714 588 714H180Q120 714 120 654V114Q120 42 180 42Z" fill="url(#paper)" />
+    <g clip-path="url(#face-clip)">
+      <path d="M120 42H144V714H120Z" fill="url(#left-shade)" />
+      <path d="M624 216H648V714H624Z" fill="url(#right-shade)" />
+      <path d="M120 634H200V714H120Z" fill="url(#lower-left-shade)" />
+      <path d="M568 634H648V714H568Z" fill="url(#lower-right-shade)" />
+    </g>
+    <g clip-path="url(#paper-clip)">
+      <path d="M486 42L660 216H537C508 216 486 194 486 165Z" transform="translate(0 12)" fill="#acadb7" opacity=".2" filter="url(#fold-shadow)" />
+    </g>
+    <path d="M486 42L660 216H537C508 216 486 194 486 165Z" fill="url(#fold)" />
   </g>
-  <path d="M487 42L660 216H539Q486 216 486 164Z" fill="#ffffff" fill-opacity=".8" />
-  <path d="M190 297H580V566H190Z" fill="url(#ink1)" clip-path="url(#contour1)" />
+  <g id="symbol" fill="url(#ink)">
+    <path d="M278 300H480Q486 300 486 306V312Q486 318 480 318H297C323 350 339 391 338 432C337 471 323 503 297 528H459V546H278V528C307 499 324 467 323 431C323 386 305 345 273 313Q270 310 270 307Q270 300 278 300Z" />
+    <path fill-rule="evenodd" d="M240 510H282Q288 510 288 516V558Q288 564 282 564H240Q234 564 234 558V516Q234 510 240 510ZM252 528V546H270V528Z" />
+    <path fill-rule="evenodd" d="M510 534A30 30 0 1 1 450 534A30 30 0 1 1 510 534ZM492 534A12 12 0 1 0 468 534A12 12 0 1 0 492 534Z" />
+  </g>
 </svg>
