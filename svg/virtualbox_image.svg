@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>VirtualBox</title>
+  <desc>Vector recreation of the blue VirtualBox tile and waveform. Transparent exterior; no embedded bitmap.</desc>
+  <defs>
+    <linearGradient id="rim" x1="384" y1="72" x2="384" y2="696" gradientUnits="userSpaceOnUse">
+      <stop offset="0.000000" stop-color="#83c9e7" />
+      <stop offset="1.000000" stop-color="#13294d" />
+    </linearGradient>
+    <linearGradient id="face" x1="384" y1="80" x2="384" y2="688" gradientUnits="userSpaceOnUse">
+      <stop offset="0.000000" stop-color="#48befe" />
+      <stop offset="0.164474" stop-color="#3ba8ec" />
+      <stop offset="0.526316" stop-color="#217fd1" />
+      <stop offset="0.855263" stop-color="#0a63bc" />
+      <stop offset="0.937500" stop-color="#0352ae" />
+      <stop offset="1.000000" stop-color="#003b96" />
+    </linearGradient>
+    <clipPath id="tileClip">
+      <path d="M182 80H586C651 80 688 117 688 182V586C688 651 651 688 586 688H182C117 688 80 651 80 586V182C80 117 117 80 182 80Z" />
+    </clipPath>
+    <filter id="softEdge" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="16" />
+    </filter>
+  </defs>
+  <path d="M180 72H588C657 72 696 111 696 180V588C696 657 657 696 588 696H180C111 696 72 657 72 588V180C72 111 111 72 180 72Z" fill="url(#rim)" />
+  <path d="M182 80H586C651 80 688 117 688 182V586C688 651 651 688 586 688H182C117 688 80 651 80 586V182C80 117 117 80 182 80Z" fill="url(#face)" />
+  <g clip-path="url(#tileClip)">
+    <path d="M182 80H586C651 80 688 117 688 182V586C688 651 651 688 586 688H182C117 688 80 651 80 586V182C80 117 117 80 182 80Z" fill="none" stroke="#003666" stroke-opacity=".12" stroke-width="30" filter="url(#softEdge)" />
+  </g>
+  <g id="virtualbox-mark" fill="#fff">
+    <path fill-rule="evenodd" d="M160 128H608Q640 128 640 160V608Q640 640 608 640H160Q128 640 128 608V160Q128 128 160 128ZM160 160V608H608V160Z" />
+    <path d="M144 368H208L256 544L336 224L401 448L465 224L529 464H624" fill="none" stroke="#fff" stroke-width="32" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>
