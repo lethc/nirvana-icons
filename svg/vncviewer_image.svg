@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>VNC Viewer</title>
+  <desc>Editable vector recreation of the reference icon. Transparent exterior, no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="rim" x1="384" y1="72" x2="384" y2="696" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4db4df" />
+      <stop offset="1" stop-color="#0050a5" />
+    </linearGradient>
+    <linearGradient id="face" x1="384" y1="72" x2="384" y2="696" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00a6ef" />
+      <stop offset=".83" stop-color="#096bc8" />
+      <stop offset="1" stop-color="#096bc8" />
+    </linearGradient>
+    <clipPath id="faceClip">
+      <path d="M182 80H586C651 80 688 117 688 182V586C688 651 651 688 586 688H182C117 688 80 651 80 586V182C80 117 117 80 182 80Z" fill="#fff" />
+    </clipPath>
+    <filter id="inset" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="14" />
+    </filter>
+    <linearGradient id="blueFace" x1="540.9583943721512" y1="-16.245002237140227" x2="227.04160562784875" y2="784.2450022371402" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#03a9f3" />
+      <stop offset="1" stop-color="#0c64c7" />
+    </linearGradient>
+  </defs>
+  <path d="M180 72H588C657 72 696 111 696 180V588C696 657 657 696 588 696H180C111 696 72 657 72 588V180C72 111 111 72 180 72Z" fill="url(#rim)" />
+  <path d="M182 80H586C651 80 688 117 688 182V586C688 651 651 688 586 688H182C117 688 80 651 80 586V182C80 117 117 80 182 80Z" fill="url(#blueFace)" />
+  <g clip-path="url(#faceClip)">
+    <path d="M182 80H586C651 80 688 117 688 182V586C688 651 651 688 586 688H182C117 688 80 651 80 586V182C80 117 117 80 182 80Z" fill="none" stroke="#8ab3d5" stroke-opacity=".045" stroke-width="28" filter="url(#inset)" />
+  </g>
+  <g fill="#fff">
+    <path d="M144 192H175L284 551L394 192H425L314 554C309 572 300 582 284 582C269 582 260 572 255 555Z" />
+    <path d="M456 360V280C456 231.4 493.6 192 540 192C586.4 192 624 231.4 624 280V360H592V280C592 249.1 568.7 224 540 224C511.3 224 488 249.1 488 280V360Z" />
+    <path d="M624 416H540C493.6 416 456 453.6 456 500C456 546.4 493.6 584 540 584H624V552H540C511.3 552 488 528.7 488 500C488 471.3 511.3 448 540 448H624Z" />
+  </g>
+</svg>

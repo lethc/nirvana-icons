@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>VLC Media Player</title>
+  <desc>Editable vector recreation of the reference icon. Transparent exterior, no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="rim" x1="384" y1="72" x2="384" y2="696" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#8aa6b9" />
+    </linearGradient>
+    <linearGradient id="face" x1="384" y1="72" x2="384" y2="696" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e6f2ff" />
+      <stop offset=".7" stop-color="#e4f1fe" />
+      <stop offset=".86" stop-color="#dfeefa" />
+      <stop offset=".94" stop-color="#c8ddf0" />
+      <stop offset="1" stop-color="#aecadd" />
+    </linearGradient>
+    <clipPath id="faceClip">
+      <path d="M182 80H586C651 80 688 117 688 182V586C688 651 651 688 586 688H182C117 688 80 651 80 586V182C80 117 117 80 182 80Z" fill="#fff" />
+    </clipPath>
+    <filter id="inset" x="-20%" y="-20%" width="140%" height="140%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="14" />
+    </filter>
+  </defs>
+  <path d="M180 72H588C657 72 696 111 696 180V588C696 657 657 696 588 696H180C111 696 72 657 72 588V180C72 111 111 72 180 72Z" fill="url(#rim)" />
+  <path d="M182 80H586C651 80 688 117 688 182V586C688 651 651 688 586 688H182C117 688 80 651 80 586V182C80 117 117 80 182 80Z" fill="url(#face)" />
+  <g clip-path="url(#faceClip)">
+    <path d="M182 80H586C651 80 688 117 688 182V586C688 651 651 688 586 688H182C117 688 80 651 80 586V182C80 117 117 80 182 80Z" fill="none" stroke="#8ab3d5" stroke-opacity=".045" stroke-width="28" filter="url(#inset)" />
+  </g>
+  <path d="M168 582H600V604Q600 616 588 616H180Q168 616 168 604Z" fill="#d35f00" />
+  <path d="M226 440H544Q553 440 556 450L599 578Q603 592 588 592H180Q165 592 169 578L213 450Q216 440 226 440Z" fill="#fc9f00" />
+  <path d="M364 142C365 133 406 133 408 142L519 492C532 527 468 565 386 565C305 565 241 527 254 492Z" fill="#f38200" />
+  <path d="M340 218Q386 227 432 218L457 296Q386 316 315 296Z" fill="#f8f8f8" />
+  <path d="M286 389Q386 440 486 389L508 460Q386 538 264 460Z" fill="#f8f8f8" />
+</svg>
