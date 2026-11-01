@@ -1,2 +1,6 @@
 __pycache__/
 *.py[cod]
+
+# Generated XDG themes and release packages.
+/build/
+/dist/

@@ -1,0 +1,20 @@
+# Original Deepin artwork: see the bundled notices, which retain their own licenses.
+pkgname=nirvana-icons
+pkgver=1.0.0
+pkgrel=1
+pkgdesc='Nirvana icon theme with light/dark interface icons and Bloom fallback'
+arch=('any')
+url='https://github.com/lethc/nirvana-icons'
+license=('LicenseRef-Deepin-Artwork' 'GPL-3.0-or-later')
+depends=('hicolor-icon-theme')
+options=('!strip')
+source=("$pkgname-$pkgver.tar.xz")
+sha256sums=('32071206a0ed0c0cda8aeb7d8f27845315af05a738073dc36c4d5d4c769ea43c')
+
+package() {
+    install -dm755 "$pkgdir/usr/share/icons" "$pkgdir/usr/share/licenses/$pkgname"
+    for theme in Nirvana Nirvana-Fallback Nirvana-Light Nirvana-Dark; do
+        cp -dR --preserve=mode,timestamps "$srcdir/$theme" "$pkgdir/usr/share/icons/"
+    done
+    cp -dR --preserve=mode,timestamps "$srcdir/Nirvana/licenses/." "$pkgdir/usr/share/licenses/$pkgname/"
+}

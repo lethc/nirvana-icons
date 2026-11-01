@@ -39,3 +39,11 @@ El código y los recursos aquí presentes no instalan ni activan un tema. La ada
 ## Autoría y licencias
 
 Los recursos originales pertenecen a Deepin/UnionTech y a sus respectivos autores. Consultar los avisos conservados en `licenses/` e `interface-icons/COPYRIGHT`. No se asigna una licencia única nueva a las distintas colecciones. Procedencia original: [deepin-desktop-theme](https://github.com/linuxdeepin/deepin-desktop-theme) y [deepin-icon-theme](https://github.com/linuxdeepin/deepin-icon-theme).
+
+## Tema instalable
+
+El [tema Nirvana claro/oscuro](THEME.md) combina las imágenes originales y
+los recursos de interfaz en un paquete XDG compatible con GTK, Qt y Quickshell.
+Incluye constructor, instalador de usuario y PKGBUILD. Los resultados locales
+se guardan en `dist/`; las recreaciones `svg/` quedan excluidas y sin cambios.
+Las comprobaciones están en [VALIDATION.md](VALIDATION.md).
