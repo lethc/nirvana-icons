@@ -1,22 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" fill="none">
-  <title>Content Video Bluray</title>
-  <desc>Vector reconstruction: traced original symbol contours with sampled colour gradients, over a folded-paper vector background. No embedded raster images.</desc>
+  <title>Blu-ray Video</title>
+  <desc>Direct vector reconstruction of the reference symbol on the unchanged approved paper finish from x-package-repository_image.svg. No embedded bitmap or font dependency.</desc>
   <defs>
     <linearGradient id="paperRim" x1="384" y1="42" x2="384" y2="726" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#ffffff" />
-      <stop offset=".72" stop-color="#c4cad6" />
+      <stop offset=".72" stop-color="#cdd2de" />
       <stop offset="1" stop-color="#9caac2" />
     </linearGradient>
     <linearGradient id="paper" x1="384" y1="42" x2="384" y2="714" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#ffffff" />
-      <stop offset=".06" stop-color="#ffffff" />
-      <stop offset=".23" stop-color="#fbfdff" />
-      <stop offset=".38" stop-color="#f7fbfe" />
-      <stop offset=".68" stop-color="#f3f9ff" />
-      <stop offset=".90" stop-color="#eef6ff" />
-      <stop offset=".955" stop-color="#e8f1fe" />
-      <stop offset=".98" stop-color="#dfebfd" />
-      <stop offset="1" stop-color="#c9ddfb" />
+      <stop offset="1" stop-color="#edf5ff" />
     </linearGradient>
     <clipPath id="paperClip">
       <path d="M180 42H487L660 216V654Q660 726 588 726H180Q108 726 108 654V114Q108 42 180 42Z" />
@@ -27,23 +20,20 @@
     <filter id="paperInset" x="-20%" y="-20%" width="140%" height="140%">
       <feGaussianBlur stdDeviation="12" />
     </filter>
-    <linearGradient id="ink1" x1="0" y1="264" x2="0" y2="551" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#9b73ff" />
-      <stop offset="0.25" stop-color="#9867fe" />
-      <stop offset="0.5" stop-color="#955bfd" />
-      <stop offset="0.75" stop-color="#934ffc" />
-      <stop offset="1" stop-color="#9043fc" />
+    <linearGradient id="ink" x1="384" y1="264" x2="384" y2="552" gradientUnits="userSpaceOnUse">
+      <stop offset="0.000000" stop-color="#9b72ff" />
+      <stop offset="0.500000" stop-color="#965bfe" />
+      <stop offset="1.000000" stop-color="#9044fc" />
     </linearGradient>
-    <clipPath id="contour1" transform="translate(0.000000,768.000000) scale(0.010000,-0.010000)" fill="#000">
-      <path d="M36550 50293 c-1504 -204 -3327 -775 -4712 -1474 -1207 -609 -2483 -1555 -3593 -2665 -2070 -2068 -3311 -4363 -3969 -7336 -176 -797 -214 -1295 -214 -2818 0 -1523 38 -2021 214 -2818 658 -2973 1899 -5267 3969 -7337 2071 -2071 4369 -3314 7337 -3968 784 -173 1310 -214 2768 -218 1989 -4 2863 122 4465 646 2226 727 4055 1856 5740 3540 2062 2062 3337 4413 3950 7286 266 1244 355 3183 203 4426 -216 1774 -735 3511 -1501 5029 -597 1184 -1551 2466 -2653 3569 -1682 1683 -3513 2813 -5734 3539 -499 162 -1281 369 -1738 459 -992 194 -3551 274 -4532 140z m3367 -9796 c2328 -1446 4466 -2782 4752 -2969 350 -229 586 -477 725 -765 113 -234 206 -578 206 -763 0 -185 -93 -529 -206 -763 -139 -288 -375 -536 -725 -765 -286 -187 -2431 -1528 -4769 -2981 -4131 -2567 -4264 -2641 -4768 -2641 -635 0 -990 231 -1307 852 l-225 440 0 5832 c0 5022 21 5884 154 6201 195 467 418 716 796 890 685 315 858 232 5367 -2568z" />
-    </clipPath>
   </defs>
   <path d="M180 42H487L660 216V654Q660 726 588 726H180Q108 726 108 654V114Q108 42 180 42Z" fill="url(#paperRim)" />
   <path d="M181 48H487L648 216V650Q648 714 586 714H182Q120 714 120 650V115Q120 48 181 48Z" fill="url(#paper)" />
   <g clip-path="url(#paperClip)">
-    <path d="M181 48H487L648 216V650Q648 714 586 714H182Q120 714 120 650V115Q120 48 181 48Z" stroke="#a1bddf" stroke-opacity=".08" stroke-width="20" filter="url(#paperInset)" />
-    <path d="M488 64V169Q488 224 540 224H653" stroke="#b8bbc8" stroke-width="18" stroke-opacity=".32" filter="url(#foldShadow)" />
+    <path d="M181 48H487L648 216V650Q648 714 586 714H182Q120 714 120 650V115Q120 48 181 48Z" stroke="#a1bddf" stroke-opacity=".2" stroke-width="20" filter="url(#paperInset)" />
+    <path d="M488 64V169Q488 224 540 224H653" stroke="#b8bbc8" stroke-width="14" stroke-opacity=".18" filter="url(#foldShadow)" />
   </g>
   <path d="M487 42L660 216H539Q486 216 486 164Z" fill="#ffffff" fill-opacity=".8" />
-  <path d="M190 261H580V554H190Z" fill="url(#ink1)" clip-path="url(#contour1)" />
+  <g id="symbol" fill="url(#ink)">
+    <path fill-rule="evenodd" d="M528 408A144 144 0 1 1 240 408A144 144 0 1 1 528 408Z M360 338L448 394C459 400 459 416 448 422L360 478C349 485 336 477 336 464V352C336 339 349 331 360 338Z" />
+  </g>
 </svg>
