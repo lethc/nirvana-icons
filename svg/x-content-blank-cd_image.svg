@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" fill="none">
+  <title>Blank CD</title>
+  <desc>Editable vector recreation of the reference icon, using the approved paper finish from x-package-repository_image.svg. No embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="paperRim" x1="384" y1="42" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset=".72" stop-color="#cdd2de" />
+      <stop offset="1" stop-color="#9caac2" />
+    </linearGradient>
+    <linearGradient id="paper" x1="384" y1="42" x2="384" y2="714" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#edf5ff" />
+    </linearGradient>
+    <clipPath id="paperClip">
+      <path d="M180 42H487L660 216V654Q660 726 588 726H180Q108 726 108 654V114Q108 42 180 42Z" />
+    </clipPath>
+    <filter id="foldShadow" x="-50%" y="-50%" width="200%" height="220%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="12" />
+    </filter>
+    <filter id="paperInset" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" />
+    </filter>
+    <linearGradient id="ink" x1="384" y1="201" x2="384" y2="489" gradientUnits="userSpaceOnUse">
+      <stop offset="0.000000" stop-color="#8994af" />
+      <stop offset="1.000000" stop-color="#637797" />
+    </linearGradient>
+    <linearGradient id="label-rim" x1="384" y1="540" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop offset="0.000000" stop-color="#7b879f" />
+      <stop offset="1.000000" stop-color="#4e5e77" />
+    </linearGradient>
+    <linearGradient id="label-face" x1="384" y1="540" x2="384" y2="714" gradientUnits="userSpaceOnUse">
+      <stop offset="0.000000" stop-color="#8996b0" />
+      <stop offset="1.000000" stop-color="#657999" />
+    </linearGradient>
+  </defs>
+  <path d="M180 42H487L660 216V654Q660 726 588 726H180Q108 726 108 654V114Q108 42 180 42Z" fill="url(#paperRim)" />
+  <path d="M181 48H487L648 216V650Q648 714 586 714H182Q120 714 120 650V115Q120 48 181 48Z" fill="url(#paper)" />
+  <g clip-path="url(#paperClip)">
+    <path d="M181 48H487L648 216V650Q648 714 586 714H182Q120 714 120 650V115Q120 48 181 48Z" stroke="#a1bddf" stroke-opacity=".2" stroke-width="20" filter="url(#paperInset)" />
+    <path d="M488 64V169Q488 224 540 224H653" stroke="#b8bbc8" stroke-width="14" stroke-opacity=".18" filter="url(#foldShadow)" />
+  </g>
+  <path d="M487 42L660 216H539Q486 216 486 164Z" fill="#ffffff" fill-opacity=".8" />
+  <g id="symbol" fill="url(#ink)">
+    <path fill-rule="evenodd" d="M528 345A144 144 0 1 1 240 345A144 144 0 1 1 528 345Z M448 345A64 64 0 1 1 320 345A64 64 0 1 1 448 345Z M432 345A48 48 0 1 1 336 345A48 48 0 1 1 432 345Z M416 345A32 32 0 1 1 352 345A32 32 0 1 1 416 345Z M272 345A112 112 0 0 1 384 233A8 8 0 0 1 384 249A96 96 0 0 0 288 345A8 8 0 0 1 272 345Z" />
+  </g>
+  <g id="cd-label">
+    <path d="M108 540H660V654Q660 726 588 726H180Q108 726 108 654Z" fill="url(#label-rim)" />
+    <path d="M120 540H648V650Q648 714 586 714H182Q120 714 120 650Z" fill="url(#label-face)" />
+    <g id="cd-lettering" fill="#fff">
+      <path d="M375.997 603.688 L368.37 613.425 C362.711 609.751 358.195 605.719 351.781 605.941 C333.626 606.283 326.174 621.521 326.951 638.106 C326.472 658.123 335.64 669.265 350.538 669.866 C359.904 669.714 361.596 665.909 370.622 661.82 L379.297 672.161 C370.818 681.983 361.718 685.058 351.374 685.928 C326.183 685.812 308.377 668.89 307.883 640.072 C307.181 610.568 324.935 590.088 351.609 589.985 C360.56 590.691 372.237 595.209 377.211 602.071 Z" />
+      <path fill-rule="evenodd" d="M391.015 591.996 H418.126 C447.296 592.393 462.432 609.854 462.138 637.429 C461.586 669.317 445.283 682.541 419.209 683.988 H391.014 Z M410.017 607.047 V668.99 H419.146 C434.766 667.988 443.5 656.681 443.039 639.025 C444.063 620.702 436.586 606.226 415.954 606.969 Z" />
+    </g>
+  </g>
+</svg>

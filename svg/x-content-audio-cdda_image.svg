@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" fill="none">
+  <title>Audio CD</title>
+  <desc>Editable vector recreation of the reference icon, using the approved paper finish from x-package-repository_image.svg. No embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="paperRim" x1="384" y1="42" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset=".72" stop-color="#cdd2de" />
+      <stop offset="1" stop-color="#9caac2" />
+    </linearGradient>
+    <linearGradient id="paper" x1="384" y1="42" x2="384" y2="714" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#edf5ff" />
+    </linearGradient>
+    <clipPath id="paperClip">
+      <path d="M180 42H487L660 216V654Q660 726 588 726H180Q108 726 108 654V114Q108 42 180 42Z" />
+    </clipPath>
+    <filter id="foldShadow" x="-50%" y="-50%" width="200%" height="220%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="12" />
+    </filter>
+    <filter id="paperInset" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" />
+    </filter>
+    <linearGradient id="ink" x1="384" y1="270" x2="384" y2="570" gradientUnits="userSpaceOnUse">
+      <stop offset="0.000000" stop-color="#ff6a43" />
+      <stop offset="0.500000" stop-color="#f44730" />
+      <stop offset="1.000000" stop-color="#df211f" />
+    </linearGradient>
+  </defs>
+  <path d="M180 42H487L660 216V654Q660 726 588 726H180Q108 726 108 654V114Q108 42 180 42Z" fill="url(#paperRim)" />
+  <path d="M181 48H487L648 216V650Q648 714 586 714H182Q120 714 120 650V115Q120 48 181 48Z" fill="url(#paper)" />
+  <g clip-path="url(#paperClip)">
+    <path d="M181 48H487L648 216V650Q648 714 586 714H182Q120 714 120 650V115Q120 48 181 48Z" stroke="#a1bddf" stroke-opacity=".2" stroke-width="20" filter="url(#paperInset)" />
+    <path d="M488 64V169Q488 224 540 224H653" stroke="#b8bbc8" stroke-width="14" stroke-opacity=".18" filter="url(#foldShadow)" />
+  </g>
+  <path d="M487 42L660 216H539Q486 216 486 164Z" fill="#ffffff" fill-opacity=".8" />
+  <g id="symbol" fill="url(#ink)">
+    <path fill-rule="evenodd" d="M534 420A150 150 0 1 1 234 420A150 150 0 1 1 534 420Z M336 348H456V468A36 36 0 1 1 432 434.059V384H360V468A36 36 0 1 1 336 434.059Z" />
+  </g>
+</svg>
