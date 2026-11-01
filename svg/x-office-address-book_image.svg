@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" fill="none">
+  <title>Office Address Book</title>
+  <desc>Vector reconstruction: traced original symbol contours with sampled colour gradients, over a folded-paper vector background. No embedded raster images.</desc>
+  <defs>
+    <linearGradient id="paperRim" x1="384" y1="42" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset=".72" stop-color="#c4cad6" />
+      <stop offset="1" stop-color="#9caac2" />
+    </linearGradient>
+    <linearGradient id="paper" x1="384" y1="42" x2="384" y2="714" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset=".06" stop-color="#ffffff" />
+      <stop offset=".23" stop-color="#fbfdff" />
+      <stop offset=".38" stop-color="#f7fbfe" />
+      <stop offset=".68" stop-color="#f3f9ff" />
+      <stop offset=".90" stop-color="#eef6ff" />
+      <stop offset=".955" stop-color="#e8f1fe" />
+      <stop offset=".98" stop-color="#dfebfd" />
+      <stop offset="1" stop-color="#c9ddfb" />
+    </linearGradient>
+    <clipPath id="paperClip">
+      <path d="M180 42H487L660 216V654Q660 726 588 726H180Q108 726 108 654V114Q108 42 180 42Z" />
+    </clipPath>
+    <filter id="foldShadow" x="-50%" y="-50%" width="200%" height="220%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="12" />
+    </filter>
+    <filter id="paperInset" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" />
+    </filter>
+    <linearGradient id="ink1" x1="0" y1="280" x2="0" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b83f3f" />
+      <stop offset="0.25" stop-color="#b23c3c" />
+      <stop offset="0.5" stop-color="#ac3a3a" />
+      <stop offset="0.75" stop-color="#a63737" />
+      <stop offset="1" stop-color="#a03435" />
+    </linearGradient>
+    <clipPath id="contour1" transform="translate(0.000000,768.000000) scale(0.010000,-0.010000)" fill="#000">
+      <path d="M38350 48561 c-2468 -408 -4563 -1274 -6469 -2676 -1168 -859 -2536 -2284 -3313 -3450 -1619 -2432 -2418 -4903 -2537 -7846 -67 -1655 59 -2938 427 -4358 277 -1069 843 -2331 1424 -3175 747 -1086 1865 -2110 3051 -2795 1351 -780 3224 -1304 5277 -1476 1053 -88 1681 -88 2613 0 1424 135 2430 331 3465 676 716 239 1877 769 2044 933 46 44 -151 548 -436 1118 -286 571 -535 1056 -555 1077 -20 21 -369 -123 -776 -322 -740 -361 -1730 -672 -2765 -869 -819 -156 -3115 -126 -4150 54 -495 86 -1269 283 -1719 438 -1814 624 -3282 1901 -4087 3556 -241 497 -528 1251 -637 1676 -109 425 -248 1328 -309 2008 -83 914 -82 1507 1 2278 250 2308 978 4250 2275 6072 262 368 817 1007 1233 1419 1356 1346 2995 2313 4812 2839 477 138 1343 305 1925 371 796 89 1371 91 2331 8 1898 -166 3318 -576 4600 -1332 314 -184 888 -654 1278 -1043 814 -816 1407 -1854 1767 -3098 201 -694 230 -1015 230 -2544 0 -1515 -31 -1863 -230 -2591 -502 -1838 -1433 -3187 -2570 -3725 -471 -223 -742 -284 -1262 -284 -511 0 -719 46 -917 202 -381 299 -508 801 -432 1709 36 428 313 2384 615 4345 397 2569 521 3603 445 3695 -169 204 -1407 625 -2368 806 -643 121 -1218 153 -2131 119 -1066 -40 -1390 -94 -2200 -367 -522 -177 -1267 -518 -1654 -759 -644 -401 -1549 -1227 -2027 -1850 -338 -441 -811 -1345 -1023 -1956 -296 -854 -469 -1757 -543 -2844 -81 -1179 111 -2349 532 -3250 165 -352 508 -848 762 -1103 524 -523 1445 -994 2242 -1145 701 -133 1569 -130 2231 9 791 165 1706 635 2234 1148 259 251 501 420 539 374 37 -46 192 -252 344 -460 151 -207 504 -506 783 -666 1066 -609 2766 -663 4295 -136 1002 345 2102 1043 2696 1709 231 258 638 808 905 1220 882 1359 1429 3140 1572 5105 149 2074 -136 3946 -831 5451 -468 1011 -1078 1879 -1900 2701 -1419 1419 -3020 2259 -5357 2810 -879 207 -1368 254 -3000 287 -1323 27 -2207 -3 -2750 -93z m3425 -8773 c262 -84 316 -145 276 -321 -113 -508 -851 -5798 -851 -6103 0 -484 -637 -1171 -1460 -1576 -506 -249 -785 -322 -1269 -329 -342 -4 -791 27 -998 71 -459 97 -1017 569 -1279 1081 -252 496 -407 1617 -332 2409 150 1590 709 2854 1647 3722 661 613 1434 1015 2210 1151 588 104 1556 54 2056 -105z" />
+    </clipPath>
+  </defs>
+  <path d="M180 42H487L660 216V654Q660 726 588 726H180Q108 726 108 654V114Q108 42 180 42Z" fill="url(#paperRim)" />
+  <path d="M181 48H487L648 216V650Q648 714 586 714H182Q120 714 120 650V115Q120 48 181 48Z" fill="url(#paper)" />
+  <g clip-path="url(#paperClip)">
+    <path d="M181 48H487L648 216V650Q648 714 586 714H182Q120 714 120 650V115Q120 48 181 48Z" stroke="#a1bddf" stroke-opacity=".08" stroke-width="20" filter="url(#paperInset)" />
+    <path d="M488 64V169Q488 224 540 224H653" stroke="#b8bbc8" stroke-width="18" stroke-opacity=".32" filter="url(#foldShadow)" />
+  </g>
+  <path d="M487 42L660 216H539Q486 216 486 164Z" fill="#ffffff" fill-opacity=".8" />
+  <path d="M190 277H580V543H190Z" fill="url(#ink1)" clip-path="url(#contour1)" />
+</svg>
