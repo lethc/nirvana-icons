@@ -6,6 +6,8 @@ Las recreaciones de `svg/` no se leen ni se modifican.
 
 Los WebP se decodifican a PNG RGBA sin pérdida adicional, en tamaños
 16, 24, 32, 48, 64, 96, 128, 256 y 512. Se conservan los nombres y alias.
+Dolphin y sus identificadores de escritorio usan el original `dde-file-manager`
+(carpeta azul con documentos) en todos los tamaños.
 Los SVG originales permanecen vectoriales. Los símbolos planos monocromos
 se adaptan a grafito en claro y blanco suave en oscuro; no se recolorean los
 iconos multicolor. Hay alias para Dolphin, Kitty, Code y otras aplicaciones.

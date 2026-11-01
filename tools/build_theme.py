@@ -26,8 +26,8 @@ CONTEXTS = {'apps':'Applications','actions':'Actions','status':'Status','places'
 THEMES = ('Nirvana', 'Nirvana-Fallback', 'Nirvana-Light', 'Nirvana-Dark')
 INK = {'light':'#232629','dark':'#eeeeec'}
 ALIASES = {
- 'org.kde.dolphin':'system-file-manager','dolphin':'system-file-manager',
- 'file-manager':'system-file-manager','org.gnome.Nautilus':'system-file-manager',
+ 'org.kde.dolphin':'dde-file-manager','dolphin':'dde-file-manager',
+ 'file-manager':'dde-file-manager','org.gnome.Nautilus':'dde-file-manager',
  'kitty':'deepin-terminal','foot':'deepin-terminal','org.kde.konsole':'deepin-terminal',
  'utilities-terminal':'deepin-terminal','vscode':'com.visualstudio.code',
  'code':'com.visualstudio.code','code-oss':'com.visualstudio.code',
@@ -205,6 +205,16 @@ def build(source,output):
             p=output/theme/context/str(size)/(name+'.png');p.parent.mkdir(parents=True,exist_ok=True)
             image.resize((size,size),Image.Resampling.LANCZOS).save(p,optimize=True)
     with ThreadPoolExecutor(max_workers=4) as pool:list(pool.map(render_job,jobs))
+    # Explicit app artwork also replaces an existing Bloom Dolphin raster.
+    # Apply after rendering so writing a job cannot follow an override symlink.
+    for alias,target in ALIASES.items():
+        if target != 'dde-file-manager' or target not in primary:continue
+        context=primary[target]
+        for size in SIZES:
+            path=output/'Nirvana'/context/str(size)/(alias+'.png')
+            path.unlink(missing_ok=True)
+            link(path.with_name(target+'.png'),path)
+        primary[alias]=context
     # Monochrome interface vectors get explicit light/dark variants, including GTK symbolic aliases.
     vector_cache={};mono=0
     for context in CONTEXTS:
