@@ -8,15 +8,17 @@ Los WebP se decodifican a PNG RGBA sin pérdida adicional, en tamaños
 16, 24, 32, 48, 64, 96, 128, 256 y 512. Se conservan los nombres y alias.
 Dolphin y sus identificadores de escritorio usan el original `dde-file-manager`
 (carpeta azul con documentos) en todos los tamaños.
-Los SVG originales permanecen vectoriales. Los símbolos planos monocromos
-se adaptan a grafito en claro y blanco suave en oscuro; no se recolorean los
-iconos multicolor. Hay alias para Dolphin, Kitty, Code y otras aplicaciones.
+Los SVG originales permanecen vectoriales. La variante clara conserva su
+interfaz Bloom. La oscura utiliza los SVG originales de SeviDDE-dark, excepto
+los símbolos Deepin de la barra lateral. No se recolorean los iconos multicolor. Hay alias para Dolphin, Kitty, Code y otras aplicaciones.
 
-La estructura utiliza cuatro temas que deben instalarse juntos:
+La estructura utiliza cinco temas que deben instalarse juntos:
 
 - `Nirvana`: imágenes de aplicaciones, carpetas, archivos y componentes.
 - `Nirvana-Fallback`: vectores y tamaños originales de Bloom.
-- `Nirvana-Light` y `Nirvana-Dark`: variantes de interfaz y herencia común.
+- `Nirvana-Light`: interfaz clara y herencia Bloom.
+- `Nirvana-Dark`: artwork Nirvana, símbolos laterales Deepin e interfaz Sevi.
+- `Nirvana-Interface`: snapshot autónomo de SeviDDE-dark, con autores y licencia.
 
 `hicolor` proporciona los iconos de aplicaciones no incluidos. Los DCI se
 exportan como imágenes estáticas del estado normal y primer fotograma;
@@ -52,7 +54,7 @@ La herramienta conserva los demás temas, verifica los enlaces y no reemplaza
 un directorio Nirvana que no haya instalado ella misma. No selecciona el tema
 automáticamente; el gestor del escritorio lo selecciona por modo claro/oscuro.
 
-El tar contiene directamente los cuatro directorios XDG y puede descomprimirse
+El tar contiene directamente los cinco directorios XDG y puede descomprimirse
 en el directorio de iconos de otro equipo Linux. También se proporciona un
 `PKGBUILD` para producir un paquete Arch; requiere `base-devel` y el tar binario
 junto al PKGBUILD. Actualizar su `sha256sums` cuando se reconstruya el tar.
@@ -70,14 +72,21 @@ python3 tools/package_sources.py --source . --stage build/source-kit \
   --archive dist/nirvana-sources-1.0.0.tar.xz
 ```
 
-## Contraste de interfaz en oscuro
+## Interfaz en oscuro
 
-`tools/nirvana_dark.py` genera las versiones de los símbolos planos de Bloom
-con el color `#e8edf5` solo en `Nirvana-Dark`. Incluye los grises azulados
-como `#536076` y los estilos CSS `currentColor`. Conserva transparencias,
-estados deshabilitados e ilustraciones multicolor. No escribe en la variante
-clara ni en los directorios de artwork compartido. El instalador aplica la
-misma corrección a los paquetes construidos anteriormente.
+`tools/nirvana_interface.py` reconstruye solo `Nirvana-Dark`: conserva los
+PNG de aplicaciones y carpetas mediante alias a `Nirvana`, descarta las capas
+antiguas de interfaz Deepin y hereda `Nirvana-Interface`. Los nombres de
+acciones/estados de Sevi tienen prioridad sobre los antiguos raster de DCI.
+«Modificado hoy» (`go-jump-today`) y «Modificado ayer» (`view-calendar-day`)
+utilizan Sevi. La barra lateral conserva los símbolos originales de Deepin.
+
+La fuente está en `interface-icons/sevidde-dark.tar.xz` con SHA-256. Sus enlaces
+externos se materializaron, sin modificar el contenido gráfico; los alias son
+relativos y locales. Incluye `LICENSE`, `AUTHORS` y procedencia. La instalación
+no depende de otro tema Sevi instalado. La variante clara y los directorios
+compartidos no se modifican al aplicar esta composición. Los instaladores
+actualizados también adaptan los tar binarios construidos anteriormente.
 
 ## Lugares y carpetas
 

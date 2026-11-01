@@ -19,6 +19,8 @@ def main():
     for directory in ('icons', 'interface-icons/bloom', 'theme-icons/bloom', 'licenses'):
         shutil.copytree(source/directory, stage/directory, symlinks=True)
     shutil.copyfile(source/'interface-icons/COPYRIGHT', stage/'interface-icons/COPYRIGHT')
+    for name in ('sevidde-dark.tar.xz', 'sevidde-dark.tar.xz.sha256'):
+        shutil.copyfile(source/'interface-icons'/name, stage/'interface-icons'/name)
     cache = {}
     def copy_file(src, dest):
         data = src.read_bytes(); key = hashlib.sha256(data).hexdigest()

@@ -32,3 +32,23 @@ colección original, sin cambiar el cursor seleccionado del escritorio.
   transparencia, enlaces y preservación de la variante clara.
 - Qt conserva una representación distinta para acciones deshabilitadas.
 - El icono elegido para Dolphin se conserva en sus nueve tamaños.
+
+## Interfaz SeviDDE-dark (2026-11-01)
+
+- Tema oscuro sin herencia de la interfaz Bloom; capa Sevi autónoma con sus
+  licencias y alias locales, sin enlaces al tema instalado en la máquina.
+- KDE carga 21 iconos de menús/herramientas/fechas desde `Nirvana-Interface`,
+  tanto en estado normal como deshabilitado.
+- KFilePlacesModel conserva los símbolos Deepin de Lugares; hoy/ayer resuelven
+  a Sevi. Los seis directorios habituales conservan `folder-*` en color.
+- Hashes completos de `Nirvana-Light`, `Nirvana` y `Nirvana-Fallback` idénticos
+  antes/después de actualizar la instalación.
+- 51 pruebas del escritorio pasan. Las pruebas de composición verifican
+  precedencia, ausencia de overrides antiguos, alias portátiles, repetición
+  segura y preservación de Light y artwork.
+- Construcción desde el kit de fuentes actualizado con todos los nombres a
+  16 px: cinco temas y 37.045 enlaces verificados. La ampliación de tamaños
+  conserva el mismo generador PNG.
+- El instalador actualiza correctamente el tar binario anterior a los cinco
+  temas, sin depender del Sevi instalado en el sistema.
+- Los informes anteriores corresponden a las revisiones anteriores del tema.

@@ -23,7 +23,7 @@ ET.register_namespace("xlink", "http://www.w3.org/1999/xlink")
 SIZES = (16, 24, 32, 48, 64, 96, 128, 256, 512)
 CONTEXTS = {'apps':'Applications','actions':'Actions','status':'Status','places':'Places',
             'mimetypes':'MimeTypes','devices':'Devices','emblems':'Emblems'}
-THEMES = ('Nirvana', 'Nirvana-Fallback', 'Nirvana-Light', 'Nirvana-Dark')
+THEMES = ('Nirvana', 'Nirvana-Fallback', 'Nirvana-Light', 'Nirvana-Dark', 'Nirvana-Interface')
 INK = {'light':'#232629','dark':'#eeeeec'}
 ALIASES = {
  'org.kde.dolphin':'dde-file-manager','dolphin':'dde-file-manager',
@@ -217,13 +217,13 @@ def build(source,output):
             path.unlink(missing_ok=True)
             link(path.with_name(target+'.png'),path)
         primary[alias]=context
-    # Monochrome interface vectors get explicit light/dark variants, including GTK symbolic aliases.
+    # Bloom monochrome vectors remain in Light; Dark uses the Sevi interface layer.
     vector_cache={};mono=0
     for context in CONTEXTS:
         for f in sorted((fallback/context).rglob('*.svg')):
             if not f.is_file() or (f.stem in primary and not f.stem.endswith('-symbolic')):continue
             data=f.read_bytes()
-            for mode in ('light','dark'):
+            for mode in ('light',):
                 converted=monochrome_svg(data,INK[mode])
                 if converted is None:continue
                 dest=output/('Nirvana-'+mode.title())/f.relative_to(fallback);key=(mode,digest(converted))
@@ -234,13 +234,13 @@ def build(source,output):
                 if context in ('actions','status') and not f.stem.endswith(('-symbolic','-dark','-disabled')):
                     symbolic=dest.with_name(dest.stem+'-symbolic.svg')
                     if not symbolic.exists() and not symbolic.is_symlink() and not (fallback/f.relative_to(fallback).parent/symbolic.name).exists():link(dest,symbolic)
-    from nirvana_dark import apply_dark_interface
-    dark_overrides=apply_dark_interface(output)
     from nirvana_places import apply_places
-    apply_places(output)
+    apply_places(output, modes=('Light',))
     theme_index(output/'Nirvana-Fallback',['hicolor'],True)
     theme_index(output/'Nirvana',['Nirvana-Fallback','hicolor'],True)
     for mode in ('Light','Dark'):theme_index(output/('Nirvana-'+mode),['Nirvana','Nirvana-Fallback','hicolor'])
+    from nirvana_interface import apply_interface
+    interface_report=apply_interface(output, source/'interface-icons/sevidde-dark.tar.xz')
     shutil.copytree(source/'licenses',output/'Nirvana/licenses')
     shutil.copyfile(source/'interface-icons/COPYRIGHT',output/'Nirvana/licenses/interface-icons.COPYRIGHT')
     (output/'Nirvana/README.txt').write_text('Built from original Nirvana WebP, extracted DCI and original Bloom SVG resources.\nHand-recreated svg/ assets are intentionally excluded.\nSelect Nirvana-Light or Nirvana-Dark. This is a static XDG icon theme, not a DCI animation engine.\n')
@@ -249,7 +249,7 @@ def build(source,output):
         if p.is_symlink():
             if not p.exists() or not p.resolve().is_relative_to(output):raise ValueError('Invalid installed link: '+str(p))
             links+=1
-    report={'themes':list(THEMES),'primary_names':len(primary),'raster_source_jobs':len(jobs),'sizes':SIZES,'monochrome_vector_variants':mono,'links_verified':links,'excluded_source_directory':'svg/','dark_interface_overrides':dark_overrides}
+    report={'themes':list(THEMES),'primary_names':len(primary),'raster_source_jobs':len(jobs),'sizes':SIZES,'monochrome_vector_variants':mono,'links_verified':links,'excluded_source_directory':'svg/','dark_interface':interface_report}
     (output/'build-report.json').write_text(json.dumps(report,indent=2)+'\n')
     return report
 
