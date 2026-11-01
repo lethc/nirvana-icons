@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" fill="none">
+  <title>Xorg</title>
+  <desc>Vector recreation of the supplied icon, with a transparent background.</desc>
+  <defs>
+    <linearGradient id="rim" x1="384" y1="72" x2="384" y2="696" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f8fbfd"/>
+      <stop offset=".24" stop-color="#d6e7ef"/>
+      <stop offset=".74" stop-color="#bbd0e5"/>
+      <stop offset="1" stop-color="#7c9fc9"/>
+    </linearGradient>
+    <linearGradient id="face" x1="384" y1="80" x2="384" y2="690" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f2f8ff"/>
+      <stop offset=".5" stop-color="#e9f3ff"/>
+      <stop offset=".87" stop-color="#e3efff"/>
+      <stop offset="1" stop-color="#bad5e9"/>
+    </linearGradient>
+    <linearGradient id="inset" x1="384" y1="78" x2="384" y2="690" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffffff" stop-opacity=".25"/>
+      <stop offset=".3" stop-color="#93b3cc" stop-opacity=".30"/>
+      <stop offset=".8" stop-color="#81a9cc" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#6c94be" stop-opacity=".65"/>
+    </linearGradient>
+    <linearGradient id="upperBlue" x1="367" y1="198" x2="367" y2="413" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#129dfa"/>
+      <stop offset="1" stop-color="#007cfe"/>
+    </linearGradient>
+    <radialGradient id="cyan" cx="313" cy="215" r="190" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1db7ef" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#1db7ef" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lowerBlue" x1="400" y1="362" x2="400" y2="576" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0b8cfa"/>
+      <stop offset=".26" stop-color="#0074fe"/>
+      <stop offset=".70" stop-color="#0074fe"/>
+      <stop offset="1" stop-color="#2599f9"/>
+    </linearGradient>
+    <clipPath id="faceClip"><path d="M182 78H586C652 78 690 116 690 182V586C690 652 652 690 586 690H182C116 690 78 652 78 586V182C78 116 116 78 182 78Z"/></clipPath>
+    <filter id="softInset" x="-15%" y="-15%" width="130%" height="130%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <path id="upperMark" d="M177 198H301C312 198 318 201 325 210L388 287C395 296 404 296 413 288L512 205C518 200 523 198 531 198H558C571 198 577 211 566 221L345 408C337 415 329 414 322 406L167 219C159 209 166 198 177 198Z"/>
+  </defs>
+  <path d="M180 72H588C657 72 696 111 696 180V588C696 657 657 696 588 696H180C111 696 72 657 72 588V180C72 111 111 72 180 72Z" fill="url(#rim)"/>
+  <path d="M182 78H586C652 78 690 116 690 182V586C690 652 652 690 586 690H182C116 690 78 652 78 586V182C78 116 116 78 182 78Z" fill="url(#face)"/>
+  <g clip-path="url(#faceClip)">
+    <path d="M182 79H586C652 79 689 116 689 182V586C689 652 652 689 586 689H182C116 689 79 652 79 586V182C79 116 116 79 182 79Z" stroke="url(#inset)" stroke-width="28" filter="url(#softInset)"/>
+  </g>
+  <use href="#upperMark" fill="url(#upperBlue)"/>
+  <use href="#upperMark" fill="url(#cyan)"/>
+  <path d="M422 366C429 360 438 360 445 369L600 553C609 564 603 576 590 576H465C454 576 449 573 442 564L380 488C373 479 366 478 357 485L253 570C247 575 242 576 234 576H210C196 576 191 563 202 553L422 366Z" fill="url(#lowerBlue)"/>
+</svg>
