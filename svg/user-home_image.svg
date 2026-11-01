@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Home Folder</title>
+  <desc>Editable native vector recreation with gradients and a transparent exterior. No embedded bitmap, font dependency, clipping or blur filter.</desc>
+  <defs>
+    <linearGradient id="backEdge" x1="384" y1="90" x2="384" y2="672" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0758db" />
+      <stop offset="1" stop-color="#0634bc" />
+    </linearGradient>
+    <linearGradient id="backLeaf" x1="384" y1="90" x2="384" y2="672" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5c97fa" />
+      <stop offset=".37" stop-color="#3e75e0" />
+      <stop offset="1" stop-color="#0d3dbf" />
+    </linearGradient>
+    <linearGradient id="frontEdge" x1="384" y1="228" x2="384" y2="672" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b4dfff" />
+      <stop offset=".11" stop-color="#70bbff" />
+      <stop offset=".6" stop-color="#70baff" />
+      <stop offset=".9" stop-color="#469bff" />
+      <stop offset="1" stop-color="#0750f3" />
+    </linearGradient>
+    <linearGradient id="frontLeaf" x1="384" y1="228" x2="384" y2="672" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#66aaff" />
+      <stop offset=".162" stop-color="#5aa0ff" />
+      <stop offset=".838" stop-color="#2d83fa" />
+      <stop offset=".95" stop-color="#1b6cff" />
+      <stop offset="1" stop-color="#064af4" />
+    </linearGradient>
+    <linearGradient id="frontRightReflection" x1="648" y1="400" x2="684" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity="0" />
+      <stop offset="1" stop-color="#fff" stop-opacity="0.28" />
+    </linearGradient>
+    <linearGradient id="frontTopReflection" x1="384" y1="228" x2="384" y2="259" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.62" />
+      <stop offset="0.35" stop-color="#fff" stop-opacity="0.25" />
+      <stop offset="1" stop-color="#fff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="frontLeftReflection" x1="102" y1="400" x2="136" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d4efff" stop-opacity="0.2" />
+      <stop offset="1" stop-color="#d4efff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="house" x1="384" y1="303" x2="384" y2="570" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fbffff" />
+      <stop offset=".3" stop-color="#e7f0ff" />
+      <stop offset="1" stop-color="#add0ff" />
+    </linearGradient>
+  </defs>
+  <path d="M102 90H340C367 90 390 108 403 133C410 153 428 162 450 162H630C660 162 684 186 684 216V650Q684 672 662 672H78Q54 672 54 650V138Q54 90 102 90Z" fill="url(#backEdge)" />
+  <path d="M114 90H340C367 90 390 108 403 133C410 153 428 162 450 162H630C660 162 684 186 684 216V650Q684 672 662 672H78Q66 672 66 650V138Q66 90 114 90Z" fill="url(#backLeaf)" />
+  <path d="M138 228H672Q714 228 714 270V630Q714 672 672 672H78Q90 672 90 648V276Q90 228 138 228Z" fill="#1755f2" />
+  <path d="M150 228H678Q726 228 726 276V624Q726 672 678 672H78Q102 672 102 648V276Q102 228 150 228Z" fill="url(#frontEdge)" />
+  <path d="M150 228H640Q684 228 684 272V628Q684 672 640 672H78Q102 672 102 648V276Q102 228 150 228Z" fill="url(#frontLeaf)" />
+  <path d="M150 228H640Q684 228 684 272V628Q684 672 640 672H78Q102 672 102 648V276Q102 228 150 228Z" fill="url(#frontRightReflection)" />
+  <path d="M150 228H640Q684 228 684 272V628Q684 672 640 672H78Q102 672 102 648V276Q102 228 150 228Z" fill="url(#frontTopReflection)" />
+  <path d="M150 228H640Q684 228 684 272V628Q684 672 640 672H78Q102 672 102 648V276Q102 228 150 228Z" fill="url(#frontLeftReflection)" />
+  <g id="home-emblem" fill="url(#house)">
+    <path d="M270 421L392 309C402 301 414 301 424 309L546 421Q553 427 546 434L540 440Q535 445 529 440L416 335Q408 328 400 335L287 440Q280 446 274 440L269 434Q263 428 270 421Z" />
+    <path fill-rule="evenodd" d="M300 466Q300 459 306 454L396 369Q408 358 420 369L510 454Q516 459 516 466V558Q516 570 504 570H312Q300 570 300 558ZM396 474Q384 474 384 486V534Q384 546 396 546H420Q432 546 432 534V486Q432 474 420 474Z" />
+  </g>
+</svg>

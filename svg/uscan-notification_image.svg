@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144">
+  <title>Service Notification</title>
+  <desc>Editable native vector recreation with gradients and a transparent exterior. No embedded bitmap, font dependency, clipping or blur filter.</desc>
+  <defs>
+    <linearGradient id="serviceRim" x1="72" y1="6" x2="72" y2="138" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a38cb6" />
+      <stop offset="0.4" stop-color="#6546a4" />
+      <stop offset="1" stop-color="#352039" />
+    </linearGradient>
+    <linearGradient id="serviceFace" x1="72" y1="8" x2="72" y2="136" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7e53eb" />
+      <stop offset="0.45" stop-color="#7037e4" />
+      <stop offset="1" stop-color="#5122b6" />
+    </linearGradient>
+  </defs>
+  <circle cx="72" cy="72" r="66" fill="url(#serviceRim)" />
+  <circle cx="72" cy="72" r="63" fill="url(#serviceFace)" />
+  <g fill="none" stroke="#fff">
+    <circle cx="72" cy="72" r="42" stroke-width="6" />
+    <circle cx="72" cy="72" r="21.5" stroke-width="5.5" />
+  </g>
+  <g fill="#fff">
+    <circle cx="52.5" cy="82.5" r="10.2" />
+    <circle cx="91.5" cy="82.5" r="7.5" />
+  </g>
+</svg>
