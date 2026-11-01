@@ -1,0 +1,22 @@
+[
+  {
+    "destination": "bloom/status/20/arrow-up.svg",
+    "source": "/usr/share/icons/bloom-classic/status/20/arrow-up.svg",
+    "reason": "Restores missing target of an original draw-triangle alias."
+  },
+  {
+    "destination": "bloom/status/20/arrow-down.svg",
+    "source": "/usr/share/icons/bloom-classic/status/20/arrow-down.svg",
+    "reason": "Restores missing target of an original draw-triangle alias."
+  },
+  {
+    "destination": "bloom/status/20/arrow-left.svg",
+    "source": "/usr/share/icons/bloom-classic/status/20/arrow-left.svg",
+    "reason": "Restores missing target of an original draw-triangle alias."
+  },
+  {
+    "destination": "bloom/status/20/arrow-right.svg",
+    "source": "/usr/share/icons/bloom-classic/status/20/arrow-right.svg",
+    "reason": "Restores missing target of an original draw-triangle alias."
+  }
+]
