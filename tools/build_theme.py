@@ -57,8 +57,10 @@ def theme_index(root, inherits, hidden=False):
           'Directories='+','.join(directories)+'\n')
     for directory in directories:
         context,size=directory.split('/')
-        if not size.isdigit():continue
-        text+=f'\n[{directory}]\nSize={size}\nContext={CONTEXTS[context]}\nType=Fixed\n'
+        if size == 'scalable':
+            text+=f'\n[{directory}]\nSize=16\nContext={CONTEXTS[context]}\nType=Scalable\nMinSize=12\nMaxSize=512\n'
+        elif size.isdigit():
+            text+=f'\n[{directory}]\nSize={size}\nContext={CONTEXTS[context]}\nType=Fixed\n'
     (root/'index.theme').write_text(text)
 
 
@@ -234,6 +236,8 @@ def build(source,output):
                     if not symbolic.exists() and not symbolic.is_symlink() and not (fallback/f.relative_to(fallback).parent/symbolic.name).exists():link(dest,symbolic)
     from nirvana_dark import apply_dark_interface
     dark_overrides=apply_dark_interface(output)
+    from nirvana_places import apply_places
+    apply_places(output)
     theme_index(output/'Nirvana-Fallback',['hicolor'],True)
     theme_index(output/'Nirvana',['Nirvana-Fallback','hicolor'],True)
     for mode in ('Light','Dark'):theme_index(output/('Nirvana-'+mode),['Nirvana','Nirvana-Fallback','hicolor'])

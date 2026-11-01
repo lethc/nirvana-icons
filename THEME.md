@@ -29,6 +29,7 @@ solo se usarán cuando la aplicación solicite ese nombre.
 ## Construir
 
 Dependencias: Python 3.12 o posterior, Pillow (`python-pillow` en Arch),
+`librsvg` (`rsvg-convert`) para los PNG pequeños de la barra lateral,
 `gtk-update-icon-cache` para actualizar la caché durante la instalación.
 
 ```bash
@@ -77,3 +78,14 @@ como `#536076` y los estilos CSS `currentColor`. Conserva transparencias,
 estados deshabilitados e ilustraciones multicolor. No escribe en la variante
 clara ni en los directorios de artwork compartido. El instalador aplica la
 misma corrección a los paquetes construidos anteriormente.
+
+## Lugares y carpetas
+
+Los accesos laterales usan nombres `*-symbolic` propios, generados a partir
+de los SVG simbólicos originales de Bloom y adaptados a claro/oscuro. Los
+nombres normales de carpetas conservan las imágenes Nirvana a color. No se
+sustituyen globalmente los iconos de carpetas por símbolos pequeños.
+
+Papelera y dispositivos incluyen PNG monocromos de 16, 22 y 24 píxeles
+para las filas especiales de Dolphin que no usan el icono del marcador.
+Los tamaños de 32 píxeles en adelante conservan los PNG originales en color.
