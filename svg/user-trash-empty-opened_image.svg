@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>User Trash Empty Opened</title>
+  <desc>Editable translucent wastebasket with native vector gradients, optional paper contents and outlined recycle symbol. No embedded bitmap.</desc>
+  <defs>
+    <clipPath id="cupClip">
+      <path d="M72 93H696L613 640C604 696 525 720 384 720C243 720 164 696 155 640Z" />
+    </clipPath>
+    <linearGradient id="glassWall" x1="72" y1="384" x2="696" y2="384" gradientUnits="userSpaceOnUse">
+      <stop offset="0.000000" stop-color="#e6e8ef" stop-opacity="0.94" />
+      <stop offset="0.096154" stop-color="#e0e3ec" stop-opacity="0.92" />
+      <stop offset="0.189103" stop-color="#d3d9e7" stop-opacity="0.895" />
+      <stop offset="0.285256" stop-color="#c1c7d7" stop-opacity="0.85" />
+      <stop offset="0.365385" stop-color="#b8c0d4" stop-opacity="0.835" />
+      <stop offset="0.500000" stop-color="#b7bfd3" stop-opacity="0.831" />
+      <stop offset="0.634615" stop-color="#b8c0d4" stop-opacity="0.835" />
+      <stop offset="0.714744" stop-color="#c1c7d7" stop-opacity="0.85" />
+      <stop offset="0.810897" stop-color="#d3d9e7" stop-opacity="0.895" />
+      <stop offset="0.903846" stop-color="#e0e3ec" stop-opacity="0.92" />
+      <stop offset="1.000000" stop-color="#e6e8ef" stop-opacity="0.94" />
+    </linearGradient>
+    <linearGradient id="glassGlow" x1="384" y1="93" x2="384" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0.000000" stop-color="#fff" stop-opacity="0.98" />
+      <stop offset="0.059011" stop-color="#fff" stop-opacity="1" />
+      <stop offset="0.106858" stop-color="#fff" stop-opacity="0.18" />
+      <stop offset="0.170654" stop-color="#fff" stop-opacity="0.05" />
+      <stop offset="0.250399" stop-color="#fff" stop-opacity="0.01" />
+      <stop offset="0.489633" stop-color="#fff" stop-opacity="0" />
+      <stop offset="0.617225" stop-color="#fff" stop-opacity="0.1" />
+      <stop offset="0.808612" stop-color="#fff" stop-opacity="0.44" />
+      <stop offset="0.984051" stop-color="#fff" stop-opacity="0.556" />
+      <stop offset="1.000000" stop-color="#fff" stop-opacity="0.57" />
+    </linearGradient>
+    <linearGradient id="rim" x1="384" y1="54" x2="384" y2="132" gradientUnits="userSpaceOnUse">
+      <stop offset="0.000000" stop-color="#cedbf3" />
+      <stop offset="0.500000" stop-color="#e8edf9" />
+      <stop offset="1.000000" stop-color="#fff" />
+    </linearGradient>
+    <linearGradient id="rearPaper" x1="180" y1="350" x2="435" y2="350" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c0cb92" />
+      <stop offset="1" stop-color="#83973b" />
+    </linearGradient>
+    <linearGradient id="rightPaper" x1="390" y1="400" x2="645" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7e932e" />
+      <stop offset="1" stop-color="#ced99d" />
+    </linearGradient>
+    <linearGradient id="middlePaper" x1="384" y1="342" x2="384" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d3dda0" />
+      <stop offset=".285714" stop-color="#b5c871" />
+      <stop offset=".550265" stop-color="#c4d38d" />
+      <stop offset=".814815" stop-color="#e3e8cd" />
+      <stop offset="1" stop-color="#d7e0ba" />
+    </linearGradient>
+    <linearGradient id="frontPaper" x1="170" y1="414" x2="470" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#eef3ce" />
+      <stop offset="1" stop-color="#d4dfa8" />
+    </linearGradient>
+    <radialGradient id="frontShade" cx="0" cy="0" r="1" gradientTransform="matrix(168.34 88.16 -39.44 75.31 330 535)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#89a34b" stop-opacity=".7" />
+      <stop offset=".65" stop-color="#89a34b" stop-opacity=".3" />
+      <stop offset=".9" stop-color="#89a34b" stop-opacity=".02" />
+      <stop offset="1" stop-color="#89a34b" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="sidePaper" x1="438" y1="550" x2="650" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c1d28e" />
+      <stop offset="1" stop-color="#f3f5d9" />
+    </linearGradient>
+    <linearGradient id="bottomPaper" x1="384" y1="590" x2="384" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c8d3a9" stop-opacity="0" />
+      <stop offset="1" stop-color="#c8d3a9" stop-opacity="1" />
+    </linearGradient>
+  </defs>
+  <g id="glass-body">
+    <path d="M72 93H696L613 640C604 696 525 720 384 720C243 720 164 696 155 640Z" fill="url(#glassWall)" />
+    <path d="M72 93H696L613 640C604 696 525 720 384 720C243 720 164 696 155 640Z" fill="url(#glassGlow)" />
+  </g>
+  <g id="opening">
+    <ellipse cx="384" cy="93" rx="312" ry="39" fill="url(#rim)" />
+    <ellipse cx="384" cy="93" rx="294" ry="27" fill="#9ab4e7" />
+  </g>
+</svg>

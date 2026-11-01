@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>User Trash</title>
+  <desc>Editable translucent wastebasket with native vector gradients, optional paper contents and outlined recycle symbol. No embedded bitmap.</desc>
+  <defs>
+    <clipPath id="cupClip">
+      <path d="M72 93H696L613 640C604 696 525 720 384 720C243 720 164 696 155 640Z" />
+    </clipPath>
+    <linearGradient id="glassWall" x1="72" y1="384" x2="696" y2="384" gradientUnits="userSpaceOnUse">
+      <stop offset="0.000000" stop-color="#e6e8ef" stop-opacity="0.94" />
+      <stop offset="0.096154" stop-color="#e0e3ec" stop-opacity="0.92" />
+      <stop offset="0.189103" stop-color="#d3d9e7" stop-opacity="0.895" />
+      <stop offset="0.285256" stop-color="#c1c7d7" stop-opacity="0.85" />
+      <stop offset="0.365385" stop-color="#b8c0d4" stop-opacity="0.835" />
+      <stop offset="0.500000" stop-color="#b7bfd3" stop-opacity="0.831" />
+      <stop offset="0.634615" stop-color="#b8c0d4" stop-opacity="0.835" />
+      <stop offset="0.714744" stop-color="#c1c7d7" stop-opacity="0.85" />
+      <stop offset="0.810897" stop-color="#d3d9e7" stop-opacity="0.895" />
+      <stop offset="0.903846" stop-color="#e0e3ec" stop-opacity="0.92" />
+      <stop offset="1.000000" stop-color="#e6e8ef" stop-opacity="0.94" />
+    </linearGradient>
+    <linearGradient id="glassGlow" x1="384" y1="93" x2="384" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0.000000" stop-color="#fff" stop-opacity="0.98" />
+      <stop offset="0.059011" stop-color="#fff" stop-opacity="1" />
+      <stop offset="0.106858" stop-color="#fff" stop-opacity="0.18" />
+      <stop offset="0.170654" stop-color="#fff" stop-opacity="0.05" />
+      <stop offset="0.250399" stop-color="#fff" stop-opacity="0.01" />
+      <stop offset="0.489633" stop-color="#fff" stop-opacity="0" />
+      <stop offset="0.617225" stop-color="#fff" stop-opacity="0.1" />
+      <stop offset="0.808612" stop-color="#fff" stop-opacity="0.44" />
+      <stop offset="0.984051" stop-color="#fff" stop-opacity="0.556" />
+      <stop offset="1.000000" stop-color="#fff" stop-opacity="0.57" />
+    </linearGradient>
+    <linearGradient id="rim" x1="384" y1="54" x2="384" y2="132" gradientUnits="userSpaceOnUse">
+      <stop offset="0.000000" stop-color="#cedbf3" />
+      <stop offset="0.500000" stop-color="#e8edf9" />
+      <stop offset="1.000000" stop-color="#fff" />
+    </linearGradient>
+    <linearGradient id="rearPaper" x1="180" y1="350" x2="435" y2="350" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c0cb92" />
+      <stop offset="1" stop-color="#83973b" />
+    </linearGradient>
+    <linearGradient id="rightPaper" x1="390" y1="400" x2="645" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7e932e" />
+      <stop offset="1" stop-color="#ced99d" />
+    </linearGradient>
+    <linearGradient id="middlePaper" x1="384" y1="342" x2="384" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d3dda0" />
+      <stop offset=".285714" stop-color="#b5c871" />
+      <stop offset=".550265" stop-color="#c4d38d" />
+      <stop offset=".814815" stop-color="#e3e8cd" />
+      <stop offset="1" stop-color="#d7e0ba" />
+    </linearGradient>
+    <linearGradient id="frontPaper" x1="170" y1="414" x2="470" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#eef3ce" />
+      <stop offset="1" stop-color="#d4dfa8" />
+    </linearGradient>
+    <radialGradient id="frontShade" cx="0" cy="0" r="1" gradientTransform="matrix(168.34 88.16 -39.44 75.31 330 535)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#89a34b" stop-opacity=".7" />
+      <stop offset=".65" stop-color="#89a34b" stop-opacity=".3" />
+      <stop offset=".9" stop-color="#89a34b" stop-opacity=".02" />
+      <stop offset="1" stop-color="#89a34b" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="sidePaper" x1="438" y1="550" x2="650" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c1d28e" />
+      <stop offset="1" stop-color="#f3f5d9" />
+    </linearGradient>
+    <linearGradient id="bottomPaper" x1="384" y1="590" x2="384" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c8d3a9" stop-opacity="0" />
+      <stop offset="1" stop-color="#c8d3a9" stop-opacity="1" />
+    </linearGradient>
+  </defs>
+  <g id="glass-body">
+    <path d="M72 93H696L613 640C604 696 525 720 384 720C243 720 164 696 155 640Z" fill="url(#glassWall)" />
+    <path d="M72 93H696L613 640C604 696 525 720 384 720C243 720 164 696 155 640Z" fill="url(#glassGlow)" />
+  </g>
+  <g transform="translate(0.000000,768.000000) scale(0.010000,-0.010000)" fill="#627b00" stroke="none" id="recycle-mark">
+    <path d="M38309 52725 l-2040 -29 590 -351 c325 -192 706 -475 847 -628 287 -311 3494 -5616 3494 -5779 0 -57 -484 -370 -1075 -696 l-1075 -592 1000 -60 c550 -34 2326 -79 3947 -100 l2946 -40 539 950 c2123 3747 2935 5217 2902 5250 -21 21 -640 -297 -1375 -706 -735 -409 -1370 -744 -1412 -744 -42 0 -330 449 -640 997 -311 548 -679 1133 -818 1298 -369 438 -1557 989 -2493 1156 -464 83 -1317 134 -2046 123 -687 -11 -2168 -33 -3291 -49z M34200 52012 c-813 -267 -1780 -1006 -2290 -1748 -609 -887 -2809 -4805 -2737 -4873 68 -63 4641 -2683 5193 -2974 191 -101 238 -77 410 209 107 178 1010 1620 2008 3204 l1815 2881 -214 419 c-341 672 -942 1512 -1406 1968 -669 657 -1191 920 -1908 961 -342 20 -733 -1 -871 -47z M49000 44764 c-302 -181 -1450 -835 -2550 -1454 -1100 -619 -2055 -1178 -2122 -1243 -96 -93 69 -446 752 -1618 481 -824 1324 -2281 1872 -3237 l998 -1739 1250 53 c1593 68 2402 315 3107 950 390 350 527 560 656 1002 200 691 139 1542 -173 2379 -230 616 -2969 5156 -3142 5206 -54 16 -345 -119 -648 -299z M28950 43644 c-110 -17 -1280 -81 -2600 -144 -1320 -63 -2622 -145 -2893 -182 l-493 -68 1409 -778 1409 -778 -666 -1170 c-638 -1122 -667 -1203 -701 -1937 -62 -1340 321 -2268 1954 -4741 544 -823 1249 -1912 1569 -2421 319 -509 594 -925 611 -925 17 0 33 332 34 737 2 405 67 889 145 1075 128 307 3227 5776 3332 5882 25 25 542 -216 1149 -535 607 -319 1117 -564 1133 -545 17 20 -212 441 -509 936 -296 495 -1173 1969 -1948 3275 l-1410 2375 -663 -14 c-364 -7 -752 -26 -862 -42z M43134 36200 c-338 -577 -1226 -2077 -1974 -3332 l-1359 -2282 579 -918 c319 -505 1207 -1907 1975 -3116 l1395 -2197 27 1615 28 1616 1522 32 c1390 29 1566 54 2019 282 667 337 1643 1264 2133 2026 220 343 974 1659 1675 2924 701 1265 1340 2399 1419 2520 125 192 52 173 -577 -150 l-722 -370 -3734 -28 -3734 -29 -28 1229 -28 1228 -616 -1050z M30725 34075 c-333 -419 -955 -1758 -1130 -2433 -226 -873 -201 -1413 97 -2092 225 -511 883 -1104 1579 -1422 930 -426 1624 -487 4484 -392 1427 48 2609 99 2627 115 17 16 -1 1451 -40 3189 l-72 3160 -3723 0 c-2858 0 -3746 -29 -3822 -125z" />
+  </g>
+  <g id="opening">
+    <ellipse cx="384" cy="93" rx="312" ry="39" fill="url(#rim)" />
+    <ellipse cx="384" cy="93" rx="294" ry="27" fill="#9ab4e7" />
+  </g>
+</svg>

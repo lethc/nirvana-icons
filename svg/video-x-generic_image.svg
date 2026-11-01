@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" fill="none">
+  <title>Video</title>
+  <desc>Direct video symbol geometry on the unchanged approved paper finish. No embedded bitmap.</desc>
+  <defs>
+    <linearGradient id="paperRim" x1="384" y1="42" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset=".72" stop-color="#cdd2de" />
+      <stop offset="1" stop-color="#9caac2" />
+    </linearGradient>
+    <linearGradient id="paper" x1="384" y1="42" x2="384" y2="714" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#edf5ff" />
+    </linearGradient>
+    <clipPath id="paperClip">
+      <path d="M180 42H487L660 216V654Q660 726 588 726H180Q108 726 108 654V114Q108 42 180 42Z" />
+    </clipPath>
+    <filter id="foldShadow" x="-50%" y="-50%" width="200%" height="220%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="12" />
+    </filter>
+    <filter id="paperInset" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" />
+    </filter>
+    <linearGradient id="ring" x1="384" y1="264" x2="384" y2="576" gradientUnits="userSpaceOnUse">
+      <stop offset="0.000000" stop-color="#2465e9" />
+      <stop offset="1.000000" stop-color="#1a35e4" />
+    </linearGradient>
+    <linearGradient id="play" x1="384" y1="336" x2="384" y2="504" gradientUnits="userSpaceOnUse">
+      <stop offset="0.000000" stop-color="#2562f7" />
+      <stop offset="1.000000" stop-color="#1e3bf0" />
+    </linearGradient>
+  </defs>
+  <path d="M180 42H487L660 216V654Q660 726 588 726H180Q108 726 108 654V114Q108 42 180 42Z" fill="url(#paperRim)" />
+  <path d="M181 48H487L648 216V650Q648 714 586 714H182Q120 714 120 650V115Q120 48 181 48Z" fill="url(#paper)" />
+  <g clip-path="url(#paperClip)">
+    <path d="M181 48H487L648 216V650Q648 714 586 714H182Q120 714 120 650V115Q120 48 181 48Z" stroke="#a1bddf" stroke-opacity=".2" stroke-width="20" filter="url(#paperInset)" />
+    <path d="M488 64V169Q488 224 540 224H653" stroke="#b8bbc8" stroke-width="14" stroke-opacity=".18" filter="url(#foldShadow)" />
+  </g>
+  <path d="M487 42L660 216H539Q486 216 486 164Z" fill="#ffffff" fill-opacity=".8" />
+  <path fill-rule="evenodd" d="M540 420A156 156 0 1 1 228 420A156 156 0 1 1 540 420ZM524 420A140 140 0 1 0 244 420A140 140 0 1 0 524 420Z" fill="url(#ring)" />
+  <path d="M343 337L477 416Q483 420 477 424L343 503Q336 507 336 499V341Q336 333 343 337Z" fill="url(#play)" />
+</svg>

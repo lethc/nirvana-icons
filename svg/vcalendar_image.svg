@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" fill="none">
+  <title>Calendar File</title>
+  <desc>Direct calendar geometry on the unchanged approved paper finish.</desc>
+  <defs>
+    <linearGradient id="paperRim" x1="384" y1="42" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset=".72" stop-color="#cdd2de" />
+      <stop offset="1" stop-color="#9caac2" />
+    </linearGradient>
+    <linearGradient id="paper" x1="384" y1="42" x2="384" y2="714" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#edf5ff" />
+    </linearGradient>
+    <clipPath id="paperClip">
+      <path d="M180 42H487L660 216V654Q660 726 588 726H180Q108 726 108 654V114Q108 42 180 42Z" />
+    </clipPath>
+    <filter id="foldShadow" x="-50%" y="-50%" width="200%" height="220%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="12" />
+    </filter>
+    <filter id="paperInset" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" />
+    </filter>
+    <linearGradient id="calendar" x1="384" y1="300" x2="384" y2="528" gradientUnits="userSpaceOnUse">
+      <stop offset="0.000000" stop-color="#ed5a5b" />
+      <stop offset="1.000000" stop-color="#cf3d3e" />
+    </linearGradient>
+  </defs>
+  <path d="M180 42H487L660 216V654Q660 726 588 726H180Q108 726 108 654V114Q108 42 180 42Z" fill="url(#paperRim)" />
+  <path d="M181 48H487L648 216V650Q648 714 586 714H182Q120 714 120 650V115Q120 48 181 48Z" fill="url(#paper)" />
+  <g clip-path="url(#paperClip)">
+    <path d="M181 48H487L648 216V650Q648 714 586 714H182Q120 714 120 650V115Q120 48 181 48Z" stroke="#a1bddf" stroke-opacity=".2" stroke-width="20" filter="url(#paperInset)" />
+    <path d="M488 64V169Q488 224 540 224H653" stroke="#b8bbc8" stroke-width="14" stroke-opacity=".18" filter="url(#foldShadow)" />
+  </g>
+  <path d="M487 42L660 216H539Q486 216 486 164Z" fill="#ffffff" fill-opacity=".8" />
+  <g fill="url(#calendar)">
+    <path fill-rule="evenodd" d="M276 324H300V330A18 18 0 0 0 336 330V324H432V330A18 18 0 0 0 468 330V324H480Q492 324 492 336V516Q492 528 480 528H276Q264 528 264 516V336Q264 324 276 324ZM276 372V516H480V372Z" />
+    <rect x="312" y="300" width="12" height="36" rx="6" />
+    <rect x="444" y="300" width="12" height="36" rx="6" />
+    <rect x="300" y="396" width="36" height="36" />
+    <rect x="300" y="456" width="36" height="36" />
+    <rect x="360" y="396" width="36" height="36" />
+    <rect x="360" y="456" width="36" height="36" />
+    <rect x="420" y="396" width="36" height="36" />
+    <rect x="420" y="456" width="36" height="36" />
+  </g>
+</svg>
