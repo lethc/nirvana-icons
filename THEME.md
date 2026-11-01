@@ -68,3 +68,12 @@ DCI; las extracciones completas permanecen en este repositorio.
 python3 tools/package_sources.py --source . --stage build/source-kit \
   --archive dist/nirvana-sources-1.0.0.tar.xz
 ```
+
+## Contraste de interfaz en oscuro
+
+`tools/nirvana_dark.py` genera las versiones de los símbolos planos de Bloom
+con el color `#e8edf5` solo en `Nirvana-Dark`. Incluye los grises azulados
+como `#536076` y los estilos CSS `currentColor`. Conserva transparencias,
+estados deshabilitados e ilustraciones multicolor. No escribe en la variante
+clara ni en los directorios de artwork compartido. El instalador aplica la
+misma corrección a los paquetes construidos anteriormente.

@@ -232,6 +232,8 @@ def build(source,output):
                 if context in ('actions','status') and not f.stem.endswith(('-symbolic','-dark','-disabled')):
                     symbolic=dest.with_name(dest.stem+'-symbolic.svg')
                     if not symbolic.exists() and not symbolic.is_symlink() and not (fallback/f.relative_to(fallback).parent/symbolic.name).exists():link(dest,symbolic)
+    from nirvana_dark import apply_dark_interface
+    dark_overrides=apply_dark_interface(output)
     theme_index(output/'Nirvana-Fallback',['hicolor'],True)
     theme_index(output/'Nirvana',['Nirvana-Fallback','hicolor'],True)
     for mode in ('Light','Dark'):theme_index(output/('Nirvana-'+mode),['Nirvana','Nirvana-Fallback','hicolor'])
@@ -243,7 +245,7 @@ def build(source,output):
         if p.is_symlink():
             if not p.exists() or not p.resolve().is_relative_to(output):raise ValueError('Invalid installed link: '+str(p))
             links+=1
-    report={'themes':list(THEMES),'primary_names':len(primary),'raster_source_jobs':len(jobs),'sizes':SIZES,'monochrome_vector_variants':mono,'links_verified':links,'excluded_source_directory':'svg/'}
+    report={'themes':list(THEMES),'primary_names':len(primary),'raster_source_jobs':len(jobs),'sizes':SIZES,'monochrome_vector_variants':mono,'links_verified':links,'excluded_source_directory':'svg/','dark_interface_overrides':dark_overrides}
     (output/'build-report.json').write_text(json.dumps(report,indent=2)+'\n')
     return report
 

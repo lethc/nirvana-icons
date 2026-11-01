@@ -20,3 +20,15 @@
 
 Los DCI se usan en estado normal estático. Los cursores se conservan en la
 colección original, sin cambiar el cursor seleccionado del escritorio.
+
+## Corrección de contraste exclusiva de oscuro
+
+- 2.402 overrides SVG de interfaz en `Nirvana-Dark`, incluido CSS currentColor.
+- 26 nombres representativos de los menús de Dolphin cargados con Qt.
+- Contraste de `#536076` frente a `#16171a`: 2,82:1; el nuevo `#e8edf5`: 15,25:1.
+- 38.063 archivos y enlaces de `Nirvana-Light`, `Nirvana` y `Nirvana-Fallback`
+  comparados antes/después: idénticos. Ninguno enlaza hacia `Nirvana-Dark`.
+- 46 pruebas del gestor e instaladores, incluyendo CSS, cutouts blancos,
+  transparencia, enlaces y preservación de la variante clara.
+- Qt conserva una representación distinta para acciones deshabilitadas.
+- El icono elegido para Dolphin se conserva en sus nueve tamaños.
