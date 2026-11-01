@@ -1,0 +1,20 @@
+[
+  {
+    "path": "theme-icons/bloom/apps/48/calibre-gui.svg",
+    "change": "Only adds missing XML namespace declarations; shapes, image payloads and colors unchanged.",
+    "added_namespaces": [
+      "inkscape"
+    ],
+    "source_sha256": "56038ed816de91bceb89e4c92596a30955dfad25f7c2316937cf7b263eb5be18",
+    "output_sha256": "71e1afc06c31122747e089b344bb40226ce0fd74ac4f5e0863d994c67a7621d3"
+  },
+  {
+    "path": "theme-icons/bloom/apps/48/vim.svg",
+    "change": "Only adds missing XML namespace declarations; shapes, image payloads and colors unchanged.",
+    "added_namespaces": [
+      "sodipodi"
+    ],
+    "source_sha256": "4b2c6541acd4ba53b6a8bf22ee4158f1e021ab70ffe4a32f60ee6e6433ec7a69",
+    "output_sha256": "09300c6d14fc0edd6caab90d0569ccb8825878ab035d87c38e8f2fbd291238de"
+  }
+]

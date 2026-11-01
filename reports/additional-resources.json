@@ -1,0 +1,31 @@
+{
+  "native_categories": {
+    "apps": 2280,
+    "devices": 272,
+    "emblems": 5,
+    "mimetypes": 8362,
+    "places": 293
+  },
+  "native_svg_aliases_replaced_by_png": 18,
+  "bloom_dci_names": 1277,
+  "component_dci_names": 306,
+  "component_standalone_images": 3,
+  "additional_archives_recovered": [
+    {
+      "source": "usr/share/dsg/icons/bloom/deepin-xdgicon-convert.dci",
+      "image": "filesystem.squashfs",
+      "output": "dci-extracted/bloom/deepin-xdgicon-convert",
+      "reason": "Invalid entry name or payload bounds"
+    },
+    {
+      "source": "usr/share/dsg/icons/bloom/etr.dci",
+      "image": "filesystem.squashfs",
+      "output": "dci-extracted/bloom/etr",
+      "reason": "Invalid entry name or payload bounds"
+    }
+  ],
+  "alpha8_masks_with_png_previews": 3,
+  "validated_unique_image_payloads": 4420,
+  "cursor_real_files": 60,
+  "cursor_aliases": 116
+}

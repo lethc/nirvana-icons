@@ -1,0 +1,17 @@
+[
+  {
+    "source": "component-icons/base/dock/dcc-setting/dcc-plugin-update/16/normal.light/3/1.0.png.alpha8",
+    "light": "component-icons/_alpha-previews/base/dock/dcc-setting/dcc-plugin-update/16/normal.light/3/1.0.png.alpha8.light.png",
+    "dark": "component-icons/_alpha-previews/base/dock/dcc-setting/dcc-plugin-update/16/normal.light/3/1.0.png.alpha8.dark.png"
+  },
+  {
+    "source": "component-icons/base/shell/org.deepin.ds.osd.default/icons/osd_camera_off/32/normal.light/3/1.0.png.alpha8",
+    "light": "component-icons/_alpha-previews/base/shell/org.deepin.ds.osd.default/icons/osd_camera_off/32/normal.light/3/1.0.png.alpha8.light.png",
+    "dark": "component-icons/_alpha-previews/base/shell/org.deepin.ds.osd.default/icons/osd_camera_off/32/normal.light/3/1.0.png.alpha8.dark.png"
+  },
+  {
+    "source": "component-icons/base/shell/org.deepin.ds.osd.default/icons/osd_camera_on/32/normal.light/3/1.0.png.alpha8",
+    "light": "component-icons/_alpha-previews/base/shell/org.deepin.ds.osd.default/icons/osd_camera_on/32/normal.light/3/1.0.png.alpha8.light.png",
+    "dark": "component-icons/_alpha-previews/base/shell/org.deepin.ds.osd.default/icons/osd_camera_on/32/normal.light/3/1.0.png.alpha8.dark.png"
+  }
+]
