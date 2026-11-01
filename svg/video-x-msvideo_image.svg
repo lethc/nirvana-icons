@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" fill="none">
+  <title>AVI Video</title>
+  <desc>Native vector video-format icon on the approved package-repository paper finish. Lettering is outlined and requires no installed font; no embedded bitmap.</desc>
+  <defs>
+    <linearGradient id="paperRim" x1="384" y1="42" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset=".72" stop-color="#cdd2de" />
+      <stop offset="1" stop-color="#9caac2" />
+    </linearGradient>
+    <linearGradient id="paper" x1="384" y1="42" x2="384" y2="714" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#edf5ff" />
+    </linearGradient>
+    <clipPath id="paperClip">
+      <path d="M180 42H487L660 216V654Q660 726 588 726H180Q108 726 108 654V114Q108 42 180 42Z" />
+    </clipPath>
+    <filter id="foldShadow" x="-50%" y="-50%" width="200%" height="220%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="12" />
+    </filter>
+    <filter id="paperInset" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" />
+    </filter>
+    <linearGradient id="play-ring" x1="384" y1="201" x2="384" y2="483" gradientUnits="userSpaceOnUse">
+      <stop offset="0.000000" stop-color="#2465e9" />
+      <stop offset="0.500000" stop-color="#204ee7" />
+      <stop offset="1.000000" stop-color="#1a35e4" />
+    </linearGradient>
+    <linearGradient id="play-triangle" x1="384" y1="258" x2="384" y2="426" gradientUnits="userSpaceOnUse">
+      <stop offset="0.000000" stop-color="#2562f7" />
+      <stop offset="1.000000" stop-color="#1e3bf0" />
+    </linearGradient>
+    <linearGradient id="label-rim" x1="384" y1="540" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop offset="0.000000" stop-color="#295ed0" />
+      <stop offset="0.322581" stop-color="#2551cb" />
+      <stop offset="0.645161" stop-color="#1d3fc3" />
+      <stop offset="0.935484" stop-color="#162ec1" />
+      <stop offset="1.000000" stop-color="#1528ae" />
+    </linearGradient>
+    <linearGradient id="label-face" x1="384" y1="540" x2="384" y2="714" gradientUnits="userSpaceOnUse">
+      <stop offset="0.000000" stop-color="#286efc" />
+      <stop offset="0.229885" stop-color="#2765ff" />
+      <stop offset="0.517241" stop-color="#2557fe" />
+      <stop offset="0.689655" stop-color="#224dfb" />
+      <stop offset="0.862069" stop-color="#1f42f1" />
+      <stop offset="1.000000" stop-color="#1d3be9" />
+    </linearGradient>
+  </defs>
+  <path d="M180 42H487L660 216V654Q660 726 588 726H180Q108 726 108 654V114Q108 42 180 42Z" fill="url(#paperRim)" />
+  <path d="M181 48H487L648 216V650Q648 714 586 714H182Q120 714 120 650V115Q120 48 181 48Z" fill="url(#paper)" />
+  <g clip-path="url(#paperClip)">
+    <path d="M181 48H487L648 216V650Q648 714 586 714H182Q120 714 120 650V115Q120 48 181 48Z" stroke="#a1bddf" stroke-opacity=".2" stroke-width="20" filter="url(#paperInset)" />
+    <path d="M488 64V169Q488 224 540 224H653" stroke="#b8bbc8" stroke-width="14" stroke-opacity=".18" filter="url(#foldShadow)" />
+  </g>
+  <path d="M487 42L660 216H539Q486 216 486 164Z" fill="#ffffff" fill-opacity=".8" />
+  <g id="video-symbol">
+    <path fill-rule="evenodd" d="M525 342A141 141 0 1 1 243 342A141 141 0 1 1 525 342ZM507 342A123 123 0 1 0 261 342A123 123 0 1 0 507 342Z" fill="url(#play-ring)" />
+    <path d="M343 259L477 338Q483 342 477 346L343 425Q336 429 336 421V263Q336 255 343 259Z" fill="url(#play-triangle)" />
+  </g>
+  <g id="format-label">
+    <path d="M108 540H660V654Q660 726 588 726H180Q108 726 108 654Z" fill="url(#label-rim)" />
+    <path d="M120 540H648V650Q648 714 586 714H182Q120 714 120 650Z" fill="url(#label-face)" />
+  </g>
+  <g transform="translate(0.000000,768.000000) scale(0.010000,-0.010000)" fill="#fff" stroke="none" id="format-lettering" aria-label="AVI">
+    <path d="M31549 17475 c-177 -498 -2849 -8942 -2849 -9004 0 -43 414 -66 920 -50 l919 29 307 1150 307 1150 1495 0 1496 0 171 -600 c95 -330 244 -859 331 -1175 l160 -575 947 0 c521 0 947 23 947 52 0 29 -610 1952 -1356 4275 -745 2323 -1401 4369 -1458 4548 l-102 325 -1095 0 c-786 0 -1108 -35 -1140 -125z m1252 -1700 c59 -234 286 -1086 504 -1894 217 -808 395 -1516 395 -1575 0 -68 -376 -106 -1050 -106 -577 0 -1050 34 -1050 76 0 42 173 706 385 1475 212 770 442 1635 510 1924 69 289 141 525 161 525 20 0 85 -191 145 -425z M36198 17525 c0 -41 618 -2111 1375 -4600 l1376 -4525 1103 0 1102 0 1377 4525 c757 2489 1375 4559 1373 4600 -2 41 -406 75 -896 75 l-892 0 -102 -325 c-56 -179 -492 -1810 -969 -3625 -476 -1815 -898 -3334 -937 -3376 -38 -42 -176 341 -305 850 -129 509 -566 2157 -969 3663 -404 1505 -734 2754 -734 2775 0 74 -1900 37 -1902 -37z M44700 13000 l0 -4600 950 0 950 0 0 4600 0 4600 -950 0 -950 0 0 -4600z" />
+  </g>
+</svg>
