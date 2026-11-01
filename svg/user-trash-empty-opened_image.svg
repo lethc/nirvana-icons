@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
   <title>User Trash Empty Opened</title>
-  <desc>Editable translucent wastebasket with native vector gradients, optional paper contents and outlined recycle symbol. No embedded bitmap.</desc>
+  <desc>Editable translucent wastebasket with native vector gradients, optional paper contents and outlined recycle symbol. No embedded bitmap. Curved side reflections fade smoothly inward over the glass and paper contents.</desc>
   <defs>
     <clipPath id="cupClip">
       <path d="M72 93H696L613 640C604 696 525 720 384 720C243 720 164 696 155 640Z" />
@@ -68,10 +68,26 @@
       <stop stop-color="#c8d3a9" stop-opacity="0" />
       <stop offset="1" stop-color="#c8d3a9" stop-opacity="1" />
     </linearGradient>
+    <linearGradient id="sideHighlightStrength" x1="384" y1="93" x2="384" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.04" />
+      <stop offset="0.1" stop-color="#fff" stop-opacity="0.1" />
+      <stop offset="0.2" stop-color="#fff" stop-opacity="0.14" />
+      <stop offset="0.45" stop-color="#fff" stop-opacity="0.19" />
+      <stop offset="0.62" stop-color="#fff" stop-opacity="0.16" />
+      <stop offset="0.81" stop-color="#fff" stop-opacity="0.045" />
+      <stop offset="0.89" stop-color="#fff" stop-opacity="0.01" />
+      <stop offset="1" stop-color="#fff" stop-opacity="0" />
+    </linearGradient>
+    <filter id="sideHighlightSoftness" filterUnits="userSpaceOnUse" x="0" y="0" width="768" height="768" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="32" />
+    </filter>
   </defs>
   <g id="glass-body">
     <path d="M72 93H696L613 640C604 696 525 720 384 720C243 720 164 696 155 640Z" fill="url(#glassWall)" />
     <path d="M72 93H696L613 640C604 696 525 720 384 720C243 720 164 696 155 640Z" fill="url(#glassGlow)" />
+  </g>
+  <g id="glass-side-highlights" clip-path="url(#cupClip)">
+    <path d="M72 93L155 640C164 696 243 720 384 720M696 93L613 640C604 696 525 720 384 720" fill="none" stroke="url(#sideHighlightStrength)" stroke-width="180" filter="url(#sideHighlightSoftness)" />
   </g>
   <g id="opening">
     <ellipse cx="384" cy="93" rx="312" ry="39" fill="url(#rim)" />
