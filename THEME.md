@@ -8,15 +8,15 @@ Los WebP se decodifican a PNG RGBA sin pérdida adicional, en tamaños
 16, 24, 32, 48, 64, 96, 128, 256 y 512. Se conservan los nombres y alias.
 Dolphin y sus identificadores de escritorio usan el original `dde-file-manager`
 (carpeta azul con documentos) en todos los tamaños.
-Los SVG originales permanecen vectoriales. La variante clara conserva su
-interfaz Bloom. La oscura utiliza los SVG originales de SeviDDE-dark, excepto
+Los SVG originales permanecen vectoriales. Ambas variantes utilizan los SVG originales de Sevi, con trazos oscuros en
+claro y claros en oscuro, excepto
 los símbolos Deepin de la barra lateral. No se recolorean los iconos multicolor. Hay alias para Dolphin, Kitty, Code y otras aplicaciones.
 
 La estructura utiliza cinco temas que deben instalarse juntos:
 
 - `Nirvana`: imágenes de aplicaciones, carpetas, archivos y componentes.
 - `Nirvana-Fallback`: vectores y tamaños originales de Bloom.
-- `Nirvana-Light`: interfaz clara y herencia Bloom.
+- `Nirvana-Light`: artwork Nirvana, símbolos laterales Deepin e interfaz Sevi clara.
 - `Nirvana-Dark`: artwork Nirvana, símbolos laterales Deepin e interfaz Sevi.
 - `Nirvana-Interface`: snapshot autónomo de SeviDDE-dark, con autores y licencia.
 
@@ -72,9 +72,9 @@ python3 tools/package_sources.py --source . --stage build/source-kit \
   --archive dist/nirvana-sources-1.0.0.tar.xz
 ```
 
-## Interfaz en oscuro
+## Interfaz clara y oscura
 
-`tools/nirvana_interface.py` reconstruye solo `Nirvana-Dark`: conserva los
+`tools/nirvana_interface.py` reconstruye `Nirvana-Light` y `Nirvana-Dark`: conserva los
 PNG de aplicaciones y carpetas mediante alias a `Nirvana`, descarta las capas
 antiguas de interfaz Deepin y hereda `Nirvana-Interface`. Los nombres de
 acciones/estados de Sevi tienen prioridad sobre los antiguos raster de DCI.
@@ -84,8 +84,9 @@ utilizan Sevi. La barra lateral conserva los símbolos originales de Deepin.
 La fuente está en `interface-icons/sevidde-dark.tar.xz` con SHA-256. Sus enlaces
 externos se materializaron, sin modificar el contenido gráfico; los alias son
 relativos y locales. Incluye `LICENSE`, `AUTHORS` y procedencia. La instalación
-no depende de otro tema Sevi instalado. La variante clara y los directorios
-compartidos no se modifican al aplicar esta composición. Los instaladores
+no depende de otro tema Sevi instalado. La variante clara superpone los recursos originales de Sevi claro guardados
+en `interface-icons/sevidde-light.tar.xz`, con SHA-256. Los directorios de
+artwork compartido se conservan. Los instaladores
 actualizados también adaptan los tar binarios construidos anteriormente.
 
 ## Lugares y carpetas

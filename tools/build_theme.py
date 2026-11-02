@@ -234,13 +234,11 @@ def build(source,output):
                 if context in ('actions','status') and not f.stem.endswith(('-symbolic','-dark','-disabled')):
                     symbolic=dest.with_name(dest.stem+'-symbolic.svg')
                     if not symbolic.exists() and not symbolic.is_symlink() and not (fallback/f.relative_to(fallback).parent/symbolic.name).exists():link(dest,symbolic)
-    from nirvana_places import apply_places
-    apply_places(output, modes=('Light',))
     theme_index(output/'Nirvana-Fallback',['hicolor'],True)
     theme_index(output/'Nirvana',['Nirvana-Fallback','hicolor'],True)
     for mode in ('Light','Dark'):theme_index(output/('Nirvana-'+mode),['Nirvana','Nirvana-Fallback','hicolor'])
     from nirvana_interface import apply_interface
-    interface_report=apply_interface(output, source/'interface-icons/sevidde-dark.tar.xz')
+    interface_report=apply_interface(output, source/'interface-icons/sevidde-dark.tar.xz', source/'interface-icons/sevidde-light.tar.xz')
     shutil.copytree(source/'licenses',output/'Nirvana/licenses')
     shutil.copyfile(source/'interface-icons/COPYRIGHT',output/'Nirvana/licenses/interface-icons.COPYRIGHT')
     (output/'Nirvana/README.txt').write_text('Built from original Nirvana WebP, extracted DCI and original Bloom SVG resources.\nHand-recreated svg/ assets are intentionally excluded.\nSelect Nirvana-Light or Nirvana-Dark. This is a static XDG icon theme, not a DCI animation engine.\n')

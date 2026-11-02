@@ -52,3 +52,14 @@ colección original, sin cambiar el cursor seleccionado del escritorio.
 - El instalador actualiza correctamente el tar binario anterior a los cinco
   temas, sin depender del Sevi instalado en el sistema.
 - Los informes anteriores corresponden a las revisiones anteriores del tema.
+
+## Interfaz Sevi en claro (2026-11-01)
+
+- Nirvana-Light hereda la misma interfaz Sevi que Dark, con los recursos claros
+  originales superpuestos y los símbolos Deepin de la barra lateral conservados.
+- 24 iconos cargados con Qt en ambos modos; contraste inspeccionado sobre fondos
+  claro y oscuro. Carga normal y deshabilitada comprobada.
+- Hashes de Nirvana-Dark y los tres directorios compartidos idénticos antes y
+  después de aplicar exclusivamente la variante clara; alias válidos.
+- 12 pruebas de composición e instalación pasan, incluida la repetición segura
+  y la prioridad de Sevi sobre la interfaz heredada en ambos modos.
