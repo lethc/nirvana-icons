@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Universal Application Bundle</title>
+  <desc id="description">A folded white document with the blue interlocking UAB symbol and a blue footer. The UAB lettering is drawn as paths. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="page-rim" x1="384" y1="42" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset=".4" stop-color="#e3e8ef" />
+      <stop offset="1" stop-color="#9caac2" />
+    </linearGradient>
+    <linearGradient id="page" x1="384" y1="42" x2="384" y2="714" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset=".78" stop-color="#f0f7ff" />
+      <stop offset=".95" stop-color="#edf4ff" />
+      <stop offset="1" stop-color="#e1ecff" />
+    </linearGradient>
+    <radialGradient id="fold-shadow" cx="538" cy="174" r="90" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78849d" stop-opacity=".08" />
+      <stop offset=".5" stop-color="#78849d" stop-opacity=".04" />
+      <stop offset="1" stop-color="#78849d" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="fold" x1="520" y1="80" x2="600" y2="216" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset="1" stop-color="#fafbfd" />
+    </linearGradient>
+    <clipPath id="page-clip">
+      <path d="M174 42H486L660 216V660Q660 726 594 726H174Q108 726 108 660V108Q108 42 174 42Z" />
+    </clipPath>
+    <linearGradient id="footer-rim" x1="384" y1="540" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3a73cd" />
+      <stop offset="1" stop-color="#0046cd" />
+    </linearGradient>
+    <linearGradient id="footer-blue" x1="384" y1="540" x2="384" y2="714" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4588f6" />
+      <stop offset="0.68" stop-color="#2169ed" />
+      <stop offset="1" stop-color="#0a53e7" />
+    </linearGradient>
+    <linearGradient id="left-blue" x1="384" y1="261" x2="384" y2="454" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#4785f5" />
+      <stop offset="1" stop-color="#0752e2" />
+    </linearGradient>
+    <linearGradient id="inner-blue" x1="384" y1="361" x2="384" y2="502" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3a7cf8" />
+      <stop offset="1" stop-color="#0050e3" />
+    </linearGradient>
+  </defs>
+  <g id="document">
+    <path d="M174 42H486L660 216V660Q660 726 594 726H174Q108 726 108 660V108Q108 42 174 42Z" fill="url(#page-rim)" />
+    <path d="M174 42H486L648 216V654Q648 714 588 714H180Q120 714 120 654V108Q120 42 174 42Z" fill="url(#page)" />
+    <path d="M448 42H486L660 216V264H534C485 264 448 220 448 174Z" fill="url(#fold-shadow)" clip-path="url(#page-clip)" />
+    <path id="folded-corner" d="M486 42L660 216H534C507 216 486 195 486 168Z" fill="url(#fold)" />
+  </g>
+  <g id="blue-footer">
+    <path d="M108 540H660V660Q660 726 594 726H174Q108 726 108 660Z" fill="url(#footer-rim)" />
+    <path d="M120 540H648V654Q648 714 588 714H180Q120 714 120 654Z" fill="url(#footer-blue)" />
+  </g>
+  <g id="uab-emblem">
+    <path d="M252 261L384 198L450 228L318 291Z" fill="#6091f1" />
+    <path d="M252 261L318 291V454L252 421Z" fill="url(#left-blue)" />
+    <path d="M450 248L516 281L450 311Z" fill="#5e8ff0" />
+    <path d="M318 454L384 421V502L318 470Z" fill="url(#inner-blue)" />
+    <path d="M384 361L450 390L384 421Z" fill="url(#inner-blue)" />
+    <path d="M318 291L450 228V310L384 341V421L318 454Z" fill="#b1caf8" />
+    <path d="M450 311L516 281V444L384 502V421L450 390Z" fill="#b1caf8" />
+  </g>
+  <g id="uab-lettering" fill="#fff" fill-rule="evenodd">
+    <path id="letter-u" d="M268 592H286V644C286 662 291 670 304 670C317 670 322 662 322 644V592H339V645C339 672 327 686 303 686C279 686 268 672 268 645Z" />
+    <path id="letter-a" d="M374 592H395L426 684H407L401 662H367L360 684H344ZM372 646H396L384 608Z" />
+    <path id="letter-b" d="M433 592H467C489 592 498 601 498 616C498 629 491 636 480 638C495 640 502 648 502 662C502 676 491 684 471 684H433ZM451 607V630H465C475 630 480 626 480 618C480 610 475 607 465 607ZM451 644V669H467C478 669 484 665 484 657C484 648 478 644 467 644Z" />
+  </g>
+</svg>
