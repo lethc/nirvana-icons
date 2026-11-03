@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">4399 Games</title>
+  <desc id="description">The original white geometric 4399 numerals drawn as paths on an orange tile. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="surface" x1="384" y1="80" x2="384" y2="688" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#edf3ff"/>
+      <stop offset="1" stop-color="#dceaff"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="384" y1="72" x2="384" y2="696" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/>
+      <stop offset=".45" stop-color="#edf3ff"/>
+      <stop offset="1" stop-color="#8b99a6"/>
+    </linearGradient>
+    <radialGradient id="edge-shading" cx="384" cy="350" r="430" gradientUnits="userSpaceOnUse">
+      <stop offset=".60" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".02"/>
+    </radialGradient>
+    <radialGradient id="cool-highlight" cx="380" cy="250" r="520" gradientUnits="userSpaceOnUse">
+      <stop offset=".5" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#6f9fc5" stop-opacity=".06"/>
+    </radialGradient>
+    <linearGradient id="badge-orange" x1="384" y1="224" x2="384" y2="536" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ff9b00"/><stop offset="1" stop-color="#ff4800"/>
+    </linearGradient>
+  </defs>
+  <g id="tile">
+    <rect x="72" y="72" width="624" height="624" rx="104" fill="url(#rim)"/>
+    <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#surface)"/>
+    <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#cool-highlight)"/>
+    <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#edge-shading)"/>
+  </g>
+  <g id="game-badge">
+    <rect x="120" y="232" width="528" height="312" rx="56" fill="#d13f00"/>
+    <rect x="120" y="224" width="528" height="312" rx="56" fill="url(#badge-orange)"/>
+  </g>
+  <g id="numerals" fill="#fff" fill-rule="evenodd">
+    <path d="M152 304H176V376H224V304H248V472H224V400H152Z"/>
+    <path d="M272 304H368V472H272V448H344V400H272V376H344V328H272Z"/>
+    <path d="M392 304H488V472H392V448H464V400H392ZM416 328V376H464V328Z"/>
+    <path d="M512 304H608V472H512V448H584V400H512ZM536 328V376H584V328Z"/>
+  </g>
+</svg>

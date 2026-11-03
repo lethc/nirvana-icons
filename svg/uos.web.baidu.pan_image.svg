@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Baidu Netdisk</title>
+  <desc id="description">The cyan-and-pink three-loop cloud-storage emblem and matching two-color bar of the reference. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="surface" x1="384" y1="80" x2="384" y2="688" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#edf3ff"/>
+      <stop offset="1" stop-color="#dceaff"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="384" y1="72" x2="384" y2="696" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/>
+      <stop offset=".45" stop-color="#edf3ff"/>
+      <stop offset="1" stop-color="#8b99a6"/>
+    </linearGradient>
+    <radialGradient id="edge-shading" cx="384" cy="350" r="430" gradientUnits="userSpaceOnUse">
+      <stop offset=".60" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".02"/>
+    </radialGradient>
+    <radialGradient id="cool-highlight" cx="380" cy="250" r="520" gradientUnits="userSpaceOnUse">
+      <stop offset=".5" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#6f9fc5" stop-opacity=".06"/>
+    </radialGradient>
+    <linearGradient id="blue-ribbon" x1="146" y1="400" x2="622" y2="480" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00c5e7"/><stop offset="1" stop-color="#06a7f9"/>
+    </linearGradient>
+    <linearGradient id="upper-loop" x1="270" y1="220" x2="500" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#40d9ef"/><stop offset="1" stop-color="#09acf7"/>
+    </linearGradient>
+    <linearGradient id="pink-ribbon" x1="260" y1="310" x2="509" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ff606d"/><stop offset="1" stop-color="#ff3775"/>
+    </linearGradient>
+    <linearGradient id="bar-pink" x1="336" y1="632" x2="336" y2="672" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ff7c88"/><stop offset="1" stop-color="#ff3d6e"/>
+    </linearGradient>
+    <linearGradient id="bar-blue" x1="432" y1="632" x2="432" y2="672" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#24c7ed"/><stop offset="1" stop-color="#00aaf7"/>
+    </linearGradient>
+  </defs>
+  <g id="tile">
+    <rect x="72" y="72" width="624" height="624" rx="104" fill="url(#rim)"/>
+    <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#surface)"/>
+    <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#cool-highlight)"/>
+    <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#edge-shading)"/>
+  </g>
+  <g id="cloud-storage">
+    <path fill="url(#blue-ribbon)" fill-rule="evenodd" d="M376.5 441A115.5 115.5 0 1 1 145.5 441A115.5 115.5 0 1 1 376.5 441ZM318.5 441A57.5 57.5 0 1 0 203.5 441A57.5 57.5 0 1 0 318.5 441Z"/>
+    <path d="M302 481L455 328L496 369L343 522Z" fill="url(#blue-ribbon)"/>
+    <path d="M508 354.5A86.5 86.5 0 1 1 446.8 502.2" fill="none" stroke="url(#blue-ribbon)" stroke-width="58" stroke-linecap="round"/>
+    <path fill="url(#upper-loop)" fill-rule="evenodd" d="M509 305.5A124.5 124.5 0 1 1 260 305.5A124.5 124.5 0 1 1 509 305.5ZM452 305.5A67.5 67.5 0 1 0 317 305.5A67.5 67.5 0 1 0 452 305.5Z"/>
+    <path d="M288.5 305.5A96 96 0 0 0 480.5 305.5" fill="none" stroke="url(#pink-ribbon)" stroke-width="58" stroke-linecap="round"/>
+  </g>
+  <g id="two-color-bar">
+    <path d="M296 632H384V672H296Q288 672 288 664V640Q288 632 296 632Z" fill="url(#bar-pink)"/>
+    <path d="M384 632H472Q480 632 480 640V664Q480 672 472 672H384Z" fill="url(#bar-blue)"/>
+  </g>
+</svg>

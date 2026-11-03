@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Kuaishou</title>
+  <desc id="description">White film reels and a video camera on the orange-to-red tile of the reference. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="surface" x1="384" y1="80" x2="384" y2="688" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fb9844"/>
+      <stop offset="1" stop-color="#db1d48"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="384" y1="72" x2="384" y2="696" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f6bd82"/>
+      <stop offset=".45" stop-color="#fb9844"/>
+      <stop offset="1" stop-color="#a71b3c"/>
+    </linearGradient>
+    <radialGradient id="edge-shading" cx="384" cy="350" r="430" gradientUnits="userSpaceOnUse">
+      <stop offset=".60" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".08"/>
+    </radialGradient>
+
+  </defs>
+  <g id="tile">
+    <rect x="72" y="72" width="624" height="624" rx="104" fill="url(#rim)"/>
+    <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#surface)"/>
+
+    <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#edge-shading)"/>
+  </g>
+  <g id="film-reels" fill="#fff" fill-rule="evenodd">
+    <path d="M436 266A98 98 0 1 1 240 266A98 98 0 1 1 436 266ZM396.5 266A58.5 58.5 0 1 0 279.5 266A58.5 58.5 0 1 0 396.5 266Z"/>
+    <path d="M564.5 279.5A84.5 84.5 0 1 1 395.5 279.5A84.5 84.5 0 1 1 564.5 279.5ZM525.5 279.5A45.5 45.5 0 1 0 434.5 279.5A45.5 45.5 0 1 0 525.5 279.5Z"/>
+  </g>
+  <g id="video-camera" fill="#fff">
+    <path d="M318 434L255 405C225 391 200 407 200 441V532C200 566 224 582 254 569L318 541V498L254 527Q240 533 240 516V457Q240 440 254 447L318 477Z"/>
+    <path fill-rule="evenodd" d="M386 384H494C536 384 568 416 568 458V518C568 560 536 592 494 592H386C344 592 312 560 312 518V458C312 416 344 384 386 384ZM388 424C364 424 352 436 352 460V516C352 540 364 552 388 552H492C516 552 528 540 528 516V460C528 436 516 424 492 424Z"/>
+  </g>
+</svg>
