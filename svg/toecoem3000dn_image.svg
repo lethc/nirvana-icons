@@ -15,6 +15,22 @@
     <clipPath id="disc-clip">
       <circle cx="384" cy="384" r="344" />
     </clipPath>
+    <clipPath id="stripe-rim-clip">
+      <path d="M208 256H768V272H233Z" fill="#fff" />
+      <path d="M245 280H768V296H270Z" fill="#fff" />
+      <path d="M282 304H768V320H307Z" fill="#fff" />
+      <path d="M319 328H768V344H344Z" fill="#fff" />
+      <path d="M356 352H768V368H381Z" fill="#fff" />
+      <path d="M0 384H411L436 400H0Z" fill="#fff" />
+      <path d="M0 408H448L473 424H0Z" fill="#fff" />
+      <path d="M0 432H485L510 448H0Z" fill="#fff" />
+      <path d="M0 456H522L547 472H0Z" fill="#fff" />
+      <path d="M0 480H559L584 496H0Z" fill="#fff" />
+    </clipPath>
+    <linearGradient id="stripe-rim-gray" x1="384" y1="256" x2="384" y2="496" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e9e9e9" />
+      <stop offset="1" stop-color="#d6d6d6" />
+    </linearGradient>
   </defs>
   <circle cx="384" cy="384" r="344" fill="url(#disc-rim)" />
   <circle cx="384" cy="384" r="336" fill="url(#disc-face)" />
@@ -30,4 +46,5 @@
     <path d="M0 456H522L547 472H0Z" fill="#fff" />
     <path d="M0 480H559L584 496H0Z" fill="#fff" />
   </g>
+  <circle id="bevel-over-white-stripes" cx="384" cy="384" r="340" fill="none" stroke="url(#stripe-rim-gray)" stroke-width="8" clip-path="url(#stripe-rim-clip)" />
 </svg>
