@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Java Document</title>
+  <desc id="description">A folded white document with the original ochre Java coffee cup, steam and saucer drawn as curved paths. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="page-rim" x1="384" y1="42" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset=".4" stop-color="#e3e8ef" />
+      <stop offset="1" stop-color="#9caac2" />
+    </linearGradient>
+    <linearGradient id="page" x1="384" y1="42" x2="384" y2="714" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset=".78" stop-color="#f0f7ff" />
+      <stop offset=".95" stop-color="#edf4ff" />
+      <stop offset="1" stop-color="#e1ecff" />
+    </linearGradient>
+    <radialGradient id="fold-shadow" cx="538" cy="174" r="90" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78849d" stop-opacity=".08" />
+      <stop offset=".5" stop-color="#78849d" stop-opacity=".04" />
+      <stop offset="1" stop-color="#78849d" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="fold" x1="520" y1="80" x2="600" y2="216" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset="1" stop-color="#fafbfd" />
+    </linearGradient>
+    <clipPath id="page-clip">
+      <path d="M174 42H486L660 216V660Q660 726 594 726H174Q108 726 108 660V108Q108 42 174 42Z" />
+    </clipPath>
+    <linearGradient id="fold-bevel" x1="486" y1="42" x2="660" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" />
+      <stop offset=".22" stop-color="#fafbfd" />
+      <stop offset=".56" stop-color="#f4f6fa" />
+      <stop offset="1" stop-color="#e8edf4" />
+    </linearGradient>
+    <linearGradient id="java-ochre" x1="384" y1="197" x2="384" y2="553" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#df8a00" />
+      <stop offset="1" stop-color="#d48000" />
+    </linearGradient>
+  </defs>
+  <g id="document">
+    <path d="M174 42H486L660 216V660Q660 726 594 726H174Q108 726 108 660V108Q108 42 174 42Z" fill="url(#page-rim)" />
+    <path d="M174 42H486L648 216V654Q648 714 588 714H180Q120 714 120 654V108Q120 42 174 42Z" fill="url(#page)" />
+    <path d="M448 42H486L660 216V264H534C485 264 448 220 448 174Z" fill="url(#fold-shadow)" clip-path="url(#page-clip)" />
+    <path id="fold-diagonal-rim" d="M486 42L660 216H534C507 216 486 195 486 168Z" fill="url(#fold-bevel)" />
+    <path id="folded-corner" d="M486 54L648 216H534C507 216 486 195 486 168Z" fill="url(#fold)" />
+  </g>
+  <g id="java-emblem" fill="url(#java-ochre)">
+    <path d="M413 197C442 226 429 257 401 286C377 311 364 324 364 341C363 358 373 376 385 389C351 370 338 347 338 327C337 311 345 302 359 292C381 277 401 257 412 241C419 227 416 212 413 197Z" fill="url(#java-ochre)" id="tall-steam" />
+    <path d="M464 271C429 276 405 285 392 303C378 320 379 335 389 349C402 369 407 379 399 404C421 386 433 368 419 352C403 335 400 329 412 312C425 296 445 282 464 271Z" fill="url(#java-ochre)" id="short-steam" />
+    <path d="M348 389C318 394 310 398 310 402C312 416 395 415 456 403C427 418 375 432 333 429C306 428 283 420 284 412C285 400 317 393 348 389Z" fill="url(#java-ochre)" id="cup-top" />
+    <path d="M328 434C316 454 379 449 416 439C432 436 444 442 449 447C423 456 376 464 346 463C321 464 310 458 309 449C307 442 315 436 328 434Z" fill="url(#java-ochre)" id="cup-middle" />
+    <path d="M342 475C332 489 359 489 391 482C411 477 424 479 431 486C411 491 378 501 348 497C331 496 321 487 332 479Z" fill="url(#java-ochre)" id="cup-bottom" />
+    <path d="M464 396C486 386 504 389 513 400C531 423 495 455 456 463C471 449 485 434 491 418C497 399 487 391 464 396Z" fill="url(#java-ochre)" id="cup-handle" />
+    <path d="M321 493C295 500 281 504 285 509C296 522 424 533 500 506C481 524 438 533 381 533C340 534 278 528 262 519C249 510 277 499 321 493Z" fill="url(#java-ochre)" id="saucer-upper" />
+    <path d="M336 535C322 537 315 538 319 541C333 549 465 547 514 515C488 546 431 553 365 553C331 553 305 551 306 542C307 535 318 533 336 535Z" fill="url(#java-ochre)" id="saucer-lower" />
+  </g>
+</svg>

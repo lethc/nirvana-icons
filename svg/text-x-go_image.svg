@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Go Document</title>
+  <desc id="description">A folded white document with the original gray-blue stylized Go gopher face and transparent eye and mouth cutouts. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="page-rim" x1="384" y1="42" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset=".4" stop-color="#e3e8ef" />
+      <stop offset="1" stop-color="#9caac2" />
+    </linearGradient>
+    <linearGradient id="page" x1="384" y1="42" x2="384" y2="714" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset=".78" stop-color="#f0f7ff" />
+      <stop offset=".95" stop-color="#edf4ff" />
+      <stop offset="1" stop-color="#e1ecff" />
+    </linearGradient>
+    <radialGradient id="fold-shadow" cx="538" cy="174" r="90" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78849d" stop-opacity=".08" />
+      <stop offset=".5" stop-color="#78849d" stop-opacity=".04" />
+      <stop offset="1" stop-color="#78849d" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="fold" x1="520" y1="80" x2="600" y2="216" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset="1" stop-color="#fafbfd" />
+    </linearGradient>
+    <clipPath id="page-clip">
+      <path d="M174 42H486L660 216V660Q660 726 594 726H174Q108 726 108 660V108Q108 42 174 42Z" />
+    </clipPath>
+    <linearGradient id="fold-bevel" x1="486" y1="42" x2="660" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" />
+      <stop offset=".22" stop-color="#fafbfd" />
+      <stop offset=".56" stop-color="#f4f6fa" />
+      <stop offset="1" stop-color="#e8edf4" />
+    </linearGradient>
+    <linearGradient id="go-slate" x1="384" y1="264" x2="384" y2="552" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8d9ab4" />
+      <stop offset="1" stop-color="#637a98" />
+    </linearGradient>
+  </defs>
+  <g id="document">
+    <path d="M174 42H486L660 216V660Q660 726 594 726H174Q108 726 108 660V108Q108 42 174 42Z" fill="url(#page-rim)" />
+    <path d="M174 42H486L648 216V654Q648 714 588 714H180Q120 714 120 654V108Q120 42 174 42Z" fill="url(#page)" />
+    <path d="M448 42H486L660 216V264H534C485 264 448 220 448 174Z" fill="url(#fold-shadow)" clip-path="url(#page-clip)" />
+    <path id="fold-diagonal-rim" d="M486 42L660 216H534C507 216 486 195 486 168Z" fill="url(#fold-bevel)" />
+    <path id="folded-corner" d="M486 54L648 216H534C507 216 486 195 486 168Z" fill="url(#fold)" />
+  </g>
+  <g id="go-gopher" fill="url(#go-slate)" fill-rule="evenodd">
+    <path d="M360 324A60 60 0 1 0 240 324A60 60 0 1 0 360 324ZM312 324A24 24 0 1 0 264 324A24 24 0 1 0 312 324Z" fill="url(#go-slate)" id="left-eye" />
+    <path d="M528 324A60 60 0 1 0 408 324A60 60 0 1 0 528 324ZM480 324A24 24 0 1 0 432 324A24 24 0 1 0 480 324Z" fill="url(#go-slate)" id="right-eye" />
+    <path d="M348 432A36 36 0 0 1 420 432Z" fill="url(#go-slate)" id="nose-top" />
+    <path d="M336 432H432C452 432 468 448 468 468C468 488 452 504 432 504H420V534C420 544 414 552 402 552C390 552 384 548 384 536C384 548 378 552 366 552C354 552 348 544 348 534V504H336C316 504 300 488 300 468C300 448 316 432 336 432ZM348 432H420A36 36 0 0 1 348 432Z" fill="url(#go-slate)" id="mouth-and-teeth" />
+  </g>
+</svg>
