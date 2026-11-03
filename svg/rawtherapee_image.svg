@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">RawTherapee</title>
+  <desc id="description">The original twelve flat color sectors, black outer rim, dark brown inner rim and transparent center. Continuous radial lighting models only the original soft cast shadow. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <radialGradient id="wheel-shadow" cx="384" cy="392" r="365" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#000" stop-opacity="0" />
+      <stop offset="0.32" stop-color="#000" stop-opacity="0" />
+      <stop offset="0.39" stop-color="#000" stop-opacity="0.055" />
+      <stop offset="0.43" stop-color="#000" stop-opacity="0.14" />
+      <stop offset="0.48" stop-color="#000" stop-opacity="0.19" />
+      <stop offset="0.9" stop-color="#000" stop-opacity="0.16" />
+      <stop offset="0.96" stop-color="#000" stop-opacity="0.045" />
+      <stop offset="1" stop-color="#000" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <circle cx="384" cy="392" r="365" fill="url(#wheel-shadow)" id="wheel-cast-shadow" />
+  <path d="M728 384A344 344 0 1 0 40 384A344 344 0 1 0 728 384ZM548 384A164 164 0 1 0 220 384A164 164 0 1 0 548 384Z" fill="#000" id="wheel-outer-rim" fill-rule="evenodd" />
+  <path d="M709.671 384.508A325.981 325.981 0 1 0 57.709 384.508A325.981 325.981 0 1 0 709.671 384.508ZM547.5 384.508A163.81 163.81 0 1 0 219.88 384.508A163.81 163.81 0 1 0 547.5 384.508Z" fill="#f21011" id="wheel-color-underlay" fill-rule="evenodd" />
+  <path d="M299.31991 69.63453A325.981 325.981 0 0 1 469.70760 70.08061L426.91504 226.50385A163.81 163.81 0 0 0 341.29285 226.27969Z" fill="#f21011" id="color-sector-0" />
+  <path d="M468.06009 69.63453A325.981 325.981 0 0 1 615.39712 155.21469L500.12606 269.28491A163.81 163.81 0 0 0 426.08715 226.27969Z" fill="#ff8801" id="color-sector-1" />
+  <path d="M614.19338 154.00462A325.981 325.981 0 0 1 699.00091 301.78773L542.13813 342.93991A163.81 163.81 0 0 0 499.52116 268.67684Z" fill="#ffb400" id="color-sector-2" />
+  <path d="M698.56347 300.13791A325.981 325.981 0 0 1 698.11739 470.52560L541.69415 427.73304A163.81 163.81 0 0 0 541.91831 342.11085Z" fill="#fed600" id="color-sector-3" />
+  <path d="M698.56347 468.87809A325.981 325.981 0 0 1 612.98331 616.21512L498.91309 500.94406A163.81 163.81 0 0 0 541.91831 426.90515Z" fill="#ffff00" id="color-sector-4" />
+  <path d="M614.19338 615.01138A325.981 325.981 0 0 1 466.41027 699.81891L425.25809 542.95613A163.81 163.81 0 0 0 499.52116 500.33916Z" fill="#add701" id="color-sector-5" />
+  <path d="M468.06009 699.38147A325.981 325.981 0 0 1 297.67240 698.93539L340.46496 542.51215A163.81 163.81 0 0 0 426.08715 542.73631Z" fill="#13c300" id="color-sector-6" />
+  <path d="M299.31991 699.38147A325.981 325.981 0 0 1 151.98288 613.80131L267.25394 499.73109A163.81 163.81 0 0 0 341.29285 542.73631Z" fill="#00b9d5" id="color-sector-7" />
+  <path d="M153.18662 615.01138A325.981 325.981 0 0 1 68.37909 467.22827L225.24187 426.07609A163.81 163.81 0 0 0 267.85884 500.33916Z" fill="#0079c4" id="color-sector-8" />
+  <path d="M68.81653 468.87809A325.981 325.981 0 0 1 69.26261 298.49040L225.68585 341.28296A163.81 163.81 0 0 0 225.46169 426.90515Z" fill="#0014bf" id="color-sector-9" />
+  <path d="M68.81653 300.13791A325.981 325.981 0 0 1 154.39669 152.80088L268.46691 268.07194A163.81 163.81 0 0 0 225.46169 342.11085Z" fill="#6f01af" id="color-sector-10" />
+  <path d="M153.18662 154.00462A325.981 325.981 0 0 1 300.96973 69.19709L342.12191 226.05987A163.81 163.81 0 0 0 267.85884 268.67684Z" fill="#da00a7" id="color-sector-11" />
+  <path d="M299.31991 69.63453A325.981 325.981 0 0 1 468.06009 69.63453L426.08715 226.27969A163.81 163.81 0 0 0 341.29285 226.27969Z" fill="#f21011" id="red-wrap-surface" />
+  <circle id="wheel-inner-rim" cx="384" cy="384.737" r="163.81" fill="none" stroke="#231815" stroke-width="16.38" />
+</svg>

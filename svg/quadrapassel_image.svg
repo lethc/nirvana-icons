@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Quadrapassel</title>
+  <desc id="description">The original four red and four blue rounded blocks over a pale beveled tile. Each block has one real outline, and the original overlap order is preserved. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="tile-face" x1="384" y1="80" x2="384" y2="688" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#e7eefe" />
+      <stop offset="0.03289473684210526" stop-color="#e6f2fe" />
+      <stop offset="0.11513157894736842" stop-color="#e6f2fe" />
+      <stop offset="0.27960526315789475" stop-color="#e6f2ff" />
+      <stop offset="0.4440789473684211" stop-color="#e5f0ff" />
+      <stop offset="0.6085526315789473" stop-color="#e5f0ff" />
+      <stop offset="0.7730263157894737" stop-color="#e2f0ff" />
+      <stop offset="0.8552631578947368" stop-color="#dfecfe" />
+      <stop offset="0.8881578947368421" stop-color="#d7e7f8" />
+      <stop offset="0.9375" stop-color="#d0e3f6" />
+      <stop offset="0.9802631578947368" stop-color="#c1d9ee" />
+      <stop offset="1.0" stop-color="#bbd2e6" />
+    </linearGradient>
+    <linearGradient id="tile-rim" x1="384" y1="72" x2="384" y2="696" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#f2f8fd" />
+      <stop offset="0.16506410256410256" stop-color="#dee5eb" />
+      <stop offset="0.28525641025641024" stop-color="#cfd6df" />
+      <stop offset="0.44551282051282054" stop-color="#bec8d0" />
+      <stop offset="0.6057692307692307" stop-color="#b1bac6" />
+      <stop offset="0.7660256410256411" stop-color="#a7b3bf" />
+      <stop offset="0.8381410256410257" stop-color="#a0aebb" />
+      <stop offset="0.8782051282051282" stop-color="#9babb8" />
+      <stop offset="0.9262820512820513" stop-color="#96a6b5" />
+      <stop offset="0.967948717948718" stop-color="#93a4b3" />
+      <stop offset="1.0" stop-color="#92a4b5" />
+    </linearGradient>
+    <linearGradient id="tile-side-shading" x1="80" y1="384" x2="688" y2="384" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7898b5" stop-opacity="0.15127" />
+      <stop offset=".082" stop-color="#7898b5" stop-opacity="0.00000" />
+      <stop offset=".918" stop-color="#7898b5" stop-opacity="0.00000" />
+      <stop offset="1" stop-color="#7898b5" stop-opacity="0.15127" />
+    </linearGradient>
+  </defs>
+  <g id="tile">
+    <rect x="72" y="72" width="624" height="624" rx="104" fill="url(#tile-rim)" />
+    <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#tile-face)" />
+    <path d="M176 80H192V688H176A96 96 0 0 1 80 592V176A96 96 0 0 1 176 80Z" fill="url(#tile-side-shading)" />
+    <path d="M576 80H592A96 96 0 0 1 688 176V592A96 96 0 0 1 592 688H576Z" fill="url(#tile-side-shading)" />
+  </g>
+  <g id="red-blocks" fill="#d71110" stroke="#a30202" stroke-width="8">
+    <rect x="196" y="148" width="144" height="144" rx="32" />
+    <rect x="340" y="148" width="144" height="144" rx="32" />
+    <rect x="484" y="148" width="144" height="144" rx="32" />
+    <rect x="484" y="292" width="144" height="144" rx="32" />
+  </g>
+  <g id="blue-blocks" fill="#5282bb" stroke="#1d4c89" stroke-width="8">
+    <rect x="148" y="484" width="144" height="144" rx="32" />
+    <rect x="292" y="484" width="144" height="144" rx="32" />
+    <rect x="436" y="484" width="144" height="144" rx="32" />
+    <rect x="292" y="340" width="144" height="144" rx="32" stroke="#2c578f" />
+  </g>
+</svg>

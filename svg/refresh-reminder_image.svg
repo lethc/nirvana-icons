@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" role="img" aria-labelledby="title description">
+  <title id="title">Refresh Reminder</title>
+  <desc id="description">The original white refresh arrow on the amber circular status surface. A single bevel surrounds the smooth illuminated face. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="refresh-rim" x1="72" y1="6" x2="72" y2="138" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f6c75a" />
+      <stop offset="0.5" stop-color="#d99b22" />
+      <stop offset="1" stop-color="#aa540e" />
+    </linearGradient>
+    <linearGradient id="refresh-face" x1="72" y1="9" x2="72" y2="135" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f5b513" />
+      <stop offset="0.5" stop-color="#fab21d" />
+      <stop offset="0.85" stop-color="#feae23" />
+      <stop offset="1" stop-color="#faae24" />
+    </linearGradient>
+    <radialGradient id="refresh-edge-light" cx="72" cy="51" r="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e75408" stop-opacity="0" />
+      <stop offset="0.72" stop-color="#e75408" stop-opacity="0" />
+      <stop offset="0.9" stop-color="#e75408" stop-opacity="0.15" />
+      <stop offset="1" stop-color="#e75408" stop-opacity="0.38" />
+    </radialGradient>
+  </defs>
+  <circle cx="72" cy="72" r="66" fill="url(#refresh-rim)" id="refresh-outer-bevel" />
+  <circle cx="72" cy="72" r="63" fill="url(#refresh-face)" id="refresh-face-surface" />
+  <circle cx="72" cy="72" r="63" fill="url(#refresh-edge-light)" />
+  <g id="refresh-mark" transform="translate(6 6) scale(3)" fill="none">
+    <path d="M33.4052011,16.0084225 C31.3271985,11.9729176 27.1201695,9.21296296 22.2685185,9.21296296 C15.3547317,9.21296296 9.75,14.8176946 9.75,21.7314815 C9.75,28.6452683 15.3547317,34.25 22.2685185,34.25 C26.3709737,34.25 30.0125215,32.2766208 32.2957018,29.2273225 C32.6196303,28.7947003 32.9162165,28.3404211 33.1828974,27.8670478" id="refresh-arc" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M36,8 C36,8 36,11.3333333 36,18 L26,18 C32.6666667,11.3333333 36,8 36,8 Z" id="refresh-arrowhead" fill="#FFFFFF" />
+  </g>
+</svg>
