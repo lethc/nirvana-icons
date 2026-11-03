@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Ruby Document</title>
+  <desc id="description">A folded white document with the original faceted gray-blue ruby and matching footer with outlined RUBY lettering. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="page-rim" x1="384" y1="42" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset=".4" stop-color="#e3e8ef" />
+      <stop offset="1" stop-color="#9caac2" />
+    </linearGradient>
+    <linearGradient id="page" x1="384" y1="42" x2="384" y2="714" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset=".78" stop-color="#f0f7ff" />
+      <stop offset=".95" stop-color="#edf4ff" />
+      <stop offset="1" stop-color="#e1ecff" />
+    </linearGradient>
+    <radialGradient id="fold-shadow" cx="538" cy="174" r="90" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78849d" stop-opacity=".08" />
+      <stop offset=".5" stop-color="#78849d" stop-opacity=".04" />
+      <stop offset="1" stop-color="#78849d" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="fold" x1="520" y1="80" x2="600" y2="216" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset="1" stop-color="#fafbfd" />
+    </linearGradient>
+    <clipPath id="page-clip">
+      <path d="M174 42H486L660 216V660Q660 726 594 726H174Q108 726 108 660V108Q108 42 174 42Z" />
+    </clipPath>
+    <linearGradient id="fold-bevel" x1="486" y1="42" x2="660" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" />
+      <stop offset=".22" stop-color="#fafbfd" />
+      <stop offset=".56" stop-color="#f4f6fa" />
+      <stop offset="1" stop-color="#e8edf4" />
+    </linearGradient>
+    <linearGradient id="ruby-slate" x1="384" y1="252" x2="384" y2="516" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8d9ab3" />
+      <stop offset="1" stop-color="#647996" />
+    </linearGradient>
+    <linearGradient id="footer-rim" x1="384" y1="540" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#707e98" />
+      <stop offset="1" stop-color="#52637d" />
+    </linearGradient>
+    <linearGradient id="footer-face" x1="384" y1="540" x2="384" y2="714" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8d9ab4" />
+      <stop offset="1" stop-color="#657b99" />
+    </linearGradient>
+  </defs>
+  <g id="document">
+    <path d="M174 42H486L660 216V660Q660 726 594 726H174Q108 726 108 660V108Q108 42 174 42Z" fill="url(#page-rim)" />
+    <path d="M174 42H486L648 216V654Q648 714 588 714H180Q120 714 120 654V108Q120 42 174 42Z" fill="url(#page)" />
+    <path d="M448 42H486L660 216V264H534C485 264 448 220 448 174Z" fill="url(#fold-shadow)" clip-path="url(#page-clip)" />
+    <path id="fold-diagonal-rim" d="M486 42L660 216H534C507 216 486 195 486 168Z" fill="url(#fold-bevel)" />
+    <path id="folded-corner" d="M486 54L648 216H534C507 216 486 195 486 168Z" fill="url(#fold)" />
+  </g>
+  <g id="ruby-facets" fill="url(#ruby-slate)">
+    <path d="M369 263L459 252L415 309L327 320Z" fill="url(#ruby-slate)" />
+    <path d="M472 262L528 484L428 319Z" fill="url(#ruby-slate)" />
+    <path d="M413 338L526 507L335 440Z" fill="url(#ruby-slate)" />
+    <path d="M321 457L511 516H276Z" fill="url(#ruby-slate)" />
+    <path d="M296 359L307 448L264 506L252 416Z" fill="url(#ruby-slate)" />
+    <path d="M311 340L400 328L322 430Z" fill="url(#ruby-slate)" />
+  </g>
+  <g id="footer">
+    <path d="M108 540H660V660Q660 726 594 726H174Q108 726 108 660Z" fill="url(#footer-rim)" />
+    <path d="M120 540H648V654Q648 714 588 714H180Q120 714 120 654Z" fill="url(#footer-face)" />
+  </g>
+  <path d="M150 0V1466H773Q1008 1466 1114.5 1426.5Q1221 1387 1285.0 1286.0Q1349 1185 1349 1055Q1349 890 1252.0 782.5Q1155 675 962 647Q1058 591 1120.5 524.0Q1183 457 1289 286L1468 0H1114L900 319Q786 490 744.0 534.5Q702 579 655.0 595.5Q608 612 506 612H446V0ZM446 846H665Q878 846 931.0 864.0Q984 882 1014.0 926.0Q1044 970 1044 1036Q1044 1110 1004.5 1155.5Q965 1201 893 1213Q857 1218 677 1218H446ZM1626 1466H1922V672Q1922 483 1933 427Q1952 337 2023.5 282.5Q2095 228 2219 228Q2345 228 2409.0 279.5Q2473 331 2486.0 406.0Q2499 481 2499 655V1466H2795V696Q2795 432 2771.0 323.0Q2747 214 2682.5 139.0Q2618 64 2510.0 19.5Q2402 -25 2228 -25Q2018 -25 1909.5 23.5Q1801 72 1738.0 149.5Q1675 227 1655 312Q1626 438 1626 684ZM3108 1466H3694Q3868 1466 3953.5 1451.5Q4039 1437 4106.5 1391.0Q4174 1345 4219.0 1268.5Q4264 1192 4264 1097Q4264 994 4208.5 908.0Q4153 822 4058 779Q4192 740 4264.0 646.0Q4336 552 4336 425Q4336 325 4289.5 230.5Q4243 136 4162.5 79.5Q4082 23 3964 10Q3890 2 3607 0H3108ZM3404 1222V883H3598Q3771 883 3813 888Q3889 897 3932.5 940.5Q3976 984 3976 1055Q3976 1123 3938.5 1165.5Q3901 1208 3827 1217Q3783 1222 3574 1222ZM3404 639V247H3678Q3838 247 3881 256Q3947 268 3988.5 314.5Q4030 361 4030 439Q4030 505 3998.0 551.0Q3966 597 3905.5 618.0Q3845 639 3643 639ZM4971 0V617L4434 1466H4781L5126 886L5464 1466H5805L5266 615V0Z" fill="#fff" id="footer-lettering" transform="matrix(0.05534925 0 0 -0.06371563 225.69761273 684.40710932)" />
+</svg>
