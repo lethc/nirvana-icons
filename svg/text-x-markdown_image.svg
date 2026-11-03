@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Markdown Document</title>
+  <desc id="description">A folded white document with the original purple framed Markdown emblem and a matching footer with outlined MD letters. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="page-rim" x1="384" y1="42" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset=".4" stop-color="#e3e8ef" />
+      <stop offset="1" stop-color="#9caac2" />
+    </linearGradient>
+    <linearGradient id="page" x1="384" y1="42" x2="384" y2="714" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset=".78" stop-color="#f0f7ff" />
+      <stop offset=".95" stop-color="#edf4ff" />
+      <stop offset="1" stop-color="#e1ecff" />
+    </linearGradient>
+    <radialGradient id="fold-shadow" cx="538" cy="174" r="90" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78849d" stop-opacity=".08" />
+      <stop offset=".5" stop-color="#78849d" stop-opacity=".04" />
+      <stop offset="1" stop-color="#78849d" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="fold" x1="520" y1="80" x2="600" y2="216" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset="1" stop-color="#fafbfd" />
+    </linearGradient>
+    <clipPath id="page-clip">
+      <path d="M174 42H486L660 216V660Q660 726 594 726H174Q108 726 108 660V108Q108 42 174 42Z" />
+    </clipPath>
+    <linearGradient id="fold-bevel" x1="486" y1="42" x2="660" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" />
+      <stop offset=".22" stop-color="#fafbfd" />
+      <stop offset=".56" stop-color="#f4f6fa" />
+      <stop offset="1" stop-color="#e8edf4" />
+    </linearGradient>
+    <linearGradient id="markdown-purple" x1="384" y1="252" x2="384" y2="468" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9652e8" />
+      <stop offset="1" stop-color="#7024df" />
+    </linearGradient>
+    <linearGradient id="footer-rim" x1="384" y1="540" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7f44c5" />
+      <stop offset="1" stop-color="#6020b0" />
+    </linearGradient>
+    <linearGradient id="footer-face" x1="384" y1="540" x2="384" y2="714" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a35bff" />
+      <stop offset="1" stop-color="#8229f2" />
+    </linearGradient>
+  </defs>
+  <g id="document">
+    <path d="M174 42H486L660 216V660Q660 726 594 726H174Q108 726 108 660V108Q108 42 174 42Z" fill="url(#page-rim)" />
+    <path d="M174 42H486L648 216V654Q648 714 588 714H180Q120 714 120 654V108Q120 42 174 42Z" fill="url(#page)" />
+    <path d="M448 42H486L660 216V264H534C485 264 448 220 448 174Z" fill="url(#fold-shadow)" clip-path="url(#page-clip)" />
+    <path id="fold-diagonal-rim" d="M486 42L660 216H534C507 216 486 195 486 168Z" fill="url(#fold-bevel)" />
+    <path id="folded-corner" d="M486 54L648 216H534C507 216 486 195 486 168Z" fill="url(#fold)" />
+  </g>
+  <rect id="markdown-frame" x="237" y="261" width="294" height="198" rx="15" fill="none" stroke="url(#markdown-purple)" stroke-width="18" />
+  <path d="M270 300H300L330 342L360 300H390V420H360V354L330 390L300 354V420H270Z" fill="url(#markdown-purple)" id="markdown-m" />
+  <path d="M438 300H468V354H504L453 420L402 354H438Z" fill="url(#markdown-purple)" id="markdown-arrow" />
+  <g id="footer">
+    <path d="M108 540H660V660Q660 726 594 726H174Q108 726 108 660Z" fill="url(#footer-rim)" />
+    <path d="M120 540H648V654Q648 714 588 714H180Q120 714 120 654Z" fill="url(#footer-face)" />
+  </g>
+  <g id="md-lettering" fill="#fff">
+    <path d="M297 592H317L339 653L361 592H381V684H364V615L346 675H331L314 615V684H297Z" fill="#fff" id="letter-m" />
+    <path d="M400 592H428C455 592 471 608 471 637C471 667 456 684 429 684H400ZM418 608V668H428C444 668 453 657 453 638C453 619 444 608 428 608Z" fill="#fff" id="letter-d" fill-rule="evenodd" />
+  </g>
+</svg>
