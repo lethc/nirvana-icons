@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">TOEC OEM3000DN</title>
+  <desc id="description">The original blue-violet circular badge with two groups of five white diagonal-ended stripes. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="disc-rim" x1="384" y1="40" x2="384" y2="728" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#636ee9" />
+      <stop offset="0.5" stop-color="#3b2fbb" />
+      <stop offset="1" stop-color="#25109b" />
+    </linearGradient>
+    <linearGradient id="disc-face" x1="384" y1="48" x2="384" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1626d5" />
+      <stop offset="0.55" stop-color="#2a1bd1" />
+      <stop offset="1" stop-color="#3a0cbb" />
+    </linearGradient>
+    <clipPath id="disc-clip">
+      <circle cx="384" cy="384" r="344" />
+    </clipPath>
+  </defs>
+  <circle cx="384" cy="384" r="344" fill="url(#disc-rim)" />
+  <circle cx="384" cy="384" r="336" fill="url(#disc-face)" />
+  <g id="white-stripes" fill="#fff" clip-path="url(#disc-clip)">
+    <path d="M208 256H768V272H233Z" fill="#fff" />
+    <path d="M245 280H768V296H270Z" fill="#fff" />
+    <path d="M282 304H768V320H307Z" fill="#fff" />
+    <path d="M319 328H768V344H344Z" fill="#fff" />
+    <path d="M356 352H768V368H381Z" fill="#fff" />
+    <path d="M0 384H411L436 400H0Z" fill="#fff" />
+    <path d="M0 408H448L473 424H0Z" fill="#fff" />
+    <path d="M0 432H485L510 448H0Z" fill="#fff" />
+    <path d="M0 456H522L547 472H0Z" fill="#fff" />
+    <path d="M0 480H559L584 496H0Z" fill="#fff" />
+  </g>
+</svg>
