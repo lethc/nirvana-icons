@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Ulauncher</title>
+  <desc id="description">The blue and green interlocking U emblem on a pale gray beveled tile. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="tile-face" x1="384" y1="80" x2="384" y2="688" gradientUnits="userSpaceOnUse">
+      <stop offset="0.000000" stop-color="#eef2f5"/><stop offset="0.032895" stop-color="#f0f4f7"/><stop offset="0.115132" stop-color="#eff3f6"/><stop offset="0.197368" stop-color="#eef1f7"/><stop offset="0.361842" stop-color="#eceff5"/><stop offset="0.526316" stop-color="#eaeef4"/><stop offset="0.690789" stop-color="#e6ecf3"/><stop offset="0.773026" stop-color="#e5ebf2"/><stop offset="0.855263" stop-color="#e3e9f0"/><stop offset="0.888158" stop-color="#e3e9f0"/><stop offset="0.937500" stop-color="#d7e4eb"/><stop offset="0.980263" stop-color="#ccdce7"/><stop offset="1.000000" stop-color="#9ba9b5"/>
+    </linearGradient>
+    <linearGradient id="tile-rim" x1="384" y1="72" x2="384" y2="696" gradientUnits="userSpaceOnUse">
+      <stop offset="0.000000" stop-color="#f8fafb"/><stop offset="0.165064" stop-color="#e3e7eb"/><stop offset="0.285256" stop-color="#d5d9dd"/><stop offset="0.445513" stop-color="#c5cbcd"/><stop offset="0.605769" stop-color="#b7bdc2"/><stop offset="0.766026" stop-color="#adb5bb"/><stop offset="0.846154" stop-color="#a7afb8"/><stop offset="0.926282" stop-color="#9facb3"/><stop offset="1.000000" stop-color="#9da9b3"/>
+    </linearGradient>
+    <linearGradient id="tile-edge" x1="80" y1="384" x2="688" y2="384" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7895af" stop-opacity=".08"/>
+      <stop offset=".082" stop-color="#7895af" stop-opacity="0"/>
+      <stop offset=".918" stop-color="#7895af" stop-opacity="0"/>
+      <stop offset="1" stop-color="#7895af" stop-opacity=".08"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="400" y1="160" x2="270" y2="590" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#007dbd"/><stop offset="1" stop-color="#004798"/>
+    </linearGradient>
+    <linearGradient id="green" x1="410" y1="227" x2="500" y2="608" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#81df17"/><stop offset="1" stop-color="#00a34b"/>
+    </linearGradient>
+  </defs>
+  <g id="tile">
+    <rect x="72" y="72" width="624" height="624" rx="104" fill="url(#tile-rim)"/>
+    <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#tile-face)"/>
+    <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#tile-edge)"/>
+  </g>
+  <g id="ulauncher-emblem">
+    <path d="M176 341L288 291V407C288 480 315 512 383 512C447 512 480 480 480 407V208L592 160V397C592 535 523 608 385 608C242 608 176 539 176 407Z" fill="url(#blue)"/>
+    <path d="M480 227C549 258 592 320 592 378V406C592 538 521 608 384 608C344 608 308 602 280 589C356 585 420 550 451 487C471 465 480 437 480 407Z" fill="url(#green)"/>
+  </g>
+</svg>

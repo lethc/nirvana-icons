@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">UOS ID</title>
+  <desc id="description">The blue circular identity icon with a pale cloud and two blue eyes. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="rim" x1="384" y1="36" x2="384" y2="732" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#63c2f0"/><stop offset=".5" stop-color="#3579c8"/><stop offset="1" stop-color="#28379b"/>
+    </linearGradient>
+    <linearGradient id="disc" x1="384" y1="42" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#009cff"/><stop offset=".55" stop-color="#146bf1"/><stop offset="1" stop-color="#2b3ce7"/>
+    </linearGradient>
+    <linearGradient id="cloud" x1="384" y1="210" x2="384" y2="510" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f7fdff"/><stop offset="1" stop-color="#c9efff"/>
+    </linearGradient>
+    <linearGradient id="eyes" x1="384" y1="354" x2="384" y2="414" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#007bff"/><stop offset="1" stop-color="#004bff"/>
+    </linearGradient>
+  </defs>
+  <g id="blue-disc">
+    <circle cx="384" cy="384" r="348" fill="url(#rim)"/>
+    <circle cx="384" cy="384" r="342" fill="url(#disc)"/>
+  </g>
+  <path id="cloud-face" d="M234 510C178 510 132 466 132 414C132 371 160 333 206 319C218 273 263 239 314 239C329 239 343 241 356 247C380 223 411 210 443 210C511 210 567 261 570 326C609 340 636 374 636 415C636 467 592 510 536 510Z" fill="url(#cloud)"/>
+  <g id="cloud-eyes" fill="url(#eyes)">
+    <path d="M249 354H327Q330 354 330 357V381Q330 384 333 384H357Q360 384 360 387V411Q360 414 357 414H249Q246 414 246 411V357Q246 354 249 354Z"/>
+    <path d="M417 384H441Q444 384 444 381V357Q444 354 447 354H525Q528 354 528 357V411Q528 414 525 414H417Q414 414 414 411V387Q414 384 417 384Z"/>
+  </g>
+</svg>
