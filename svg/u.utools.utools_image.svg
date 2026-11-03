@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">uTools</title>
+  <desc id="description">The original six white curved blades on a dark circular tile. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="disc-rim" x1="384" y1="40" x2="384" y2="728" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#838387"/><stop offset=".5" stop-color="#4a485d"/><stop offset="1" stop-color="#272a4b"/>
+    </linearGradient>
+    <linearGradient id="disc-face" x1="384" y1="48" x2="384" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#43444b"/><stop offset="1" stop-color="#33345a"/>
+    </linearGradient>
+  </defs>
+  <g id="dark-disc">
+    <circle cx="384" cy="384" r="344" fill="url(#disc-rim)"/>
+    <circle cx="384" cy="384" r="336" fill="url(#disc-face)"/>
+  </g>
+  <g id="utools-emblem" fill="#fff">
+    <path d="M201 197C228 173 250 170 276 184L355 232C368 240 374 251 360 261C335 282 314 286 288 275L202 223C188 216 189 205 201 197Z"/>
+    <path d="M362 276L507 193C533 179 551 183 577 196L585 201C595 207 593 220 583 227L442 310C412 327 387 319 368 307C354 298 344 285 362 276Z"/>
+    <path d="M166 281L308 365C335 380 343 406 343 436V443C344 459 332 463 319 455L184 376C155 359 144 339 144 312C144 290 153 272 166 281Z"/>
+    <path d="M612 294C631 284 640 292 640 310V330C639 350 629 365 610 376L525 428C513 437 507 429 507 417L506 400C505 373 514 353 537 340Z"/>
+    <path d="M280 478C280 465 290 461 300 466L315 473C338 485 352 505 352 532V624C352 639 342 644 330 637L309 626C289 613 280 597 280 572Z"/>
+    <path d="M424 456C424 421 444 397 476 386C488 381 496 385 496 396V560C496 588 485 609 462 623L447 631C434 637 424 629 424 614Z"/>
+  </g>
+</svg>

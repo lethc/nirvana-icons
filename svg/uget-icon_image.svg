@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">uGet</title>
+  <desc id="description">The original white download emblem with a green negative-space arrow on a green beveled tile. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="tile-rim" x1="384" y1="72" x2="384" y2="696" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a6e954"/><stop offset=".45" stop-color="#42ad42"/><stop offset="1" stop-color="#00763a"/>
+    </linearGradient>
+    <linearGradient id="tile-face" x1="384" y1="80" x2="384" y2="688" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7cdb17"/><stop offset=".45" stop-color="#36c536"/><stop offset=".8" stop-color="#08b647"/><stop offset="1" stop-color="#009d4d"/>
+    </linearGradient>
+    <linearGradient id="side-shading" x1="80" y1="384" x2="688" y2="384" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#116e33" stop-opacity=".11"/><stop offset=".08" stop-color="#116e33" stop-opacity="0"/><stop offset=".92" stop-color="#116e33" stop-opacity="0"/><stop offset="1" stop-color="#116e33" stop-opacity=".11"/>
+    </linearGradient>
+  </defs>
+  <g id="green-tile">
+    <rect x="72" y="72" width="624" height="624" rx="104" fill="url(#tile-rim)"/>
+    <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#tile-face)"/>
+    <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#side-shading)"/>
+  </g>
+  <path id="download-emblem" d="M304 192H600V304H464V240H368V384H312L416 536L520 384H464V336H600V512C600 551 575 576 536 576H304C265 576 240 550 240 512H176C161 512 152 504 152 489V296H208V448H240V260C240 222 268 192 304 192Z" fill="#fff"/>
+</svg>
