@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description" data-glyph-source="bloom/mimetypes/512/text-css.svg">
+  <title id="title">CSS Document</title>
+  <desc id="description">A folded white document with the original orange CSS lettering, adapted from the collected Bloom vector. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="page-rim" x1="384" y1="42" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0000000" stop-color="#fff" />
+      <stop offset="0.0964912" stop-color="#e8ecf8" />
+      <stop offset="0.1578947" stop-color="#e4e9f4" />
+      <stop offset="0.3040936" stop-color="#d9e0ec" />
+      <stop offset="0.5233918" stop-color="#ccd4e3" />
+      <stop offset="0.6695906" stop-color="#c3cbdb" />
+      <stop offset="0.8450292" stop-color="#b7bfd2" />
+      <stop offset="0.9035088" stop-color="#b0bacd" />
+      <stop offset="0.9473684" stop-color="#a5b3cd" />
+      <stop offset="0.9824561" stop-color="#a5b0ca" />
+      <stop offset="1.0000000" stop-color="#9ca9c7" />
+    </linearGradient>
+    <linearGradient id="page" x1="384" y1="42" x2="384" y2="714" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0000000" stop-color="#fff" />
+      <stop offset="0.0267857" stop-color="#fff" />
+      <stop offset="0.0863095" stop-color="#fefefe" />
+      <stop offset="0.1607143" stop-color="#fbfdff" />
+      <stop offset="0.2351190" stop-color="#fbfdff" />
+      <stop offset="0.3095238" stop-color="#fafcff" />
+      <stop offset="0.3839286" stop-color="#f7fbfe" />
+      <stop offset="0.5327381" stop-color="#f6faff" />
+      <stop offset="0.6815476" stop-color="#f3f9ff" />
+      <stop offset="0.8303571" stop-color="#f1f6ff" />
+      <stop offset="0.8601190" stop-color="#eef6ff" />
+      <stop offset="0.9196429" stop-color="#eef6ff" />
+      <stop offset="0.9494048" stop-color="#edf4ff" />
+      <stop offset="0.9642857" stop-color="#e8f1fe" />
+      <stop offset="0.9791667" stop-color="#dfeafd" />
+      <stop offset="0.9940476" stop-color="#d1e1fb" />
+      <stop offset="1.0000000" stop-color="#c9defb" />
+    </linearGradient>
+    <radialGradient id="fold-shadow" cx="538" cy="174" r="90" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78849d" stop-opacity=".11" />
+      <stop offset=".5" stop-color="#78849d" stop-opacity=".065" />
+      <stop offset="1" stop-color="#78849d" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="fold" x1="520" y1="80" x2="600" y2="216" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset="1" stop-color="#fafbfd" />
+    </linearGradient>
+    <clipPath id="page-clip">
+      <path d="M174 42H486L660 216V660C660 697 634 726 594 726H174C134 726 108 697 108 660V108C108 72 133.5 42 174 42Z" />
+    </clipPath>
+    <linearGradient id="fold-bevel" x1="486" y1="42" x2="660" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" />
+      <stop offset=".22" stop-color="#fafbfd" />
+      <stop offset=".56" stop-color="#f4f6fa" />
+      <stop offset="1" stop-color="#e8edf4" />
+    </linearGradient>
+    <linearGradient id="paper-side-shading" x1="120" y1="400" x2="648" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#809be0" stop-opacity=".09" />
+      <stop offset=".015" stop-color="#809be0" stop-opacity=".025" />
+      <stop offset=".031" stop-color="#809be0" stop-opacity="0" />
+      <stop offset=".969" stop-color="#809be0" stop-opacity="0" />
+      <stop offset=".985" stop-color="#809be0" stop-opacity=".025" />
+      <stop offset="1" stop-color="#809be0" stop-opacity=".09" />
+    </linearGradient>
+    <linearGradient id="css-orange" x1="384" y1="224.0" x2="384" y2="336.0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fc7440" />
+      <stop offset="1" stop-color="#f04e11" />
+    </linearGradient>
+  </defs>
+  <g id="document">
+    <path d="M174 42H486L660 216V660C660 697 634 726 594 726H174C134 726 108 697 108 660V108C108 72 133.5 42 174 42Z" fill="url(#page-rim)" />
+    <path d="M174 42H486L648 216V654C648 687.137 621.137 714 588 714H180C146.863 714 120 687.137 120 654V108C120 72 141 42 174 42Z" fill="url(#page)" />
+    <g id="paper-edge-shading" fill="url(#paper-side-shading)">
+      <path d="M174 42H180V714C146.863 714 120 687.137 120 654V108C120 72 141 42 174 42Z" fill="url(#paper-side-shading)" />
+      <path d="M588 216H648V654C648 687.137 621.137 714 588 714Z" fill="url(#paper-side-shading)" />
+    </g>
+    <path d="M448 42H486L660 216V264H534C485 264 448 220 448 174Z" fill="url(#fold-shadow)" clip-path="url(#page-clip)" />
+    <path id="fold-diagonal-rim" d="M486 42L660 216H534C507 216 486 195 486 168Z" fill="url(#fold-bevel)" />
+    <path id="folded-corner" d="M486 54L648 216H534C507 216 486 195 486 168Z" fill="url(#fold)" />
+  </g>
+  <g id="original-symbol" transform="scale(1.5)" fill="url(#css-orange)" fill-rule="evenodd">
+    <path d="M193.319239,224 C206.308668,224 216.659619,227.082569 224.575053,233.247706 C232.693446,239.618349 237.564482,249.068723 239.391121,262.015512 L223.357294,262.015512 C221.936575,253.795328 218.689218,247.838532 213.615222,243.72844 C208.338266,239.618349 201.640592,237.768807 193.319239,237.768807 C183.171247,237.768807 175.052854,241.673394 169.167019,249.482569 C163.484144,257.086239 160.642706,267.361468 160.642706,280.308257 C160.642706,293.255046 163.281184,303.530275 168.964059,310.92844 C174.443975,318.326606 182.562368,322.231193 193.116279,322.231193 C210.976744,322.231193 221.327696,313.256393 223.763214,294.966485 L240,294.966485 C237.564482,308.529787 232.490486,318.737615 224.372093,325.724771 C216.45666,332.506422 206.105708,336 193.116279,336 C177.285412,336 165.107822,330.656881 156.38055,319.970642 C148.059197,309.900917 144,296.748624 144,280.513761 C144,264.278899 148.059197,251.126606 156.38055,240.851376 C165.310782,229.548624 177.691332,224 193.319239,224 Z M275.264,264 C291.648,264 300.608,270.731854 302.4,284.999743 L292.416,284.999743 C291.52,280.772221 289.856,277.87156 287.296,276.022018 C284.48,273.908257 280.384,272.851376 275.136,272.851376 C270.528,272.851376 266.944,273.644037 264.384,275.493578 C261.568,277.211009 260.16,279.588991 260.16,282.627523 C260.16,285.533945 261.952,288.044037 265.792,290.025688 C268.224,291.214679 272.832,292.66789 279.488,294.517431 C287.424,296.499083 293.056,298.612844 296.512,300.858716 C301.76,304.293578 304.448,308.917431 304.448,314.862385 C304.448,328.866055 295.104,336 276.416,336 C259.008,336 249.536,327.721623 248,312.000522 L257.984,312.000522 C258.752,317.417036 260.672,321.6 263.488,323.977982 C266.304,326.091743 270.528,327.148624 276.16,327.148624 C287.936,327.148624 293.952,323.185321 293.952,315.522936 C293.952,311.691743 291.776,308.785321 287.68,306.67156 C285.504,305.614679 280.768,304.161468 273.6,302.311927 C265.792,300.330275 260.288,298.348624 257.216,296.234862 C252.096,293.06422 249.664,288.704587 249.664,282.891743 C249.664,277.078899 252.096,272.587156 257.088,269.152294 C261.696,265.717431 267.84,264 275.264,264 Z M339.264,264 C355.648,264 364.608,270.731854 366.4,284.999743 L356.416,284.999743 C355.52,280.772221 353.856,277.87156 351.296,276.022018 C348.48,273.908257 344.384,272.851376 339.136,272.851376 C334.528,272.851376 330.944,273.644037 328.384,275.493578 C325.568,277.211009 324.16,279.588991 324.16,282.627523 C324.16,285.533945 325.952,288.044037 329.792,290.025688 C332.224,291.214679 336.832,292.66789 343.488,294.517431 C351.424,296.499083 357.056,298.612844 360.512,300.858716 C365.76,304.293578 368.448,308.917431 368.448,314.862385 C368.448,328.866055 359.104,336 340.416,336 C323.008,336 313.536,327.721623 312,312.000522 L321.984,312.000522 C322.752,317.417036 324.672,321.6 327.488,323.977982 C330.304,326.091743 334.528,327.148624 340.16,327.148624 C351.936,327.148624 357.952,323.185321 357.952,315.522936 C357.952,311.691743 355.776,308.785321 351.68,306.67156 C349.504,305.614679 344.768,304.161468 337.6,302.311927 C329.792,300.330275 324.288,298.348624 321.216,296.234862 C316.096,293.06422 313.664,288.704587 313.664,282.891743 C313.664,277.078899 316.096,272.587156 321.088,269.152294 C325.696,265.717431 331.84,264 339.264,264 Z" id="symbol-geometry-1" fill="url(#css-orange)" />
+  </g>
+</svg>
