@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">QGIS QPT Document</title>
+  <desc id="description">The original folded white document, three-part geometric symbol and QPT footer. Lettering is native vector outlines. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="page-rim" x1="384" y1="42" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0000000" stop-color="#fff" />
+      <stop offset="0.0964912" stop-color="#e8ecf8" />
+      <stop offset="0.1578947" stop-color="#e4e9f4" />
+      <stop offset="0.3040936" stop-color="#d9e0ec" />
+      <stop offset="0.5233918" stop-color="#ccd4e3" />
+      <stop offset="0.6695906" stop-color="#c3cbdb" />
+      <stop offset="0.8450292" stop-color="#b7bfd2" />
+      <stop offset="0.9035088" stop-color="#b0bacd" />
+      <stop offset="0.9473684" stop-color="#a5b3cd" />
+      <stop offset="0.9824561" stop-color="#a5b0ca" />
+      <stop offset="1.0000000" stop-color="#9ca9c7" />
+    </linearGradient>
+    <linearGradient id="page" x1="384" y1="42" x2="384" y2="714" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0000000" stop-color="#fff" />
+      <stop offset="0.0267857" stop-color="#fff" />
+      <stop offset="0.0863095" stop-color="#fefefe" />
+      <stop offset="0.1607143" stop-color="#fbfdff" />
+      <stop offset="0.2351190" stop-color="#fbfdff" />
+      <stop offset="0.3095238" stop-color="#fafcff" />
+      <stop offset="0.3839286" stop-color="#f7fbfe" />
+      <stop offset="0.5327381" stop-color="#f6faff" />
+      <stop offset="0.6815476" stop-color="#f3f9ff" />
+      <stop offset="0.8303571" stop-color="#f1f6ff" />
+      <stop offset="0.8601190" stop-color="#eef6ff" />
+      <stop offset="0.9196429" stop-color="#eef6ff" />
+      <stop offset="0.9494048" stop-color="#edf4ff" />
+      <stop offset="0.9642857" stop-color="#e8f1fe" />
+      <stop offset="0.9791667" stop-color="#dfeafd" />
+      <stop offset="0.9940476" stop-color="#d1e1fb" />
+      <stop offset="1.0000000" stop-color="#c9defb" />
+    </linearGradient>
+    <radialGradient id="fold-shadow" cx="538" cy="174" r="90" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78849d" stop-opacity=".11" />
+      <stop offset=".5" stop-color="#78849d" stop-opacity=".065" />
+      <stop offset="1" stop-color="#78849d" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="fold" x1="520" y1="80" x2="600" y2="216" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset="1" stop-color="#fafbfd" />
+    </linearGradient>
+    <linearGradient id="fold-bevel" x1="486" y1="42" x2="660" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" />
+      <stop offset=".22" stop-color="#fafbfd" />
+      <stop offset=".56" stop-color="#f4f6fa" />
+      <stop offset="1" stop-color="#e8edf4" />
+    </linearGradient>
+    <linearGradient id="paper-side-shading" x1="120" y1="400" x2="648" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#809be0" stop-opacity=".09" />
+      <stop offset=".015" stop-color="#809be0" stop-opacity=".025" />
+      <stop offset=".031" stop-color="#809be0" stop-opacity="0" />
+      <stop offset=".969" stop-color="#809be0" stop-opacity="0" />
+      <stop offset=".985" stop-color="#809be0" stop-opacity=".025" />
+      <stop offset="1" stop-color="#809be0" stop-opacity=".09" />
+    </linearGradient>
+    <linearGradient id="qgis-symbol-local" x1="256" y1="176" x2="256" y2="336" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8b97af" />
+      <stop offset="1" stop-color="#627898" />
+    </linearGradient>
+    <linearGradient id="footer-rim" x1="384" y1="540" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7e8b9e" />
+      <stop offset="1" stop-color="#4f6075" />
+    </linearGradient>
+    <linearGradient id="footer-face" x1="384" y1="540" x2="384" y2="714" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#8a94af" />
+      <stop offset="0.05747126436781609" stop-color="#8693af" />
+      <stop offset="0.1724137931034483" stop-color="#818faa" />
+      <stop offset="0.45977011494252873" stop-color="#7887a4" />
+      <stop offset="0.7471264367816092" stop-color="#6c809e" />
+      <stop offset="0.9195402298850575" stop-color="#687a98" />
+      <stop offset="1.0" stop-color="#647796" />
+    </linearGradient>
+  </defs>
+  <g id="document">
+    <path d="M174 42H486L660 216V660C660 697 634 726 594 726H174C134 726 108 697 108 660V108C108 72 133.5 42 174 42Z" fill="url(#page-rim)" />
+    <path d="M174 42H486L648 216V654C648 687.137 621.137 714 588 714H180C146.863 714 120 687.137 120 654V108C120 72 141 42 174 42Z" fill="url(#page)" />
+    <g id="paper-edge-shading" fill="url(#paper-side-shading)">
+      <path d="M174 42H180V714C146.863 714 120 687.137 120 654V108C120 72 141 42 174 42Z" fill="url(#paper-side-shading)" />
+      <path d="M588 216H648V654C648 687.137 621.137 714 588 714Z" fill="url(#paper-side-shading)" />
+    </g>
+    <path d="M448 42H486L660 216V264H534C485 264 448 220 448 174Z" fill="url(#fold-shadow)" />
+    <path id="fold-diagonal-rim" d="M486 42L660 216H534C507 216 486 195 486 168Z" fill="url(#fold-bevel)" />
+    <path id="folded-corner" d="M486 54L648 216H534C507 216 486 195 486 168Z" fill="url(#fold)" />
+  </g>
+  <g id="qgis-layout-symbol" transform="translate(0 -30) scale(1.5)">
+    <path d="M252,259.999999 L328,335.999999 L176,335.999999 L252,259.999999 Z M335.999999,176 L335.999999,328 L259.999999,252 L335.999999,176 Z M320,176 L176,320 L176,176 L320,176 Z" fill="url(#qgis-symbol-local)" fill-rule="evenodd" />
+  </g>
+  <g id="document-footer">
+    <path d="M108 540H660V660C660 697 634 726 594 726H174C134 726 108 697 108 660Z" fill="url(#footer-rim)" />
+    <path d="M120 540H648V654C648 687.137 621.137 714 588 714H180C146.863 714 120 687.137 120 654Z" fill="url(#footer-face)" />
+  </g>
+  <path d="M298.3000 579.5000C290.9000 581.6000 286.2000 584.2000 281.3000 588.9000C275.7000 594.3000 272.6000 600.0000 270.1000 609.0000C267.7000 617.4000 267.3000 630.7000 269.1000 639.2000C270.8000 647.1000 275.3000 656.2000 279.9000 661.3000C283.9000 665.6000 292.9000 671.1000 298.0000 672.4000C299.6000 672.8000 301.7000 674.9000 303.8000 678.5000C310.1000 689.0000 321.8000 695.7000 335.5000 696.7000C339.4000 697.0000 345.1000 696.7000 348.4000 696.0000C354.2000 694.8000 354.2000 694.8000 353.6000 691.7000C353.3000 690.0000 352.5000 687.0000 352.0000 685.0000L351.0000 681.3000L343.6000 681.8000C334.6000 682.4000 327.5000 680.3000 323.1000 675.8000L320.0000 672.7000L326.9000 669.4000C337.8000 664.1000 344.5000 655.3000 348.0000 641.5000C350.3000 632.3000 350.6000 621.3000 348.6000 612.0000C346.2000 600.8000 341.6000 592.9000 334.1000 586.7000C331.6000 584.7000 327.0000 582.0000 324.0000 580.9000C316.8000 578.2000 305.2000 577.5000 298.3000 579.5000M317.8000 596.1000C320.2000 597.3000 323.4000 600.0000 325.0000 602.1000C326.5000 604.3000 328.6000 608.9000 329.5000 612.4000C330.9000 617.4000 331.1000 621.2000 330.7000 628.7000C330.4000 634.1000 329.4000 640.7000 328.4000 643.4000C326.1000 650.1000 319.7000 656.3000 313.8000 657.8000C303.5000 660.4000 294.8000 655.6000 289.9000 644.5000C288.1000 640.6000 287.5000 637.0000 287.2000 628.4000C286.7000 615.6000 288.2000 608.8000 292.9000 602.3000C296.5000 597.4000 303.0000 594.0000 308.9000 594.0000C311.4000 594.0000 315.3000 594.9000 317.8000 596.1000M365.0000 626.0000L365.0000 672.0000L374.5000 672.0000L384.0000 672.0000L384.0000 655.6000L384.0000 639.2000L396.3000 638.8000C406.7000 638.5000 409.3000 638.0000 414.0000 635.9000C421.6000 632.3000 425.5000 628.8000 428.5000 622.5000C430.6000 618.4000 431.2000 615.5000 431.3000 610.3000C431.3000 606.5000 430.8000 601.4000 430.1000 598.8000C427.6000 589.8000 419.3000 583.1000 408.0000 581.0000C405.1000 580.5000 394.2000 580.0000 383.9000 580.0000L365.0000 580.0000L365.0000 626.0000M406.4000 596.4000C411.2000 598.4000 413.3000 602.4000 413.3000 609.3000C413.3000 613.5000 412.8000 615.8000 411.3000 617.8000C407.7000 622.6000 403.8000 624.1000 393.5000 624.7000L384.0000 625.3000L384.0000 609.5000L384.0000 593.7000L393.6000 594.4000C398.9000 594.8000 404.6000 595.7000 406.4000 596.4000M435.0000 587.5000L435.0000 595.0000L448.0000 595.0000L461.0000 595.0000L461.0000 633.5000L461.0000 672.0000L470.0000 672.0000L479.0000 672.0000L479.0000 633.5000L479.0000 595.0000L492.0000 595.0000L505.0000 595.0000L505.0000 587.5000L505.0000 580.0000L470.0000 580.0000L435.0000 580.0000L435.0000 587.5000" fill="#fff" id="footer-lettering" fill-rule="evenodd" />
+</svg>
