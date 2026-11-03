@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description" data-glyph-source="bloom/mimetypes/512/text-x-bak.svg">
+  <title id="title">Backup Document</title>
+  <desc id="description">A folded white document with the original three-arrow recycling symbol, adapted from the collected Bloom vector and painted in the reference lime gradient. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="page-rim" x1="384" y1="42" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0000000" stop-color="#fff" />
+      <stop offset="0.0964912" stop-color="#e8ecf8" />
+      <stop offset="0.1578947" stop-color="#e4e9f4" />
+      <stop offset="0.3040936" stop-color="#d9e0ec" />
+      <stop offset="0.5233918" stop-color="#ccd4e3" />
+      <stop offset="0.6695906" stop-color="#c3cbdb" />
+      <stop offset="0.8450292" stop-color="#b7bfd2" />
+      <stop offset="0.9035088" stop-color="#b0bacd" />
+      <stop offset="0.9473684" stop-color="#a5b3cd" />
+      <stop offset="0.9824561" stop-color="#a5b0ca" />
+      <stop offset="1.0000000" stop-color="#9ca9c7" />
+    </linearGradient>
+    <linearGradient id="page" x1="384" y1="42" x2="384" y2="714" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0000000" stop-color="#fff" />
+      <stop offset="0.0267857" stop-color="#fff" />
+      <stop offset="0.0863095" stop-color="#fefefe" />
+      <stop offset="0.1607143" stop-color="#fbfdff" />
+      <stop offset="0.2351190" stop-color="#fbfdff" />
+      <stop offset="0.3095238" stop-color="#fafcff" />
+      <stop offset="0.3839286" stop-color="#f7fbfe" />
+      <stop offset="0.5327381" stop-color="#f6faff" />
+      <stop offset="0.6815476" stop-color="#f3f9ff" />
+      <stop offset="0.8303571" stop-color="#f1f6ff" />
+      <stop offset="0.8601190" stop-color="#eef6ff" />
+      <stop offset="0.9196429" stop-color="#eef6ff" />
+      <stop offset="0.9494048" stop-color="#edf4ff" />
+      <stop offset="0.9642857" stop-color="#e8f1fe" />
+      <stop offset="0.9791667" stop-color="#dfeafd" />
+      <stop offset="0.9940476" stop-color="#d1e1fb" />
+      <stop offset="1.0000000" stop-color="#c9defb" />
+    </linearGradient>
+    <radialGradient id="fold-shadow" cx="538" cy="174" r="90" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78849d" stop-opacity=".11" />
+      <stop offset=".5" stop-color="#78849d" stop-opacity=".065" />
+      <stop offset="1" stop-color="#78849d" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="fold" x1="520" y1="80" x2="600" y2="216" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset="1" stop-color="#fafbfd" />
+    </linearGradient>
+    <clipPath id="page-clip">
+      <path d="M174 42H486L660 216V660C660 697 634 726 594 726H174C134 726 108 697 108 660V108C108 72 133.5 42 174 42Z" />
+    </clipPath>
+    <linearGradient id="fold-bevel" x1="486" y1="42" x2="660" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" />
+      <stop offset=".22" stop-color="#fafbfd" />
+      <stop offset=".56" stop-color="#f4f6fa" />
+      <stop offset="1" stop-color="#e8edf4" />
+    </linearGradient>
+    <linearGradient id="paper-side-shading" x1="120" y1="400" x2="648" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#809be0" stop-opacity=".09" />
+      <stop offset=".015" stop-color="#809be0" stop-opacity=".025" />
+      <stop offset=".031" stop-color="#809be0" stop-opacity="0" />
+      <stop offset=".969" stop-color="#809be0" stop-opacity="0" />
+      <stop offset=".985" stop-color="#809be0" stop-opacity=".025" />
+      <stop offset="1" stop-color="#809be0" stop-opacity=".09" />
+    </linearGradient>
+    <linearGradient id="recycling-lime" x1="384" y1="184.0" x2="384" y2="384.0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7fcb10" />
+      <stop offset="1" stop-color="#50a000" />
+    </linearGradient>
+  </defs>
+  <g id="document">
+    <path d="M174 42H486L660 216V660C660 697 634 726 594 726H174C134 726 108 697 108 660V108C108 72 133.5 42 174 42Z" fill="url(#page-rim)" />
+    <path d="M174 42H486L648 216V654C648 687.137 621.137 714 588 714H180C146.863 714 120 687.137 120 654V108C120 72 141 42 174 42Z" fill="url(#page)" />
+    <g id="paper-edge-shading" fill="url(#paper-side-shading)">
+      <path d="M174 42H180V714C146.863 714 120 687.137 120 654V108C120 72 141 42 174 42Z" fill="url(#paper-side-shading)" />
+      <path d="M588 216H648V654C648 687.137 621.137 714 588 714Z" fill="url(#paper-side-shading)" />
+    </g>
+    <path d="M448 42H486L660 216V264H534C485 264 448 220 448 174Z" fill="url(#fold-shadow)" clip-path="url(#page-clip)" />
+    <path id="fold-diagonal-rim" d="M486 42L660 216H534C507 216 486 195 486 168Z" fill="url(#fold-bevel)" />
+    <path id="folded-corner" d="M486 54L648 216H534C507 216 486 195 486 168Z" fill="url(#fold)" />
+  </g>
+  <g id="original-symbol" transform="scale(1.5)" fill="url(#recycling-lime)" fill-rule="evenodd">
+    <path d="M230.30706,184.106231 C236.087985,187.782807 243.750366,196.02676 250.066015,205.45865 C257.120334,215.993713 262.734641,228.116281 266.956734,238.708934 L252.039919,247.065855 L299.782095,247.065855 L322.090592,205.246188 L310.192727,213.213508 L302.65033,198.872332 C297.59355,190.779383 292.95753,184.910965 283.42253,184 L230.30706,184.106231 Z M207.148715,187.718083 L183.990371,222.030676 L224.783051,249.332028 L246.666625,208.008192 C240.61877,199.08565 231.718589,185.99776 217.665578,185.699695 C214.422577,185.630925 210.966241,186.205008 207.148715,187.718083 Z M288.627846,270.471985 L307.643184,311.977726 L324.002749,312.084583 C333.556721,312.193788 348.931679,297.827203 348.329634,287.681397 L329.739219,244.020481 L288.627846,270.471985 Z M149.040392,256.768193 L163.275338,264.523052 L158.494945,274.614991 C143.067388,307.597862 162.581794,323.681621 185.690066,355.775429 C182.387922,347.807979 182.586256,339.281231 185.477604,331.02362 L205.980175,287.150242 L218.834119,293.842791 L193.444924,254.324882 L149.040392,256.768193 Z M258.776952,343.346409 L281.021785,384.564013 L281.021785,368.00046 L291.496081,368.00046 C326.11671,367.984823 330.89987,341.85234 347.586017,305.528195 C342.357779,312.226914 335.105517,316.063375 326.870984,316.992228 L281.021785,316.992228 L281.021785,301.012989 L258.776952,343.346409 Z M198.437778,316.788674 L191.001613,332.19216 C186.648228,341.243281 191.654585,362.234549 200.456166,366.186061 L246.060191,366.186061 L246.060191,315.194657 L198.437778,316.788674 Z" id="symbol-geometry-1" fill="url(#recycling-lime)" />
+  </g>
+</svg>
