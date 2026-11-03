@@ -12,21 +12,6 @@
       <stop offset="0.55" stop-color="#2a1bd1" />
       <stop offset="1" stop-color="#3a0cbb" />
     </linearGradient>
-    <clipPath id="disc-clip">
-      <circle cx="384" cy="384" r="344" />
-    </clipPath>
-    <clipPath id="stripe-rim-clip">
-      <path d="M208 256H768V272H233Z" fill="#fff" />
-      <path d="M245 280H768V296H270Z" fill="#fff" />
-      <path d="M282 304H768V320H307Z" fill="#fff" />
-      <path d="M319 328H768V344H344Z" fill="#fff" />
-      <path d="M356 352H768V368H381Z" fill="#fff" />
-      <path d="M0 384H411L436 400H0Z" fill="#fff" />
-      <path d="M0 408H448L473 424H0Z" fill="#fff" />
-      <path d="M0 432H485L510 448H0Z" fill="#fff" />
-      <path d="M0 456H522L547 472H0Z" fill="#fff" />
-      <path d="M0 480H559L584 496H0Z" fill="#fff" />
-    </clipPath>
     <linearGradient id="stripe-rim-gray" x1="384" y1="256" x2="384" y2="496" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#e9e9e9" />
       <stop offset="1" stop-color="#d6d6d6" />
@@ -34,17 +19,30 @@
   </defs>
   <circle cx="384" cy="384" r="344" fill="url(#disc-rim)" />
   <circle cx="384" cy="384" r="336" fill="url(#disc-face)" />
-  <g id="white-stripes" fill="#fff" clip-path="url(#disc-clip)">
-    <path d="M208 256H768V272H233Z" fill="#fff" />
-    <path d="M245 280H768V296H270Z" fill="#fff" />
-    <path d="M282 304H768V320H307Z" fill="#fff" />
-    <path d="M319 328H768V344H344Z" fill="#fff" />
-    <path d="M356 352H768V368H381Z" fill="#fff" />
-    <path d="M0 384H411L436 400H0Z" fill="#fff" />
-    <path d="M0 408H448L473 424H0Z" fill="#fff" />
-    <path d="M0 432H485L510 448H0Z" fill="#fff" />
-    <path d="M0 456H522L547 472H0Z" fill="#fff" />
-    <path d="M0 480H559L584 496H0Z" fill="#fff" />
+  <g id="bounded-stripes">
+    <g id="stripe-bevels" fill="url(#stripe-rim-gray)">
+      <path d="M208 256H703.299233A344 344 0 0 1 709.256822 272H233Z" />
+      <path d="M245 280H711.902425A344 344 0 0 1 716.553755 296H270Z" />
+      <path d="M282 304H718.568379A344 344 0 0 1 721.994083 320H307Z" />
+      <path d="M319 328H723.411255A344 344 0 0 1 725.666504 344H344Z" />
+      <path d="M356 352H726.508394A344 344 0 0 1 727.627706 368H381Z" />
+      <path d="M40.000000 384H411L436 400H40.372294A344 344 0 0 1 40.000000 384Z" />
+      <path d="M40.838231 408H448L473 424H42.333496A344 344 0 0 1 40.838231 408Z" />
+      <path d="M43.365298 432H485L510 448H46.005917A344 344 0 0 1 43.365298 432Z" />
+      <path d="M47.619263 456H522L547 472H51.446245A344 344 0 0 1 47.619263 456Z" />
+      <path d="M53.666835 480H559L584 496H58.743178A344 344 0 0 1 53.666835 480Z" />
+    </g>
+    <g id="white-stripes" fill="#fff">
+      <path d="M208 256H694.663805A336 336 0 0 1 700.783838 272H233Z" />
+      <path d="M245 280H703.499609A336 336 0 0 1 708.271491 296H270Z" />
+      <path d="M282 304H710.337249A336 336 0 0 1 713.848450 320H307Z" />
+      <path d="M319 328H715.300468A336 336 0 0 1 717.610551 344H344Z" />
+      <path d="M356 352H718.472719A336 336 0 0 1 719.618831 368H381Z" />
+      <path d="M48.000000 384H411L436 400H48.381169A336 336 0 0 1 48.000000 384Z" />
+      <path d="M48.858239 408H448L473 424H50.389449A336 336 0 0 1 48.858239 408Z" />
+      <path d="M51.446245 432H485L510 448H54.151550A336 336 0 0 1 51.446245 432Z" />
+      <path d="M55.804936 456H522L547 472H59.728509A336 336 0 0 1 55.804936 456Z" />
+      <path d="M62.006211 480H559L584 496H67.216162A336 336 0 0 1 62.006211 480Z" />
+    </g>
   </g>
-  <circle id="bevel-over-white-stripes" cx="384" cy="384" r="340" fill="none" stroke="url(#stripe-rim-gray)" stroke-width="8" clip-path="url(#stripe-rim-clip)" />
 </svg>
