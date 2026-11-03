@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">System Search</title>
+  <desc id="description">The original dark magnifier with a round handle over a pale blue beveled tile. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="tile-face" x1="384" y1="80" x2="384" y2="688" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#f2f8fd" />
+      <stop offset="0.03289473684210526" stop-color="#f4faff" />
+      <stop offset="0.11513157894736842" stop-color="#f2f8ff" />
+      <stop offset="0.27960526315789475" stop-color="#eef6ff" />
+      <stop offset="0.4440789473684211" stop-color="#eaf4fe" />
+      <stop offset="0.6085526315789473" stop-color="#e8f1fe" />
+      <stop offset="0.7730263157894737" stop-color="#e5f0ff" />
+      <stop offset="0.8552631578947368" stop-color="#e0edfd" />
+      <stop offset="0.8881578947368421" stop-color="#dfecfe" />
+      <stop offset="0.9375" stop-color="#d5e6f7" />
+      <stop offset="0.9802631578947368" stop-color="#cbdff1" />
+      <stop offset="1.0" stop-color="#c7d9ec" />
+    </linearGradient>
+    <linearGradient id="tile-rim" x1="384" y1="72" x2="384" y2="696" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#f5f9fc" />
+      <stop offset="0.16506410256410256" stop-color="#ecf2f9" />
+      <stop offset="0.28525641025641024" stop-color="#e1e6ed" />
+      <stop offset="0.44551282051282054" stop-color="#d3dde5" />
+      <stop offset="0.6057692307692307" stop-color="#c8d2df" />
+      <stop offset="0.7660256410256411" stop-color="#c0cbda" />
+      <stop offset="0.8381410256410257" stop-color="#b8c6d4" />
+      <stop offset="0.8782051282051282" stop-color="#b3c3d0" />
+      <stop offset="0.9262820512820513" stop-color="#b0c0cf" />
+      <stop offset="0.967948717948718" stop-color="#aebdcc" />
+      <stop offset="1.0" stop-color="#aebdce" />
+    </linearGradient>
+    <linearGradient id="tile-side-shading" x1="80" y1="384" x2="688" y2="384" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7898b5" stop-opacity="0.10810" />
+      <stop offset=".082" stop-color="#7898b5" stop-opacity="0.00000" />
+      <stop offset=".918" stop-color="#7898b5" stop-opacity="0.00000" />
+      <stop offset="1" stop-color="#7898b5" stop-opacity="0.10810" />
+    </linearGradient>
+  </defs>
+  <g id="tile">
+    <rect x="72" y="72" width="624" height="624" rx="104" fill="url(#tile-rim)" />
+    <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#tile-face)" />
+    <path d="M176 80H192V688H176A96 96 0 0 1 80 592V176A96 96 0 0 1 176 80Z" fill="url(#tile-side-shading)" />
+    <path d="M576 80H592A96 96 0 0 1 688 176V592A96 96 0 0 1 592 688H576Z" fill="url(#tile-side-shading)" />
+  </g>
+  <path d="M477 425L592 535A36 36 0 0 1 544 585L426 476Z" fill="#333d53" id="magnifier-handle" />
+  <path d="M504 332A172 172 0 1 0 160 332A172 172 0 1 0 504 332ZM472 332A140 140 0 1 0 192 332A140 140 0 1 0 472 332Z" fill="#333d53" id="magnifier-ring" fill-rule="evenodd" />
+</svg>

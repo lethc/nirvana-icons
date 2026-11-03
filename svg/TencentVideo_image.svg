@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Tencent Video</title>
+  <desc id="description">The original blue and orange rounded play emblem with its green overlap and white triangular play button. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="tile-face" x1="384" y1="80" x2="384" y2="688" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#eef1f7" />
+      <stop offset="0.03289473684210526" stop-color="#f0f4f7" />
+      <stop offset="0.11513157894736842" stop-color="#eff3f6" />
+      <stop offset="0.27960526315789475" stop-color="#edf0f6" />
+      <stop offset="0.4440789473684211" stop-color="#eceff5" />
+      <stop offset="0.6085526315789473" stop-color="#e8eef2" />
+      <stop offset="0.7730263157894737" stop-color="#e5ebf2" />
+      <stop offset="0.8552631578947368" stop-color="#e1e6ed" />
+      <stop offset="0.8881578947368421" stop-color="#e2e7ef" />
+      <stop offset="0.9375" stop-color="#d2dfe8" />
+      <stop offset="0.9802631578947368" stop-color="#c2d2e0" />
+      <stop offset="1.0" stop-color="#bccedb" />
+    </linearGradient>
+    <linearGradient id="tile-rim" x1="384" y1="72" x2="384" y2="696" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#f8fafb" />
+      <stop offset="0.16506410256410256" stop-color="#e1e5e8" />
+      <stop offset="0.28525641025641024" stop-color="#d0d7da" />
+      <stop offset="0.44551282051282054" stop-color="#c0c6cb" />
+      <stop offset="0.6057692307692307" stop-color="#b3b9c0" />
+      <stop offset="0.7660256410256411" stop-color="#a8b0b7" />
+      <stop offset="0.8381410256410257" stop-color="#a2abb2" />
+      <stop offset="0.8782051282051282" stop-color="#9da7af" />
+      <stop offset="0.9262820512820513" stop-color="#97a3ad" />
+      <stop offset="0.967948717948718" stop-color="#93a1aa" />
+      <stop offset="1.0" stop-color="#92a0ab" />
+    </linearGradient>
+    <linearGradient id="tile-side-shading" x1="80" y1="384" x2="688" y2="384" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7898b5" stop-opacity="0.16469" />
+      <stop offset=".082" stop-color="#7898b5" stop-opacity="0.00000" />
+      <stop offset=".918" stop-color="#7898b5" stop-opacity="0.00000" />
+      <stop offset="1" stop-color="#7898b5" stop-opacity="0.16469" />
+    </linearGradient>
+    <linearGradient id="tencent-orange" x1="384" y1="214" x2="384" y2="553" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffbd00" />
+      <stop offset="1" stop-color="#ff7b00" />
+    </linearGradient>
+    <linearGradient id="tencent-blue" x1="384" y1="169" x2="384" y2="599" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#11b3f5" />
+      <stop offset="1" stop-color="#0075df" />
+    </linearGradient>
+    <linearGradient id="tencent-green" x1="384" y1="218" x2="384" y2="550" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a0ff00" />
+      <stop offset="1" stop-color="#63bf00" />
+    </linearGradient>
+  </defs>
+  <g id="tile">
+    <rect x="72" y="72" width="624" height="624" rx="104" fill="url(#tile-rim)" />
+    <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#tile-face)" />
+    <path d="M176 80H192V688H176A96 96 0 0 1 80 592V176A96 96 0 0 1 176 80Z" fill="url(#tile-side-shading)" />
+    <path d="M576 80H592A96 96 0 0 1 688 176V592A96 96 0 0 1 592 688H576Z" fill="url(#tile-side-shading)" />
+  </g>
+  <path d="M215 214C230 214 239 216 244 218C228 288 220 338 225 418C223 470 228 517 238 550C212 555 194 555 184 547C164 529 155 466 155 385C155 305 164 244 190 221C198 215 204 214 215 214Z" fill="url(#tencent-orange)" id="orange-layer" />
+  <path d="M291 169C347 165 458 219 544 278C608 322 641 356 632 387C619 429 545 492 452 541C373 583 315 606 275 598C231 589 224 524 225 418C225 316 225 230 255 186C265 173 277 168 291 169Z" fill="url(#tencent-blue)" id="blue-layer" />
+  <path d="M244 218C322 235 455 290 507 336C527 355 539 370 539 383C539 421 466 470 374 511C321 535 275 548 238 550C224 504 223 445 225 382C226 315 229 254 244 218Z" fill="url(#tencent-green)" id="green-overlap" />
+  <path d="M294 305C313 307 421 357 433 377Q439 383 432 390C411 411 312 458 294 460C284 463 280 441 280 384C280 329 282 307 290 305Q292 304 294 305Z" fill="#fff" id="play-button" />
+</svg>

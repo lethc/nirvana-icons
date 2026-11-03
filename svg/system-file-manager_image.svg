@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">System File Manager</title>
+  <desc id="description">The original blue folder with a raised right tab, visible white paper and a white home emblem on the separate front leaf. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="back-rim" x1="384" y1="80" x2="384" y2="266" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38a8e5" />
+      <stop offset="1" stop-color="#08419d" />
+    </linearGradient>
+    <linearGradient id="back-face" x1="384" y1="88" x2="384" y2="258" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#009dff" />
+      <stop offset="1" stop-color="#0063ed" />
+    </linearGradient>
+    <linearGradient id="front-rim" x1="384" y1="216" x2="384" y2="696" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9fccfa" />
+      <stop offset="0.2791666666666667" stop-color="#72a5d5" />
+      <stop offset="0.4875" stop-color="#588ec0" />
+      <stop offset="0.6958333333333333" stop-color="#3d76ab" />
+      <stop offset="0.8166666666666667" stop-color="#2b6499" />
+      <stop offset="0.9041666666666667" stop-color="#1a558a" />
+      <stop offset="0.9583333333333334" stop-color="#124b7d" />
+      <stop offset="1" stop-color="#0f467a" />
+    </linearGradient>
+    <linearGradient id="front-face" x1="384" y1="224" x2="384" y2="688" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#7eb9fa" />
+      <stop offset="0.034482758620689655" stop-color="#7abcfe" />
+      <stop offset="0.16379310344827586" stop-color="#70b9ff" />
+      <stop offset="0.3793103448275862" stop-color="#5fb2ff" />
+      <stop offset="0.5948275862068966" stop-color="#4caafe" />
+      <stop offset="0.8103448275862069" stop-color="#3aa1ff" />
+      <stop offset="0.9181034482758621" stop-color="#298ee9" />
+      <stop offset="1.0" stop-color="#1a75c4" />
+    </linearGradient>
+    <linearGradient id="front-side-shading" x1="56" y1="456" x2="712" y2="456" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0e3d6b" stop-opacity=".18" />
+      <stop offset=".085" stop-color="#0e3d6b" stop-opacity="0" />
+      <stop offset=".915" stop-color="#0e3d6b" stop-opacity="0" />
+      <stop offset="1" stop-color="#0e3d6b" stop-opacity=".18" />
+    </linearGradient>
+  </defs>
+  <path d="M128 112H438C460 112 472 101 484 91C493 83 504 80 514 80H638C666 80 688 103 688 130V266H80V160C80 133 102 112 128 112Z" fill="url(#back-rim)" id="back-leaf-rim" />
+  <path d="M128 120H438C463 120 476 107 489 97C496 90 505 88 514 88H638C661 88 680 107 680 130V258H88V160C88 138 105 120 128 120Z" fill="url(#back-face)" id="back-leaf" />
+  <path d="M129 216L168 140C176 124 188 116 204 123L441 216Z" fill="#fff" id="paper-sheet" />
+  <g id="front-leaf">
+    <rect x="48" y="216" width="672" height="480" rx="88" fill="url(#front-rim)" />
+    <rect x="56" y="224" width="656" height="464" rx="80" fill="url(#front-face)" />
+    <path d="M136 224H168V688H136A80 80 0 0 1 56 608V304A80 80 0 0 1 136 224Z" fill="url(#front-side-shading)" />
+    <path d="M600 224H632A80 80 0 0 1 712 304V608A80 80 0 0 1 632 688H600Z" fill="url(#front-side-shading)" />
+  </g>
+  <path d="M358 341C366 334 378 334 386 341L502 440C509 447 507 456 498 456H456V543Q456 560 439 560H305Q288 560 288 543V456H246C237 456 234 447 242 440Z" fill="#fff" id="home-emblem" />
+</svg>

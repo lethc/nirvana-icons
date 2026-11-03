@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">tdappdesktop</title>
+  <desc id="description">The white angular emblem on the original cyan-blue tile with a diagonally cut upper-right corner. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="td-face" x1="80" y1="688" x2="688" y2="80" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1e6bff" />
+      <stop offset="1" stop-color="#01efe0" />
+    </linearGradient>
+    <linearGradient id="td-rim-reflection" x1="384" y1="72" x2="384" y2="696" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity=".26" />
+      <stop offset="0.5" stop-color="#6e869d" stop-opacity=".26" />
+      <stop offset="1" stop-color="#103b6a" stop-opacity=".26" />
+    </linearGradient>
+  </defs>
+  <path d="M176 72H505C533 72 550 83 568 102L674 210C689 226 696 244 696 267V592C696 660 660 696 592 696H176C108 696 72 660 72 592V176C72 108 108 72 176 72Z" fill="url(#td-face)" id="td-tile-outline" />
+  <path d="M176 72H505C533 72 550 83 568 102L674 210C689 226 696 244 696 267V592C696 660 660 696 592 696H176C108 696 72 660 72 592V176C72 108 108 72 176 72Z" fill="url(#td-rim-reflection)" />
+  <path d="M176 80H505C530 80 546 91 562 108L668 216C682 231 688 247 688 267V592C688 656 656 688 592 688H176C112 688 80 656 80 592V176C80 112 112 80 176 80Z" fill="url(#td-face)" id="td-tile-face" />
+  <path d="M358 183C359 176 365 173 372 178L606 392C610 396 613 399 611 403C610 407 606 408 602 408H467Q460 408 458 417L406 696H267L316 418Q318 408 307 408H221Q216 408 212 404L132 310C126 303 130 296 138 296H329Q335 296 337 289Z" fill="#fff" id="td-white-emblem" />
+</svg>
