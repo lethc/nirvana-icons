@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Meitu</title>
+  <desc id="description">The original white circular Meitu emblem is retained; it contains no Chinese lettering. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="surface" x1="384" y1="80" x2="384" y2="688" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f45191"/>
+      <stop offset="1" stop-color="#ec2d8b"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="384" y1="72" x2="384" y2="696" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f69bc7"/>
+      <stop offset=".45" stop-color="#f45191"/>
+      <stop offset="1" stop-color="#a81863"/>
+    </linearGradient>
+    <radialGradient id="edge-shading" cx="384" cy="350" r="430" gradientUnits="userSpaceOnUse">
+      <stop offset=".60" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".08"/>
+    </radialGradient>
+
+  </defs>
+  <g id="tile">
+    <rect x="72" y="72" width="624" height="624" rx="104" fill="url(#rim)"/>
+    <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#surface)"/>
+
+    <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#edge-shading)"/>
+  </g>
+  <g id="meitu-emblem" fill="#fff">
+    <path fill-rule="evenodd" d="M648 384A264 264 0 1 1 120 384A264 264 0 1 1 648 384ZM618 384A234 234 0 1 0 150 384A234 234 0 1 0 618 384Z"/>
+    <path d="M216 448V358C223 339 237 326 254 327C277 327 295 342 312 340C333 338 367 300 403 300C426 300 434 316 438 345C439 351 441 353 447 350L548 300Q552 298 552 303V339L520 353V448H480V381C480 371 475 373 468 378C454 388 440 395 424 392C407 390 402 372 401 351C400 341 399 340 390 343C366 350 352 370 324 375C304 379 291 376 276 370C266 366 258 366 256 373V448Z"/>
+  </g>
+</svg>

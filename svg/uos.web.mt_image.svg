@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Meituan Food Delivery</title>
+  <desc id="description">A takeaway bag with a fork and spoon replaces the Chinese lettering with a food-delivery pictogram. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="surface" x1="384" y1="80" x2="384" y2="688" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffd600"/>
+      <stop offset="1" stop-color="#f2a400"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="384" y1="72" x2="384" y2="696" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffeb65"/>
+      <stop offset=".45" stop-color="#ffd600"/>
+      <stop offset="1" stop-color="#b37a00"/>
+    </linearGradient>
+    <radialGradient id="edge-shading" cx="384" cy="350" r="430" gradientUnits="userSpaceOnUse">
+      <stop offset=".60" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".08"/>
+    </radialGradient>
+
+  </defs>
+  <g id="tile">
+    <rect x="72" y="72" width="624" height="624" rx="104" fill="url(#rim)"/>
+    <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#surface)"/>
+
+    <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#edge-shading)"/>
+  </g>
+  <g id="takeaway-bag" fill="none" stroke="#160b00" stroke-width="26" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M230 320H538L558 552Q560 572 538 572H230Q208 572 210 552Z"/>
+    <path d="M310 320V278C310 238 334 216 384 216C434 216 458 238 458 278V320"/>
+  </g>
+  <g id="cutlery" fill="none" stroke="#160b00" stroke-width="20" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M298 385V423Q298 445 322 445Q346 445 346 423V385M322 385V512"/>
+    <path d="M444 444V512"/>
+  </g>
+  <ellipse cx="444" cy="412" rx="24" ry="38" fill="#160b00"/>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Youdao Dictionary</title>
+  <desc id="description">An open dictionary with a Latin A and definition lines replaces the Chinese lettering. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="surface" x1="384" y1="80" x2="384" y2="688" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f04c2d"/>
+      <stop offset="1" stop-color="#c91e18"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="384" y1="72" x2="384" y2="696" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ed8872"/>
+      <stop offset=".45" stop-color="#f04c2d"/>
+      <stop offset="1" stop-color="#a61916"/>
+    </linearGradient>
+    <radialGradient id="edge-shading" cx="384" cy="350" r="430" gradientUnits="userSpaceOnUse">
+      <stop offset=".60" stop-color="#000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000" stop-opacity=".08"/>
+    </radialGradient>
+
+  </defs>
+  <g id="tile">
+    <rect x="72" y="72" width="624" height="624" rx="104" fill="url(#rim)"/>
+    <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#surface)"/>
+
+    <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#edge-shading)"/>
+  </g>
+  <g id="dictionary" fill="none" stroke="#fff" stroke-width="24" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M384 292C330 257 271 246 202 260V506C270 493 330 505 384 540C438 505 498 493 566 506V260C497 246 438 257 384 292Z"/>
+    <path d="M384 292V540"/>
+    <path d="M424 350H520M424 393H520M424 436H486" stroke-width="17"/>
+  </g>
+  <path id="letter-a" fill="#fff" fill-rule="evenodd" d="M240 451L282 331H307L349 451H324L316 427H272L264 451ZM280 406H309L294 361Z"/>
+</svg>
