@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" role="img" aria-labelledby="title description">
+  <title id="title">Cell Phone Failed</title>
+  <desc id="description">The original white mobile phone on a beveled red status disc. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="status-rim" x1="72" y1="6" x2="72" y2="138" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f28f7c" />
+      <stop offset="0.5" stop-color="#b13a42" />
+      <stop offset="1" stop-color="#770d24" />
+    </linearGradient>
+    <linearGradient id="status-face" x1="72" y1="9" x2="72" y2="135" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fa6c4a" />
+      <stop offset="0.5" stop-color="#e13e3c" />
+      <stop offset="1" stop-color="#c6172e" />
+    </linearGradient>
+    <radialGradient id="status-shade" cx="72" cy="72" r="63" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7b0d2e" stop-opacity="0" />
+      <stop offset="0.68" stop-color="#7b0d2e" stop-opacity="0" />
+      <stop offset="0.8" stop-color="#7b0d2e" stop-opacity="0.025" />
+      <stop offset="0.92" stop-color="#7b0d2e" stop-opacity="0.14" />
+      <stop offset="1" stop-color="#7b0d2e" stop-opacity="0.31" />
+    </radialGradient>
+  </defs>
+  <circle cx="72" cy="72" r="66" fill="url(#status-rim)" id="status-rim-disc" />
+  <circle cx="72" cy="72" r="63" fill="url(#status-face)" id="status-face-disc" />
+  <circle cx="72" cy="72" r="63" fill="url(#status-shade)" />
+  <g id="mobile-phone" transform="translate(48 33) scale(3)" fill="none">
+    <path d="M1.50748397,0.5 C0.95106594,0.5 0.5,0.955262884 0.5,1.49545703 L0.5,24.504543 C0.5,25.0543187 0.948920205,25.5 1.50748397,25.5 L14.492516,25.5 C15.0489341,25.5 15.5,25.0447371 15.5,24.504543 L15.5,1.49545703 C15.5,0.945681294 15.0510798,0.5 14.492516,0.5 L1.50748397,0.5 Z" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" />
+    <polygon fill="#FFFFFF" points="2 4 2 22 14 22 14 4" />
+    <path d="M7.5,23.5 L8.5,23.5" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M6.5,2.5 L9.5,2.5" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+</svg>

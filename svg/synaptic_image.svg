@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Synaptic Package Manager</title>
+  <desc id="description">The original dark downward arrow over a warm amber tile, with its separate softly shaded bevel. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="synaptic-face" x1="384" y1="80" x2="384" y2="688" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#f6ba7c" />
+      <stop offset="0.03289473684210526" stop-color="#fabd80" />
+      <stop offset="0.11513157894736842" stop-color="#fabd80" />
+      <stop offset="0.19736842105263158" stop-color="#f7bb7d" />
+      <stop offset="0.3618421052631579" stop-color="#f1b779" />
+      <stop offset="0.5263157894736842" stop-color="#ecb475" />
+      <stop offset="0.6907894736842105" stop-color="#e6b071" />
+      <stop offset="0.7730263157894737" stop-color="#e2af6e" />
+      <stop offset="0.8552631578947368" stop-color="#ddaa6a" />
+      <stop offset="0.8881578947368421" stop-color="#dba867" />
+      <stop offset="0.9375" stop-color="#cb9a5c" />
+      <stop offset="0.9802631578947368" stop-color="#ba884e" />
+      <stop offset="0.9983552631578947" stop-color="#b18249" />
+    </linearGradient>
+    <linearGradient id="synaptic-rim" x1="384" y1="72" x2="384" y2="696" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#f6d1ab" />
+      <stop offset="0.16506410256410256" stop-color="#eac7a3" />
+      <stop offset="0.28525641025641024" stop-color="#e0ba96" />
+      <stop offset="0.44551282051282054" stop-color="#c9a47d" />
+      <stop offset="0.6057692307692307" stop-color="#ba9367" />
+      <stop offset="0.7660256410256411" stop-color="#ad8557" />
+      <stop offset="0.8381410256410257" stop-color="#a97f4f" />
+      <stop offset="0.8782051282051282" stop-color="#a2784a" />
+      <stop offset="0.9262820512820513" stop-color="#9c7143" />
+      <stop offset="0.967948717948718" stop-color="#986d3f" />
+      <stop offset="1.0" stop-color="#996c3e" />
+    </linearGradient>
+    <linearGradient id="synaptic-side-shading" x1="80" y1="384" x2="688" y2="384" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#70471c" stop-opacity="0.22" />
+      <stop offset="0.04" stop-color="#70471c" stop-opacity="0.07" />
+      <stop offset="0.082" stop-color="#70471c" stop-opacity="0" />
+      <stop offset="0.918" stop-color="#70471c" stop-opacity="0" />
+      <stop offset="0.96" stop-color="#70471c" stop-opacity="0.07" />
+      <stop offset="1" stop-color="#70471c" stop-opacity="0.22" />
+    </linearGradient>
+    <linearGradient id="synaptic-arrow" x1="384" y1="216" x2="384" y2="584" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#444348" />
+      <stop offset="0.5" stop-color="#3b3b52" />
+      <stop offset="1" stop-color="#33345a" />
+    </linearGradient>
+  </defs>
+  <rect x="72" y="72" width="624" height="624" rx="104" fill="url(#synaptic-rim)" />
+  <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#synaptic-face)" />
+  <path d="M176 80H192V688H176A96 96 0 0 1 80 592V176A96 96 0 0 1 176 80Z" fill="url(#synaptic-side-shading)" />
+  <path d="M576 80H592A96 96 0 0 1 688 176V592A96 96 0 0 1 592 688H576Z" fill="url(#synaptic-side-shading)" />
+  <path d="M336 216H432V464H496L384 584L272 464H336Z" fill="url(#synaptic-arrow)" id="download-arrow" />
+</svg>
