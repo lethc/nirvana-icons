@@ -99,3 +99,18 @@ sustituyen globalmente los iconos de carpetas por símbolos pequeños.
 Papelera y dispositivos incluyen PNG monocromos de 16, 22 y 24 píxeles
 para las filas especiales de Dolphin que no usan el icono del marcador.
 Los tamaños de 32 píxeles en adelante conservan los PNG originales en color.
+
+## Equivalencias de aplicaciones y exportaciones PNG
+
+`tools/nirvana_apps.py` aplica asociaciones explícitas después de componer la
+interfaz de ambos modos. TickTick (`ticktick` y `TickTick`) utiliza
+`uos-com.tick-tick`; también se reconocen los identificadores instalados de
+Brave Origin, dconf, FontForge, Evince, Inkscape, Steam, DBeaver, Kdenlive y WPS.
+Se usan enlaces relativos al artwork original y se conservan todos sus tamaños.
+Los instaladores actualizados aplican estas equivalencias también a los tar
+binarios anteriores; no necesitan modificar los archivos `.desktop`.
+
+`png/` contiene las exportaciones solicitadas de UOS ID, TickTick, Unknown,
+UM y Ulauncher: PNG RGBA de 768 × 768 con los mismos píxeles decodificados
+que los WebP originales. El constructor continúa utilizando los originales
+de `icons/` para generar los tamaños del tema.
