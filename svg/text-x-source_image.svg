@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Source Code Document</title>
+  <desc id="description">A folded white document with five rows of blue source-code bars and subtle lower-edge shading. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="page-rim" x1="384" y1="42" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset=".4" stop-color="#e3e8ef" />
+      <stop offset="1" stop-color="#9caac2" />
+    </linearGradient>
+    <linearGradient id="page" x1="384" y1="42" x2="384" y2="714" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset=".78" stop-color="#f0f7ff" />
+      <stop offset=".95" stop-color="#edf4ff" />
+      <stop offset="1" stop-color="#e1ecff" />
+    </linearGradient>
+    <radialGradient id="fold-shadow" cx="538" cy="174" r="90" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78849d" stop-opacity=".08" />
+      <stop offset=".5" stop-color="#78849d" stop-opacity=".04" />
+      <stop offset="1" stop-color="#78849d" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="fold" x1="520" y1="80" x2="600" y2="216" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset="1" stop-color="#fafbfd" />
+    </linearGradient>
+    <clipPath id="page-clip">
+      <path d="M174 42H486L660 216V660Q660 726 594 726H174Q108 726 108 660V108Q108 42 174 42Z" />
+    </clipPath>
+    <linearGradient id="fold-bevel" x1="486" y1="42" x2="660" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" />
+      <stop offset=".22" stop-color="#fafbfd" />
+      <stop offset=".56" stop-color="#f4f6fa" />
+      <stop offset="1" stop-color="#e8edf4" />
+    </linearGradient>
+    <linearGradient id="code-blue" x1="384" y1="282" x2="384" y2="552" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#609ce5" />
+      <stop offset="1" stop-color="#287ddb" />
+    </linearGradient>
+    <linearGradient id="bar-shading" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".05" />
+      <stop offset=".35" stop-color="#fff" stop-opacity="0" />
+      <stop offset=".8" stop-color="#000" stop-opacity=".035" />
+      <stop offset="1" stop-color="#000" stop-opacity=".13" />
+    </linearGradient>
+  </defs>
+  <g id="document">
+    <path d="M174 42H486L660 216V660Q660 726 594 726H174Q108 726 108 660V108Q108 42 174 42Z" fill="url(#page-rim)" />
+    <path d="M174 42H486L648 216V654Q648 714 588 714H180Q120 714 120 654V108Q120 42 174 42Z" fill="url(#page)" />
+    <path d="M448 42H486L660 216V264H534C485 264 448 220 448 174Z" fill="url(#fold-shadow)" clip-path="url(#page-clip)" />
+    <path id="fold-diagonal-rim" d="M486 42L660 216H534C507 216 486 195 486 168Z" fill="url(#fold-bevel)" />
+    <path id="folded-corner" d="M486 54L648 216H534C507 216 486 195 486 168Z" fill="url(#fold)" />
+  </g>
+  <g id="source-code-bars">
+    <rect x="204" y="282" width="54" height="18" fill="url(#code-blue)" />
+    <rect x="204" y="282" width="54" height="18" fill="url(#bar-shading)" />
+    <rect x="276" y="282" width="24" height="18" fill="url(#code-blue)" />
+    <rect x="276" y="282" width="24" height="18" fill="url(#bar-shading)" />
+    <rect x="318" y="282" width="60" height="18" fill="url(#code-blue)" />
+    <rect x="318" y="282" width="60" height="18" fill="url(#bar-shading)" />
+    <rect x="396" y="282" width="24" height="18" fill="url(#code-blue)" />
+    <rect x="396" y="282" width="24" height="18" fill="url(#bar-shading)" />
+    <rect x="438" y="282" width="24" height="18" fill="url(#code-blue)" />
+    <rect x="438" y="282" width="24" height="18" fill="url(#bar-shading)" />
+    <rect x="480" y="282" width="24" height="18" fill="url(#code-blue)" />
+    <rect x="480" y="282" width="24" height="18" fill="url(#bar-shading)" />
+    <rect x="522" y="282" width="42" height="18" fill="url(#code-blue)" />
+    <rect x="522" y="282" width="42" height="18" fill="url(#bar-shading)" />
+    <rect x="204" y="348" width="36" height="18" fill="url(#code-blue)" />
+    <rect x="204" y="348" width="36" height="18" fill="url(#bar-shading)" />
+    <rect x="258" y="348" width="72" height="18" fill="url(#code-blue)" />
+    <rect x="258" y="348" width="72" height="18" fill="url(#bar-shading)" />
+    <rect x="348" y="348" width="24" height="18" fill="url(#code-blue)" />
+    <rect x="348" y="348" width="24" height="18" fill="url(#bar-shading)" />
+    <rect x="390" y="348" width="72" height="18" fill="url(#code-blue)" />
+    <rect x="390" y="348" width="72" height="18" fill="url(#bar-shading)" />
+    <rect x="480" y="348" width="36" height="18" fill="url(#code-blue)" />
+    <rect x="480" y="348" width="36" height="18" fill="url(#bar-shading)" />
+    <rect x="534" y="348" width="30" height="18" fill="url(#code-blue)" />
+    <rect x="534" y="348" width="30" height="18" fill="url(#bar-shading)" />
+    <rect x="204" y="408" width="78" height="18" fill="url(#code-blue)" />
+    <rect x="204" y="408" width="78" height="18" fill="url(#bar-shading)" />
+    <rect x="300" y="408" width="24" height="18" fill="url(#code-blue)" />
+    <rect x="300" y="408" width="24" height="18" fill="url(#bar-shading)" />
+    <rect x="342" y="408" width="72" height="18" fill="url(#code-blue)" />
+    <rect x="342" y="408" width="72" height="18" fill="url(#bar-shading)" />
+    <rect x="432" y="408" width="24" height="18" fill="url(#code-blue)" />
+    <rect x="432" y="408" width="24" height="18" fill="url(#bar-shading)" />
+    <rect x="474" y="408" width="90" height="18" fill="url(#code-blue)" />
+    <rect x="474" y="408" width="90" height="18" fill="url(#bar-shading)" />
+    <rect x="204" y="474" width="156" height="18" fill="url(#code-blue)" />
+    <rect x="204" y="474" width="156" height="18" fill="url(#bar-shading)" />
+    <rect x="378" y="474" width="24" height="18" fill="url(#code-blue)" />
+    <rect x="378" y="474" width="24" height="18" fill="url(#bar-shading)" />
+    <rect x="420" y="474" width="24" height="18" fill="url(#code-blue)" />
+    <rect x="420" y="474" width="24" height="18" fill="url(#bar-shading)" />
+    <rect x="462" y="474" width="102" height="18" fill="url(#code-blue)" />
+    <rect x="462" y="474" width="102" height="18" fill="url(#bar-shading)" />
+    <rect x="204" y="534" width="36" height="18" fill="url(#code-blue)" />
+    <rect x="204" y="534" width="36" height="18" fill="url(#bar-shading)" />
+    <rect x="258" y="534" width="72" height="18" fill="url(#code-blue)" />
+    <rect x="258" y="534" width="72" height="18" fill="url(#bar-shading)" />
+    <rect x="348" y="534" width="24" height="18" fill="url(#code-blue)" />
+    <rect x="348" y="534" width="24" height="18" fill="url(#bar-shading)" />
+    <rect x="390" y="534" width="72" height="18" fill="url(#code-blue)" />
+    <rect x="390" y="534" width="72" height="18" fill="url(#bar-shading)" />
+    <rect x="480" y="534" width="30" height="18" fill="url(#code-blue)" />
+    <rect x="480" y="534" width="30" height="18" fill="url(#bar-shading)" />
+    <rect x="528" y="534" width="36" height="18" fill="url(#code-blue)" />
+    <rect x="528" y="534" width="36" height="18" fill="url(#bar-shading)" />
+  </g>
+</svg>
