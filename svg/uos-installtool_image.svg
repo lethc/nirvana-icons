@@ -2,43 +2,134 @@
   <title id="title">UOS Installation Tool</title>
   <desc id="description">A white installation case containing a cyan-and-blue U disc and a metal-gray download arrow. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
   <defs>
-    <linearGradient id="case-rim" x1="384" y1="72" x2="384" y2="696" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#fafcfd"/><stop offset=".45" stop-color="#c8dbe8"/><stop offset="1" stop-color="#8caed6"/>
-    </linearGradient>
     <linearGradient id="back" x1="384" y1="78" x2="384" y2="354" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#fff"/><stop offset=".7" stop-color="#edf6ff"/><stop offset="1" stop-color="#b7d3e9"/>
+      <stop stop-color="#fff" />
+      <stop offset=".7" stop-color="#edf6ff" />
+      <stop offset="1" stop-color="#b7d3e9" />
     </linearGradient>
     <linearGradient id="disc-rim" x1="280" y1="133" x2="498" y2="360" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#7aeedc"/><stop offset="1" stop-color="#475e9c"/>
+      <stop stop-color="#7aeedc" />
+      <stop offset="1" stop-color="#475e9c" />
     </linearGradient>
     <linearGradient id="disc" x1="282" y1="140" x2="496" y2="373" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#00e2c4"/><stop offset="1" stop-color="#3057ee"/>
+      <stop stop-color="#00e2c4" />
+      <stop offset="1" stop-color="#3057ee" />
     </linearGradient>
     <linearGradient id="u" x1="384" y1="198" x2="384" y2="372" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#fff"/><stop offset="1" stop-color="#c0e0fc"/>
+      <stop stop-color="#fff" />
+      <stop offset="1" stop-color="#c0e0fc" />
+    </linearGradient>
+    <linearGradient id="arrow" x1="387" y1="426" x2="387" y2="615" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#80929f" />
+      <stop offset="1" stop-color="#3d5a69" />
+    </linearGradient>
+    <clipPath id="case-clip">
+      <rect x="78" y="78" width="612" height="612" rx="92" />
+    </clipPath>
+    <linearGradient id="case-rim" x1="384" y1="72" x2="384" y2="696" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fcfefe" />
+      <stop offset="0.451923" stop-color="#d9e3eb" />
+      <stop offset="0.525641" stop-color="#dae5ed" />
+      <stop offset="0.605769" stop-color="#d5e1ed" />
+      <stop offset="0.685897" stop-color="#cadbea" />
+      <stop offset="0.766026" stop-color="#bccfe6" />
+      <stop offset="0.846154" stop-color="#a6bfdb" />
+      <stop offset="0.910256" stop-color="#91afd5" />
+      <stop offset="0.967949" stop-color="#85a6ce" />
+      <stop offset="0.990385" stop-color="#7da1cc" />
+      <stop offset="1" stop-color="#79a0cd" />
     </linearGradient>
     <linearGradient id="front" x1="384" y1="354" x2="384" y2="690" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#fff"/><stop offset=".75" stop-color="#edf6ff"/><stop offset="1" stop-color="#c4dcef"/>
+      <stop offset="0" stop-color="#eff6fc" />
+      <stop offset="0.017857" stop-color="#f6f8fa" />
+      <stop offset="0.0625" stop-color="#fdfdfd" />
+      <stop offset="0.136905" stop-color="#fefdff" />
+      <stop offset="0.196429" stop-color="#fbfdff" />
+      <stop offset="0.285714" stop-color="#f7fbfe" />
+      <stop offset="0.360119" stop-color="#f6faff" />
+      <stop offset="0.434524" stop-color="#f3f9ff" />
+      <stop offset="0.508929" stop-color="#eff7ff" />
+      <stop offset="0.583333" stop-color="#edf5fd" />
+      <stop offset="0.657738" stop-color="#eaf4fe" />
+      <stop offset="0.732143" stop-color="#e9f2ff" />
+      <stop offset="0.791667" stop-color="#e3eefc" />
+      <stop offset="0.85119" stop-color="#d6e7f8" />
+      <stop offset="0.910714" stop-color="#cadff2" />
+      <stop offset="0.958333" stop-color="#c1d8ee" />
+      <stop offset="0.988095" stop-color="#bfd7ed" />
+      <stop offset="1" stop-color="#c1d8ee" />
     </linearGradient>
-    <radialGradient id="edge" cx="384" cy="425" r="370" gradientUnits="userSpaceOnUse">
-      <stop offset=".66" stop-color="#6d9cbe" stop-opacity="0"/><stop offset="1" stop-color="#6d9cbe" stop-opacity=".16"/>
+    <linearGradient id="inset-left" x1="78" y1="598" x2="170" y2="598" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#78a0c2" stop-opacity="0.23" />
+      <stop offset="0.086957" stop-color="#78a0c2" stop-opacity="0.175" />
+      <stop offset="0.173913" stop-color="#78a0c2" stop-opacity="0.12" />
+      <stop offset="0.26087" stop-color="#78a0c2" stop-opacity="0.09" />
+      <stop offset="0.347826" stop-color="#78a0c2" stop-opacity="0.065" />
+      <stop offset="0.521739" stop-color="#78a0c2" stop-opacity="0.01" />
+      <stop offset="0.608696" stop-color="#78a0c2" stop-opacity="0" />
+      <stop offset="1" stop-color="#78a0c2" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="inset-right" x1="690" y1="598" x2="598" y2="598" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#78a0c2" stop-opacity="0.23" />
+      <stop offset="0.086957" stop-color="#78a0c2" stop-opacity="0.175" />
+      <stop offset="0.173913" stop-color="#78a0c2" stop-opacity="0.12" />
+      <stop offset="0.26087" stop-color="#78a0c2" stop-opacity="0.09" />
+      <stop offset="0.347826" stop-color="#78a0c2" stop-opacity="0.065" />
+      <stop offset="0.521739" stop-color="#78a0c2" stop-opacity="0.01" />
+      <stop offset="0.608696" stop-color="#78a0c2" stop-opacity="0" />
+      <stop offset="1" stop-color="#78a0c2" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="inset-bottom" x1="384" y1="690" x2="384" y2="598" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#78a0c2" stop-opacity="0.23" />
+      <stop offset="0.086957" stop-color="#78a0c2" stop-opacity="0.175" />
+      <stop offset="0.173913" stop-color="#78a0c2" stop-opacity="0.12" />
+      <stop offset="0.26087" stop-color="#78a0c2" stop-opacity="0.09" />
+      <stop offset="0.347826" stop-color="#78a0c2" stop-opacity="0.065" />
+      <stop offset="0.521739" stop-color="#78a0c2" stop-opacity="0.01" />
+      <stop offset="0.608696" stop-color="#78a0c2" stop-opacity="0" />
+      <stop offset="1" stop-color="#78a0c2" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="inset-corner-left" cx="170" cy="598" r="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#78a0c2" stop-opacity="0" />
+      <stop offset="0.391304" stop-color="#78a0c2" stop-opacity="0" />
+      <stop offset="0.478261" stop-color="#78a0c2" stop-opacity="0.01" />
+      <stop offset="0.652174" stop-color="#78a0c2" stop-opacity="0.065" />
+      <stop offset="0.73913" stop-color="#78a0c2" stop-opacity="0.09" />
+      <stop offset="0.826087" stop-color="#78a0c2" stop-opacity="0.12" />
+      <stop offset="0.913043" stop-color="#78a0c2" stop-opacity="0.175" />
+      <stop offset="1" stop-color="#78a0c2" stop-opacity="0.23" />
     </radialGradient>
-    <linearGradient id="arrow" x1="387" y1="426" x2="387" y2="615" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#80929f"/><stop offset="1" stop-color="#3d5a69"/>
-    </linearGradient>
-    <clipPath id="case-clip"><rect x="78" y="78" width="612" height="612" rx="92"/></clipPath>
+    <radialGradient id="inset-corner-right" cx="598" cy="598" r="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#78a0c2" stop-opacity="0" />
+      <stop offset="0.391304" stop-color="#78a0c2" stop-opacity="0" />
+      <stop offset="0.478261" stop-color="#78a0c2" stop-opacity="0.01" />
+      <stop offset="0.652174" stop-color="#78a0c2" stop-opacity="0.065" />
+      <stop offset="0.73913" stop-color="#78a0c2" stop-opacity="0.09" />
+      <stop offset="0.826087" stop-color="#78a0c2" stop-opacity="0.12" />
+      <stop offset="0.913043" stop-color="#78a0c2" stop-opacity="0.175" />
+      <stop offset="1" stop-color="#78a0c2" stop-opacity="0.23" />
+    </radialGradient>
+    <clipPath id="front-clip">
+      <path d="M78 354H690V598A92 92 0 0 1 598 690H170A92 92 0 0 1 78 598Z" />
+    </clipPath>
   </defs>
   <g id="installation-case">
-    <rect x="72" y="72" width="624" height="624" rx="98" fill="url(#case-rim)"/>
+    <rect x="72" y="72" width="624" height="624" rx="98" fill="url(#case-rim)" />
     <g clip-path="url(#case-clip)">
-      <rect x="78" y="78" width="612" height="612" rx="92" fill="url(#back)"/>
-      <circle cx="384" cy="351" r="231" fill="url(#disc-rim)"/>
-      <circle cx="384" cy="351" r="225" fill="url(#disc)"/>
-      <path id="letter-u" d="M306 216V292C306 336 340 372 384 372C428 372 462 336 462 292V216" fill="none" stroke="url(#u)" stroke-width="36" stroke-linecap="round"/>
-      <path d="M72 348H696V354H72Z" fill="#9bb2bf"/>
-      <path d="M78 354H690V594C690 655 655 690 594 690H174C113 690 78 655 78 594Z" fill="url(#front)"/>
-      <path d="M78 354H690V594C690 655 655 690 594 690H174C113 690 78 655 78 594Z" fill="url(#edge)"/>
+      <rect x="78" y="78" width="612" height="612" rx="92" fill="url(#back)" />
+      <circle cx="384" cy="351" r="231" fill="url(#disc-rim)" />
+      <circle cx="384" cy="351" r="225" fill="url(#disc)" />
+      <path id="letter-u" d="M306 216V292C306 336 340 372 384 372C428 372 462 336 462 292V216" fill="none" stroke="url(#u)" stroke-width="36" stroke-linecap="round" />
+      <path d="M72 348H696V354H72Z" fill="#9bb2bf" />
+      <path d="M78 354H690V598A92 92 0 0 1 598 690H170A92 92 0 0 1 78 598Z" fill="url(#front)" />
+      <g id="front-edge-shading" clip-path="url(#front-clip)">
+        <rect x="78" y="354" width="92" height="244" fill="url(#inset-left)" />
+        <rect x="598" y="354" width="92" height="244" fill="url(#inset-right)" />
+        <rect x="170" y="598" width="428" height="92" fill="url(#inset-bottom)" />
+        <rect x="78" y="598" width="92" height="92" fill="url(#inset-corner-left)" />
+        <rect x="598" y="598" width="92" height="92" fill="url(#inset-corner-right)" />
+      </g>
     </g>
   </g>
-  <path id="download-arrow" d="M354 426H420Q432 426 432 438V510H461C473 510 479 521 471 531L404 606C395 617 379 618 370 606L304 531C296 521 300 510 312 510H342V438Q342 426 354 426Z" fill="url(#arrow)"/>
+  <path id="download-arrow" d="M354 426H420Q432 426 432 438V510H461C473 510 479 521 471 531L404 606C395 617 379 618 370 606L304 531C296 521 300 510 312 510H342V438Q342 426 354 426Z" fill="url(#arrow)" />
 </svg>
