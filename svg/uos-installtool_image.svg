@@ -2,15 +2,6 @@
   <title id="title">UOS Installation Tool</title>
   <desc id="description">A white installation case containing a cyan-and-blue U disc and a metal-gray download arrow. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
   <defs>
-    <linearGradient id="back" x1="384" y1="78" x2="384" y2="354" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#fff" />
-      <stop offset=".7" stop-color="#edf6ff" />
-      <stop offset="1" stop-color="#b7d3e9" />
-    </linearGradient>
-    <linearGradient id="disc-rim" x1="280" y1="133" x2="498" y2="360" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#7aeedc" />
-      <stop offset="1" stop-color="#475e9c" />
-    </linearGradient>
     <linearGradient id="disc" x1="282" y1="140" x2="496" y2="373" gradientUnits="userSpaceOnUse">
       <stop stop-color="#00e2c4" />
       <stop offset="1" stop-color="#3057ee" />
@@ -22,22 +13,6 @@
     <linearGradient id="arrow" x1="387" y1="426" x2="387" y2="615" gradientUnits="userSpaceOnUse">
       <stop stop-color="#80929f" />
       <stop offset="1" stop-color="#3d5a69" />
-    </linearGradient>
-    <clipPath id="case-clip">
-      <rect x="78" y="78" width="612" height="612" rx="92" />
-    </clipPath>
-    <linearGradient id="case-rim" x1="384" y1="72" x2="384" y2="696" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#fcfefe" />
-      <stop offset="0.451923" stop-color="#d9e3eb" />
-      <stop offset="0.525641" stop-color="#dae5ed" />
-      <stop offset="0.605769" stop-color="#d5e1ed" />
-      <stop offset="0.685897" stop-color="#cadbea" />
-      <stop offset="0.766026" stop-color="#bccfe6" />
-      <stop offset="0.846154" stop-color="#a6bfdb" />
-      <stop offset="0.910256" stop-color="#91afd5" />
-      <stop offset="0.967949" stop-color="#85a6ce" />
-      <stop offset="0.990385" stop-color="#7da1cc" />
-      <stop offset="1" stop-color="#79a0cd" />
     </linearGradient>
     <linearGradient id="front" x1="384" y1="354" x2="384" y2="690" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#eff6fc" />
@@ -112,15 +87,88 @@
     <clipPath id="front-clip">
       <path d="M78 354H690V598A92 92 0 0 1 598 690H170A92 92 0 0 1 78 598Z" />
     </clipPath>
+    <linearGradient id="disc-rim-left" x1="384" y1="120" x2="384" y2="354" gradientUnits="userSpaceOnUse">
+      <stop offset="0.000000" stop-color="#7aeedc" />
+      <stop offset="1.000000" stop-color="#267c9a" />
+    </linearGradient>
+    <linearGradient id="disc-rim-right" x1="384" y1="120" x2="384" y2="354" gradientUnits="userSpaceOnUse">
+      <stop offset="0.000000" stop-color="#7aeedc" />
+      <stop offset="1.000000" stop-color="#465ca4" />
+    </linearGradient>
+    <linearGradient id="upper-rim" x1="384" y1="72" x2="384" y2="354" gradientUnits="userSpaceOnUse">
+      <stop offset="0.000000" stop-color="#fafcfd" />
+      <stop offset="0.099291" stop-color="#edf3f7" />
+      <stop offset="0.276596" stop-color="#d8e0e6" />
+      <stop offset="0.365248" stop-color="#d2dbe6" />
+      <stop offset="0.453901" stop-color="#cdd8e4" />
+      <stop offset="0.631206" stop-color="#c4d2df" />
+      <stop offset="0.808511" stop-color="#b4c6d7" />
+      <stop offset="0.914894" stop-color="#a4bace" />
+      <stop offset="0.978723" stop-color="#9eb6c9" />
+      <stop offset="1.000000" stop-color="#9cafc0" />
+    </linearGradient>
+    <linearGradient id="upper-face" x1="384" y1="78" x2="384" y2="348" gradientUnits="userSpaceOnUse">
+      <stop offset="0.000000" stop-color="#fff" />
+      <stop offset="0.081481" stop-color="#fefefe" />
+      <stop offset="0.266667" stop-color="#f8fcff" />
+      <stop offset="0.359259" stop-color="#f6faff" />
+      <stop offset="0.451852" stop-color="#f2f8ff" />
+      <stop offset="0.637037" stop-color="#eaf4fe" />
+      <stop offset="0.822222" stop-color="#d6e6f7" />
+      <stop offset="0.933333" stop-color="#bcd4e9" />
+      <stop offset="0.970370" stop-color="#b2cee7" />
+      <stop offset="1.000000" stop-color="#afcbe4" />
+    </linearGradient>
+    <linearGradient id="upper-bottom-lip" x1="384" y1="348" x2="384" y2="354" gradientUnits="userSpaceOnUse">
+      <stop offset="0.000000" stop-color="#9fb8ce" />
+      <stop offset="0.833333" stop-color="#9db3c7" />
+      <stop offset="1.000000" stop-color="#9caec0" />
+    </linearGradient>
+    <linearGradient id="lower-rim" x1="384" y1="354" x2="384" y2="696" gradientUnits="userSpaceOnUse">
+      <stop offset="0.000000" stop-color="#d9e3eb" />
+      <stop offset="0.134503" stop-color="#dae5ed" />
+      <stop offset="0.280702" stop-color="#d5e1ed" />
+      <stop offset="0.426901" stop-color="#cadbea" />
+      <stop offset="0.573099" stop-color="#bccfe6" />
+      <stop offset="0.719298" stop-color="#a6bfdb" />
+      <stop offset="0.836257" stop-color="#91afd5" />
+      <stop offset="0.941520" stop-color="#85a6ce" />
+      <stop offset="0.982456" stop-color="#7da1cc" />
+      <stop offset="1.000000" stop-color="#79a0cd" />
+    </linearGradient>
+    <clipPath id="upper-face-clip">
+      <path d="M78 348V170A92 92 0 0 1 170 78H598A92 92 0 0 1 690 170V348Z" />
+    </clipPath>
+    <clipPath id="disc-lip-clip">
+      <circle cx="384" cy="351" r="231" />
+    </clipPath>
+    <clipPath id="upper-disc-clip">
+      <rect x="78" y="78" width="612" height="276" />
+    </clipPath>
   </defs>
   <g id="installation-case">
-    <rect x="72" y="72" width="624" height="624" rx="98" fill="url(#case-rim)" />
-    <g clip-path="url(#case-clip)">
-      <rect x="78" y="78" width="612" height="612" rx="92" fill="url(#back)" />
-      <circle cx="384" cy="351" r="231" fill="url(#disc-rim)" />
-      <circle cx="384" cy="351" r="225" fill="url(#disc)" />
-      <path id="letter-u" d="M306 216V292C306 336 340 372 384 372C428 372 462 336 462 292V216" fill="none" stroke="url(#u)" stroke-width="36" stroke-linecap="round" />
-      <path d="M72 348H696V354H72Z" fill="#9bb2bf" />
+    <g id="upper-panel">
+      <!--Upper panel: its own hard bevel and bottom lip, ending at y=354.-->
+      <path id="upper-panel-rim" d="M72 354V170A98 98 0 0 1 170 72H598A98 98 0 0 1 696 170V354Z" fill="url(#upper-rim)" />
+      <path d="M78 348V170A92 92 0 0 1 170 78H598A92 92 0 0 1 690 170V348Z" fill="url(#upper-face)" />
+      <g clip-path="url(#upper-face-clip)">
+        <rect x="78" y="78" width="92" height="270" fill="url(#inset-left)" />
+        <rect x="598" y="78" width="92" height="270" fill="url(#inset-right)" />
+      </g>
+      <path id="upper-panel-bottom-lip" d="M78 348H690V354H78Z" fill="url(#upper-bottom-lip)" />
+      <g id="disc-art" clip-path="url(#upper-disc-clip)">
+        <circle cx="384" cy="351" r="231" fill="url(#disc-rim-left)" />
+        <path d="M384 120A231 231 0 0 1 384 582Z" fill="url(#disc-rim-right)" />
+        <circle cx="384" cy="351" r="225" fill="url(#disc)" />
+        <path id="letter-u" d="M306 216V292C306 336 340 372 384 372C428 372 462 336 462 292V216" fill="none" stroke="url(#u)" stroke-width="36" stroke-linecap="round" />
+        <g clip-path="url(#disc-lip-clip)">
+          <rect x="153" y="348" width="462" height="6" fill="#527b91" fill-opacity=".30" />
+        </g>
+      </g>
+    </g>
+    <g id="lower-panel">
+      <!--Lower pocket: a separate border and a soft inset gradient below the seam.-->
+      <path id="lower-panel-rim" d="M72 354H696V598A98 98 0 0 1 598 696H170A98 98 0 0 1 72 598Z" fill="url(#lower-rim)" />
       <path d="M78 354H690V598A92 92 0 0 1 598 690H170A92 92 0 0 1 78 598Z" fill="url(#front)" />
       <g id="front-edge-shading" clip-path="url(#front-clip)">
         <rect x="78" y="354" width="92" height="244" fill="url(#inset-left)" />
