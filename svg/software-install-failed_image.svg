@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" role="img" aria-labelledby="title description">
+  <title id="title">Software Install Failed</title>
+  <desc id="description">The original damaged red software package and optical disc with a rose center, on a warm amber beveled tile. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="tile-rim" x1="72" y1="12" x2="72" y2="132" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#fcd55f" />
+      <stop offset="0.15" stop-color="#f3bd53" />
+      <stop offset="0.31666666666666665" stop-color="#eab045" />
+      <stop offset="0.48333333333333334" stop-color="#e1a53a" />
+      <stop offset="0.65" stop-color="#d9982d" />
+      <stop offset="0.8166666666666667" stop-color="#d08921" />
+      <stop offset="0.9" stop-color="#ca7c19" />
+      <stop offset="0.9666666666666667" stop-color="#c57313" />
+      <stop offset="1.0" stop-color="#c57413" />
+    </linearGradient>
+    <linearGradient id="tile-face" x1="72" y1="15" x2="72" y2="129" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffce25" />
+      <stop offset="0.3" stop-color="#ffd42b" />
+      <stop offset="0.65" stop-color="#ffcb29" />
+      <stop offset="0.82" stop-color="#ffc323" />
+      <stop offset="0.92" stop-color="#f9b021" />
+      <stop offset="1" stop-color="#f3981c" />
+    </linearGradient>
+    <linearGradient id="tile-side-light" x1="15" y1="72" x2="129" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ad5200" stop-opacity="0.19" />
+      <stop offset="0.1" stop-color="#ad5200" stop-opacity="0" />
+      <stop offset="0.9" stop-color="#ad5200" stop-opacity="0" />
+      <stop offset="1" stop-color="#ad5200" stop-opacity="0.19" />
+    </linearGradient>
+    <linearGradient id="package-red" x1="80" y1="43" x2="80" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e63343" />
+      <stop offset="0.51" stop-color="#dc2d40" />
+      <stop offset="1" stop-color="#c41b39" />
+    </linearGradient>
+    <linearGradient id="disc-face" x1="61.5" y1="48.75" x2="61.5" y2="116.25" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#eef8fb" />
+      <stop offset="1" stop-color="#b7eaff" />
+    </linearGradient>
+    <linearGradient id="disc-hub" x1="61.5" y1="63.09375" x2="61.5" y2="101.90625" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#becfd6" />
+      <stop offset="1" stop-color="#a0c8d8" />
+    </linearGradient>
+    <linearGradient id="hole-edge" x1="61.5" y1="70.65375" x2="61.5" y2="94.34625" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c46e80" />
+      <stop offset="1" stop-color="#ae526c" />
+    </linearGradient>
+    <linearGradient id="hole-face" x1="61.5" y1="70.65375" x2="61.5" y2="94.34625" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ed9ca7" />
+      <stop offset="1" stop-color="#e592a2" />
+    </linearGradient>
+    <radialGradient id="hole-center" cx="61.5" cy="82.5" r="7.107749999999999" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#eb3152" stop-opacity="1" />
+      <stop offset="0.4" stop-color="#eb3152" stop-opacity="1" />
+      <stop offset="0.52" stop-color="#eb3152" stop-opacity="0.7" />
+      <stop offset="0.6" stop-color="#eb3152" stop-opacity="0.32" />
+      <stop offset="1" stop-color="#eb3152" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect x="12" y="12" width="120" height="120" rx="20" fill="url(#tile-rim)" id="tile-bevel" />
+  <rect x="15" y="15" width="114" height="114" rx="17" fill="url(#tile-face)" id="tile-face-surface" />
+  <path d="M32 15H35V129H32A17 17 0 0 1 15 112V32A17 17 0 0 1 32 15Z" fill="url(#tile-side-light)" />
+  <path d="M109 15H112A17 17 0 0 1 129 32V112A17 17 0 0 1 112 129H109Z" fill="url(#tile-side-light)" />
+  <path d="M43.5 97.5H114V105.75Q114 108 111.75 108H45.75Q43.5 108 43.5 105.75Z" fill="#dcdddd" id="package-base" />
+  <path d="M48 43L114 52V57C114 63.8 109 69 102 72L108 75.5Q109.4 76.4 109.7 79L114 99H43.5L40.7 73.8Z" fill="url(#package-red)" id="damaged-package-body" />
+  <path d="M40 43.5L48.9 30L113.05 39L117.6 52.5Z" fill="#efefef" id="package-lid" />
+  <circle cx="61.5" cy="82.5" r="33.75" fill="url(#disc-face)" id="disc-plate" />
+  <circle cx="61.5" cy="82.5" r="19.40625" fill="url(#disc-hub)" id="disc-hub-surface" />
+  <circle cx="61.5" cy="82.5" r="11.84625" fill="url(#hole-edge)" id="disc-hole-rim" />
+  <circle cx="61.5" cy="82.5" r="10.495777499999999" fill="url(#hole-face)" id="disc-hole" />
+  <circle cx="61.5" cy="82.5" r="7.107749999999999" fill="url(#hole-center)" id="disc-hole-center" />
+</svg>

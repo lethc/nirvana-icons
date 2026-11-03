@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" role="img" aria-labelledby="title description">
+  <title id="title">Software Install Successful</title>
+  <desc id="description">The original cyan software package and its pale optical disc on the blue beveled tile, with one clean contour per surface. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="tile-rim" x1="72" y1="12" x2="72" y2="132" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#32aafb" />
+      <stop offset="0.15" stop-color="#2c93ee" />
+      <stop offset="0.31666666666666665" stop-color="#297fe4" />
+      <stop offset="0.48333333333333334" stop-color="#236adc" />
+      <stop offset="0.65" stop-color="#1d54d3" />
+      <stop offset="0.8166666666666667" stop-color="#193fc9" />
+      <stop offset="0.9" stop-color="#1634c1" />
+      <stop offset="0.9666666666666667" stop-color="#132ab9" />
+      <stop offset="1.0" stop-color="#1329b9" />
+    </linearGradient>
+    <linearGradient id="tile-face" x1="72" y1="15" x2="72" y2="129" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0099ff" />
+      <stop offset="0.2" stop-color="#0587ff" />
+      <stop offset="0.5" stop-color="#0e6bff" />
+      <stop offset="0.8" stop-color="#194dff" />
+      <stop offset="0.92" stop-color="#193efa" />
+      <stop offset="1" stop-color="#1734e8" />
+    </linearGradient>
+    <linearGradient id="tile-side-light" x1="15" y1="72" x2="129" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#001f74" stop-opacity="0.07" />
+      <stop offset="0.1" stop-color="#001f74" stop-opacity="0" />
+      <stop offset="0.9" stop-color="#001f74" stop-opacity="0" />
+      <stop offset="1" stop-color="#001f74" stop-opacity="0.07" />
+    </linearGradient>
+    <linearGradient id="package-cyan" x1="73" y1="48" x2="73" y2="102" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#20f0f3" />
+      <stop offset="1" stop-color="#1ab9e4" />
+    </linearGradient>
+    <linearGradient id="package-panel" x1="73" y1="51" x2="73" y2="99" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#25f5ff" />
+      <stop offset="1" stop-color="#1dcefa" />
+    </linearGradient>
+    <linearGradient id="disc-face" x1="58.5" y1="56.25" x2="58.5" y2="119.25" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#eef8fb" />
+      <stop offset="1" stop-color="#b7eaff" />
+    </linearGradient>
+    <linearGradient id="disc-hub" x1="58.5" y1="69.6375" x2="58.5" y2="105.8625" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#becfd6" />
+      <stop offset="1" stop-color="#a0c8d8" />
+    </linearGradient>
+    <linearGradient id="hole-edge" x1="58.5" y1="76.6935" x2="58.5" y2="98.8065" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#70b9c8" />
+      <stop offset="1" stop-color="#64aebf" />
+    </linearGradient>
+    <linearGradient id="hole-face" x1="58.5" y1="76.6935" x2="58.5" y2="98.8065" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#91edff" />
+      <stop offset="1" stop-color="#8be3f8" />
+    </linearGradient>
+    <radialGradient id="hole-center" cx="58.5" cy="87.75" r="6.6339" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#16d6fa" stop-opacity="1" />
+      <stop offset="0.4" stop-color="#16d6fa" stop-opacity="1" />
+      <stop offset="0.52" stop-color="#16d6fa" stop-opacity="0.7" />
+      <stop offset="0.6" stop-color="#16d6fa" stop-opacity="0.32" />
+      <stop offset="1" stop-color="#16d6fa" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect x="12" y="12" width="120" height="120" rx="20" fill="url(#tile-rim)" id="tile-bevel" />
+  <rect x="15" y="15" width="114" height="114" rx="17" fill="url(#tile-face)" id="tile-face-surface" />
+  <path d="M32 15H35V129H32A17 17 0 0 1 15 112V32A17 17 0 0 1 32 15Z" fill="url(#tile-side-light)" />
+  <path d="M109 15H112A17 17 0 0 1 129 32V112A17 17 0 0 1 112 129H109Z" fill="url(#tile-side-light)" />
+  <path d="M39 45H108V108Q108 111 105 111H42Q39 111 39 108Z" fill="#dcdddd" id="package-base" />
+  <rect x="39" y="48" width="69" height="54" rx="0" fill="url(#package-cyan)" id="package-body" />
+  <rect x="42" y="51" width="63" height="48" rx="0" fill="url(#package-panel)" id="package-front-panel" />
+  <path d="M30 48L40 36H108L114 48Z" fill="#efefef" id="package-lid" />
+  <circle cx="58.5" cy="87.75" r="31.5" fill="url(#disc-face)" id="disc-plate" />
+  <circle cx="58.5" cy="87.75" r="18.112499999999997" fill="url(#disc-hub)" id="disc-hub-surface" />
+  <circle cx="58.5" cy="87.75" r="11.0565" fill="url(#hole-edge)" id="disc-hole-rim" />
+  <circle cx="58.5" cy="87.75" r="9.796059" fill="url(#hole-face)" id="disc-hole" />
+  <circle cx="58.5" cy="87.75" r="6.6339" fill="url(#hole-center)" id="disc-hole-center" />
+</svg>

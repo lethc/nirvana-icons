@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" role="img" aria-labelledby="title description">
+  <title id="title">Software Download Failed</title>
+  <desc id="description">The original cracked optical disc and coral download arrow on the red beveled tile. The cracks are cut into the plate contour and the gradients remain continuous. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="tile-rim" x1="72" y1="12" x2="72" y2="132" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#fa997f" />
+      <stop offset="0.15" stop-color="#db6a6b" />
+      <stop offset="0.31666666666666665" stop-color="#d05a5f" />
+      <stop offset="0.48333333333333334" stop-color="#c44750" />
+      <stop offset="0.65" stop-color="#b63140" />
+      <stop offset="0.8166666666666667" stop-color="#a81a2d" />
+      <stop offset="0.9" stop-color="#9f1423" />
+      <stop offset="0.9666666666666667" stop-color="#98131c" />
+      <stop offset="1.0" stop-color="#97121b" />
+    </linearGradient>
+    <linearGradient id="tile-face" x1="72" y1="15" x2="72" y2="129" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fa694b" />
+      <stop offset="0.3" stop-color="#ee4a40" />
+      <stop offset="0.65" stop-color="#da2539" />
+      <stop offset="0.84" stop-color="#cc1e33" />
+      <stop offset="0.94" stop-color="#c01b2e" />
+      <stop offset="1" stop-color="#b71a2b" />
+    </linearGradient>
+    <linearGradient id="tile-side-light" x1="15" y1="72" x2="129" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8a001e" stop-opacity="0.14" />
+      <stop offset="0.1" stop-color="#8a001e" stop-opacity="0" />
+      <stop offset="0.9" stop-color="#8a001e" stop-opacity="0" />
+      <stop offset="1" stop-color="#8a001e" stop-opacity="0.14" />
+    </linearGradient>
+    <radialGradient id="tile-warm-light" cx="72" cy="24" r="65" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff9d57" stop-opacity="0.22" />
+      <stop offset="0.6" stop-color="#ff9d57" stop-opacity="0.06" />
+      <stop offset="1" stop-color="#ff9d57" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="disc-face" x1="71.25" y1="29.75" x2="71.25" y2="112.75" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#eef8fb" />
+      <stop offset="1" stop-color="#b7eaff" />
+    </linearGradient>
+    <linearGradient id="disc-hub" x1="71.25" y1="47.3875" x2="71.25" y2="95.1125" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#becfd6" />
+      <stop offset="1" stop-color="#a0c8d8" />
+    </linearGradient>
+    <linearGradient id="hole-edge" x1="71.25" y1="56.6835" x2="71.25" y2="85.8165" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c48076" />
+      <stop offset="1" stop-color="#af665d" />
+    </linearGradient>
+    <linearGradient id="hole-face" x1="71.25" y1="56.6835" x2="71.25" y2="85.8165" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e7a095" />
+      <stop offset="1" stop-color="#dd968d" />
+    </linearGradient>
+    <radialGradient id="hole-center" cx="71.25" cy="71.25" r="8.739899999999999" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e9554e" stop-opacity="1" />
+      <stop offset="0.4" stop-color="#e9554e" stop-opacity="1" />
+      <stop offset="0.52" stop-color="#e9554e" stop-opacity="0.7" />
+      <stop offset="0.6" stop-color="#e9554e" stop-opacity="0.32" />
+      <stop offset="1" stop-color="#e9554e" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="download-arrow" x1="97.5" y1="72" x2="97.5" y2="115.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff9a79" />
+      <stop offset="1" stop-color="#ff726e" />
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="120" height="120" rx="20" fill="url(#tile-rim)" id="tile-bevel" />
+  <rect x="15" y="15" width="114" height="114" rx="17" fill="url(#tile-face)" id="tile-face-surface" />
+  <path d="M32 15H35V129H32A17 17 0 0 1 15 112V32A17 17 0 0 1 32 15Z" fill="url(#tile-side-light)" />
+  <path d="M109 15H112A17 17 0 0 1 129 32V112A17 17 0 0 1 112 129H109Z" fill="url(#tile-side-light)" />
+  <rect x="15" y="15" width="114" height="114" rx="17" fill="url(#tile-warm-light)" />
+  <path d="M112.7500 71.2500L112.7186 72.8796L112.6251 74.4932L112.4708 76.0898L112.2567 77.6681L111.9841 79.2271L111.6540 80.7656L111.2676 82.2823L110.8261 83.7763L110.3306 85.2462L109.7823 86.6911L109.1824 88.1096L108.5319 89.5006L107.8321 90.8631L107.0840 92.1958L106.2889 93.4977L105.4480 94.7674L104.5622 96.0040L103.6329 97.2061L102.6612 98.3728L101.6481 99.5028L100.5949 100.5949L99.5028 101.6481L98.3728 102.6612L97.2061 103.6329L96.0040 104.5622L94.7674 105.4480L93.4977 106.2889L92.1958 107.0840L90.8631 107.8321L89.5006 108.5319L88.1096 109.1824L86.6911 109.7823L85.2462 110.3306L83.7763 110.8261L82.2823 111.2676L80.7656 111.6540L79.2271 111.9841L77.6681 112.2567L76.0898 112.4708L74.4932 112.6251L72.8796 112.7186L71.2500 112.7500L69.6204 112.7186L68.0068 112.6251L66.4102 112.4708L64.8319 112.2567L63.2729 111.9841L61.7344 111.6540L60.2177 111.2676L58.7237 110.8261L57.2538 110.3306L55.8089 109.7823L54.3904 109.1824L52.9994 108.5319L51.6369 107.8321L50.3042 107.0840L49.0023 106.2889L47.7625 105.4677L51.0000 102.5000L49.4000 93.5000L48.7000 100.8000L44.8166 103.2354L44.1272 102.6612L42.9972 101.6481L41.9051 100.5949L40.8519 99.5028L39.8388 98.3728L38.8671 97.2061L37.9378 96.0040L37.0520 94.7674L36.2111 93.4977L35.4160 92.1958L34.6679 90.8631L33.9681 89.5006L33.3176 88.1096L32.7177 86.6911L32.1694 85.2462L31.6739 83.7763L31.2324 82.2823L30.8460 80.7656L30.5159 79.2271L30.2433 77.6681L30.0292 76.0898L29.8749 74.4932L29.7814 72.8796L29.7500 71.2500L29.7814 69.6204L29.8749 68.0068L30.0292 66.4102L30.2433 64.8319L30.5159 63.2729L30.8460 61.7344L31.2324 60.2177L31.6739 58.7237L32.1694 57.2538L32.7177 55.8089L33.3176 54.3904L33.9681 52.9994L34.6679 51.6369L35.4160 50.3042L36.2111 49.0023L37.0520 47.7326L37.9378 46.4960L38.8671 45.2939L39.8388 44.1272L40.8519 42.9972L41.9051 41.9051L42.9972 40.8519L44.1272 39.8388L45.2939 38.8671L46.4960 37.9378L47.7326 37.0520L49.0023 36.2111L50.3042 35.4160L51.6369 34.6679L52.9994 33.9681L54.3904 33.3176L55.8089 32.7177L57.2538 32.1694L58.7237 31.6739L60.2177 31.2324L61.7344 30.8460L63.2729 30.5159L64.8319 30.2433L66.4102 30.0292L68.0068 29.8749L69.6204 29.7814L71.2500 29.7500L72.8796 29.7814L74.4932 29.8749L76.0898 30.0292L77.6681 30.2433L79.2271 30.5159L79.4974 30.5739L77.7000 34.6000L78.8000 40.0000L75.0000 44.6000L74.6000 47.3000L76.3000 57.9000L76.0000 46.1000L77.9000 45.4000L77.7000 42.2000L81.0000 39.1000L80.1000 34.3000L82.6033 31.3273L83.7763 31.6739L85.2462 32.1694L86.6911 32.7177L88.1096 33.3176L89.5006 33.9681L90.8631 34.6679L92.1958 35.4160L93.4977 36.2111L94.7674 37.0520L96.0040 37.9378L97.2061 38.8671L98.3728 39.8388L99.5028 40.8519L100.5949 41.9051L101.6481 42.9972L102.6612 44.1272L103.6329 45.2939L104.5622 46.4960L105.4480 47.7326L106.2889 49.0023L107.0840 50.3042L107.8321 51.6369L108.5319 52.9994L109.1824 54.3904L109.7823 55.8089L110.3306 57.2538L110.8261 58.7237L111.2676 60.2177L111.6540 61.7344L111.9841 63.2729L112.2567 64.8319L112.4708 66.4102L112.6251 68.0068L112.7186 69.6204L112.7500 71.2500" fill="url(#disc-face)" id="cracked-disc" fill-rule="evenodd" />
+  <circle cx="71.25" cy="71.25" r="23.862499999999997" fill="url(#disc-hub)" id="disc-hub-surface" />
+  <circle cx="71.25" cy="71.25" r="14.5665" fill="url(#hole-edge)" id="disc-hole-rim" />
+  <circle cx="71.25" cy="71.25" r="12.905918999999999" fill="url(#hole-face)" id="disc-hole" />
+  <circle cx="71.25" cy="71.25" r="8.739899999999999" fill="url(#hole-center)" id="disc-hole-center" />
+  <path d="M89.4 72H105.6Q108 72 108 74.4V93H117.3Q120 93 118.2 95.1L99 114.6Q97.8 115.8 96.6 114.6L77.4 95.1Q75.6 93 78.3 93H87V74.4Q87 72 89.4 72Z" fill="url(#download-arrow)" id="download-arrow-symbol" />
+</svg>

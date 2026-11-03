@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" role="img" aria-labelledby="title description">
+  <title id="title">Software Updates</title>
+  <desc id="description">The original pale optical disc with its single recessed center hub and cyan update arrow on the blue beveled tile. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="tile-rim" x1="72" y1="12" x2="72" y2="132" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#32aafb" />
+      <stop offset="0.15" stop-color="#2c93ee" />
+      <stop offset="0.31666666666666665" stop-color="#297fe4" />
+      <stop offset="0.48333333333333334" stop-color="#236adc" />
+      <stop offset="0.65" stop-color="#1d54d3" />
+      <stop offset="0.8166666666666667" stop-color="#193fc9" />
+      <stop offset="0.9" stop-color="#1634c1" />
+      <stop offset="0.9666666666666667" stop-color="#132ab9" />
+      <stop offset="1.0" stop-color="#1329b9" />
+    </linearGradient>
+    <linearGradient id="tile-face" x1="72" y1="15" x2="72" y2="129" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0099ff" />
+      <stop offset="0.2" stop-color="#0587ff" />
+      <stop offset="0.5" stop-color="#0e6bff" />
+      <stop offset="0.8" stop-color="#194dff" />
+      <stop offset="0.92" stop-color="#193efa" />
+      <stop offset="1" stop-color="#1734e8" />
+    </linearGradient>
+    <linearGradient id="tile-side-light" x1="15" y1="72" x2="129" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#001f74" stop-opacity="0.07" />
+      <stop offset="0.1" stop-color="#001f74" stop-opacity="0" />
+      <stop offset="0.9" stop-color="#001f74" stop-opacity="0" />
+      <stop offset="1" stop-color="#001f74" stop-opacity="0.07" />
+    </linearGradient>
+    <linearGradient id="disc-face" x1="71.75" y1="29.25" x2="71.75" y2="112.25" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#eef8fb" />
+      <stop offset="1" stop-color="#b7eaff" />
+    </linearGradient>
+    <linearGradient id="disc-hub" x1="71.75" y1="46.8875" x2="71.75" y2="94.6125" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#becfd6" />
+      <stop offset="1" stop-color="#a0c8d8" />
+    </linearGradient>
+    <linearGradient id="hole-edge" x1="71.75" y1="56.1835" x2="71.75" y2="85.3165" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#548bd1" />
+      <stop offset="1" stop-color="#477bc1" />
+    </linearGradient>
+    <linearGradient id="hole-face" x1="71.75" y1="56.1835" x2="71.75" y2="85.3165" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#85baff" />
+      <stop offset="1" stop-color="#80b3fc" />
+    </linearGradient>
+    <radialGradient id="hole-center" cx="71.75" cy="70.75" r="8.739899999999999" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#086bff" stop-opacity="1" />
+      <stop offset="0.4" stop-color="#086bff" stop-opacity="1" />
+      <stop offset="0.52" stop-color="#086bff" stop-opacity="0.7" />
+      <stop offset="0.6" stop-color="#086bff" stop-opacity="0.32" />
+      <stop offset="1" stop-color="#086bff" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="update-arrow" x1="100" y1="69" x2="100" y2="114" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#25f5ff" />
+      <stop offset="1" stop-color="#19c9ff" />
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="120" height="120" rx="20" fill="url(#tile-rim)" id="tile-bevel" />
+  <rect x="15" y="15" width="114" height="114" rx="17" fill="url(#tile-face)" id="tile-face-surface" />
+  <path d="M32 15H35V129H32A17 17 0 0 1 15 112V32A17 17 0 0 1 32 15Z" fill="url(#tile-side-light)" />
+  <path d="M109 15H112A17 17 0 0 1 129 32V112A17 17 0 0 1 112 129H109Z" fill="url(#tile-side-light)" />
+  <circle cx="71.75" cy="70.75" r="41.5" fill="url(#disc-face)" id="disc-plate" />
+  <circle cx="71.75" cy="70.75" r="23.862499999999997" fill="url(#disc-hub)" id="disc-hub-surface" />
+  <circle cx="71.75" cy="70.75" r="14.5665" fill="url(#hole-edge)" id="disc-hole-rim" />
+  <circle cx="71.75" cy="70.75" r="12.905918999999999" fill="url(#hole-face)" id="disc-hole" />
+  <circle cx="71.75" cy="70.75" r="8.739899999999999" fill="url(#hole-center)" id="disc-hole-center" />
+  <path d="M99.3 69.3Q100.5 68.1 101.7 69.3L120.6 87.9Q122.4 90 119.7 90H111V111.6Q111 114 108.6 114H92.4Q90 114 90 111.6V90H81.3Q78.6 90 80.4 87.9Z" fill="url(#update-arrow)" id="update-arrow-symbol" />
+</svg>

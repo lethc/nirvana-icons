@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Sound Converter</title>
+  <desc id="description">The original green musical note and two blue conversion arrows on a pale beveled tile. Smooth continuous fills preserve the clean contact between the overlapping shapes. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="tile-face" x1="384" y1="80" x2="384" y2="688" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#ecf2fd" />
+      <stop offset="0.03289473684210526" stop-color="#edf4ff" />
+      <stop offset="0.11513157894736842" stop-color="#eaf4fe" />
+      <stop offset="0.27960526315789475" stop-color="#e9f2ff" />
+      <stop offset="0.4440789473684211" stop-color="#e6f2fe" />
+      <stop offset="0.6085526315789473" stop-color="#e5f0ff" />
+      <stop offset="0.7730263157894737" stop-color="#e2f0ff" />
+      <stop offset="0.8552631578947368" stop-color="#e0edff" />
+      <stop offset="0.8881578947368421" stop-color="#dfecfc" />
+      <stop offset="0.9375" stop-color="#d4e5f8" />
+      <stop offset="0.9802631578947368" stop-color="#c5daf0" />
+      <stop offset="1.0" stop-color="#c0d7eb" />
+    </linearGradient>
+    <linearGradient id="tile-rim" x1="384" y1="72" x2="384" y2="696" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#f9fafe" />
+      <stop offset="0.16506410256410256" stop-color="#e6eaed" />
+      <stop offset="0.28525641025641024" stop-color="#d5d9df" />
+      <stop offset="0.44551282051282054" stop-color="#bbc1c6" />
+      <stop offset="0.6057692307692307" stop-color="#a8adb4" />
+      <stop offset="0.7660256410256411" stop-color="#96a0a8" />
+      <stop offset="0.8381410256410257" stop-color="#929ba6" />
+      <stop offset="0.8782051282051282" stop-color="#8b98a1" />
+      <stop offset="0.9262820512820513" stop-color="#88939e" />
+      <stop offset="0.967948717948718" stop-color="#84929e" />
+      <stop offset="1.0" stop-color="#84929f" />
+    </linearGradient>
+    <linearGradient id="tile-side-shading" x1="80" y1="384" x2="688" y2="384" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7898b5" stop-opacity="0.14504" />
+      <stop offset=".082" stop-color="#7898b5" stop-opacity="0.00000" />
+      <stop offset=".918" stop-color="#7898b5" stop-opacity="0.00000" />
+      <stop offset="1" stop-color="#7898b5" stop-opacity="0.14504" />
+    </linearGradient>
+    <linearGradient id="down-blue" x1="390" y1="416" x2="390" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2193dc" />
+      <stop offset="1" stop-color="#0a40b8" />
+    </linearGradient>
+    <linearGradient id="up-blue" x1="508" y1="304" x2="508" y2="488" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7dc9ff" />
+      <stop offset="1" stop-color="#3d8ce6" />
+    </linearGradient>
+    <linearGradient id="note-green" x1="384" y1="162" x2="384" y2="574" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b3c000" />
+      <stop offset="0.5" stop-color="#98b900" />
+      <stop offset="1" stop-color="#7fb500" />
+    </linearGradient>
+  </defs>
+  <g id="tile">
+    <rect x="72" y="72" width="624" height="624" rx="104" fill="url(#tile-rim)" />
+    <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#tile-face)" />
+    <path d="M176 80H192V688H176A96 96 0 0 1 80 592V176A96 96 0 0 1 176 80Z" fill="url(#tile-side-shading)" />
+    <path d="M576 80H592A96 96 0 0 1 688 176V592A96 96 0 0 1 592 688H576Z" fill="url(#tile-side-shading)" />
+  </g>
+  <path d="M352 416H425C440 416 448 425 448 440V496H483C490 496 493 501 487 508L406 593C397 603 383 603 374 594L292 508C286 501 288 496 296 496H328V440C328 425 336 416 352 416Z" fill="url(#down-blue)" id="down-arrow" />
+  <path d="M491 311C501 302 515 302 525 311L605 389C611 395 608 400 602 400H552V465C552 480 544 488 529 488H480C465 488 456 480 456 465V400H415C408 400 405 395 411 389Z" fill="url(#up-blue)" id="up-arrow" />
+  <path d="M474.8000 162.6000C474.5000 162.9000 470.5000 163.6000 465.9000 164.1000C456.7000 165.2000 448.0000 166.3000 435.0000 168.0000C430.3000 168.6000 423.2000 169.6000 419.3000 170.1000C412.3000 171.0000 405.6000 171.8000 389.8000 174.0000C385.8000 174.5000 378.7000 175.4000 374.0000 176.0000C369.3000 176.6000 362.4000 177.5000 358.5000 178.0000C354.7000 178.5000 348.3000 179.3000 344.4000 179.8000C336.5000 180.8000 334.6000 181.6000 331.0000 185.5000L328.5000 188.2000L328.0000 317.8000L327.5000 447.5000L323.5000 447.0000C312.6000 445.6000 291.0000 446.9000 273.0000 449.9000C262.1000 451.8000 245.1000 455.8000 242.8000 457.1000C241.8000 457.6000 240.4000 458.0000 239.6000 458.0000C238.4000 458.0000 232.9000 460.0000 224.0000 463.7000C195.2000 475.7000 173.0000 494.2000 164.0000 513.5000C162.1000 517.5000 161.7000 520.2000 161.7000 527.5000C161.6000 539.0000 163.8000 544.0000 173.0000 553.0000C181.7000 561.5000 194.5000 568.0000 208.5000 570.9000C211.3000 571.5000 215.6000 572.4000 218.2000 573.0000C224.4000 574.3000 256.4000 574.3000 263.2000 572.9000C266.1000 572.3000 271.0000 571.4000 274.0000 570.8000C283.1000 569.0000 298.2000 564.9000 302.5000 563.1000C303.6000 562.6000 306.1000 561.6000 308.0000 561.0000C323.2000 555.6000 339.0000 546.2000 352.3000 534.6000C363.1000 525.2000 372.4000 510.6000 374.9000 499.2000C375.7000 495.4000 376.0000 458.9000 376.0000 371.4000C376.0000 286.9000 376.3000 248.3000 377.1000 246.9000C378.5000 244.3000 381.9000 243.1000 391.0000 241.9000C398.1000 241.0000 403.7000 240.2000 420.3000 238.0000C424.2000 237.5000 430.9000 236.6000 435.0000 236.0000C439.1000 235.4000 445.7000 234.5000 449.5000 234.0000C453.4000 233.5000 459.9000 232.6000 464.0000 232.0000C468.1000 231.4000 474.7000 230.5000 478.5000 230.1000C487.6000 229.0000 490.3000 227.8000 493.4000 223.7000L496.0000 220.3000L496.0000 195.2000L496.0000 170.0000L492.0000 166.0000C488.2000 162.2000 487.7000 162.0000 481.7000 162.0000C478.2000 162.0000 475.1000 162.3000 474.8000 162.6000" fill="url(#note-green)" id="musical-note" />
+</svg>
