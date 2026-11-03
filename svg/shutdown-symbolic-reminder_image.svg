@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" role="img" aria-labelledby="title description">
+  <title id="title">Shutdown Reminder</title>
+  <desc id="description">The original white power mark on the red circular status surface, with a single three-pixel bevel and continuous lighting. Native vector artwork with transparent exterior and no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="status-rim" x1="72" y1="6" x2="72" y2="138" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f28f7c" />
+      <stop offset="0.5" stop-color="#b13a42" />
+      <stop offset="1" stop-color="#770d24" />
+    </linearGradient>
+    <linearGradient id="status-face" x1="72" y1="9" x2="72" y2="135" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fa6c4a" />
+      <stop offset="0.5" stop-color="#e13e3c" />
+      <stop offset="1" stop-color="#c6172e" />
+    </linearGradient>
+    <radialGradient id="status-shade" cx="72" cy="72" r="63" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7b0d2e" stop-opacity="0" />
+      <stop offset="0.68" stop-color="#7b0d2e" stop-opacity="0" />
+      <stop offset="0.8" stop-color="#7b0d2e" stop-opacity="0.025" />
+      <stop offset="0.92" stop-color="#7b0d2e" stop-opacity="0.14" />
+      <stop offset="1" stop-color="#7b0d2e" stop-opacity="0.31" />
+    </radialGradient>
+  </defs>
+  <circle cx="72" cy="72" r="66" fill="url(#status-rim)" id="status-rim-disc" />
+  <circle cx="72" cy="72" r="63" fill="url(#status-face)" id="status-face-disc" />
+  <circle cx="72" cy="72" r="63" fill="url(#status-shade)" />
+  <g id="power-mark" transform="translate(6 6) scale(3)" fill="none">
+    <path d="M14.6021013,10.4065014 C10.8480083,12.8355231 8.36363636,17.0594516 8.36363636,21.8636364 C8.36363636,29.394792 14.4688443,35.5 22,35.5 C29.5311557,35.5 35.6363636,29.394792 35.6363636,21.8636364 C35.6363636,17.0287669 33.1201546,12.7815896 29.3258105,10.3601782" id="power-arc" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <rect id="power-stem" fill="#FFFFFF" x="21" y="6" width="3" height="17" rx="1.5" />
+  </g>
+</svg>
