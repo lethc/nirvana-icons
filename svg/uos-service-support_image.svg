@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">UOS Service Support</title>
+  <desc id="description">A green speech bubble with a headset, face and microphone, retaining the pale glass highlights of the reference. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="rim" x1="384" y1="36" x2="384" y2="732" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#61b499"/><stop offset=".5" stop-color="#218c73"/><stop offset="1" stop-color="#005d55"/>
+    </linearGradient>
+    <linearGradient id="bubble" x1="350" y1="42" x2="410" y2="726" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#008f59"/><stop offset=".62" stop-color="#008969"/><stop offset="1" stop-color="#007c69"/>
+    </linearGradient>
+    <radialGradient id="edge" cx="370" cy="320" r="430" gradientUnits="userSpaceOnUse">
+      <stop offset=".65" stop-color="#003c39" stop-opacity="0"/><stop offset="1" stop-color="#003c39" stop-opacity=".22"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="384" y1="180" x2="384" y2="603" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f4f8f6"/><stop offset=".5" stop-color="#d9eae5"/><stop offset="1" stop-color="#b0d9d0"/>
+    </linearGradient>
+    <linearGradient id="hair-paint" x1="384" y1="220" x2="384" y2="381" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#edf2f0"/><stop offset="1" stop-color="#d1e7df"/>
+    </linearGradient>
+  </defs>
+  <g id="speech-bubble">
+    <path d="M384 36C576 36 732 192 732 384C732 576 576 732 384 732C330 732 279 720 233 699L132 711C109 715 94 700 100 678L119 610C66 549 36 481 36 384C36 192 192 36 384 36Z" fill="url(#rim)"/>
+    <g transform="translate(384 384) scale(.983) translate(-384 -384)">
+      <path d="M384 36C576 36 732 192 732 384C732 576 576 732 384 732C330 732 279 720 233 699L132 711C109 715 94 700 100 678L119 610C66 549 36 481 36 384C36 192 192 36 384 36Z" fill="url(#bubble)"/>
+      <path d="M384 36C576 36 732 192 732 384C732 576 576 732 384 732C330 732 279 720 233 699L132 711C109 715 94 700 100 678L119 610C66 549 36 481 36 384C36 192 192 36 384 36Z" fill="url(#edge)"/>
+    </g>
+  </g>
+  <g id="headset" fill="url(#glass)" stroke="#e6f5ef" stroke-opacity=".8" stroke-width="6">
+    <path d="M201 465V361C201 260 283 178 384 178C485 178 567 260 567 361V465H553V361C553 268 477 192 384 192C291 192 215 268 215 361V465Z"/>
+    <path d="M558 457C547 505 518 545 474 570" fill="none" stroke="#c5e4da" stroke-width="19" stroke-linecap="round"/>
+    <path d="M558 457C547 505 518 545 474 570" fill="none" stroke="#e6f5ef" stroke-opacity=".45" stroke-width="7" stroke-linecap="round"/>
+    <path d="M183 351H180C165 351 153 364 153 380V436C153 452 165 465 180 465H183Z"/>
+    <path d="M201 351C218 351 231 364 231 380V436C231 452 218 465 201 465Z"/>
+    <path d="M567 351C550 351 537 364 537 380V436C537 452 550 465 567 465Z"/>
+    <path d="M585 351H588C603 351 615 364 615 380V436C615 452 603 465 588 465H585Z"/>
+    <circle cx="449" cy="575" r="29"/>
+  </g>
+  <path id="hair" d="M243 371V360C243 282 306 219 384 219C462 219 525 282 525 360V378C447 384 358 357 338 296C329 328 287 358 243 371Z" fill="url(#hair-paint)" stroke="#eaf8f1" stroke-opacity=".9" stroke-width="6"/>
+  <g id="face" fill="url(#glass)" stroke="#d7f2e6" stroke-width="5">
+    <ellipse cx="319" cy="414.5" rx="9.5" ry="17.5"/>
+    <ellipse cx="449" cy="414.5" rx="9.5" ry="17.5"/>
+    <path d="M363 489C373 505 397 505 409 489" fill="none" stroke="#dcefe7" stroke-width="11" stroke-linecap="round"/>
+  </g>
+</svg>

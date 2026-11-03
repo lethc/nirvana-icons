@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">UOS Installation Tool</title>
+  <desc id="description">A white installation case containing a cyan-and-blue U disc and a metal-gray download arrow. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="case-rim" x1="384" y1="72" x2="384" y2="696" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fafcfd"/><stop offset=".45" stop-color="#c8dbe8"/><stop offset="1" stop-color="#8caed6"/>
+    </linearGradient>
+    <linearGradient id="back" x1="384" y1="78" x2="384" y2="354" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/><stop offset=".7" stop-color="#edf6ff"/><stop offset="1" stop-color="#b7d3e9"/>
+    </linearGradient>
+    <linearGradient id="disc-rim" x1="280" y1="133" x2="498" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7aeedc"/><stop offset="1" stop-color="#475e9c"/>
+    </linearGradient>
+    <linearGradient id="disc" x1="282" y1="140" x2="496" y2="373" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00e2c4"/><stop offset="1" stop-color="#3057ee"/>
+    </linearGradient>
+    <linearGradient id="u" x1="384" y1="198" x2="384" y2="372" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#c0e0fc"/>
+    </linearGradient>
+    <linearGradient id="front" x1="384" y1="354" x2="384" y2="690" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff"/><stop offset=".75" stop-color="#edf6ff"/><stop offset="1" stop-color="#c4dcef"/>
+    </linearGradient>
+    <radialGradient id="edge" cx="384" cy="425" r="370" gradientUnits="userSpaceOnUse">
+      <stop offset=".66" stop-color="#6d9cbe" stop-opacity="0"/><stop offset="1" stop-color="#6d9cbe" stop-opacity=".16"/>
+    </radialGradient>
+    <linearGradient id="arrow" x1="387" y1="426" x2="387" y2="615" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#80929f"/><stop offset="1" stop-color="#3d5a69"/>
+    </linearGradient>
+    <clipPath id="case-clip"><rect x="78" y="78" width="612" height="612" rx="92"/></clipPath>
+  </defs>
+  <g id="installation-case">
+    <rect x="72" y="72" width="624" height="624" rx="98" fill="url(#case-rim)"/>
+    <g clip-path="url(#case-clip)">
+      <rect x="78" y="78" width="612" height="612" rx="92" fill="url(#back)"/>
+      <circle cx="384" cy="351" r="231" fill="url(#disc-rim)"/>
+      <circle cx="384" cy="351" r="225" fill="url(#disc)"/>
+      <path id="letter-u" d="M306 216V292C306 336 340 372 384 372C428 372 462 336 462 292V216" fill="none" stroke="url(#u)" stroke-width="36" stroke-linecap="round"/>
+      <path d="M72 348H696V354H72Z" fill="#9bb2bf"/>
+      <path d="M78 354H690V594C690 655 655 690 594 690H174C113 690 78 655 78 594Z" fill="url(#front)"/>
+      <path d="M78 354H690V594C690 655 655 690 594 690H174C113 690 78 655 78 594Z" fill="url(#edge)"/>
+    </g>
+  </g>
+  <path id="download-arrow" d="M354 426H420Q432 426 432 438V510H461C473 510 479 521 471 531L404 606C395 617 379 618 370 606L304 531C296 521 300 510 312 510H342V438Q342 426 354 426Z" fill="url(#arrow)"/>
+</svg>

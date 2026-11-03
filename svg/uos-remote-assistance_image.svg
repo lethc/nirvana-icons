@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">UOS Remote Assistance</title>
+  <desc id="description">A blue desktop monitor with a translucent window and a green circular pointer badge. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="frame" x1="378" y1="84" x2="378" y2="594" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#747474"/><stop offset="1" stop-color="#252525"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="378" y1="114" x2="378" y2="564" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#007298"/><stop offset="1" stop-color="#001bd2"/>
+    </linearGradient>
+    <linearGradient id="stand" x1="378" y1="594" x2="378" y2="672" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2b2b2b"/><stop offset="1" stop-color="#242424"/>
+    </linearGradient>
+    <linearGradient id="foot-rim" x1="378" y1="642" x2="378" y2="672" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#646464"/><stop offset="1" stop-color="#232323"/>
+    </linearGradient>
+    <linearGradient id="foot" x1="378" y1="647" x2="378" y2="667" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4a4a4a"/><stop offset="1" stop-color="#313131"/>
+    </linearGradient>
+    <linearGradient id="window" x1="375" y1="246" x2="375" y2="474" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5a96cc"/><stop offset="1" stop-color="#3454d1"/>
+    </linearGradient>
+    <linearGradient id="badge-rim" x1="470" y1="384" x2="644" y2="714" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#aeed7e"/><stop offset="1" stop-color="#117f88"/>
+    </linearGradient>
+    <linearGradient id="badge" x1="470" y1="400" x2="644" y2="698" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8de53d"/><stop offset="1" stop-color="#0a8e9b"/>
+    </linearGradient>
+    <linearGradient id="pointer" x1="566" y1="478" x2="580" y2="625" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f6fcf3"/><stop offset="1" stop-color="#b5ded1"/>
+    </linearGradient>
+  </defs>
+  <g id="monitor">
+    <path d="M318 588H438V650H318Z" fill="url(#stand)"/>
+    <rect x="270" y="642" width="216" height="30" rx="15" fill="url(#foot-rim)"/>
+    <rect x="276" y="647" width="204" height="20" rx="10" fill="url(#foot)"/>
+    <rect x="48" y="84" width="660" height="510" rx="52" fill="url(#frame)"/>
+    <rect x="54" y="90" width="648" height="498" rx="46" fill="#383838"/>
+    <rect x="78" y="114" width="600" height="450" rx="16" fill="url(#screen)"/>
+  </g>
+  <g id="remote-window">
+    <path d="M208 216H542C558 216 570 230 570 246H180C180 230 192 216 208 216Z" fill="#b6d0e5"/>
+    <path d="M180 246H570V446C570 462 558 474 542 474H208C192 474 180 462 180 446Z" fill="url(#window)"/>
+    <g fill="#c3d9f5" fill-opacity=".23">
+      <rect x="318" y="276" width="48" height="30" rx="13"/>
+      <rect x="396" y="276" width="48" height="30" rx="13"/>
+      <rect x="474" y="276" width="48" height="30" rx="13"/>
+      <rect x="318" y="336" width="48" height="30" rx="13"/>
+      <rect x="396" y="336" width="48" height="30" rx="13"/>
+      <rect x="474" y="336" width="48" height="30" rx="13"/>
+      <rect x="318" y="402" width="48" height="30" rx="13"/>
+      <rect x="396" y="402" width="48" height="30" rx="13"/>
+    </g>
+  </g>
+  <g id="pointer-badge">
+    <circle cx="557" cy="549" r="165" fill="url(#badge-rim)"/>
+    <circle cx="557" cy="549" r="159" fill="url(#badge)"/>
+    <path d="M517 456C507 449 497 458 499 469L507 632Q507 644 520 644L607 642Q615 642 619 635L660 564C664 557 661 550 655 546Z" fill="#26875f"/>
+    <path d="M516 465L652 552Q656 555 653 560L607 632Q606 634 602 634L522 636Q516 636 516 630L506 469Q506 459 516 465Z" fill="#fff"/>
+    <path d="M518 478L641 558L601 623L526 625Z" fill="url(#pointer)"/>
+  </g>
+</svg>
