@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">QML Document</title>
+  <desc id="description">A folded document with cyan braces and semicolon, and a blue footer with QML lettering drawn as paths. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="page-rim" x1="384" y1="42" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset=".4" stop-color="#e3e8ef" />
+      <stop offset="1" stop-color="#9caac2" />
+    </linearGradient>
+    <linearGradient id="page" x1="384" y1="42" x2="384" y2="714" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset=".78" stop-color="#f0f7ff" />
+      <stop offset=".95" stop-color="#edf4ff" />
+      <stop offset="1" stop-color="#e1ecff" />
+    </linearGradient>
+    <radialGradient id="fold-shadow" cx="538" cy="174" r="90" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78849d" stop-opacity=".08" />
+      <stop offset=".5" stop-color="#78849d" stop-opacity=".04" />
+      <stop offset="1" stop-color="#78849d" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="fold" x1="520" y1="80" x2="600" y2="216" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset="1" stop-color="#fafbfd" />
+    </linearGradient>
+    <clipPath id="page-clip">
+      <path d="M174 42H486L660 216V660Q660 726 594 726H174Q108 726 108 660V108Q108 42 174 42Z" />
+    </clipPath>
+    <linearGradient id="fold-bevel" x1="486" y1="42" x2="660" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" />
+      <stop offset=".22" stop-color="#fafbfd" />
+      <stop offset=".56" stop-color="#f4f6fa" />
+      <stop offset="1" stop-color="#e8edf4" />
+    </linearGradient>
+    <linearGradient id="qml-blue" x1="384" y1="219" x2="384" y2="495" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00b8e9" />
+      <stop offset="1" stop-color="#0074c7" />
+    </linearGradient>
+    <linearGradient id="footer-rim" x1="384" y1="540" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00a0c2" />
+      <stop offset="1" stop-color="#0068ac" />
+    </linearGradient>
+    <linearGradient id="footer-face" x1="384" y1="540" x2="384" y2="714" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00bdef" />
+      <stop offset="1" stop-color="#008de3" />
+    </linearGradient>
+  </defs>
+  <g id="document">
+    <path d="M174 42H486L660 216V660Q660 726 594 726H174Q108 726 108 660V108Q108 42 174 42Z" fill="url(#page-rim)" />
+    <path d="M174 42H486L648 216V654Q648 714 588 714H180Q120 714 120 654V108Q120 42 174 42Z" fill="url(#page)" />
+    <path d="M448 42H486L660 216V264H534C485 264 448 220 448 174Z" fill="url(#fold-shadow)" clip-path="url(#page-clip)" />
+    <path id="fold-diagonal-rim" d="M486 42L660 216H534C507 216 486 195 486 168Z" fill="url(#fold-bevel)" />
+    <path id="folded-corner" d="M486 54L648 216H534C507 216 486 195 486 168Z" fill="url(#fold)" />
+  </g>
+  <g id="qml-braces" fill="none" stroke="url(#qml-blue)" stroke-width="30" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M309 234C274 245 254 260 260 284L265 302C271 328 246 344 219 353V360C247 370 271 384 265 410L260 429C253 454 277 471 309 480" fill="none" />
+    <path d="M309 234C274 245 254 260 260 284L265 302C271 328 246 344 219 353V360C247 370 271 384 265 410L260 429C253 454 277 471 309 480" fill="none" transform="translate(756 0) scale(-1 1)" />
+  </g>
+  <circle id="semicolon-dot" cx="378" cy="309" r="30" fill="url(#qml-blue)" />
+  <path d="M378 369C395 369 408 382 408 399C408 404 406 412 404 421L393 459L387 438Q385 429 378 429C361 429 348 416 348 399C348 382 361 369 378 369Z" fill="url(#qml-blue)" id="semicolon-tail" />
+  <g id="footer">
+    <path d="M108 540H660V660Q660 726 594 726H174Q108 726 108 660Z" fill="url(#footer-rim)" />
+    <path d="M120 540H648V654Q648 714 588 714H180Q120 714 120 654Z" fill="url(#footer-face)" />
+  </g>
+  <g id="qml-lettering" fill="#fff">
+    <path d="M340 626C340 655 326 673 304 675C312 686 322 685 340 682L344 696C320 700 303 690 292 674C269 671 258 654 258 627C258 596 273 578 299 578C325 578 340 596 340 626ZM322 626C322 605 315 594 299 594C283 594 276 605 276 626C276 648 284 660 299 660C314 660 322 648 322 626Z" fill="#fff" id="letter-q" fill-rule="evenodd" />
+    <path d="M354 580H375L397 646L418 580H439V672H422V602L406 661H388L371 602V672H354Z" fill="#fff" id="letter-m" />
+    <path d="M458 580H477V656H514V672H458Z" fill="#fff" id="letter-l" />
+  </g>
+</svg>

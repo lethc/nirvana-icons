@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">PO Translation Document</title>
+  <desc id="description">A folded white document with the original blue flag and subtly shaded inset edges. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="page-rim" x1="384" y1="42" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset=".4" stop-color="#e3e8ef" />
+      <stop offset="1" stop-color="#9caac2" />
+    </linearGradient>
+    <linearGradient id="page" x1="384" y1="42" x2="384" y2="714" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset=".78" stop-color="#f0f7ff" />
+      <stop offset=".95" stop-color="#edf4ff" />
+      <stop offset="1" stop-color="#e1ecff" />
+    </linearGradient>
+    <radialGradient id="fold-shadow" cx="538" cy="174" r="90" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78849d" stop-opacity=".08" />
+      <stop offset=".5" stop-color="#78849d" stop-opacity=".04" />
+      <stop offset="1" stop-color="#78849d" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="fold" x1="520" y1="80" x2="600" y2="216" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset="1" stop-color="#fafbfd" />
+    </linearGradient>
+    <clipPath id="page-clip">
+      <path d="M174 42H486L660 216V660Q660 726 594 726H174Q108 726 108 660V108Q108 42 174 42Z" />
+    </clipPath>
+    <linearGradient id="fold-bevel" x1="486" y1="42" x2="660" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" />
+      <stop offset=".22" stop-color="#fafbfd" />
+      <stop offset=".56" stop-color="#f4f6fa" />
+      <stop offset="1" stop-color="#e8edf4" />
+    </linearGradient>
+    <linearGradient id="flag-pole-paint" x1="384" y1="276" x2="384" y2="564" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5e9be3" />
+      <stop offset="1" stop-color="#206dd4" />
+    </linearGradient>
+    <linearGradient id="flag-face" x1="384" y1="288" x2="384" y2="456" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#609ee8" />
+      <stop offset="1" stop-color="#377fe4" />
+    </linearGradient>
+    <linearGradient id="flag-left-edge" x1="282" y1="288" x2="304" y2="288" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#174c98" stop-opacity=".11" />
+      <stop offset="1" stop-color="#174c98" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="flag-right-edge" x1="510" y1="288" x2="488" y2="288" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#174c98" stop-opacity=".11" />
+      <stop offset="1" stop-color="#174c98" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="flag-bottom-edge" x1="384" y1="456" x2="384" y2="434" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#174c98" stop-opacity=".11" />
+      <stop offset="1" stop-color="#174c98" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <g id="document">
+    <path d="M174 42H486L660 216V660Q660 726 594 726H174Q108 726 108 660V108Q108 42 174 42Z" fill="url(#page-rim)" />
+    <path d="M174 42H486L648 216V654Q648 714 588 714H180Q120 714 120 654V108Q120 42 174 42Z" fill="url(#page)" />
+    <path d="M448 42H486L660 216V264H534C485 264 448 220 448 174Z" fill="url(#fold-shadow)" clip-path="url(#page-clip)" />
+    <path id="fold-diagonal-rim" d="M486 42L660 216H534C507 216 486 195 486 168Z" fill="url(#fold-bevel)" />
+    <path id="folded-corner" d="M486 54L648 216H534C507 216 486 195 486 168Z" fill="url(#fold)" />
+  </g>
+  <rect id="flag-pole" x="258" y="276" width="24" height="288" fill="url(#flag-pole-paint)" />
+  <rect id="flag-cloth" x="282" y="288" width="228" height="168" fill="url(#flag-face)" />
+  <rect x="282" y="288" width="22" height="168" fill="url(#flag-left-edge)" />
+  <rect x="488" y="288" width="22" height="168" fill="url(#flag-right-edge)" />
+  <rect x="282" y="434" width="228" height="22" fill="url(#flag-bottom-edge)" />
+</svg>

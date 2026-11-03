@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Nim Document</title>
+  <desc id="description">A folded white document with the orange Nim crown and a matching footer whose NIM letters are paths. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="page-rim" x1="384" y1="42" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset=".4" stop-color="#e3e8ef" />
+      <stop offset="1" stop-color="#9caac2" />
+    </linearGradient>
+    <linearGradient id="page" x1="384" y1="42" x2="384" y2="714" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset=".78" stop-color="#f0f7ff" />
+      <stop offset=".95" stop-color="#edf4ff" />
+      <stop offset="1" stop-color="#e1ecff" />
+    </linearGradient>
+    <radialGradient id="fold-shadow" cx="538" cy="174" r="90" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78849d" stop-opacity=".08" />
+      <stop offset=".5" stop-color="#78849d" stop-opacity=".04" />
+      <stop offset="1" stop-color="#78849d" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="fold" x1="520" y1="80" x2="600" y2="216" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset="1" stop-color="#fafbfd" />
+    </linearGradient>
+    <clipPath id="page-clip">
+      <path d="M174 42H486L660 216V660Q660 726 594 726H174Q108 726 108 660V108Q108 42 174 42Z" />
+    </clipPath>
+    <linearGradient id="fold-bevel" x1="486" y1="42" x2="660" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" />
+      <stop offset=".22" stop-color="#fafbfd" />
+      <stop offset=".56" stop-color="#f4f6fa" />
+      <stop offset="1" stop-color="#e8edf4" />
+    </linearGradient>
+    <linearGradient id="nim-orange" x1="384" y1="290" x2="384" y2="504" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffa344" />
+      <stop offset="1" stop-color="#ef6813" />
+    </linearGradient>
+    <linearGradient id="footer-rim" x1="384" y1="540" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d98d40" />
+      <stop offset="1" stop-color="#b95719" />
+    </linearGradient>
+    <linearGradient id="footer-face" x1="384" y1="540" x2="384" y2="714" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffa343" />
+      <stop offset="1" stop-color="#f36e16" />
+    </linearGradient>
+  </defs>
+  <g id="document">
+    <path d="M174 42H486L660 216V660Q660 726 594 726H174Q108 726 108 660V108Q108 42 174 42Z" fill="url(#page-rim)" />
+    <path d="M174 42H486L648 216V654Q648 714 588 714H180Q120 714 120 654V108Q120 42 174 42Z" fill="url(#page)" />
+    <path d="M448 42H486L660 216V264H534C485 264 448 220 448 174Z" fill="url(#fold-shadow)" clip-path="url(#page-clip)" />
+    <path id="fold-diagonal-rim" d="M486 42L660 216H534C507 216 486 195 486 168Z" fill="url(#fold-bevel)" />
+    <path id="folded-corner" d="M486 54L648 216H534C507 216 486 195 486 168Z" fill="url(#fold)" />
+  </g>
+  <g id="nim-crown" fill="url(#nim-orange)">
+    <path d="M228 333L248 341L273 325L288 300L310 315C329 310 346 309 361 309L385 290L407 309C426 309 444 310 460 315L482 299L496 325L519 341L540 334C530 365 517 385 499 395C480 370 436 356 384 356C332 356 290 368 270 395C251 383 239 363 228 333Z" fill="url(#nim-orange)" />
+    <path d="M240 385C266 417 287 430 323 435L384 404L446 436C480 431 506 417 530 385L500 454C474 484 431 504 384 504C336 504 295 486 269 454Z" fill="url(#nim-orange)" />
+  </g>
+  <g id="footer">
+    <path d="M108 540H660V660Q660 726 594 726H174Q108 726 108 660Z" fill="url(#footer-rim)" />
+    <path d="M120 540H648V654Q648 714 588 714H180Q120 714 120 654Z" fill="url(#footer-face)" />
+  </g>
+  <g id="nim-lettering" fill="#fff">
+    <path d="M279 592H298L334 661L332 592H349V684H330L294 615L297 684H279Z" fill="#fff" id="letter-n" />
+    <path d="M369 592H387V684H369Z" fill="#fff" id="letter-i" />
+    <path d="M407 592H427L449 653L471 592H491V684H474V615L456 675H441L424 615V684H407Z" fill="#fff" id="letter-m" />
+  </g>
+</svg>
