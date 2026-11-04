@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" role="img" aria-labelledby="title description">
+  <title id="title">Wireless Disabled Notification</title>
+  <desc id="description">The original white network notification symbol, preserving its smooth native curves, internal cutouts and rounded ends, over one beveled colored disc with continuous lighting. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="notification-rim" x1="72" y1="6" x2="72" y2="138" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#f1907e" />
+      <stop offset="0.14393939393939395" stop-color="#e27c73" />
+      <stop offset="0.29545454545454547" stop-color="#cf6565" />
+      <stop offset="0.44696969696969696" stop-color="#ba4e55" />
+      <stop offset="0.5984848484848485" stop-color="#a73846" />
+      <stop offset="0.75" stop-color="#932336" />
+      <stop offset="0.9015151515151515" stop-color="#810f26" />
+      <stop offset="1.0" stop-color="#770d1d" />
+    </linearGradient>
+    <linearGradient id="notification-face" x1="72" y1="9" x2="72" y2="135" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#f76a4a" />
+      <stop offset="0.16666666666666666" stop-color="#f05c45" />
+      <stop offset="0.40476190476190477" stop-color="#e6473f" />
+      <stop offset="0.6428571428571429" stop-color="#db3139" />
+      <stop offset="0.8412698412698413" stop-color="#d01e33" />
+      <stop offset="1.0" stop-color="#b91a2e" />
+    </linearGradient>
+    <radialGradient id="notification-shade" cx="72" cy="60.200853579701" r="84" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.874378724004671 0 0 1 9.04473187166369 0)">
+      <stop offset="0" stop-color="#7b0d2e" stop-opacity="0.0" />
+      <stop offset="0.65" stop-color="#7b0d2e" stop-opacity="0.0" />
+      <stop offset="0.7" stop-color="#7b0d2e" stop-opacity="0.016326530612244858" />
+      <stop offset="0.75" stop-color="#7b0d2e" stop-opacity="0.06530612244897956" />
+      <stop offset="0.8" stop-color="#7b0d2e" stop-opacity="0.14693877551020412" />
+      <stop offset="0.85" stop-color="#7b0d2e" stop-opacity="0.2612244897959182" />
+      <stop offset="0.9" stop-color="#7b0d2e" stop-opacity="0.4081632653061224" />
+      <stop offset="0.95" stop-color="#7b0d2e" stop-opacity="0.587755102040816" />
+      <stop offset="1" stop-color="#7b0d2e" stop-opacity="0.7999999999999999" />
+    </radialGradient>
+  </defs>
+  <ellipse cx="72" cy="72" rx="66" ry="66" fill="url(#notification-rim)" id="disc-bevel" />
+  <ellipse cx="72" cy="72" rx="63" ry="63" fill="url(#notification-face)" id="disc-face" />
+  <ellipse cx="72" cy="72" rx="63" ry="63" fill="url(#notification-shade)" />
+  <g id="network-symbol" transform="matrix(2.980678776060393 0 0 3.0000827609037493 -0.9979317855412049 -0.6710047173715168)" fill-rule="evenodd">
+    <ellipse cx="23.987" cy="28.437" rx="1.58" ry="1.58" fill="#fff" />
+    <path d="M38.728,20.577c-3.107-3.31-7.026-5.423-11.271-6.176c0.001,0.038,0.011,0.074,0.011,0.113v1.915  c3.378,0.68,6.51,2.348,9.104,4.856L24.001,33.889L11.44,21.273c2.585-2.494,5.702-4.155,9.065-4.837v-1.923  c0-0.037,0.01-0.071,0.011-0.108c-4.235,0.758-8.143,2.869-11.243,6.172c-0.319,0.34-0.428,0.849-0.102,1.214l14.121,14.221  c0.188,0.188,0.442,0.294,0.709,0.294c0.266,0,0.521-0.105,0.708-0.294c0,0,13.966-14.007,13.975-14.015  C39.088,21.617,39.108,20.981,38.728,20.577z" fill="#fff" />
+    <path d="M24.095,25.48h-0.216c-0.755,0-1.373-0.618-1.373-1.373V13.513c0-0.755,0.618-1.373,1.373-1.373  h0.216c0.755,0,1.373,0.618,1.373,1.373v10.593C25.468,24.862,24.85,25.48,24.095,25.48z" fill="#fff" />
+  </g>
+</svg>

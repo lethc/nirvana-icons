@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" role="img" aria-labelledby="title description">
+  <title id="title">Local Wired Network Notification</title>
+  <desc id="description">The original white network notification symbol, preserving its smooth native curves, internal cutouts and rounded ends, over one beveled colored disc with continuous lighting. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="notification-rim" x1="72" y1="6" x2="72" y2="138" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#f29c6d" />
+      <stop offset="0.14393939393939395" stop-color="#e48764" />
+      <stop offset="0.29545454545454547" stop-color="#d36d59" />
+      <stop offset="0.44696969696969696" stop-color="#c0544b" />
+      <stop offset="0.5984848484848485" stop-color="#ad3c40" />
+      <stop offset="0.75" stop-color="#9b2531" />
+      <stop offset="0.9015151515151515" stop-color="#891023" />
+      <stop offset="1.0" stop-color="#800e19" />
+    </linearGradient>
+    <linearGradient id="notification-face" x1="72" y1="9" x2="72" y2="135" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#f37629" />
+      <stop offset="0.16666666666666666" stop-color="#ee6422" />
+      <stop offset="0.40476190476190477" stop-color="#e5491a" />
+      <stop offset="0.6428571428571429" stop-color="#db2a13" />
+      <stop offset="0.8412698412698413" stop-color="#d21a0d" />
+      <stop offset="1.0" stop-color="#bb1929" />
+    </linearGradient>
+    <radialGradient id="notification-shade" cx="72" cy="64.28336599673577" r="84" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.909791746107314 0 0 1 6.494994280273396 0)">
+      <stop offset="0" stop-color="#7d1900" stop-opacity="0.0" />
+      <stop offset="0.65" stop-color="#7d1900" stop-opacity="0.0" />
+      <stop offset="0.7" stop-color="#7d1900" stop-opacity="0.016326530612119482" />
+      <stop offset="0.75" stop-color="#7d1900" stop-opacity="0.06530612244847807" />
+      <stop offset="0.8" stop-color="#7d1900" stop-opacity="0.14693877550907575" />
+      <stop offset="0.85" stop-color="#7d1900" stop-opacity="0.2612244897939123" />
+      <stop offset="0.9" stop-color="#7d1900" stop-opacity="0.4081632653029881" />
+      <stop offset="0.95" stop-color="#7d1900" stop-opacity="0.5877551020363025" />
+      <stop offset="1" stop-color="#7d1900" stop-opacity="0.7999999999938566" />
+    </radialGradient>
+  </defs>
+  <ellipse cx="72" cy="72" rx="66" ry="66" fill="url(#notification-rim)" id="disc-bevel" />
+  <ellipse cx="72" cy="72" rx="63" ry="63" fill="url(#notification-face)" id="disc-face" />
+  <ellipse cx="72" cy="72" rx="63" ry="63" fill="url(#notification-shade)" />
+  <g id="network-symbol" transform="matrix(2.955555555555554 0 0 2.955719762209013 0.8405666666666889 -2.0440496694261014)" fill-rule="evenodd">
+    <path d="M20.998,23.142c-0.358,0.05-0.697,0.224-0.943,0.488l-2.232,2.227    c-0.3,0.291-0.481,0.699-0.489,1.115v2.227c0,0.01,0,0.023,0,0.035l-4.179,4.124c-0.438,0.437-0.438,1.165,0,1.602    c0.439,0.434,1.168,0.434,1.606,0l4.177-4.16h2.234c0.416-0.011,0.826-0.189,1.117-0.488l2.231-2.227    c0.574-0.592,0.574-1.639,0-2.228l-2.231-2.227C21.958,23.288,21.471,23.103,20.998,23.142z" fill="#fff" />
+    <path d="M27.159,24.93c0.356-0.05,0.694-0.225,0.942-0.487l2.231-2.227c0.302-0.291,0.481-0.7,0.489-1.115    v-2.228c0-0.011,0-0.023,0-0.033l4.177-4.127c0.438-0.435,0.438-1.165,0-1.6c-0.438-0.435-1.167-0.435-1.606,0l-4.177,4.159    h-2.231c-0.416,0.01-0.827,0.19-1.117,0.49l-2.233,2.226c-0.574,0.591-0.574,1.639,0,2.229l2.233,2.227    C26.197,24.785,26.684,24.97,27.159,24.93z" fill="#fff" />
+    <path d="M30.63,35.285L30.63,35.285c-0.518,0-0.938-0.42-0.938-0.938v0c0-0.518,0.42-0.937,0.938-0.937h0   c0.518,0,0.937,0.42,0.937,0.937v0C31.567,34.865,31.148,35.285,30.63,35.285z" fill="#fff" />
+    <path d="M30.72,31.498h-0.251c-0.448,0-0.812-0.363-0.812-0.812v-4.001c0-0.448,0.363-0.812,0.812-0.812   h0.251c0.448,0,0.812,0.363,0.812,0.812v4.001C31.532,31.135,31.168,31.498,30.72,31.498z" fill="#fff" />
+  </g>
+</svg>

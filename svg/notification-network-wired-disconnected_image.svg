@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" role="img" aria-labelledby="title description">
+  <title id="title">Wired Disconnected Notification</title>
+  <desc id="description">The original white network notification symbol, preserving its smooth native curves, internal cutouts and rounded ends, over one beveled colored disc with continuous lighting. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="notification-rim" x1="72" y1="6" x2="72" y2="138" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#f1907e" />
+      <stop offset="0.14393939393939395" stop-color="#e27c73" />
+      <stop offset="0.29545454545454547" stop-color="#cf6565" />
+      <stop offset="0.44696969696969696" stop-color="#ba4e55" />
+      <stop offset="0.5984848484848485" stop-color="#a73846" />
+      <stop offset="0.75" stop-color="#932336" />
+      <stop offset="0.9015151515151515" stop-color="#810f26" />
+      <stop offset="1.0" stop-color="#770d1d" />
+    </linearGradient>
+    <linearGradient id="notification-face" x1="72" y1="9" x2="72" y2="135" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#f76a4a" />
+      <stop offset="0.16666666666666666" stop-color="#f05c45" />
+      <stop offset="0.40476190476190477" stop-color="#e6473f" />
+      <stop offset="0.6428571428571429" stop-color="#db3139" />
+      <stop offset="0.8412698412698413" stop-color="#d01e33" />
+      <stop offset="1.0" stop-color="#b91a2e" />
+    </linearGradient>
+    <radialGradient id="notification-shade" cx="72" cy="60.200853579701" r="84" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.874378724004671 0 0 1 9.04473187166369 0)">
+      <stop offset="0" stop-color="#7b0d2e" stop-opacity="0.0" />
+      <stop offset="0.65" stop-color="#7b0d2e" stop-opacity="0.0" />
+      <stop offset="0.7" stop-color="#7b0d2e" stop-opacity="0.016326530612244858" />
+      <stop offset="0.75" stop-color="#7b0d2e" stop-opacity="0.06530612244897956" />
+      <stop offset="0.8" stop-color="#7b0d2e" stop-opacity="0.14693877551020412" />
+      <stop offset="0.85" stop-color="#7b0d2e" stop-opacity="0.2612244897959182" />
+      <stop offset="0.9" stop-color="#7b0d2e" stop-opacity="0.4081632653061224" />
+      <stop offset="0.95" stop-color="#7b0d2e" stop-opacity="0.587755102040816" />
+      <stop offset="1" stop-color="#7b0d2e" stop-opacity="0.7999999999999999" />
+    </radialGradient>
+  </defs>
+  <ellipse cx="72" cy="72" rx="66" ry="66" fill="url(#notification-rim)" id="disc-bevel" />
+  <ellipse cx="72" cy="72" rx="63" ry="63" fill="url(#notification-face)" id="disc-face" />
+  <ellipse cx="72" cy="72" rx="63" ry="63" fill="url(#notification-shade)" />
+  <g id="network-symbol" transform="matrix(3.1333333333333324 0 0 3.133507417078727 -3.1482999999999848 -6.2045696983165755)" fill-rule="evenodd">
+    <path d="m 20.905,23.106 c -0.358,0.05 -0.697,0.224 -0.943,0.488 l -2.232,2.227 c -0.3,0.291 -0.481,0.699 -0.489,1.115 v 2.227 c 0,0.01 0,0.023 0,0.035 l -4.179,4.124 c -0.438,0.437 -0.438,1.165 0,1.602 0.439,0.434 1.168,0.434 1.606,0 l 4.177,-4.16 h 2.234 c 0.416,-0.011 0.826,-0.189 1.117,-0.488 l 2.231,-2.227 c 0.574,-0.592 0.574,-1.639 0,-2.228 l -2.231,-2.227 c -0.331,-0.342 -0.818,-0.527 -1.291,-0.488 z" fill="#fff" />
+    <path d="m 27.066,24.894 c 0.356,-0.05 0.694,-0.225 0.942,-0.487 l 2.231,-2.227 c 0.302,-0.291 0.481,-0.7 0.489,-1.115 v -2.228 c 0,-0.011 0,-0.023 0,-0.033 l 4.177,-4.127 c 0.438,-0.435 0.438,-1.165 0,-1.6 -0.438,-0.435 -1.167,-0.435 -1.606,0 l -4.178,4.159 H 26.89 c -0.416,0.01 -0.827,0.19 -1.117,0.49 l -2.233,2.226 c -0.574,0.591 -0.574,1.639 0,2.229 l 2.233,2.227 c 0.331,0.342 0.818,0.527 1.293,0.486 z" fill="#fff" />
+    <path d="m 30.946,31.48 2.143,-2.143 c 0.367,-0.367 0.367,-0.963 0,-1.33 -0.367,-0.367 -0.963,-0.367 -1.33,0 l -2.143,2.143 -2.143,-2.143 c -0.367,-0.367 -0.963,-0.367 -1.33,0 -0.367,0.367 -0.367,0.963 0,1.33 l 2.143,2.143 -2.143,2.143 c -0.367,0.367 -0.367,0.963 0,1.33 0.184,0.184 0.425,0.275 0.665,0.275 0.24,0 0.481,-0.092 0.665,-0.275 l 2.143,-2.143 2.143,2.143 c 0.184,0.184 0.425,0.275 0.665,0.275 0.24,0 0.481,-0.092 0.665,-0.275 0.367,-0.367 0.367,-0.963 0,-1.33 L 30.946,31.48 z" fill="#fff" />
+  </g>
+</svg>
