@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" role="img" aria-labelledby="title description">
+  <title id="title">Bluetooth Error Notification</title>
+  <desc id="description">The original white notification symbol, retaining its native curves, rounded ends and genuine internal cutouts, on one smoothly illuminated beveled disc. No bitmap content or artificial contour layers. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="notification-rim" x1="72" y1="6" x2="72" y2="138" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#f29c6d" />
+      <stop offset="0.14393939393939395" stop-color="#e48764" />
+      <stop offset="0.29545454545454547" stop-color="#d36d59" />
+      <stop offset="0.44696969696969696" stop-color="#c0544b" />
+      <stop offset="0.5984848484848485" stop-color="#ad3c40" />
+      <stop offset="0.75" stop-color="#9b2531" />
+      <stop offset="0.9015151515151515" stop-color="#891023" />
+      <stop offset="1.0" stop-color="#800e19" />
+    </linearGradient>
+    <linearGradient id="notification-face" x1="72" y1="9" x2="72.0" y2="135.0" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#f37629" />
+      <stop offset="0.16666666666666666" stop-color="#ee6422" />
+      <stop offset="0.40476190476190477" stop-color="#e5491a" />
+      <stop offset="0.6428571428571429" stop-color="#db2a13" />
+      <stop offset="0.8412698412698413" stop-color="#d21a0d" />
+      <stop offset="1.0" stop-color="#bb1929" />
+    </linearGradient>
+    <radialGradient id="notification-shade" cx="72" cy="64.28336599673577" r="84" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.909791746107314 0 0 1 6.494994280273396 0)">
+      <stop offset="0" stop-color="#7d1900" stop-opacity="0.0" />
+      <stop offset="0.65" stop-color="#7d1900" stop-opacity="0.0" />
+      <stop offset="0.7" stop-color="#7d1900" stop-opacity="0.016326530612119482" />
+      <stop offset="0.75" stop-color="#7d1900" stop-opacity="0.06530612244847807" />
+      <stop offset="0.8" stop-color="#7d1900" stop-opacity="0.14693877550907575" />
+      <stop offset="0.85" stop-color="#7d1900" stop-opacity="0.2612244897939123" />
+      <stop offset="0.9" stop-color="#7d1900" stop-opacity="0.4081632653029881" />
+      <stop offset="0.95" stop-color="#7d1900" stop-opacity="0.5877551020363025" />
+      <stop offset="1" stop-color="#7d1900" stop-opacity="0.7999999999938566" />
+    </radialGradient>
+  </defs>
+  <ellipse cx="72" cy="72" rx="66" ry="66" fill="url(#notification-rim)" id="disc-bevel" />
+  <ellipse cx="72" cy="72" rx="63" ry="63" fill="url(#notification-face)" id="disc-face" />
+  <ellipse cx="72" cy="72" rx="63" ry="63" fill="url(#notification-shade)" />
+  <g id="network-symbol" transform="matrix(2.972287121641042 0 0 2.947390287156644 3.118892980427738 -1.6560711104380132)" fill-rule="evenodd">
+    <path d="M23.0400 25.9980C22.4870 25.9980 22.0400 25.5510 22.0400 24.9980L22.0400 17.9980C22.0400 17.4450 22.4870 16.9980 23.0400 16.9980C23.5930 16.9980 24.0400 17.4450 24.0400 17.9980L24.0400 24.9980C24.0400 25.5510 23.5930 25.9980 23.0400 25.9980Z" fill="#fff" />
+    <path d="M34.5470 17.1440L23.5140 11.1100C23.2230 10.9500 22.8270 10.9580 22.5420 11.1260C22.2580 11.2950 22.0400 11.6020 22.0400 11.9330L22.0400 14.1410C22.3620 14.0570 22.6930 13.9990 23.0400 13.9990C23.3870 13.9990 23.7180 14.0570 24.0400 14.1410L24.0400 13.5140L32.1820 17.9670L27.0400 20.7790L27.0400 22.8950L34.5470 18.7890C34.8480 18.6250 35.0340 18.3100 35.0340 17.9670C35.0340 17.6240 34.8480 17.3080 34.5470 17.1440Z" fill="#fff" />
+    <path d="M24.5230 29.5010C24.5230 30.3294 23.8514 31.0010 23.0230 31.0010C22.1946 31.0010 21.5230 30.3294 21.5230 29.5010C21.5230 28.6726 22.1946 28.0010 23.0230 28.0010C23.8514 28.0010 24.5230 28.6726 24.5230 29.5010Z" fill="#fff" />
+    <path d="M19.0400 20.5430L13.3850 17.1190C12.9430 16.8500 12.3880 16.9940 12.1200 17.4380C11.8520 17.8810 12.0060 18.4580 12.4500 18.7240L19.0400 22.6920L19.0400 20.5430Z" fill="#fff" />
+    <path d="M34.5470 29.1550L27.0400 25.0500L27.0400 25.9980C27.0400 26.3730 26.9710 26.7300 26.8740 27.0750L32.1810 29.9780L24.0390 34.4310L24.0390 33.8750C23.7110 33.9510 23.3730 34.0010 23.0210 34.0010C22.6830 34.0010 22.3560 33.9570 22.0390 33.8860L22.0390 36.0120C22.0390 36.3430 22.2570 36.6500 22.5410 36.8190C22.6880 36.9060 22.8760 36.9500 23.0410 36.9500C23.1950 36.9500 23.3610 36.9120 23.5020 36.8350L34.5420 30.8000C34.8430 30.6360 35.0320 30.3210 35.0320 29.9780C35.0320 29.6350 34.8480 29.3190 34.5470 29.1550Z" fill="#fff" />
+    <path d="M19.0400 25.9980L19.0400 25.2320L12.4710 29.0490C12.0230 29.3090 11.8730 29.8830 12.1330 30.3300C12.3070 30.6300 12.6220 30.7970 12.9450 30.7970C13.1050 30.7970 13.2240 30.7560 13.3720 30.6700L19.2560 27.2360C19.1270 26.8430 19.0400 26.4330 19.0400 25.9980Z" fill="#fff" />
+  </g>
+</svg>

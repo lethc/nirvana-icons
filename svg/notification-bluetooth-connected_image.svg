@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" role="img" aria-labelledby="title description">
+  <title id="title">Bluetooth Connected Notification</title>
+  <desc id="description">The original white notification symbol, retaining its native curves, rounded ends and genuine internal cutouts, on one smoothly illuminated beveled disc. No bitmap content or artificial contour layers. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="notification-rim" x1="72" y1="6" x2="72" y2="138" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#4dc1f8" />
+      <stop offset="0.14393939393939395" stop-color="#49b0e7" />
+      <stop offset="0.29545454545454547" stop-color="#429bd1" />
+      <stop offset="0.44696969696969696" stop-color="#3a86b9" />
+      <stop offset="0.5984848484848485" stop-color="#316fa4" />
+      <stop offset="0.75" stop-color="#29598c" />
+      <stop offset="0.9015151515151515" stop-color="#1d4375" />
+      <stop offset="1.0" stop-color="#193768" />
+    </linearGradient>
+    <linearGradient id="notification-face" x1="72" y1="9" x2="75.20706708401714" y2="134.91831784717877" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#00aefb" />
+      <stop offset="0.16666666666666666" stop-color="#00a8f3" />
+      <stop offset="0.40476190476190477" stop-color="#009de5" />
+      <stop offset="0.6428571428571429" stop-color="#0090d8" />
+      <stop offset="0.8412698412698413" stop-color="#0084cb" />
+      <stop offset="1.0" stop-color="#026bbf" />
+    </linearGradient>
+    <radialGradient id="notification-shade" cx="72" cy="63.645155580511656" r="84" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.9149588338040716 0 0 1 6.122963966106844 0)">
+      <stop offset="0" stop-color="#003764" stop-opacity="0.0" />
+      <stop offset="0.65" stop-color="#003764" stop-opacity="0.0" />
+      <stop offset="0.7" stop-color="#003764" stop-opacity="0.016326530612227733" />
+      <stop offset="0.75" stop-color="#003764" stop-opacity="0.06530612244891106" />
+      <stop offset="0.8" stop-color="#003764" stop-opacity="0.14693877551005" />
+      <stop offset="0.85" stop-color="#003764" stop-opacity="0.2612244897956442" />
+      <stop offset="0.9" stop-color="#003764" stop-opacity="0.4081632653056943" />
+      <stop offset="0.95" stop-color="#003764" stop-opacity="0.5877551020401995" />
+      <stop offset="1" stop-color="#003764" stop-opacity="0.7999999999991608" />
+    </radialGradient>
+  </defs>
+  <ellipse cx="72" cy="72" rx="66" ry="66" fill="url(#notification-rim)" id="disc-bevel" />
+  <ellipse cx="72" cy="72" rx="63" ry="63" fill="url(#notification-face)" id="disc-face" />
+  <ellipse cx="72" cy="72" rx="63" ry="63" fill="url(#notification-shade)" />
+  <g id="network-symbol" transform="matrix(3.109283142299384 0 0 3.0866564417177913 -2.668188474747417 -1.943941717791411)" fill-rule="evenodd">
+    <path d="M22.9970 23.9840L22.9970 11.9160L34.0300 17.9500L22.9970 23.9840Z" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round" stroke-miterlimit="10" />
+    <path d="M22.9970 35.9960L22.9970 23.9280L34.0300 29.9620L22.9970 35.9960Z" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="butt" stroke-linejoin="round" stroke-miterlimit="10" />
+    <path d="M12.9720 17.9060L23.0600 23.9840L12.9720 29.8440" fill="none" stroke="#fff" stroke-width="1.875" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" />
+  </g>
+</svg>

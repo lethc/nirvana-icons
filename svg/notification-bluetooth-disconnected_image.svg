@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" role="img" aria-labelledby="title description">
+  <title id="title">Bluetooth Disconnected Notification</title>
+  <desc id="description">The original white notification symbol, retaining its native curves, rounded ends and genuine internal cutouts, on one smoothly illuminated beveled disc. No bitmap content or artificial contour layers. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="notification-rim" x1="72" y1="6" x2="72" y2="138" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#f1907e" />
+      <stop offset="0.14393939393939395" stop-color="#e27c73" />
+      <stop offset="0.29545454545454547" stop-color="#cf6565" />
+      <stop offset="0.44696969696969696" stop-color="#ba4e55" />
+      <stop offset="0.5984848484848485" stop-color="#a73846" />
+      <stop offset="0.75" stop-color="#932336" />
+      <stop offset="0.9015151515151515" stop-color="#810f26" />
+      <stop offset="1.0" stop-color="#770d1d" />
+    </linearGradient>
+    <linearGradient id="notification-face" x1="72" y1="9" x2="72.0" y2="135.0" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#f76a4a" />
+      <stop offset="0.16666666666666666" stop-color="#f05c45" />
+      <stop offset="0.40476190476190477" stop-color="#e6473f" />
+      <stop offset="0.6428571428571429" stop-color="#db3139" />
+      <stop offset="0.8412698412698413" stop-color="#d01e33" />
+      <stop offset="1.0" stop-color="#b91a2e" />
+    </linearGradient>
+    <radialGradient id="notification-shade" cx="72" cy="60.200853579701" r="84" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.874378724004671 0 0 1 9.04473187166369 0)">
+      <stop offset="0" stop-color="#7b0d2e" stop-opacity="0.0" />
+      <stop offset="0.65" stop-color="#7b0d2e" stop-opacity="0.0" />
+      <stop offset="0.7" stop-color="#7b0d2e" stop-opacity="0.016326530612244858" />
+      <stop offset="0.75" stop-color="#7b0d2e" stop-opacity="0.06530612244897956" />
+      <stop offset="0.8" stop-color="#7b0d2e" stop-opacity="0.14693877551020412" />
+      <stop offset="0.85" stop-color="#7b0d2e" stop-opacity="0.2612244897959182" />
+      <stop offset="0.9" stop-color="#7b0d2e" stop-opacity="0.4081632653061224" />
+      <stop offset="0.95" stop-color="#7b0d2e" stop-opacity="0.587755102040816" />
+      <stop offset="1" stop-color="#7b0d2e" stop-opacity="0.7999999999999999" />
+    </radialGradient>
+  </defs>
+  <ellipse cx="72" cy="72" rx="66" ry="66" fill="url(#notification-rim)" id="disc-bevel" />
+  <ellipse cx="72" cy="72" rx="63" ry="63" fill="url(#notification-face)" id="disc-face" />
+  <ellipse cx="72" cy="72" rx="63" ry="63" fill="url(#notification-shade)" />
+  <g id="network-symbol" transform="matrix(3.1049198926574024 0 0 3.1016216968074963 -2.527763519359439 -2.3487184536433787)" fill-rule="evenodd">
+    <path d="M34.5470 29.1550L25.0690 23.9710L34.5470 18.7870C34.8480 18.6230 35.0340 18.3080 35.0340 17.9650C35.0340 17.6220 34.8470 17.3070 34.5470 17.1430L23.5140 11.1090C23.2230 10.9490 22.8700 10.9570 22.5850 11.1250C22.3010 11.2940 22.1260 11.6010 22.1260 11.9320L22.1260 22.3600L13.4280 17.1190C12.9860 16.8500 12.4090 16.9940 12.1420 17.4380C11.8740 17.8810 12.0170 18.4580 12.4610 18.7240L21.1910 23.9850L12.4730 29.0480C12.0250 29.3080 11.8730 29.8820 12.1330 30.3290C12.3070 30.6290 12.6210 30.7960 12.9450 30.7960C13.1050 30.7960 13.2660 30.7550 13.4150 30.6690L22.1260 25.6090L22.1260 36.0100C22.1260 36.3410 22.3010 36.6480 22.5850 36.8170C22.7320 36.9040 22.8980 36.9480 23.0640 36.9480C23.2180 36.9480 23.3740 36.9100 23.5140 36.8330L34.5470 30.8000C34.8480 30.6360 35.0340 30.3210 35.0340 29.9780C35.0340 29.6350 34.8480 29.3190 34.5470 29.1550M24.0010 13.5130L32.1430 17.9660L24.0010 22.4190L24.0010 13.5130M24.0010 34.4310L24.0010 25.5250L32.1430 29.9780L24.0010 34.4310Z" fill="#fff" />
+  </g>
+</svg>
