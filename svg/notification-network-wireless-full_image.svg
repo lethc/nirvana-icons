@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" role="img" aria-labelledby="title description">
+  <title id="title">Full Wireless Signal Notification</title>
+  <desc id="description">The original white wireless notification symbol over its single beveled circular surface, with continuous color and lighting transitions. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="status-rim" x1="72" y1="6" x2="72" y2="138" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#60ca97" />
+      <stop offset="0.14393939393939395" stop-color="#59bb92" />
+      <stop offset="0.29545454545454547" stop-color="#4fa988" />
+      <stop offset="0.44696969696969696" stop-color="#43957d" />
+      <stop offset="0.5984848484848485" stop-color="#39816f" />
+      <stop offset="0.75" stop-color="#2d6d62" />
+      <stop offset="0.9015151515151515" stop-color="#215952" />
+      <stop offset="1.0" stop-color="#1c4d49" />
+    </linearGradient>
+    <linearGradient id="status-face" x1="72" y1="9" x2="72" y2="135" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#1eb86d" />
+      <stop offset="0.16666666666666666" stop-color="#1bb273" />
+      <stop offset="0.40476190476190477" stop-color="#16a77b" />
+      <stop offset="0.6428571428571429" stop-color="#109e83" />
+      <stop offset="0.8412698412698413" stop-color="#0c988c" />
+      <stop offset="1.0" stop-color="#07a098" />
+    </linearGradient>
+    <radialGradient id="status-edge-light" cx="72" cy="51" r="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#003034" stop-opacity="0" />
+      <stop offset="0.65" stop-color="#003034" stop-opacity="0" />
+      <stop offset="0.85" stop-color="#003034" stop-opacity="0.061167777651714085" />
+      <stop offset="1" stop-color="#003034" stop-opacity="0.3058388882585704" />
+    </radialGradient>
+  </defs>
+  <ellipse cx="72" cy="72" rx="66" ry="66" fill="url(#status-rim)" id="notification-bevel" />
+  <ellipse cx="72" cy="72" rx="63" ry="63" fill="url(#status-face)" id="notification-surface" />
+  <ellipse cx="72" cy="72" rx="63" ry="63" fill="url(#status-edge-light)" />
+  <g id="wireless-mark" transform="matrix(2.983274685158943 0 0 2.9826344394856616 -0.09801137613174404 -3.275319252352972)">
+    <path d="M37.994,22.285c-0.268,0-0.535-0.106-0.732-0.317c-3.554-3.784-8.264-5.869-13.263-5.869      s-9.71,2.085-13.263,5.869c-0.379,0.403-1.016,0.424-1.42,0.044c-0.404-0.379-0.424-1.016-0.044-1.42      c3.937-4.193,9.167-6.502,14.728-6.502s10.791,2.309,14.728,6.502c0.379,0.404,0.36,1.041-0.044,1.42      C38.488,22.194,38.24,22.285,37.994,22.285z" fill="#fff" />
+    <path d="M33.995,26.544c-0.268,0-0.535-0.106-0.732-0.317c-2.483-2.645-5.773-4.101-9.265-4.101      s-6.782,1.456-9.265,4.101c-0.379,0.404-1.016,0.424-1.42,0.044c-0.404-0.379-0.425-1.016-0.044-1.42      c2.866-3.053,6.676-4.734,10.729-4.734s7.863,1.681,10.729,4.734c0.38,0.404,0.36,1.041-0.044,1.42      C34.489,26.453,34.242,26.544,33.995,26.544z" fill="#fff" />
+    <path d="M17.998,30.801c-0.247,0-0.494-0.09-0.688-0.272c-0.404-0.379-0.425-1.015-0.044-1.42      c1.794-1.911,4.185-2.965,6.732-2.965c2.546,0,4.938,1.053,6.733,2.965c0.379,0.404,0.36,1.041-0.044,1.42      c-0.404,0.379-1.041,0.36-1.42-0.044c-1.412-1.503-3.283-2.331-5.269-2.331c-1.987,0-3.857,0.828-5.268,2.331      C18.533,30.695,18.266,30.801,17.998,30.801z" fill="#fff" />
+    <path d="M21.011,33.522l3.003,3.199l2.997-3.193c0,0-0.03-0.015-0.048-0.034      C25.32,31.743,22.499,31.937,21.011,33.522z" fill="#fff" />
+  </g>
+</svg>

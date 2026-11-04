@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" role="img" aria-labelledby="title description">
+  <title id="title">Wallpaper Lock Notification</title>
+  <desc id="description">The original white picture lock on the amber notification disc, with genuine cutouts for the shackle, sun and mountains. Native curves and gradients with transparent exterior.</desc>
+  <defs>
+    <linearGradient id="refresh-rim" x1="72" y1="6" x2="72" y2="138" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f6c75a" />
+      <stop offset="0.5" stop-color="#d99b22" />
+      <stop offset="1" stop-color="#aa540e" />
+    </linearGradient>
+    <linearGradient id="refresh-face" x1="72" y1="9" x2="72" y2="135" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f5b513" />
+      <stop offset="0.5" stop-color="#fab21d" />
+      <stop offset="0.85" stop-color="#feae23" />
+      <stop offset="1" stop-color="#faae24" />
+    </linearGradient>
+    <radialGradient id="refresh-edge-light" cx="72" cy="51" r="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e75408" stop-opacity="0" />
+      <stop offset="0.72" stop-color="#e75408" stop-opacity="0" />
+      <stop offset="0.9" stop-color="#e75408" stop-opacity="0.15" />
+      <stop offset="1" stop-color="#e75408" stop-opacity="0.38" />
+    </radialGradient>
+  </defs>
+  <circle cx="72" cy="72" r="66" fill="url(#refresh-rim)" id="refresh-outer-bevel" />
+  <circle cx="72" cy="72" r="63" fill="url(#refresh-face)" id="refresh-face-surface" />
+  <circle cx="72" cy="72" r="63" fill="url(#refresh-edge-light)" />
+  <path d="M96.0000 60.0000L90.0000 60.0000L90.0000 50.8800C90.0000 40.8540 82.1880 33.0000 72.2160 33.0000L71.8350 33.0000C62.0010 33.0000 54.0000 41.0220 54.0000 50.8800L54.0000 60.0000L48.0000 60.0000C46.3410 60.0000 45.0000 61.3410 45.0000 63.0000L45.0000 96.0000C45.0000 97.6590 46.3410 99.0000 48.0000 99.0000L96.0000 99.0000C97.6590 99.0000 99.0000 97.6590 99.0000 96.0000L99.0000 63.0000C99.0000 61.3410 97.6590 60.0000 96.0000 60.0000M60.0000 50.8800C60.0000 43.4430 66.0180 39.0000 71.8350 39.0000L72.2160 39.0000C78.0090 39.0000 84.0000 43.4430 84.0000 50.8800L84.0000 60.0000L60.0000 60.0000L60.0000 50.8800M63.6576621 79.9794162L70.44679020000001 86.37918239999999L80.9552154 75.0L93.0 93.0L53.9290467 93.0ZM66.0000 70.5000C66.0000 72.9853 63.9853 75.0000 61.5000 75.0000C59.0147 75.0000 57.0000 72.9853 57.0000 70.5000C57.0000 68.0147 59.0147 66.0000 61.5000 66.0000C63.9853 66.0000 66.0000 68.0147 66.0000 70.5000" fill="#fff" id="picture-lock" fill-rule="evenodd" />
+</svg>
