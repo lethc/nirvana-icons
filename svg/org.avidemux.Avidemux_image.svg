@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Avidemux</title>
+  <desc id="description">The original dark clapperboard tile with four blue chevrons across its upper leaf and a white camera symbol. Contained native vector contours preserve the rounded perimeter. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="body-rim" x1="384" y1="240" x2="384" y2="696" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5b5b67" />
+      <stop offset="1" stop-color="#202133" />
+    </linearGradient>
+    <linearGradient id="body-face" x1="384" y1="240" x2="384" y2="688" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3e3e49" />
+      <stop offset="1" stop-color="#323352" />
+    </linearGradient>
+    <linearGradient id="header-rim" x1="384" y1="72" x2="384" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8ca8d5" />
+      <stop offset="1" stop-color="#6478bd" />
+    </linearGradient>
+    <linearGradient id="header-face" x1="384" y1="80" x2="384" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3e75c4" />
+      <stop offset="1" stop-color="#3051bf" />
+    </linearGradient>
+    <linearGradient id="chevrons" x1="384" y1="80" x2="384" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3156a6" />
+      <stop offset="1" stop-color="#2c377e" />
+    </linearGradient>
+  </defs>
+  <rect x="72" y="72" width="624" height="624" rx="104" fill="url(#body-rim)" />
+  <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#body-face)" />
+  <path d="M176 72H592A104 104 0 0 1 696 176V240H72V176A104 104 0 0 1 176 72Z" fill="url(#header-rim)" id="upper-leaf-rim" />
+  <path d="M176.0000 80.0000L592.0000 80.0000C645.0193 80.0000 688.0000 122.9807 688.0000 176.0000L688.0000 240.0000L80.0000 240.0000L80.0000 176.0000C80.0000 122.9807 122.9807 80.0000 176.0000 80.0000" fill="url(#header-face)" fill-rule="evenodd" id="upper-leaf-face" />
+  <path d="M170.1250 80.1750C161.0000 80.9250 154.6000 82.1000 147.2250 84.4000C145.5750 84.9250 144.2750 85.4250 144.3000 85.5250C144.3500 85.6500 156.4500 101.5500 171.2000 120.8750L198.0000 156.0000L169.3500 196.8250C153.5750 219.2500 140.3000 238.1500 139.8250 238.8250L138.9500 240.0000L171.5250 239.9500L204.0750 239.8750L233.5500 197.9250L263.0000 156.0000L233.5500 118.0500L204.1000 80.1250L187.6000 80.1000C178.5500 80.1000 170.6750 80.1250 170.1250 80.1750" fill="url(#chevrons)" fill-rule="evenodd" id="chevron-0" />
+  <path d="M264.0000 80.0000L322.0000 156.0000L263.0000 240.0000L328.0000 240.0000L387.0000 156.0000L328.0000 80.0000L264.0000 80.0000" fill="url(#chevrons)" fill-rule="evenodd" id="chevron-1" />
+  <path d="M386.0000 80.0000L444.0000 156.0000L385.0000 240.0000L450.0000 240.0000L509.0000 156.0000L450.0000 80.0000L386.0000 80.0000" fill="url(#chevrons)" fill-rule="evenodd" id="chevron-2" />
+  <path d="M508.0000 80.0000L566.0000 156.0000L507.0000 240.0000L572.0000 240.0000L631.0000 156.0000L572.0000 80.0000L508.0000 80.0000" fill="url(#chevrons)" fill-rule="evenodd" id="chevron-3" />
+  <path d="M222.3000 337.0000C213.2000 338.0000 207.4000 341.9000 203.5000 349.5000L200.5000 355.4000L200.5000 451.9000C200.5000 548.0000 200.5000 548.5000 202.6000 553.0000C205.3000 558.7000 209.3000 562.7000 215.0000 565.4000C219.5000 567.5000 219.8000 567.5000 332.0000 567.5000C444.2000 567.5000 444.5000 567.5000 449.0000 565.4000C454.7000 562.7000 458.7000 558.7000 461.4000 553.0000C463.5000 548.5000 463.5000 548.0000 463.5000 453.5000C463.5000 401.2000 463.2000 356.9000 462.7000 354.9000C461.4000 348.5000 456.5000 342.4000 450.2000 339.3000L444.5000 336.5000L336.5000 336.4000C277.1000 336.3000 225.7000 336.6000 222.3000 337.0000M555.0000 397.7000C550.4000 399.6000 487.0000 438.7000 484.2000 441.3000C482.4000 443.0000 480.5000 446.1000 479.9000 448.2000C478.5000 453.4000 480.1000 458.8000 484.2000 462.7000C486.0000 464.4000 502.6000 474.9000 521.0000 486.1000C553.8000 506.1000 554.6000 506.5000 560.0000 506.5000C564.2000 506.5000 566.3000 505.9000 568.8000 504.2000C575.6000 499.3000 575.5000 500.3000 575.5000 452.0000C575.5000 410.3000 575.4000 408.4000 573.5000 405.1000C572.4000 403.2000 570.3000 400.8000 568.8000 399.7000C566.1000 397.7000 557.9000 396.5000 555.0000 397.7000" fill="#fff" fill-rule="evenodd" id="camera-symbol" />
+</svg>
