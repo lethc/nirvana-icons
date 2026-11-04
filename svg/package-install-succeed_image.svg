@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" role="img" aria-labelledby="title description">
+  <title id="title">Package Installed Successfully</title>
+  <desc id="description">The original white package status mark on the green circular surface, with its single bevel and continuous lighting. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="status-rim" x1="72" y1="6" x2="72" y2="138" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#66c459" />
+      <stop offset="0.5" stop-color="#387d39" />
+      <stop offset="1" stop-color="#194d34" />
+    </linearGradient>
+    <linearGradient id="status-face" x1="72" y1="9" x2="72" y2="135" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#29b401" />
+      <stop offset="0.7222222222222222" stop-color="#0caa07" />
+      <stop offset="0.8412698412698413" stop-color="#06a505" />
+      <stop offset="1" stop-color="#00844a" />
+    </linearGradient>
+    <radialGradient id="status-shade" cx="72" cy="50" r="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#005558" stop-opacity="0" />
+      <stop offset="0.65" stop-color="#005558" stop-opacity="0" />
+      <stop offset="0.9" stop-color="#005558" stop-opacity="0.1" />
+      <stop offset="1" stop-color="#005558" stop-opacity="0.3" />
+    </radialGradient>
+  </defs>
+  <circle cx="72" cy="72" r="66" fill="url(#status-rim)" />
+  <circle cx="72" cy="72" r="63" fill="url(#status-face)" />
+  <circle cx="72" cy="72" r="63" fill="url(#status-shade)" />
+  <g transform="scale(3)">
+    <g transform="translate(10.100000, 10.100000)" fill="#FFFFFF" id="status-mark">
+      <path d="M12.8873,9.9063 C12.3353,9.9063 11.8873,9.4583 11.8873,8.9063 C11.8873,8.3543 12.3353,7.9063 12.8873,7.9063 C13.4393,7.9063 13.8873,8.3543 13.8873,8.9063 C13.8873,9.4583 13.4393,9.9063 12.8873,9.9063 M12.8873,6.9063 C11.7823,6.9063 10.8873,7.8013 10.8873,8.9063 C10.8873,10.0113 11.7823,10.9063 12.8873,10.9063 C13.9923,10.9063 14.8873,10.0113 14.8873,8.9063 C14.8873,7.8013 13.9923,6.9063 12.8873,6.9063" />
+      <path d="M15.6437,7.6857 L18.4407,6.5697 C18.1087,5.9077 17.6657,5.2767 17.1027,4.7137 C16.5397,4.1507 15.9087,3.7077 15.2467,3.3757 L14.1307,6.1727 C14.4457,6.3297 14.7467,6.5347 15.0147,6.8017 C15.2817,7.0697 15.4867,7.3707 15.6437,7.6857" />
+      <path d="M5.9641,9.9111 C5.9191,9.5891 5.8871,9.2631 5.8871,8.9291 C5.8871,5.0631 9.0211,1.9291 12.8871,1.9291 C16.7531,1.9291 19.8871,5.0631 19.8871,8.9291 C19.8871,9.2631 19.8561,9.5891 19.8101,9.9111 L20.8211,9.9111 C20.8601,9.5881 20.8871,9.2621 20.8871,8.9291 C20.8871,4.5111 17.3051,0.9291 12.8871,0.9291 C8.4691,0.9291 4.8871,4.5111 4.8871,8.9291 C4.8871,9.2621 4.9141,9.5881 4.9541,9.9111 L5.9641,9.9111 Z" />
+      <polygon points="24.894 12.9111 0.894 12.9111 3.894 8.9111 21.894 8.9111" />
+      <path d="M8.894,16.9111 L8.894,15.9111 L16.894,15.9111 L16.894,16.9111 L8.894,16.9111 Z M16.818,24.2211 C15.628,23.0711 15.594,21.1691 16.744,19.9781 C17.309,19.3951 18.095,19.0631 18.904,19.0631 C19.687,19.0631 20.428,19.3631 20.989,19.9071 L21.841,20.7301 L21.894,20.6781 L21.894,13.9111 L3.894,13.9111 L3.894,23.9111 C3.894,24.4631 4.342,24.9111 4.894,24.9111 L17.533,24.9111 L16.818,24.2211 Z" />
+      <path d="M21.8774,25.9368 C21.6274,25.9368 21.3764,25.8428 21.1834,25.6568 L18.2074,22.7828 C17.8104,22.3988 17.7994,21.7648 18.1824,21.3688 C18.5664,20.9718 19.2014,20.9598 19.5964,21.3428 L21.8654,23.5348 L27.1954,18.2048 C27.5864,17.8138 28.2194,17.8138 28.6094,18.2048 C29.0004,18.5948 29.0004,19.2278 28.6094,19.6188 L22.5844,25.6438 C22.3894,25.8388 22.1334,25.9368 21.8774,25.9368" />
+    </g>
+  </g>
+</svg>
