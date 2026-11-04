@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" role="img" aria-labelledby="title description">
+  <title id="title">VPN Connected Notification</title>
+  <desc id="description">The original white network notification symbol, retaining its native curves, rounded ends and genuine internal cutouts, on one smoothly illuminated beveled disc. No bitmap content or artificial contour layers. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="notification-rim" x1="72" y1="6" x2="72" y2="138" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#f889a2" />
+      <stop offset="0.14393939393939395" stop-color="#e7739b" />
+      <stop offset="0.29545454545454547" stop-color="#d75f90" />
+      <stop offset="0.44696969696969696" stop-color="#c64b82" />
+      <stop offset="0.5984848484848485" stop-color="#b63975" />
+      <stop offset="0.75" stop-color="#a82567" />
+      <stop offset="0.9015151515151515" stop-color="#981856" />
+      <stop offset="1.0" stop-color="#93164c" />
+    </linearGradient>
+    <linearGradient id="notification-face" x1="72" y1="9" x2="16.824477303026818" y2="102.40825044483482" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#f5567a" />
+      <stop offset="0.16666666666666666" stop-color="#ee4b7b" />
+      <stop offset="0.40476190476190477" stop-color="#e43e7c" />
+      <stop offset="0.6428571428571429" stop-color="#da2f7d" />
+      <stop offset="0.8412698412698413" stop-color="#d3257e" />
+      <stop offset="1.0" stop-color="#cd257e" />
+    </linearGradient>
+    <radialGradient id="notification-shade" cx="72" cy="69.41009077950338" r="84" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1.0542221735713158 0 0 1 -3.9039964971347345 0)">
+      <stop offset="0" stop-color="#7b197e" stop-opacity="0.0" />
+      <stop offset="0.65" stop-color="#7b197e" stop-opacity="0.0" />
+      <stop offset="0.7" stop-color="#7b197e" stop-opacity="0.012846274027790547" />
+      <stop offset="0.75" stop-color="#7b197e" stop-opacity="0.05138509611116229" />
+      <stop offset="0.8" stop-color="#7b197e" stop-opacity="0.11561646625011525" />
+      <stop offset="0.85" stop-color="#7b197e" stop-opacity="0.20554038444464917" />
+      <stop offset="0.9" stop-color="#7b197e" stop-opacity="0.32115685069476446" />
+      <stop offset="0.95" stop-color="#7b197e" stop-opacity="0.4624658650004606" />
+      <stop offset="1" stop-color="#7b197e" stop-opacity="0.6294674273617383" />
+    </radialGradient>
+  </defs>
+  <ellipse cx="72" cy="72" rx="66" ry="66" fill="url(#notification-rim)" id="disc-bevel" />
+  <ellipse cx="72" cy="72" rx="63" ry="63" fill="url(#notification-face)" id="disc-face" />
+  <ellipse cx="72" cy="72" rx="63" ry="63" fill="url(#notification-shade)" />
+  <g id="network-symbol" transform="matrix(3.0277777777777777 0 0 3.022727272727273 -0.657583333333335 -3.4592499999999973)" fill-rule="evenodd">
+    <path d="M31.997,20.979h-2v-3.04c0-3.342-2.604-5.96-5.928-5.96h-0.127c-3.278,0-5.945,2.674-5.945,5.96   v3.04h-2c-0.553,0-1,0.447-1,1v11c0,0.553,0.447,1,1,1h16c0.553,0,1-0.447,1-1v-11C32.997,21.426,32.55,20.979,31.997,20.979z    M19.997,17.939c0-2.479,2.006-3.96,3.945-3.96h0.127c1.931,0,3.928,1.481,3.928,3.96v3.04h-8V17.939z" fill="#fff" />
+  </g>
+</svg>
