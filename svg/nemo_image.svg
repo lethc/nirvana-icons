@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Nemo</title>
+  <desc id="description">The original green folder with a gray rear tab on the softly shaded pale tile. The front leaf retains its tapered sides and smoothly rounded bottom corners. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="tile-face" x1="384" y1="80" x2="384" y2="688" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#f4f8fd" />
+      <stop offset="0.03289473684210526" stop-color="#f4faff" />
+      <stop offset="0.11513157894736842" stop-color="#f2f8ff" />
+      <stop offset="0.27960526315789475" stop-color="#eef6ff" />
+      <stop offset="0.4440789473684211" stop-color="#eaf4fe" />
+      <stop offset="0.6085526315789473" stop-color="#e8f1fe" />
+      <stop offset="0.7730263157894737" stop-color="#e5f0ff" />
+      <stop offset="0.8552631578947368" stop-color="#e0edfd" />
+      <stop offset="0.8881578947368421" stop-color="#e0edfe" />
+      <stop offset="0.9375" stop-color="#d5e6f7" />
+      <stop offset="0.9802631578947368" stop-color="#cbdff1" />
+      <stop offset="1.0" stop-color="#c7daea" />
+    </linearGradient>
+    <linearGradient id="tile-rim" x1="384" y1="72" x2="384" y2="696" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#f9fbfc" />
+      <stop offset="0.16506410256410256" stop-color="#e5e9ec" />
+      <stop offset="0.28525641025641024" stop-color="#d5dbe0" />
+      <stop offset="0.44551282051282054" stop-color="#c5cad2" />
+      <stop offset="0.6057692307692307" stop-color="#b7bfc8" />
+      <stop offset="0.7660256410256411" stop-color="#acb6c1" />
+      <stop offset="0.8381410256410257" stop-color="#a8b2bd" />
+      <stop offset="0.8782051282051282" stop-color="#a3afb9" />
+      <stop offset="0.9262820512820513" stop-color="#a0acb8" />
+      <stop offset="0.967948717948718" stop-color="#9da9b6" />
+      <stop offset="1.0" stop-color="#9daab8" />
+    </linearGradient>
+    <linearGradient id="tile-side-shading" x1="80" y1="384" x2="688" y2="384" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7898b5" stop-opacity="0.10514" />
+      <stop offset=".082" stop-color="#7898b5" stop-opacity="0.00000" />
+      <stop offset=".918" stop-color="#7898b5" stop-opacity="0.00000" />
+      <stop offset="1" stop-color="#7898b5" stop-opacity="0.10514" />
+    </linearGradient>
+    <linearGradient id="rear-tab" x1="384" y1="184" x2="384" y2="264" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#cfccd9" />
+      <stop offset="0.5" stop-color="#c4c2d0" />
+      <stop offset="1" stop-color="#b5b2c5" />
+    </linearGradient>
+    <linearGradient id="green-folder" x1="384" y1="264" x2="384" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#90d730" />
+      <stop offset="0.047619047619047616" stop-color="#82e803" />
+      <stop offset="0.16666666666666666" stop-color="#76e311" />
+      <stop offset="0.2857142857142857" stop-color="#6adb1c" />
+      <stop offset="0.40476190476190477" stop-color="#5dd227" />
+      <stop offset="0.5535714285714286" stop-color="#4eca37" />
+      <stop offset="0.7023809523809523" stop-color="#3fc047" />
+      <stop offset="0.8214285714285714" stop-color="#2fb14d" />
+      <stop offset="0.9107142857142857" stop-color="#24a052" />
+      <stop offset="0.9702380952380952" stop-color="#1c9452" />
+      <stop offset="1.0" stop-color="#1a9152" />
+    </linearGradient>
+    <linearGradient id="folder-side-light" x1="141" y1="400" x2="627" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#176537" stop-opacity="0.15" />
+      <stop offset="0.12" stop-color="#176537" stop-opacity="0" />
+      <stop offset="0.88" stop-color="#176537" stop-opacity="0" />
+      <stop offset="1" stop-color="#176537" stop-opacity="0.15" />
+    </linearGradient>
+  </defs>
+  <g id="tile">
+    <rect x="72" y="72" width="624" height="624" rx="104" fill="url(#tile-rim)" />
+    <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#tile-face)" />
+    <path d="M176 80H192V688H176A96 96 0 0 1 80 592V176A96 96 0 0 1 176 80Z" fill="url(#tile-side-shading)" />
+    <path d="M576 80H592A96 96 0 0 1 688 176V592A96 96 0 0 1 592 688H576Z" fill="url(#tile-side-shading)" />
+  </g>
+  <path d="M182 264L200 208C204 191 211 184 228 184H360C378 184 386 193 389 208L392 224H552C575 224 585 230 589 250L592 264Z" fill="url(#rear-tab)" id="rear-tab-shape" />
+  <path d="M192 264H576C608 264 630 288 627 320L605 548C601 587 583 600 548 600H220C183 600 167 587 163 548L141 320C137 288 159 264 192 264Z" fill="url(#green-folder)" id="front-leaf" />
+  <path d="M192 264H576C608 264 630 288 627 320L605 548C601 587 583 600 548 600H220C183 600 167 587 163 548L141 320C137 288 159 264 192 264Z" fill="url(#folder-side-light)" />
+</svg>

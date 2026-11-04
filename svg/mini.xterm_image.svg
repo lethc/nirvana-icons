@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Mini XTerm</title>
+  <desc id="description">The original orange X and overlapping violet serif T on the pale tile, with native vector letterforms and separate continuous vertical gradients. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="tile-face" x1="384" y1="80" x2="384" y2="688" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#e7eefe" />
+      <stop offset="0.03289473684210526" stop-color="#e6f2fe" />
+      <stop offset="0.11513157894736842" stop-color="#e6f2fe" />
+      <stop offset="0.27960526315789475" stop-color="#e6f2ff" />
+      <stop offset="0.4440789473684211" stop-color="#e5f0ff" />
+      <stop offset="0.6085526315789473" stop-color="#e5f0ff" />
+      <stop offset="0.7730263157894737" stop-color="#e2f0ff" />
+      <stop offset="0.8552631578947368" stop-color="#dfecfe" />
+      <stop offset="0.8881578947368421" stop-color="#dfecfe" />
+      <stop offset="0.9375" stop-color="#d0e3f6" />
+      <stop offset="0.9802631578947368" stop-color="#c1d9ee" />
+      <stop offset="1.0" stop-color="#bbd2e6" />
+    </linearGradient>
+    <linearGradient id="tile-rim" x1="384" y1="72" x2="384" y2="696" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#f2f8fd" />
+      <stop offset="0.16506410256410256" stop-color="#dee5eb" />
+      <stop offset="0.28525641025641024" stop-color="#cfd6df" />
+      <stop offset="0.44551282051282054" stop-color="#bec8d0" />
+      <stop offset="0.6057692307692307" stop-color="#b1bbc5" />
+      <stop offset="0.7660256410256411" stop-color="#a9b2bf" />
+      <stop offset="0.8381410256410257" stop-color="#a0aebb" />
+      <stop offset="0.8782051282051282" stop-color="#9babb8" />
+      <stop offset="0.9262820512820513" stop-color="#96a6b5" />
+      <stop offset="0.967948717948718" stop-color="#93a4b3" />
+      <stop offset="1.0" stop-color="#92a4b5" />
+    </linearGradient>
+    <linearGradient id="tile-side-shading" x1="80" y1="384" x2="688" y2="384" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7898b5" stop-opacity="0.15127" />
+      <stop offset=".082" stop-color="#7898b5" stop-opacity="0.00000" />
+      <stop offset=".918" stop-color="#7898b5" stop-opacity="0.00000" />
+      <stop offset="1" stop-color="#7898b5" stop-opacity="0.15127" />
+    </linearGradient>
+    <linearGradient id="orange-x" x1="384" y1="160" x2="384" y2="608" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f5734a" />
+      <stop offset="1" stop-color="#ef4e4c" />
+    </linearGradient>
+    <linearGradient id="violet-t" x1="384" y1="232" x2="384" y2="552" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8d88e7" />
+      <stop offset="0.45" stop-color="#797cf1" />
+      <stop offset="1" stop-color="#5b60ff" />
+    </linearGradient>
+  </defs>
+  <g id="tile">
+    <rect x="72" y="72" width="624" height="624" rx="104" fill="url(#tile-rim)" />
+    <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#tile-face)" />
+    <path d="M176 80H192V688H176A96 96 0 0 1 80 592V176A96 96 0 0 1 176 80Z" fill="url(#tile-side-shading)" />
+    <path d="M576 80H592A96 96 0 0 1 688 176V592A96 96 0 0 1 592 688H576Z" fill="url(#tile-side-shading)" />
+  </g>
+  <path d="M144 160H344V200H285L384 325L483 200H424V160H624V200H576L426 384L568 568H632V608H416V568H491L384 434L277 568H352V608H136V568H200L342 384L192 200H144Z" fill="url(#orange-x)" id="x-letterform" />
+  <path d="M177.5000 233.0000C177.4000 233.3000 176.8000 235.1000 176.2000 237.0000C175.7000 238.9000 168.2000 264.3000 159.6000 293.4000C151.0000 322.5000 144.0000 346.9000 144.0000 347.6000C144.0000 348.5000 145.3000 349.0000 147.8000 349.1000C149.8000 349.1000 155.5000 350.1000 160.5000 351.4000C169.1000 353.6000 169.6000 353.6000 170.7000 352.0000C178.5000 340.9000 192.3000 324.7000 204.5000 312.4000C219.8000 296.9000 228.6000 289.8000 242.6000 281.4000C247.0000 278.8000 252.1000 275.7000 254.1000 274.4000C258.6000 271.3000 278.2000 264.5000 288.0000 262.6000C306.5000 258.9000 320.0000 258.2000 343.1000 259.5000L355.8000 260.3000L356.5000 292.9000C356.9000 310.8000 357.0000 355.0000 356.7000 391.0000C356.0000 462.1000 355.8000 464.5000 350.1000 481.3000C345.9000 493.5000 339.4000 505.3000 333.3000 511.7000C329.5000 515.6000 325.7000 518.2000 319.3000 521.2000C314.5000 523.5000 308.7000 525.8000 306.5000 526.3000C304.3000 526.8000 295.8000 527.5000 287.5000 527.8000L272.5000 528.5000L272.5000 540.0000L272.5000 551.5000L388.0000 551.5000L503.5000 551.5000L503.5000 540.0000L503.5000 528.5000L499.5000 528.3000C494.0000 528.0000 480.6000 526.1000 474.5000 524.8000C459.5000 521.5000 449.6000 516.5000 441.0000 507.9000C434.0000 500.9000 425.7000 489.3000 422.3000 482.0000C421.2000 479.5000 419.4000 474.8000 418.3000 471.5000C412.5000 454.1000 411.3000 445.7000 410.0000 411.5000C409.5000 397.2000 408.6000 373.3000 408.0000 358.5000C407.4000 343.6000 406.7000 315.5000 406.5000 295.9000L406.0000 260.3000L421.7000 259.5000C430.4000 259.0000 441.6000 258.8000 446.5000 258.9000C456.6000 259.1000 472.5000 261.2000 481.5000 263.5000C491.9000 266.2000 506.3000 271.0000 511.0000 273.5000C513.5000 274.8000 519.2000 277.6000 523.7000 279.8000C533.7000 284.7000 543.6000 291.0000 551.7000 297.8000C563.4000 307.6000 577.0000 325.6000 587.5000 345.5000C590.2000 350.4000 592.4000 354.6000 592.5000 354.8000C592.8000 355.2000 623.3000 350.0000 623.9000 349.5000C624.1000 349.2000 615.5000 324.2000 604.7000 293.8000C593.9000 263.4000 584.6000 237.1000 584.0000 235.5000L583.0000 232.5000L380.4000 232.5000C269.0000 232.4000 177.7000 232.7000 177.5000 233.0000" fill="url(#violet-t)" fill-rule="evenodd" id="t-letterform" />
+</svg>

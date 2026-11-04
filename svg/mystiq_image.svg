@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">MystiQ</title>
+  <desc id="description">The original slate camera and play glyph on the pale tile, preserving the three flat gray surfaces, triangular play opening and rounded camera body. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="tile-face" x1="384" y1="80" x2="384" y2="688" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#ebf3fd" />
+      <stop offset="0.03289473684210526" stop-color="#edf4ff" />
+      <stop offset="0.11513157894736842" stop-color="#eaf4fe" />
+      <stop offset="0.27960526315789475" stop-color="#e9f2ff" />
+      <stop offset="0.4440789473684211" stop-color="#e6f2fe" />
+      <stop offset="0.6085526315789473" stop-color="#e5f0ff" />
+      <stop offset="0.7730263157894737" stop-color="#e2f0ff" />
+      <stop offset="0.8552631578947368" stop-color="#e0edff" />
+      <stop offset="0.8881578947368421" stop-color="#e0edfd" />
+      <stop offset="0.9375" stop-color="#d4e5f8" />
+      <stop offset="0.9802631578947368" stop-color="#c5daf0" />
+      <stop offset="1.0" stop-color="#c0d7ed" />
+    </linearGradient>
+    <linearGradient id="tile-rim" x1="384" y1="72" x2="384" y2="696" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#f1f7fe" />
+      <stop offset="0.16506410256410256" stop-color="#e9eef8" />
+      <stop offset="0.28525641025641024" stop-color="#dde7f1" />
+      <stop offset="0.44551282051282054" stop-color="#cbd4e1" />
+      <stop offset="0.6057692307692307" stop-color="#bcc7d8" />
+      <stop offset="0.7660256410256411" stop-color="#b3c0ce" />
+      <stop offset="0.8381410256410257" stop-color="#afbed0" />
+      <stop offset="0.8782051282051282" stop-color="#a8bacd" />
+      <stop offset="0.9262820512820513" stop-color="#a5b6cc" />
+      <stop offset="0.967948717948718" stop-color="#a2b6c7" />
+      <stop offset="1.0" stop-color="#a2b6c8" />
+    </linearGradient>
+    <linearGradient id="tile-side-shading" x1="80" y1="384" x2="688" y2="384" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7898b5" stop-opacity="0.14504" />
+      <stop offset=".082" stop-color="#7898b5" stop-opacity="0.00000" />
+      <stop offset=".918" stop-color="#7898b5" stop-opacity="0.00000" />
+      <stop offset="1" stop-color="#7898b5" stop-opacity="0.14504" />
+    </linearGradient>
+    <linearGradient id="play-opening" x1="350" y1="295" x2="350" y2="476" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e7f2ff" />
+      <stop offset="1" stop-color="#e5f1ff" />
+    </linearGradient>
+  </defs>
+  <g id="tile">
+    <rect x="72" y="72" width="624" height="624" rx="104" fill="url(#tile-rim)" />
+    <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#tile-face)" />
+    <path d="M176 80H192V688H176A96 96 0 0 1 80 592V176A96 96 0 0 1 176 80Z" fill="url(#tile-side-shading)" />
+    <path d="M576 80H592A96 96 0 0 1 688 176V592A96 96 0 0 1 592 688H576Z" fill="url(#tile-side-shading)" />
+  </g>
+  <path d="M520 351L595 304C601 300 608 305 608 312V451C608 458 604 462 598 459L520 424Z" fill="#697495" id="camera-lens" />
+  <path d="M216 256H472C500 256 520 276 520 304V464C520 492 500 512 472 512H216C196 512 184 500 184 480V288C184 269 198 256 216 256Z" fill="#5d6585" id="camera-body" />
+  <path d="M520 336C518 353 511 362 494 370L220 496C203 505 184 493 184 480C184 500 196 512 216 512H472C500 512 520 492 520 464Z" fill="#444961" id="camera-lower-surface" />
+  <path d="M220 278L256 295V476L220 496C202 506 184 493 184 480V291C184 277 202 269 220 278Z" fill="#737c9b" id="left-camera-surface" />
+  <path d="M256 295L456 385L256 476Z" fill="url(#play-opening)" id="play-triangle" />
+</svg>
