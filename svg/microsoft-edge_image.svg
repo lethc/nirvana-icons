@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Microsoft Edge</title>
+  <desc id="description">The original three interlocking blue, cyan and green ribbons on the pale beveled tile. Native cubic curves preserve the rounded wave and its clean junctions. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="tile-face" x1="384" y1="80" x2="384" y2="688" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#eef2f5" />
+      <stop offset="0.03289473684210526" stop-color="#f0f4f7" />
+      <stop offset="0.11513157894736842" stop-color="#eff3f6" />
+      <stop offset="0.27960526315789475" stop-color="#edf0f6" />
+      <stop offset="0.4440789473684211" stop-color="#eceff5" />
+      <stop offset="0.6085526315789473" stop-color="#e8eef2" />
+      <stop offset="0.7730263157894737" stop-color="#e5ebf2" />
+      <stop offset="0.8552631578947368" stop-color="#e2e7ef" />
+      <stop offset="0.8881578947368421" stop-color="#e2e7f0" />
+      <stop offset="0.9375" stop-color="#d6e2ea" />
+      <stop offset="0.9802631578947368" stop-color="#ccdbe7" />
+      <stop offset="1.0" stop-color="#c7d8e5" />
+    </linearGradient>
+    <linearGradient id="tile-rim" x1="384" y1="72" x2="384" y2="696" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#f8fafb" />
+      <stop offset="0.16506410256410256" stop-color="#e3e7eb" />
+      <stop offset="0.28525641025641024" stop-color="#d4dadd" />
+      <stop offset="0.44551282051282054" stop-color="#c3cace" />
+      <stop offset="0.6057692307692307" stop-color="#b8bec3" />
+      <stop offset="0.7660256410256411" stop-color="#adb5bb" />
+      <stop offset="0.8381410256410257" stop-color="#a8b0b9" />
+      <stop offset="0.8782051282051282" stop-color="#a4aeb6" />
+      <stop offset="0.9262820512820513" stop-color="#9fabb5" />
+      <stop offset="0.967948717948718" stop-color="#9da9b3" />
+      <stop offset="1.0" stop-color="#9da9b3" />
+    </linearGradient>
+    <linearGradient id="tile-side-shading" x1="80" y1="384" x2="688" y2="384" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7898b5" stop-opacity="0.11424" />
+      <stop offset=".082" stop-color="#7898b5" stop-opacity="0.00000" />
+      <stop offset=".918" stop-color="#7898b5" stop-opacity="0.00000" />
+      <stop offset="1" stop-color="#7898b5" stop-opacity="0.11424" />
+    </linearGradient>
+    <linearGradient id="edge-ribbon-0" x1="383.59919860930904" y1="225.59645355634598" x2="383.59919860930904" y2="614.27640013425" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#0C4F91" />
+      <stop offset="1.0" stop-color="#0D569F" />
+    </linearGradient>
+    <linearGradient id="edge-ribbon-1" x1="219.39146603148214" y1="304.3759003981105" x2="405.8295824751906" y2="569.9083115690223" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#0F8BDB" />
+      <stop offset="1.0" stop-color="#0576D0" />
+    </linearGradient>
+    <linearGradient id="edge-ribbon-2" x1="204.79811999999998" y1="269.18554147854405" x2="591.91368" y2="358.60049126330523" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#3ABFFA" />
+      <stop offset="1.0" stop-color="#54D45A" />
+    </linearGradient>
+  </defs>
+  <g id="tile">
+    <rect x="72" y="72" width="624" height="624" rx="104" fill="url(#tile-rim)" />
+    <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#tile-face)" />
+    <path d="M176 80H192V688H176A96 96 0 0 1 80 592V176A96 96 0 0 1 176 80Z" fill="url(#tile-side-shading)" />
+    <path d="M576 80H592A96 96 0 0 1 688 176V592A96 96 0 0 1 592 688H576Z" fill="url(#tile-side-shading)" />
+  </g>
+  <path d="M400.7831 496.3406C329.6659 458.7355 324.3091 411.2084 329.6659 352.1237C335.0226 293.0391 353.6940 307.8978 355.7976 293.5957C356.6384 287.8787 338.3161 265.2123 300.8306 225.5965C236.1843 278.4343 202.5095 334.3622 199.8061 393.3802C195.7511 481.9072 164.7881 470.4964 218.7142 519.4579C245.6304 543.8961 264.0415 564.2051 300.8306 583.7304C337.7479 603.3237 393.0768 622.0716 439.4416 610.9542C532.0103 588.7579 595.3335 505.6062 576.6169 500.8295C557.9002 496.0527 494.5778 545.9369 400.7831 496.3406" fill="url(#edge-ribbon-0)" fill-rule="evenodd" id="ribbon-0" />
+  <path d="M429.2581 612.9656C376.6497 610.7809 335.0448 591.8132 304.4433 556.0625C277.6044 524.7075 257.0691 439.5272 299.1433 381.6201C341.2175 323.7129 380.4585 318.6415 406.6136 329.5629C424.0504 336.8437 438.8965 355.5321 451.1518 385.6278L467.8284 266.7022L266.9306 234.3713L197.2710 249.3553C154.1786 305.8826 140.5486 369.7612 156.3810 440.9911C180.1296 547.8358 284.4303 602.8968 326.3158 612.9656C354.2395 619.6781 388.5536 619.6781 429.2581 612.9656" fill="url(#edge-ribbon-1)" fill-rule="evenodd" id="ribbon-1" />
+  <path d="M150.0000 381.6201C156.0826 333.6163 176.2699 300.2200 210.5619 281.4312C261.9999 253.2479 334.1315 254.4925 383.5992 286.3628C412.4142 304.9273 431.0642 331.9947 439.6863 355.7847C445.8661 372.8358 446.4664 388.9243 442.3938 398.2707C432.6389 420.6574 420.5732 429.9505 427.5851 439.3915C433.9780 447.9990 477.7805 470.9775 531.9809 459.5085C537.2294 458.3980 573.0671 450.6569 598.9844 412.8928C628.1926 370.3334 623.1782 300.1941 587.8950 252.9752C557.0670 211.7185 522.2819 177.0528 462.9728 160.0891C421.4174 148.2033 364.0831 144.4903 308.9142 161.9203C280.2210 170.9855 251.7757 188.7459 226.9773 210.9757C206.3090 229.5032 187.8232 254.7800 175.3697 276.3721C167.3139 290.3394 158.3453 315.3393 153.7118 339.7317C151.9201 349.1643 150.6828 363.1271 150.0000 381.6201" fill="url(#edge-ribbon-2)" fill-rule="evenodd" id="ribbon-2" />
+</svg>
