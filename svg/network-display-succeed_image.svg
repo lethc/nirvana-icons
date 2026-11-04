@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-labelledby="title description">
+  <title id="title">Network Display Succeeded</title>
+  <desc id="description">The original white overlapping displays on a transparent 48-unit canvas. The rear frame has a three-unit clearance around the front display; the failed front display retains its three-unit border and transparent center. Native continuous outlines, without bitmap content or extra contours.</desc>
+  <path id="rear-display-frame" d="M3 6H30A3 3 0 0 1 33 9V18H30V9H3V27H12V30H3A3 3 0 0 1 0 27V9A3 3 0 0 1 3 6Z" fill="#fff" />
+  <rect id="front-display" x="15" y="21" width="33" height="21" rx="3" fill="#fff" />
+</svg>
