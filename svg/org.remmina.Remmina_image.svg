@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Remmina</title>
+  <desc id="description">The original pale circular surface, blue and green open arcs and opposing terminal arrows. Native smooth vector curves with a single outer bevel. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="disc-rim" x1="384" y1="40" x2="384" y2="728" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f0f5fd" />
+      <stop offset="0.5" stop-color="#c5d3e2" />
+      <stop offset="1" stop-color="#a1b4cb" />
+    </linearGradient>
+    <linearGradient id="disc-face" x1="384" y1="48" x2="384" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e9f1fc" />
+      <stop offset="0.04" stop-color="#edf4ff" />
+      <stop offset="0.5" stop-color="#e7f0ff" />
+      <stop offset="0.97" stop-color="#caddf4" />
+      <stop offset="1" stop-color="#c1d6ef" />
+    </linearGradient>
+    <linearGradient id="remmina-blue" x1="384" y1="97" x2="384" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#35b5ff" />
+      <stop offset="1" stop-color="#0076df" />
+    </linearGradient>
+    <linearGradient id="remmina-green" x1="384" y1="232" x2="384" y2="671" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00c59a" />
+      <stop offset="1" stop-color="#009b65" />
+    </linearGradient>
+  </defs>
+  <circle cx="384" cy="384" r="344" fill="url(#disc-rim)" />
+  <circle cx="384" cy="384" r="336" fill="url(#disc-face)" />
+  <path d="M133.71865830629721 530.5A289 289 0 0 1 614.8056624036676 212.07545830905806L567.6861673108774 247.58254467502888A230 230 0 0 0 184.8141571295791 501.0Z" fill="url(#remmina-blue)" id="blue-open-arc" />
+  <path d="M634.2813416937028 237.50000000000003A289 289 0 0 1 150.1940886256402 551.8699379125247L197.9260912937621 517.1906080272688A230 230 0 0 0 583.1858428704209 267.0Z" fill="url(#remmina-green)" id="green-open-arc" />
+  <path d="M240 232L416 343L240 458V390L312 343L240 301Z" fill="url(#remmina-green)" id="right-chevron" />
+  <path d="M520 313V382L449 426L520 471V540L346 429Z" fill="url(#remmina-blue)" id="left-chevron" />
+</svg>

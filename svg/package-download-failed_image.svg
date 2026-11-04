@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" role="img" aria-labelledby="title description">
+  <title id="title">Package Download Failed</title>
+  <desc id="description">The original white downward arrow with a smooth exclamation cutout, on a pink-red beveled status disc. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="status-rim" x1="72" y1="6" x2="72" y2="138" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f36e93" />
+      <stop offset="0.5" stop-color="#c53559" />
+      <stop offset="1" stop-color="#841521" />
+    </linearGradient>
+    <linearGradient id="status-face" x1="72" y1="9" x2="72" y2="135" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fd3260" />
+      <stop offset="0.8015873015873016" stop-color="#fe4d46" />
+      <stop offset="0.8809523809523809" stop-color="#fe5047" />
+      <stop offset="1" stop-color="#c82f3c" />
+    </linearGradient>
+    <radialGradient id="status-shade" cx="72" cy="60" r="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9e1b31" stop-opacity="0" />
+      <stop offset="0.75" stop-color="#9e1b31" stop-opacity="0" />
+      <stop offset="1" stop-color="#9e1b31" stop-opacity="0.22" />
+    </radialGradient>
+  </defs>
+  <circle cx="72" cy="72" r="66" fill="url(#status-rim)" />
+  <circle cx="72" cy="72" r="63" fill="url(#status-face)" />
+  <circle cx="72" cy="72" r="63" fill="url(#status-shade)" />
+  <path d="M60.0000 72.0000L60.0000 45.0324C60.0000 43.5000 61.5000 42.0000 63.0000 42.0000L81.0973 42.0000C82.5000 42.0000 84.0000 43.5000 84.0000 45.0324L84.0000 72.0000L100.5000 72.0000C102.0004 72.0000 102.5678 73.7668 101.5076 74.8358L73.0890 104.5248C72.4301 105.1873 71.3669 105.1421 70.7080 104.4826L42.4990 74.8569C41.4388 73.7909 41.9996 72.0000 43.5000 72.0000M72.0690 90.0000L71.9310 90.0000C70.3110 90.0000 69.0000 88.6581 69.0000 87.0000C69.0000 85.3449 70.3110 84.0000 71.9310 84.0000L72.0690 84.0000C73.6890 84.0000 75.0000 85.3449 75.0000 87.0000C75.0000 88.6581 73.6890 90.0000 72.0690 90.0000M75.0000 78.0000C75.0000 79.6560 73.6560 81.0000 72.0000 81.0000C70.3440 81.0000 69.0000 79.6560 69.0000 78.0000L69.0000 60.0000C69.0000 58.3440 70.3440 57.0000 72.0000 57.0000C73.6560 57.0000 75.0000 58.3440 75.0000 60.0000L75.0000 78.0000" fill="#fff" id="download-arrow" fill-rule="evenodd" />
+</svg>

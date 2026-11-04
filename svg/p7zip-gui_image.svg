@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">7-Zip</title>
+  <desc id="description">The original black 7-Zip logo over its pale beveled tile. Letterforms are native vector paths. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="tile-face" x1="384" y1="80" x2="384" y2="688" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#eef2f5" />
+      <stop offset="0.03289473684210526" stop-color="#f0f4f7" />
+      <stop offset="0.11513157894736842" stop-color="#eff3f6" />
+      <stop offset="0.19736842105263158" stop-color="#eef2f5" />
+      <stop offset="0.27960526315789475" stop-color="#edf0f6" />
+      <stop offset="0.3618421052631579" stop-color="#eceff5" />
+      <stop offset="0.4440789473684211" stop-color="#eceff5" />
+      <stop offset="0.5263157894736842" stop-color="#eaeef4" />
+      <stop offset="0.6085526315789473" stop-color="#e8eef2" />
+      <stop offset="0.6907894736842105" stop-color="#e6ecf1" />
+      <stop offset="0.7730263157894737" stop-color="#e5ebf2" />
+      <stop offset="0.8552631578947368" stop-color="#e4eaf1" />
+      <stop offset="0.8881578947368421" stop-color="#e3e9f0" />
+      <stop offset="0.9375" stop-color="#d6e2ea" />
+      <stop offset="0.9802631578947368" stop-color="#ccdbe7" />
+      <stop offset="1.0" stop-color="#c7d8e5" />
+    </linearGradient>
+    <linearGradient id="tile-rim" x1="384" y1="72" x2="384" y2="696" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#f8fafb" />
+      <stop offset="0.16506410256410256" stop-color="#e3e7eb" />
+      <stop offset="0.28525641025641024" stop-color="#d4dadd" />
+      <stop offset="0.44551282051282054" stop-color="#c3cace" />
+      <stop offset="0.6057692307692307" stop-color="#b8bec3" />
+      <stop offset="0.7660256410256411" stop-color="#adb5bb" />
+      <stop offset="0.8381410256410257" stop-color="#a8b0b9" />
+      <stop offset="0.8782051282051282" stop-color="#a4aeb6" />
+      <stop offset="0.9262820512820513" stop-color="#a0abb2" />
+      <stop offset="0.967948717948718" stop-color="#9da9b3" />
+      <stop offset="1.0" stop-color="#9da9b3" />
+    </linearGradient>
+    <linearGradient id="tile-side-shading" x1="80" y1="384" x2="688" y2="384" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7898b5" stop-opacity="0.14" />
+      <stop offset=".082" stop-color="#7898b5" stop-opacity="0" />
+      <stop offset=".918" stop-color="#7898b5" stop-opacity="0" />
+      <stop offset="1" stop-color="#7898b5" stop-opacity="0.14" />
+    </linearGradient>
+  </defs>
+  <g id="tile">
+    <rect x="72" y="72" width="624" height="624" rx="104" fill="url(#tile-rim)" />
+    <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#tile-face)" />
+    <path d="M176 80H192V688H176A96 96 0 0 1 80 592V176A96 96 0 0 1 176 80Z" fill="url(#tile-side-shading)" />
+    <path d="M576 80H592A96 96 0 0 1 688 176V592A96 96 0 0 1 592 688H576Z" fill="url(#tile-side-shading)" />
+  </g>
+  <rect x="96" y="232" width="232" height="304" fill="#000" />
+  <path d="M152 288H288V328C246 368 222 415 218 504H178C181 426 191 389 235 328H152Z" fill="#fff" id="seven" />
+  <path d="M344 304H472V344L412 456H472V488H344L423 344.5H344Z" fill="#000" id="letter-z" />
+  <rect x="488" y="304" width="40" height="184" fill="#000" />
+  <path d="M544 304H608C648 304 672 326 672 368C672 410 648 432 608 432H584V488H544ZM584 344V392H608C621.255 392 632 381.255 632 368C632 354.745 621.255 344 608 344Z" fill="#000" id="letter-p" fill-rule="evenodd" />
+</svg>

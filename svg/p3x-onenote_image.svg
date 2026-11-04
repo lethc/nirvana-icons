@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">P3X OneNote</title>
+  <desc id="description">The original purple notebook with white N, cut-out page rules and three separate tabs. Continuous vector edges and gradients. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="book-rim" x1="384" y1="64" x2="384" y2="704" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#db77d4" />
+      <stop offset="0.5" stop-color="#813b99" />
+      <stop offset="1" stop-color="#070e54" />
+    </linearGradient>
+    <linearGradient id="book-back" x1="500" y1="72" x2="500" y2="696" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d300c7" />
+      <stop offset="1" stop-color="#2400b4" />
+    </linearGradient>
+    <linearGradient id="book-cover" x1="300" y1="72" x2="300" y2="696" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#bd21b2" />
+      <stop offset="0.045" stop-color="#c11bb7" />
+      <stop offset="0.205" stop-color="#a716b7" />
+      <stop offset="0.526" stop-color="#6f0db5" />
+      <stop offset="0.846" stop-color="#2e02b0" />
+      <stop offset="1" stop-color="#1f00ae" />
+    </linearGradient>
+  </defs>
+  <path d="M160 64H584C608 64 625 76 632 96H640C676 96 696 118 696 152V240C696 269 679 285 664 292C684 300 696 317 696 344V432C696 461 679 477 664 484C684 492 696 509 696 536V624C696 660 676 680 640 680H628C618 696 609 704 584 704H160C104 704 72 680 72 624V152C72 104 104 64 160 64Z" fill="url(#book-rim)" id="book-outline" />
+  <path d="M160 72H584C607 72 621 79 630 104H640C673 104 688 120 688 152V240C688 267 672 283 645 292C672 301 688 317 688 344V432C688 458 673 475 645 484C673 493 688 510 688 536V624C688 656 672 672 640 672H624C614 692 606 696 584 696H160C108 696 80 672 80 624V152C80 100 108 72 160 72Z" fill="url(#book-back)" id="back-cover" />
+  <path d="M432 96H584Q600 96 600 112V656Q600 672 584 672H432Z" fill="#fff" id="pages" />
+  <path d="M600 128H640Q664 128 664 152V240Q664 264 640 264H600Z M632 320H640Q664 320 664 344V432Q664 456 640 456H632Z M632 512H640Q664 512 664 536V624Q664 648 640 648H632Z" fill="#fff" id="page-tabs" />
+  <path d="M160 72H432V176H536V208H432V256H536V288H432V336H536V368H432V416H536V448H432V496H536V528H432V576H536V608H432V696H160C108 696 80 672 80 624V152C80 100 108 72 160 72Z" fill="url(#book-cover)" id="front-cover" />
+  <path d="M152 256H200L296 432V256H344V520H296L200 344V520H152Z" fill="#fff" id="letter-n" />
+</svg>
