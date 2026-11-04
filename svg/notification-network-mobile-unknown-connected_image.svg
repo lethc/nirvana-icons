@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" role="img" aria-labelledby="title description">
+  <title id="title">Unknown Mobile Network Connected Notification</title>
+  <desc id="description">The original white network notification symbol, retaining its native curves, rounded ends and genuine internal cutouts, on one smoothly illuminated beveled disc. No bitmap content or artificial contour layers. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="notification-rim" x1="72" y1="6" x2="72" y2="138" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#4db2f9" />
+      <stop offset="0.14393939393939395" stop-color="#4a9fec" />
+      <stop offset="0.29545454545454547" stop-color="#4686d8" />
+      <stop offset="0.44696969696969696" stop-color="#406dc1" />
+      <stop offset="0.5984848484848485" stop-color="#3a54ab" />
+      <stop offset="0.75" stop-color="#313c93" />
+      <stop offset="0.9015151515151515" stop-color="#26267d" />
+      <stop offset="1.0" stop-color="#221a6f" />
+    </linearGradient>
+    <linearGradient id="notification-face" x1="72" y1="9" x2="73.328944219679" y2="134.9859818313645" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#0099fe" />
+      <stop offset="0.16666666666666666" stop-color="#0488ff" />
+      <stop offset="0.40476190476190477" stop-color="#0b72ff" />
+      <stop offset="0.6428571428571429" stop-color="#125bff" />
+      <stop offset="0.8412698412698413" stop-color="#1748ff" />
+      <stop offset="1.0" stop-color="#1a3ef2" />
+    </linearGradient>
+    <radialGradient id="notification-shade" cx="72" cy="60.95088491030666" r="84" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.9379694632978246 0 0 1 4.466198642556629 0)">
+      <stop offset="0" stop-color="#000064" stop-opacity="0.0" />
+      <stop offset="0.65" stop-color="#000064" stop-opacity="0.0" />
+      <stop offset="0.7" stop-color="#000064" stop-opacity="0.016326530612213983" />
+      <stop offset="0.75" stop-color="#000064" stop-opacity="0.06530612244885607" />
+      <stop offset="0.8" stop-color="#000064" stop-opacity="0.14693877550992626" />
+      <stop offset="0.85" stop-color="#000064" stop-opacity="0.2612244897954243" />
+      <stop offset="0.9" stop-color="#000064" stop-opacity="0.4081632653053506" />
+      <stop offset="0.95" stop-color="#000064" stop-opacity="0.5877551020397046" />
+      <stop offset="1" stop-color="#000064" stop-opacity="0.7999999999984871" />
+    </radialGradient>
+  </defs>
+  <ellipse cx="72" cy="72" rx="66" ry="66" fill="url(#notification-rim)" id="disc-bevel" />
+  <ellipse cx="72" cy="72" rx="63" ry="63" fill="url(#notification-face)" id="disc-face" />
+  <ellipse cx="72" cy="72" rx="63" ry="63" fill="url(#notification-shade)" />
+  <g id="network-symbol" transform="matrix(2.983752983752984 0 0 3.0032004910342414 -0.09813659813659825 -3.318700951378844)" fill-rule="evenodd">
+    <path d="M27.418,27.805c-0.152,0.632-0.458,1.208-0.929,1.688c-0.142,0.145-0.297,0.266-0.455,0.383   l-0.451,0.276c-0.506,0.268-1.063,0.422-1.665,0.422c-0.594,0-1.145-0.154-1.645-0.422l-0.344-0.192   c-0.199-0.138-0.388-0.297-0.563-0.48c-0.414-0.428-0.691-0.937-0.854-1.49l-2.439,6.795c-0.186,0.52,0.084,1.092,0.604,1.279   c0.521,0.184,1.094-0.084,1.279-0.604l1.187-3.309h5.706l1.195,3.338c0.146,0.408,0.531,0.662,0.941,0.662   c0.111,0,0.227-0.02,0.338-0.059c0.52-0.186,0.789-0.758,0.604-1.279L27.418,27.805z" fill="#fff" />
+    <path d="M14.21,28.292    c-1.382-1.73-2.201-3.878-2.201-6.202c0-2.305,0.806-4.436,2.166-6.159" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="miter" stroke-miterlimit="10" />
+    <path d="M17.404,25.252    c-0.856-0.804-1.386-1.914-1.386-3.14c0-1.226,0.53-2.337,1.386-3.14" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="miter" stroke-miterlimit="10" />
+    <path d="M33.782,28.355    c1.382-1.73,2.201-3.878,2.201-6.202c0-2.305-0.806-4.436-2.166-6.159" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="miter" stroke-miterlimit="10" />
+    <path d="M30.588,25.315    c0.856-0.804,1.386-1.914,1.386-3.14c0-1.226-0.53-2.337-1.386-3.14" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="miter" stroke-miterlimit="10" />
+    <path d="M23.732,25.763     c-0.301,0-0.546,0.106-0.77,0.331c-0.228,0.232-0.333,0.493-0.333,0.821c0,0.346,0.106,0.618,0.335,0.854     c0.225,0.232,0.477,0.339,0.788,0.339c0.328,0,0.589-0.108,0.82-0.343c0.234-0.235,0.341-0.505,0.341-0.849     c0-0.328-0.108-0.587-0.339-0.817C24.344,25.87,24.076,25.763,23.732,25.763z" fill="#fff" stroke="#fff" stroke-width="0.5" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10" />
+    <path d="M27.539,15.354     c-0.335-0.571-0.785-1.01-1.34-1.308c-0.564-0.302-1.268-0.454-2.092-0.454c-1.286,0-2.321,0.376-3.079,1.118     c-0.558,0.537-0.909,1.153-1.064,1.87c-0.027,0.125-0.065,0.386,0.314,0.386c0.209,0,0.521,0,0.758,0     c0.358,0,0.389-0.215,0.425-0.318c0.127-0.361,0.337-0.678,0.626-0.946c0.502-0.464,1.135-0.699,1.883-0.699     c0.726,0,1.329,0.196,1.791,0.582c0.494,0.412,0.745,0.925,0.745,1.527c0,0.441-0.101,0.829-0.303,1.158     c-0.181,0.291-0.618,0.742-1.372,1.418c-0.653,0.602-1.132,1.247-1.427,1.917c-0.279,0.637-0.427,1.356-0.441,2.137     c0,0-0.138,0.616,0.495,0.616c0.241,0,0.448,0,0.613,0c0.267,0,0.421-0.192,0.443-0.485c0.026-0.329,0.08-0.785,0.197-1.24     c0.106-0.416,0.256-0.766,0.431-1.043c0.178-0.277,0.549-0.679,1.171-1.267c0.695-0.644,0.953-0.954,1.049-1.106     c0.245-0.357,0.422-0.703,0.527-1.026c0.104-0.328,0.156-0.664,0.156-1C28.046,16.546,27.876,15.929,27.539,15.354z" fill="#fff" stroke="#fff" stroke-width="0.5" stroke-linecap="butt" stroke-linejoin="miter" stroke-miterlimit="10" />
+  </g>
+</svg>
