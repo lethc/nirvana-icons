@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" role="img" aria-labelledby="title description">
+  <title id="title">Language Change In Progress Notification</title>
+  <desc id="description">The original white notification symbol, retaining its native curves, rounded ends and genuine internal cutouts, on one smoothly illuminated beveled disc. No bitmap content or artificial contour layers. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="notification-rim" x1="72" y1="6" x2="72" y2="138" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#60ca97" />
+      <stop offset="0.14393939393939395" stop-color="#59bb92" />
+      <stop offset="0.29545454545454547" stop-color="#4fa988" />
+      <stop offset="0.44696969696969696" stop-color="#43957d" />
+      <stop offset="0.5984848484848485" stop-color="#39816f" />
+      <stop offset="0.75" stop-color="#2d6d62" />
+      <stop offset="0.9015151515151515" stop-color="#215952" />
+      <stop offset="1.0" stop-color="#1c4d49" />
+    </linearGradient>
+    <linearGradient id="notification-face" x1="72" y1="9" x2="73.0101891935766" y2="134.99190041420547" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#1eb86d" />
+      <stop offset="0.16666666666666666" stop-color="#1bb273" />
+      <stop offset="0.40476190476190477" stop-color="#16a87b" />
+      <stop offset="0.6428571428571429" stop-color="#109e84" />
+      <stop offset="0.8412698412698413" stop-color="#0b9589" />
+      <stop offset="1.0" stop-color="#068d86" />
+    </linearGradient>
+    <radialGradient id="notification-shade" cx="72" cy="64.88674015359534" r="84" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.9369964293198617 0 0 1 4.536257088969957 0)">
+      <stop offset="0" stop-color="#003034" stop-opacity="0.0" />
+      <stop offset="0.65" stop-color="#003034" stop-opacity="0.0" />
+      <stop offset="0.7" stop-color="#003034" stop-opacity="0.013614651745772503" />
+      <stop offset="0.75" stop-color="#003034" stop-opacity="0.05445860698309012" />
+      <stop offset="0.8" stop-color="#003034" stop-opacity="0.12253186571195286" />
+      <stop offset="0.85" stop-color="#003034" stop-opacity="0.2178344279323605" />
+      <stop offset="0.9" stop-color="#003034" stop-opacity="0.3403662936443134" />
+      <stop offset="0.95" stop-color="#003034" stop-opacity="0.4901274628478111" />
+      <stop offset="1" stop-color="#003034" stop-opacity="0.6671179355428543" />
+    </radialGradient>
+  </defs>
+  <ellipse cx="72" cy="72" rx="66" ry="66" fill="url(#notification-rim)" id="disc-bevel" />
+  <ellipse cx="72" cy="72" rx="63" ry="63" fill="url(#notification-face)" id="disc-face" />
+  <ellipse cx="72" cy="72" rx="63" ry="63" fill="url(#notification-shade)" />
+  <g id="network-symbol" transform="matrix(2.949901669944335 0 0 2.98 1.18318556048132 0.38848000000000127)" fill-rule="evenodd">
+    <path d="M24.0050 33.7740C18.0680 33.7740 13.2550 28.9610 13.2550 23.0240C13.2550 23.0200 13.2560 23.0160 13.2560 23.0120L15.9910 23.0120L12.5010 19.0120L9.0060 23.0120L11.5060 23.0120C11.5060 23.0160 11.5050 23.0200 11.5050 23.0240C11.5050 29.9280 17.1010 35.5240 24.0050 35.5240C27.4940 35.5240 30.6470 34.0910 32.9140 31.7850L31.7620 30.4540C29.8050 32.4960 27.0560 33.7740 24.0050 33.7740" fill="#fff" fill-rule="evenodd" />
+    <path d="M39.0070 23.0120L36.5040 23.0120C36.4980 16.1140 30.9040 10.5240 24.0050 10.5240C20.5120 10.5240 17.3570 11.9600 15.0890 14.2700L16.2410 15.6010C18.1980 13.5550 20.9490 12.2740 24.0040 12.2740C29.9370 12.2740 34.7470 17.0810 34.7530 23.0120L32.0300 23.0120L35.4660 27.0100L39.0070 23.0120" fill="#fff" fill-rule="evenodd" />
+    <path d="M28.5230 29.5360C28.2670 29.5360 28.0110 29.4380 27.8160 29.2430L22.2930 23.7190C22.1050 23.5320 22.0000 23.2780 22.0000 23.0120L22.0000 16.0730C22.0000 15.5200 22.4470 15.0730 23.0000 15.0730C23.5530 15.0730 24.0000 15.5200 24.0000 16.0730L24.0000 22.5980L29.2300 27.8290C29.6210 28.2200 29.6210 28.8520 29.2300 29.2430C29.0350 29.4390 28.7790 29.5360 28.5230 29.5360" fill="#fff" fill-rule="evenodd" />
+  </g>
+</svg>

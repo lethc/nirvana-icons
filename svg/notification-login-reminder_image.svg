@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" role="img" aria-labelledby="title description">
+  <title id="title">Login Reminder Notification</title>
+  <desc id="description">The original white notification symbol, retaining its native curves, rounded ends and genuine internal cutouts, on one smoothly illuminated beveled disc. No bitmap content or artificial contour layers. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="notification-rim" x1="72" y1="6" x2="72" y2="138" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#61b0e6" />
+      <stop offset="0.14393939393939395" stop-color="#5a9ddb" />
+      <stop offset="0.29545454545454547" stop-color="#5085cb" />
+      <stop offset="0.44696969696969696" stop-color="#456db8" />
+      <stop offset="0.5984848484848485" stop-color="#3a55a5" />
+      <stop offset="0.75" stop-color="#2f3e92" />
+      <stop offset="0.9015151515151515" stop-color="#23257e" />
+      <stop offset="1.0" stop-color="#1c1873" />
+    </linearGradient>
+    <linearGradient id="notification-face" x1="72" y1="9" x2="72.28886147532124" y2="134.99933776674226" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#1d8fde" />
+      <stop offset="0.16666666666666666" stop-color="#1a7edc" />
+      <stop offset="0.40476190476190477" stop-color="#1566d9" />
+      <stop offset="0.6428571428571429" stop-color="#0f4ed5" />
+      <stop offset="0.8412698412698413" stop-color="#0b3cd2" />
+      <stop offset="1.0" stop-color="#082ed0" />
+    </linearGradient>
+    <radialGradient id="notification-shade" cx="72" cy="65.40424467069046" r="84" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.9948114525626076 0 0 1 0.3735754154922519 0)">
+      <stop offset="0" stop-color="#02005e" stop-opacity="0.0" />
+      <stop offset="0.65" stop-color="#02005e" stop-opacity="0.0" />
+      <stop offset="0.7" stop-color="#02005e" stop-opacity="0.016326530612244858" />
+      <stop offset="0.75" stop-color="#02005e" stop-opacity="0.06530612244897956" />
+      <stop offset="0.8" stop-color="#02005e" stop-opacity="0.14693877551020412" />
+      <stop offset="0.85" stop-color="#02005e" stop-opacity="0.2612244897959182" />
+      <stop offset="0.9" stop-color="#02005e" stop-opacity="0.4081632653061224" />
+      <stop offset="0.95" stop-color="#02005e" stop-opacity="0.587755102040816" />
+      <stop offset="1" stop-color="#02005e" stop-opacity="0.7999999999999999" />
+    </radialGradient>
+  </defs>
+  <ellipse cx="72" cy="72" rx="66" ry="66" fill="url(#notification-rim)" id="disc-bevel" />
+  <ellipse cx="72" cy="72" rx="63" ry="63" fill="url(#notification-face)" id="disc-face" />
+  <ellipse cx="72" cy="72" rx="63" ry="63" fill="url(#notification-shade)" />
+  <g id="network-symbol" transform="matrix(2.92087188527917 0 0 2.9975806447520337 1.967010786722689 0.06612903521162394)" fill-rule="evenodd">
+    <path d="M19.1948 13.7008C21.5813 12.3203 26.7475 11.9285 27.8739 14.1246C33.3440 14.5101 31.2655 21.6556 30.5396 23.0365C31.7949 23.7157 31.1247 26.7564 29.8839 26.7564C29.6851 27.6291 28.7687 30.0681 27.8739 30.6500C27.8739 31.4655 27.1611 34.2551 30.5396 35.2966C32.1964 35.8074 34.0316 36.5424 36.0451 37.5018C32.8471 40.3591 28.6263 42.0952 24.0000 42.0952C19.3519 42.0952 15.1132 40.3427 11.9084 37.4624C14.0176 36.5887 15.8230 35.8669 17.3249 35.2966C20.3237 34.1580 19.7989 31.7635 19.7989 30.6500C19.3942 30.1698 17.8437 28.6727 17.8437 26.7564C15.9466 26.5096 15.9466 23.3983 17.0798 23.0365C15.1562 19.4311 16.8084 15.0813 19.1948 13.7008" fill="#fff" fill-rule="evenodd" />
+  </g>
+</svg>

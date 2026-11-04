@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" role="img" aria-labelledby="title description">
+  <title id="title">2G Mobile Network Connected Notification</title>
+  <desc id="description">The original white notification symbol, retaining its native curves, rounded ends and genuine internal cutouts, on one smoothly illuminated beveled disc. No bitmap content or artificial contour layers. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="notification-rim" x1="72" y1="6" x2="72" y2="138" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#4db2f9" />
+      <stop offset="0.14393939393939395" stop-color="#4a9fec" />
+      <stop offset="0.29545454545454547" stop-color="#4686d8" />
+      <stop offset="0.44696969696969696" stop-color="#406dc1" />
+      <stop offset="0.5984848484848485" stop-color="#3a54ab" />
+      <stop offset="0.75" stop-color="#313c93" />
+      <stop offset="0.9015151515151515" stop-color="#26267d" />
+      <stop offset="1.0" stop-color="#221a6f" />
+    </linearGradient>
+    <linearGradient id="notification-face" x1="72" y1="9" x2="73.328944219679" y2="134.9859818313645" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#0099fe" />
+      <stop offset="0.16666666666666666" stop-color="#0488ff" />
+      <stop offset="0.40476190476190477" stop-color="#0b72ff" />
+      <stop offset="0.6428571428571429" stop-color="#125bff" />
+      <stop offset="0.8412698412698413" stop-color="#1748ff" />
+      <stop offset="1.0" stop-color="#1a3ef2" />
+    </linearGradient>
+    <radialGradient id="notification-shade" cx="72" cy="60.95088491030666" r="84" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.9379694632978246 0 0 1 4.466198642556629 0)">
+      <stop offset="0" stop-color="#000064" stop-opacity="0.0" />
+      <stop offset="0.65" stop-color="#000064" stop-opacity="0.0" />
+      <stop offset="0.7" stop-color="#000064" stop-opacity="0.016326530612213983" />
+      <stop offset="0.75" stop-color="#000064" stop-opacity="0.06530612244885607" />
+      <stop offset="0.8" stop-color="#000064" stop-opacity="0.14693877550992626" />
+      <stop offset="0.85" stop-color="#000064" stop-opacity="0.2612244897954243" />
+      <stop offset="0.9" stop-color="#000064" stop-opacity="0.4081632653053506" />
+      <stop offset="0.95" stop-color="#000064" stop-opacity="0.5877551020397046" />
+      <stop offset="1" stop-color="#000064" stop-opacity="0.7999999999984871" />
+    </radialGradient>
+  </defs>
+  <ellipse cx="72" cy="72" rx="66" ry="66" fill="url(#notification-rim)" id="disc-bevel" />
+  <ellipse cx="72" cy="72" rx="63" ry="63" fill="url(#notification-face)" id="disc-face" />
+  <ellipse cx="72" cy="72" rx="63" ry="63" fill="url(#notification-shade)" />
+  <g id="network-symbol" transform="matrix(3.019230769230769 0 0 3.0249999999999995 -0.4524807692307675 -3.742174999999996)" fill-rule="evenodd">
+    <path d="M17.4970 14.0470L16.4970 14.0470C13.4650 14.0470 10.9970 16.5150 10.9970 19.5470C10.9970 20.1000 11.4440 20.5470 11.9970 20.5470C12.5500 20.5470 12.9970 20.1000 12.9970 19.5470C12.9970 17.6170 14.5670 16.0470 16.4970 16.0470L17.4970 16.0470C19.4270 16.0470 20.9970 17.6170 20.9970 19.5470C20.9970 21.7090 18.8500 23.3740 16.5750 25.1370C13.9610 27.1630 10.9970 29.4620 10.9970 33.0420C10.9970 33.5950 11.4440 34.0460 11.9970 34.0460L21.9970 34.0460C22.5500 34.0460 22.9970 33.5990 22.9970 33.0460C22.9970 32.4930 22.5500 32.0460 21.9970 32.0460L13.1160 32.0460C13.6220 30.0460 15.6600 28.3790 17.8010 26.7190C20.3560 24.7400 22.9970 22.6880 22.9970 19.5460C22.9970 16.5150 20.5300 14.0470 17.4970 14.0470" fill="#fff" fill-rule="evenodd" />
+    <path d="M35.7410 23.0470L30.9730 23.0470C30.4200 23.0470 29.9730 23.4940 29.9730 24.0470C29.9730 24.6000 30.4200 25.0470 30.9730 25.0470L34.9970 25.0470L34.9970 28.0570C34.9970 30.2570 33.2070 32.0470 30.9870 32.0470C28.7870 32.0470 26.9970 30.2570 26.9970 28.0570L26.9970 20.0370C26.9970 17.8370 28.7870 16.0470 31.0070 16.0470C33.2070 16.0470 34.9970 17.8370 34.9970 20.0370C34.9970 20.5900 35.4440 21.0370 35.9970 21.0370C36.5500 21.0370 36.9970 20.5900 36.9970 20.0370C36.9970 16.7340 34.3090 14.0470 30.9870 14.0470C27.6840 14.0470 24.9970 16.7350 24.9970 20.0370L24.9970 28.0570C24.9970 31.3600 27.6850 34.0470 31.0070 34.0470C32.5400 34.0470 33.9370 33.4630 34.9970 32.5120L34.9970 33.0400C34.9970 33.5930 35.4440 34.0400 35.9970 34.0400C36.5500 34.0400 36.9970 33.5930 36.9970 33.0400L36.9970 23.9960C36.9970 23.4430 36.5750 23.0470 35.7410 23.0470" fill="#fff" fill-rule="evenodd" />
+  </g>
+</svg>
