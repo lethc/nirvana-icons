@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">GNOME To Do</title>
+  <desc id="description">The original rounded white check mark on its blue beveled tile. Native smooth vector contours and contained surface shading. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="todo-rim" x1="384" y1="72" x2="384" y2="696" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#66a9e9" />
+      <stop offset="0.16506410256410256" stop-color="#518cd1" />
+      <stop offset="0.28525641025641024" stop-color="#447fc6" />
+      <stop offset="0.44551282051282054" stop-color="#336db9" />
+      <stop offset="0.6057692307692307" stop-color="#225eaf" />
+      <stop offset="0.7660256410256411" stop-color="#144fa4" />
+      <stop offset="0.8381410256410257" stop-color="#0d469c" />
+      <stop offset="0.8782051282051282" stop-color="#094295" />
+      <stop offset="0.9262820512820513" stop-color="#063d8e" />
+      <stop offset="0.967948717948718" stop-color="#033886" />
+      <stop offset="1.0" stop-color="#013984" />
+    </linearGradient>
+    <linearGradient id="todo-face" x1="384" y1="80" x2="384" y2="688" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#0972df" />
+      <stop offset="0.03289473684210526" stop-color="#0074e3" />
+      <stop offset="0.11513157894736842" stop-color="#006dea" />
+      <stop offset="0.19736842105263158" stop-color="#006dec" />
+      <stop offset="0.27960526315789475" stop-color="#006aef" />
+      <stop offset="0.4440789473684211" stop-color="#0069f0" />
+      <stop offset="0.6085526315789473" stop-color="#0066f3" />
+      <stop offset="0.7730263157894737" stop-color="#0063f8" />
+      <stop offset="0.8552631578947368" stop-color="#015ff3" />
+      <stop offset="0.8881578947368421" stop-color="#0065ed" />
+      <stop offset="0.9375" stop-color="#015ede" />
+      <stop offset="0.9802631578947368" stop-color="#0054c7" />
+      <stop offset="1.0" stop-color="#0151b5" />
+    </linearGradient>
+    <linearGradient id="todo-side" x1="80" y1="384" x2="688" y2="384" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#003a7a" stop-opacity="0.17" />
+      <stop offset="0.09" stop-color="#003a7a" stop-opacity="0" />
+      <stop offset="0.91" stop-color="#003a7a" stop-opacity="0" />
+      <stop offset="1" stop-color="#003a7a" stop-opacity="0.17" />
+    </linearGradient>
+  </defs>
+  <rect x="72" y="72" width="624" height="624" fill="url(#todo-rim)" rx="104" />
+  <rect x="80" y="80" width="608" height="608" fill="url(#todo-face)" rx="96" />
+  <path d="M176 80H192V688H176A96 96 0 0 1 80 592V176A96 96 0 0 1 176 80Z M576 80H592A96 96 0 0 1 688 176V592A96 96 0 0 1 592 688H576Z" fill="url(#todo-side)" />
+  <path d="M550.0000 234.3000C546.2000 235.5000 536.7000 244.5000 462.6000 318.0000C439.5000 340.8000 419.1000 361.1000 417.1000 363.0000C415.1000 365.0000 399.8000 380.1000 383.0000 396.7000C348.9000 430.3000 348.1000 430.9000 339.8000 427.6000C334.7000 425.6000 334.9000 425.8000 286.0000 378.1000C264.8000 357.4000 241.4000 334.6000 234.0000 327.4000C219.9000 313.6000 215.8000 311.0000 208.6000 311.0000C201.8000 311.1000 197.2000 314.0000 181.6000 328.5000C165.7000 343.3000 163.0000 347.3000 163.0000 355.3000C163.1000 363.7000 163.7000 364.5000 236.5000 439.0000C247.5000 450.2000 263.9000 467.1000 273.0000 476.5000C311.9000 516.6000 323.7000 528.3000 327.4000 530.2000C333.0000 533.1000 339.9000 535.0000 344.8000 535.0000C350.1000 535.0000 360.5000 531.6000 364.5000 528.5000C367.4000 526.3000 467.9000 425.7000 557.1000 335.7000C583.2000 309.4000 601.4000 290.2000 602.7000 287.7000C605.6000 282.4000 605.6000 276.3000 602.9000 270.4000C600.8000 266.1000 598.8000 264.1000 575.7000 243.2000C565.2000 233.8000 558.8000 231.6000 550.0000 234.3000" fill="#fff" fill-rule="evenodd" id="white-check" />
+</svg>
