@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Opera Extension</title>
+  <desc id="description">The original red puzzle piece on the pale folded document, preserving the concave sockets, rounded tabs and separate diagonal paper bevel. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="page-rim" x1="384" y1="42" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0000000" stop-color="#fff" />
+      <stop offset="0.0964912" stop-color="#e8ecf8" />
+      <stop offset="0.1578947" stop-color="#e4e9f4" />
+      <stop offset="0.3040936" stop-color="#d9e0ec" />
+      <stop offset="0.5233918" stop-color="#ccd4e3" />
+      <stop offset="0.6695906" stop-color="#c3cbdb" />
+      <stop offset="0.8450292" stop-color="#b7bfd2" />
+      <stop offset="0.9035088" stop-color="#b0bacd" />
+      <stop offset="0.9473684" stop-color="#a5b3cd" />
+      <stop offset="0.9824561" stop-color="#a5b0ca" />
+      <stop offset="1.0000000" stop-color="#9ca9c7" />
+    </linearGradient>
+    <linearGradient id="page" x1="384" y1="42" x2="384" y2="714" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0000000" stop-color="#fff" />
+      <stop offset="0.0267857" stop-color="#fff" />
+      <stop offset="0.0863095" stop-color="#fefefe" />
+      <stop offset="0.1607143" stop-color="#fbfdff" />
+      <stop offset="0.2351190" stop-color="#fbfdff" />
+      <stop offset="0.3095238" stop-color="#fafcff" />
+      <stop offset="0.3839286" stop-color="#f7fbfe" />
+      <stop offset="0.5327381" stop-color="#f6faff" />
+      <stop offset="0.6815476" stop-color="#f3f9ff" />
+      <stop offset="0.8303571" stop-color="#f1f6ff" />
+      <stop offset="0.8601190" stop-color="#eef6ff" />
+      <stop offset="0.9196429" stop-color="#eef6ff" />
+      <stop offset="0.9494048" stop-color="#edf4ff" />
+      <stop offset="0.9642857" stop-color="#e8f1fe" />
+      <stop offset="0.9791667" stop-color="#dfeafd" />
+      <stop offset="0.9940476" stop-color="#d1e1fb" />
+      <stop offset="1.0000000" stop-color="#c9defb" />
+    </linearGradient>
+    <radialGradient id="fold-shadow" cx="538" cy="174" r="90" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78849d" stop-opacity=".11" />
+      <stop offset=".5" stop-color="#78849d" stop-opacity=".065" />
+      <stop offset="1" stop-color="#78849d" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="fold" x1="520" y1="80" x2="600" y2="216" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset="1" stop-color="#fafbfd" />
+    </linearGradient>
+    <linearGradient id="fold-bevel" x1="486" y1="42" x2="660" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" />
+      <stop offset=".22" stop-color="#fafbfd" />
+      <stop offset=".56" stop-color="#f4f6fa" />
+      <stop offset="1" stop-color="#e8edf4" />
+    </linearGradient>
+    <linearGradient id="paper-side-shading" x1="120" y1="400" x2="648" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#809be0" stop-opacity=".09" />
+      <stop offset=".015" stop-color="#809be0" stop-opacity=".025" />
+      <stop offset=".031" stop-color="#809be0" stop-opacity="0" />
+      <stop offset=".969" stop-color="#809be0" stop-opacity="0" />
+      <stop offset=".985" stop-color="#809be0" stop-opacity=".025" />
+      <stop offset="1" stop-color="#809be0" stop-opacity=".09" />
+    </linearGradient>
+    <linearGradient id="extension-red" x1="384" y1="264" x2="384" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f33737" />
+      <stop offset="1" stop-color="#dc191b" />
+    </linearGradient>
+  </defs>
+  <g id="document">
+    <path d="M174 42H486L660 216V660C660 697 634 726 594 726H174C134 726 108 697 108 660V108C108 72 133.5 42 174 42Z" fill="url(#page-rim)" />
+    <path d="M174 42H486L648 216V654C648 687.137 621.137 714 588 714H180C146.863 714 120 687.137 120 654V108C120 72 141 42 174 42Z" fill="url(#page)" />
+    <g id="paper-edge-shading" fill="url(#paper-side-shading)">
+      <path d="M174 42H180V714C146.863 714 120 687.137 120 654V108C120 72 141 42 174 42Z" fill="url(#paper-side-shading)" />
+      <path d="M588 216H648V654C648 687.137 621.137 714 588 714Z" fill="url(#paper-side-shading)" />
+    </g>
+    <path d="M448 42H486L660 216V264H534C485 264 448 220 448 174Z" fill="url(#fold-shadow)" />
+    <path id="fold-diagonal-rim" d="M486 42L660 216H534C507 216 486 195 486 168Z" fill="url(#fold-bevel)" />
+    <path id="folded-corner" d="M486 54L648 216H534C507 216 486 195 486 168Z" fill="url(#fold)" />
+  </g>
+  <path d="M339.7647 288.3529C340.3299 293.3707 343.5020 299.7070 345.1765 301.8824C353.2941 312.7059 353.2941 319.8921 351.2647 323.9510L285.6471 323.9510C273.6546 323.9510 264.0000 333.6056 264.0000 345.5980L264.0000 399.9706C268.0588 402.0000 274.8235 402.0000 285.6471 393.8824C287.8224 392.2079 294.1587 389.0357 299.1765 388.4706C312.6262 388.4706 323.5294 404.2196 323.5294 423.6471C323.5294 443.0745 312.6262 458.8235 299.1765 458.8235C295.0486 458.7536 288.7731 455.0618 285.6471 453.4118C274.8235 445.2941 268.0588 445.2941 264.0000 447.3235L264.0000 518.3529C264.0000 530.3454 273.6546 540.0000 285.6471 540.0000L372.9118 540.0000C374.9412 535.9412 374.9412 529.1765 366.8235 518.3529C365.1491 516.1776 361.9769 509.8413 361.4118 504.8235C361.4118 491.3738 377.1608 480.4706 396.5882 480.4706C416.0157 480.4706 431.7647 491.3738 431.7647 504.8235C431.6948 508.9514 428.0030 515.2269 426.3529 518.3529C418.2353 529.1765 418.2353 535.9412 420.2647 540.0000L458.2489 540.0000C470.2414 540.0000 480.0420 530.3454 480.0420 518.3529L480.0420 458.1471C484.1009 456.1176 491.2941 456.1176 502.1176 464.2353C505.2436 465.8853 511.5192 469.5771 515.6471 469.6471C529.0968 469.6471 540.0000 453.8980 540.0000 434.4706C540.0000 415.0432 529.0968 399.2941 515.6471 399.2941C510.6293 399.8593 504.2930 403.0314 502.1176 404.7059C491.2941 412.8235 484.1009 412.8235 480.0420 410.7941L480.0420 345.5980C480.0420 333.6056 470.2414 323.9510 458.2489 323.9510L398.6176 323.9510C396.5882 319.8921 396.5882 312.7059 404.7059 301.8824C406.3559 298.7564 410.0477 292.4808 410.1176 288.3529C410.1176 274.9032 394.3686 264.0000 374.9412 264.0000C355.5137 264.0000 339.7647 274.9032 339.7647 288.3529" fill="url(#extension-red)" fill-rule="evenodd" id="puzzle-piece" />
+</svg>

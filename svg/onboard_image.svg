@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Onboard</title>
+  <desc id="description">The original pale blue keyboard tile with ten solid black rounded keys, preserving their exact spacing, widths and corner radii. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="keyboard-rim" x1="384" y1="84" x2="384" y2="684" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#dee4eb" />
+      <stop offset="0.16833333333333333" stop-color="#c3cbdb" />
+      <stop offset="0.32666666666666666" stop-color="#b8c4d5" />
+      <stop offset="0.49333333333333335" stop-color="#adbacc" />
+      <stop offset="0.66" stop-color="#a2b0c7" />
+      <stop offset="0.8266666666666667" stop-color="#92a3be" />
+      <stop offset="0.8933333333333333" stop-color="#8598b4" />
+      <stop offset="0.9433333333333334" stop-color="#7e90ae" />
+      <stop offset="0.9866666666666667" stop-color="#7c8caa" />
+      <stop offset="1.0" stop-color="#798caa" />
+    </linearGradient>
+    <linearGradient id="keyboard-face" x1="384" y1="90" x2="384" y2="678" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#d9e1ea" />
+      <stop offset="0.034013605442176874" stop-color="#dee4ed" />
+      <stop offset="0.10204081632653061" stop-color="#dfe7ef" />
+      <stop offset="0.1870748299319728" stop-color="#dce6f0" />
+      <stop offset="0.272108843537415" stop-color="#dce6f2" />
+      <stop offset="0.4421768707482993" stop-color="#d7e4f4" />
+      <stop offset="0.6122448979591837" stop-color="#d1e2f8" />
+      <stop offset="0.782312925170068" stop-color="#cee1fb" />
+      <stop offset="0.8673469387755102" stop-color="#cbddf9" />
+      <stop offset="0.9183673469387755" stop-color="#bcd4f2" />
+      <stop offset="0.9693877551020408" stop-color="#a8bee2" />
+      <stop offset="1.0" stop-color="#9ab1d7" />
+    </linearGradient>
+    <radialGradient id="keyboard-surface-shade" cx="384" cy="330" r="426" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7188b0" stop-opacity="0" />
+      <stop offset="0.65" stop-color="#7188b0" stop-opacity="0" />
+      <stop offset="0.85" stop-color="#7188b0" stop-opacity="0.024" />
+      <stop offset="1" stop-color="#7188b0" stop-opacity="0.12" />
+    </radialGradient>
+  </defs>
+  <rect x="60" y="84" width="648" height="600" rx="104" fill="url(#keyboard-rim)" />
+  <rect x="66" y="90" width="636" height="588" rx="98" fill="url(#keyboard-face)" />
+  <path d="M66.0000 188.0000C66.0000 133.8761 109.8761 90.0000 164.0000 90.0000L604.0000 90.0000C658.1239 90.0000 702.0000 133.8761 702.0000 188.0000L702.0000 580.0000C702.0000 634.1239 658.1239 678.0000 604.0000 678.0000L164.0000 678.0000C109.8761 678.0000 66.0000 634.1239 66.0000 580.0000L66.0000 188.0000" fill="url(#keyboard-surface-shade)" fill-rule="evenodd" />
+  <rect x="192" y="264" width="114" height="60" rx="12" fill="#000" id="key-0" />
+  <rect x="336" y="264" width="60" height="60" rx="12" fill="#000" id="key-1" />
+  <rect x="426" y="264" width="60" height="60" rx="12" fill="#000" id="key-2" />
+  <rect x="516" y="264" width="60" height="60" rx="12" fill="#000" id="key-3" />
+  <rect x="192" y="354" width="144" height="60" rx="12" fill="#000" id="key-4" />
+  <rect x="366" y="354" width="60" height="60" rx="12" fill="#000" id="key-5" />
+  <rect x="456" y="354" width="120" height="60" rx="12" fill="#000" id="key-6" />
+  <rect x="192" y="444" width="60" height="60" rx="12" fill="#000" id="key-7" />
+  <rect x="282" y="444" width="204" height="60" rx="12" fill="#000" id="key-8" />
+  <rect x="516" y="444" width="60" height="60" rx="12" fill="#000" id="key-9" />
+</svg>
