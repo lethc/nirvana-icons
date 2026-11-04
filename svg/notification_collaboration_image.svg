@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" role="img" aria-labelledby="title description">
+  <title id="title">Collaboration notification</title>
+  <desc id="description">Two opposing gradient arrows between gray vertical rails on the original pale rounded square. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="plate-edge" x1="72" y1="12" x2="72" y2="132" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f6f9fc" />
+      <stop offset="0.45" stop-color="#d8e1eb" />
+      <stop offset="1" stop-color="#a1bdd4" />
+    </linearGradient>
+    <linearGradient id="plate-face" x1="72" y1="15" x2="72" y2="129" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#eff6ff" />
+      <stop offset="0.5" stop-color="#eff6ff" />
+      <stop offset="0.72" stop-color="#edf4fc" />
+      <stop offset="0.9" stop-color="#e3edf6" />
+      <stop offset="1" stop-color="#cddfea" />
+    </linearGradient>
+    <linearGradient id="plate-side-light" x1="15" y1="72" x2="129" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#879caf" stop-opacity="0.24" />
+      <stop offset="0.04" stop-color="#879caf" stop-opacity="0.08" />
+      <stop offset="0.12" stop-color="#879caf" stop-opacity="0" />
+      <stop offset="0.88" stop-color="#879caf" stop-opacity="0" />
+      <stop offset="0.96" stop-color="#879caf" stop-opacity="0.08" />
+      <stop offset="1" stop-color="#879caf" stop-opacity="0.24" />
+    </linearGradient>
+    <linearGradient id="rails" x1="72" y1="36" x2="72" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c6c5d1" />
+      <stop offset="1" stop-color="#5b5d70" />
+    </linearGradient>
+    <linearGradient id="right-arrow" x1="48" y1="60" x2="96" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6860ff" />
+      <stop offset="1" stop-color="#1edbff" />
+    </linearGradient>
+    <linearGradient id="left-arrow" x1="48" y1="75" x2="96" y2="75" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5858e7" />
+      <stop offset="1" stop-color="#b981ff" />
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="120" height="120" rx="18" fill="url(#plate-edge)" />
+  <rect x="15" y="15" width="114" height="114" rx="15" fill="url(#plate-face)" />
+  <rect x="15" y="15" width="114" height="114" rx="15" fill="url(#plate-side-light)" />
+  <rect x="30" y="36" width="9" height="72" rx="4.5" fill="url(#rails)" />
+  <rect x="105" y="36" width="9" height="72" rx="4.5" fill="url(#rails)" />
+  <path d="M48 60H75V47L96 69H48Z" fill="url(#right-arrow)" />
+  <path d="M48 75H96V84H69V97Z" fill="url(#left-arrow)" />
+  <path d="M48 68.5H95" fill="none" stroke="#a0f7ff" stroke-width=".7" stroke-opacity=".8" />
+  <path d="M49 75.5H95.5V83.5H69" fill="none" stroke="#d8bbff" stroke-width=".7" stroke-opacity=".6" />
+</svg>
