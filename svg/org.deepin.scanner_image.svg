@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Deepin Scanner</title>
+  <desc id="description">The original green scanning tile with Aa on the pale upper sheet, a yellow scanning bar, dashed lower paper contour and translucent recognized text. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="scanner-rim" x1="384" y1="60" x2="384" y2="708" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#88d988" />
+      <stop offset="0.5" stop-color="#358e53" />
+      <stop offset="1" stop-color="#035452" />
+    </linearGradient>
+    <linearGradient id="scanner-face" x1="384" y1="66" x2="384" y2="702" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00c900" />
+      <stop offset="0.48" stop-color="#00a335" />
+      <stop offset="1" stop-color="#007e70" />
+    </linearGradient>
+    <radialGradient id="scanner-side-shade" cx="384" cy="350" r="402" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00504e" stop-opacity="0" />
+      <stop offset="0.65" stop-color="#00504e" stop-opacity="0" />
+      <stop offset="0.85" stop-color="#00504e" stop-opacity="0.044000000000000004" />
+      <stop offset="1" stop-color="#00504e" stop-opacity="0.22" />
+    </radialGradient>
+    <linearGradient id="paper-face" x1="384" y1="120" x2="384" y2="366" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" />
+      <stop offset="1" stop-color="#dcffd1" />
+    </linearGradient>
+    <linearGradient id="scan-bar" x1="384" y1="366" x2="384" y2="396" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e1ff70" />
+      <stop offset="1" stop-color="#d0fb43" />
+    </linearGradient>
+  </defs>
+  <rect x="78" y="60" width="612" height="648" rx="104" fill="url(#scanner-rim)" />
+  <rect x="84" y="66" width="600" height="636" rx="98" fill="url(#scanner-face)" />
+  <path d="M84.0000 164.0000C84.0000 109.8761 127.8761 66.0000 182.0000 66.0000L586.0000 66.0000C640.1239 66.0000 684.0000 109.8761 684.0000 164.0000L684.0000 604.0000C684.0000 658.1239 640.1239 702.0000 586.0000 702.0000L182.0000 702.0000C127.8761 702.0000 84.0000 658.1239 84.0000 604.0000L84.0000 164.0000" fill="url(#scanner-side-shade)" fill-rule="evenodd" />
+  <path d="M138 366V176C138 138 156 120 194 120H574C612 120 630 138 630 176V366Z" fill="url(#paper-face)" id="upper-paper" />
+  <path d="M138 396H630V592C630 630 612 648 574 648H194C156 648 138 630 138 592Z" fill="#0d9f40" id="lower-paper" />
+  <path d="M141 396V592C141 628 158 645 194 645H574C610 645 627 628 627 592V396" fill="none" id="scan-paper-dashes" stroke="#83dc70" stroke-width="6" stroke-dasharray="9 9" />
+  <path d="M244.0000 197.6000C244.0000 197.9000 234.7000 227.0000 223.4000 262.3000C212.0000 297.6000 202.5000 327.3000 202.3000 328.2000C201.8000 329.9000 202.9000 330.0000 214.8000 330.0000L227.9000 330.0000L229.1000 325.7000C233.4000 309.6000 237.0000 296.9000 237.5000 296.0000C237.9000 295.4000 246.1000 295.0000 259.5000 295.0000L280.9000 295.0000L282.4000 300.2000C283.2000 303.1000 285.4000 310.9000 287.2000 317.5000L290.5000 329.5000L303.8000 329.8000C312.8000 330.0000 317.0000 329.7000 317.0000 329.0000C317.0000 328.4000 308.9000 302.6000 298.9000 271.7000C289.0000 240.8000 279.5000 211.3000 277.9000 206.2000L274.9000 197.0000L259.5000 197.0000C251.0000 197.0000 244.0000 197.3000 244.0000 197.6000M260.4000 218.7000C260.7000 219.7000 262.3000 225.9000 264.0000 232.5000C265.7000 239.1000 268.9000 250.9000 271.1000 258.7000C273.2000 266.5000 275.0000 273.6000 275.0000 274.5000C275.0000 275.8000 272.8000 276.0000 259.6000 276.0000C251.1000 276.0000 243.9000 275.6000 243.6000 275.2000C243.3000 274.7000 245.5000 265.6000 248.4000 254.9000C251.3000 244.2000 254.7000 231.3000 256.0000 226.2000C258.2000 217.2000 259.3000 215.2000 260.4000 218.7000M364.5000 227.7000C354.2000 229.3000 334.4000 236.9000 332.6000 239.9000C331.8000 241.2000 338.8000 255.0000 340.6000 255.7000C341.3000 255.9000 344.2000 254.9000 347.0000 253.5000C354.8000 249.6000 360.7000 248.0000 368.1000 248.0000C373.3000 248.0000 375.4000 248.5000 378.0000 250.3000C381.9000 252.9000 384.5000 257.0000 385.4000 262.1000L386.0000 265.7000L377.3000 266.9000C352.4000 270.3000 336.1000 278.3000 330.3000 289.9000C328.9000 292.6000 328.5000 295.8000 328.5000 303.0000C328.5000 314.2000 330.1000 318.1000 337.3000 324.7000C348.1000 334.7000 364.8000 334.3000 380.7000 323.6000C384.5000 321.1000 387.9000 319.0000 388.2000 319.0000C388.6000 319.0000 389.2000 321.5000 389.5000 324.5000L390.2000 330.0000L400.7000 330.0000L411.1000 330.0000L410.8000 293.7000C410.5000 258.9000 410.4000 257.2000 408.2000 251.2000C407.0000 247.7000 404.8000 243.1000 403.3000 240.9000C400.3000 236.4000 392.2000 230.7000 386.5000 229.1000C381.8000 227.8000 368.8000 227.0000 364.5000 227.7000M386.0000 291.4000L386.0000 301.8000L382.3000 305.0000C377.2000 309.6000 371.4000 312.0000 365.5000 312.0000C348.1000 312.0000 347.4000 292.5000 364.6000 286.0000C369.3000 284.3000 381.5000 281.3000 384.8000 281.1000C385.7000 281.0000 386.0000 283.7000 386.0000 291.4000" fill="#00b52c" fill-rule="evenodd" id="aa-letterforms" />
+  <rect x="210" y="432" width="282" height="24" rx="6" fill="#8bf6a3" fill-opacity=".19" />
+  <rect x="210" y="480" width="54" height="24" rx="6" fill="#8bf6a3" fill-opacity=".19" />
+  <rect x="288" y="480" width="132" height="24" rx="6" fill="#8bf6a3" fill-opacity=".19" />
+  <rect x="438" y="480" width="132" height="24" rx="6" fill="#8bf6a3" fill-opacity=".19" />
+  <rect x="210" y="534" width="252" height="24" rx="6" fill="#8bf6a3" fill-opacity=".19" />
+  <rect x="210" y="582" width="108" height="24" rx="6" fill="#8bf6a3" fill-opacity=".19" />
+  <rect x="342" y="582" width="174" height="24" rx="6" fill="#8bf6a3" fill-opacity=".19" />
+  <rect x="108" y="366" width="552" height="30" rx="6" fill="url(#scan-bar)" id="scan-bar-surface" />
+</svg>

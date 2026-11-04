@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Cheese</title>
+  <desc id="description">The original smiling face on a tall rounded magenta-to-blue tile, preserving the eye positions, round pupils and smooth white smile. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="cheese-rim" x1="384" y1="48" x2="384" y2="720" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ca92d8" />
+      <stop offset="0.5" stop-color="#5072b1" />
+      <stop offset="1" stop-color="#15478c" />
+    </linearGradient>
+    <linearGradient id="cheese-face" x1="136" y1="712" x2="551.5654988875908" y2="8.48727906693648" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#0089f5" />
+      <stop offset="0.3333333333333333" stop-color="#4171eb" />
+      <stop offset="0.6666666666666666" stop-color="#944ed6" />
+      <stop offset="1.0" stop-color="#e82bc3" />
+    </linearGradient>
+    <radialGradient id="cheese-surface-shading" cx="384" cy="384" r="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#153c69" stop-opacity="0" />
+      <stop offset="0.65" stop-color="#153c69" stop-opacity="0" />
+      <stop offset="0.85" stop-color="#153c69" stop-opacity="0.04669805940729597" />
+      <stop offset="1" stop-color="#153c69" stop-opacity="0.23349029703647983" />
+    </radialGradient>
+  </defs>
+  <rect x="128" y="48" width="512" height="672" rx="104" fill="url(#cheese-rim)" />
+  <rect x="136" y="56" width="496" height="656" rx="96" fill="url(#cheese-face)" />
+  <path d="M136.0000 152.0000C136.0000 98.9807 178.9807 56.0000 232.0000 56.0000L536.0000 56.0000C589.0193 56.0000 632.0000 98.9807 632.0000 152.0000L632.0000 616.0000C632.0000 669.0193 589.0193 712.0000 536.0000 712.0000L232.0000 712.0000C178.9807 712.0000 136.0000 669.0193 136.0000 616.0000L136.0000 152.0000" fill="url(#cheese-surface-shading)" fill-rule="evenodd" />
+  <ellipse cx="280" cy="272" rx="72" ry="72" fill="#fff" />
+  <ellipse cx="292" cy="268" rx="36" ry="36" fill="#3d3e3e" />
+  <ellipse cx="488" cy="272" rx="72" ry="72" fill="#fff" />
+  <ellipse cx="500" cy="268" rx="36" ry="36" fill="#3d3e3e" />
+  <path d="M280 475C301 530 329 552 392 552C447 552 480 527 496 475" fill="none" id="smile" stroke="#fff" stroke-width="56" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
