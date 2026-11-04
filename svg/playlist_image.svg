@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Playlist Document</title>
+  <desc id="description">The original blue musical note and three horizontal rules on the folded white document. The compact gradients model the original ink relief without extra contours. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="page-rim" x1="384" y1="42" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0000000" stop-color="#fff" />
+      <stop offset="0.0964912" stop-color="#e8ecf8" />
+      <stop offset="0.1578947" stop-color="#e4e9f4" />
+      <stop offset="0.3040936" stop-color="#d9e0ec" />
+      <stop offset="0.5233918" stop-color="#ccd4e3" />
+      <stop offset="0.6695906" stop-color="#c3cbdb" />
+      <stop offset="0.8450292" stop-color="#b7bfd2" />
+      <stop offset="0.9035088" stop-color="#b0bacd" />
+      <stop offset="0.9473684" stop-color="#a5b3cd" />
+      <stop offset="0.9824561" stop-color="#a5b0ca" />
+      <stop offset="1.0000000" stop-color="#9ca9c7" />
+    </linearGradient>
+    <linearGradient id="page" x1="384" y1="42" x2="384" y2="714" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0000000" stop-color="#fff" />
+      <stop offset="0.0267857" stop-color="#fff" />
+      <stop offset="0.0863095" stop-color="#fefefe" />
+      <stop offset="0.1607143" stop-color="#fbfdff" />
+      <stop offset="0.2351190" stop-color="#fbfdff" />
+      <stop offset="0.3095238" stop-color="#fafcff" />
+      <stop offset="0.3839286" stop-color="#f7fbfe" />
+      <stop offset="0.5327381" stop-color="#f6faff" />
+      <stop offset="0.6815476" stop-color="#f3f9ff" />
+      <stop offset="0.8303571" stop-color="#f1f6ff" />
+      <stop offset="0.8601190" stop-color="#eef6ff" />
+      <stop offset="0.9196429" stop-color="#eef6ff" />
+      <stop offset="0.9494048" stop-color="#edf4ff" />
+      <stop offset="0.9642857" stop-color="#e8f1fe" />
+      <stop offset="0.9791667" stop-color="#dfeafd" />
+      <stop offset="0.9940476" stop-color="#d1e1fb" />
+      <stop offset="1.0000000" stop-color="#c9defb" />
+    </linearGradient>
+    <radialGradient id="fold-shadow" cx="538" cy="174" r="90" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78849d" stop-opacity=".11" />
+      <stop offset=".5" stop-color="#78849d" stop-opacity=".065" />
+      <stop offset="1" stop-color="#78849d" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="fold" x1="520" y1="80" x2="600" y2="216" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset="1" stop-color="#fafbfd" />
+    </linearGradient>
+    <linearGradient id="fold-bevel" x1="486" y1="42" x2="660" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" />
+      <stop offset=".22" stop-color="#fafbfd" />
+      <stop offset=".56" stop-color="#f4f6fa" />
+      <stop offset="1" stop-color="#e8edf4" />
+    </linearGradient>
+    <linearGradient id="paper-side-shading" x1="120" y1="400" x2="648" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#809be0" stop-opacity=".09" />
+      <stop offset=".015" stop-color="#809be0" stop-opacity=".025" />
+      <stop offset=".031" stop-color="#809be0" stop-opacity="0" />
+      <stop offset=".969" stop-color="#809be0" stop-opacity="0" />
+      <stop offset=".985" stop-color="#809be0" stop-opacity=".025" />
+      <stop offset="1" stop-color="#809be0" stop-opacity=".09" />
+    </linearGradient>
+    <linearGradient id="playlist-note-blue" x1="477" y1="314" x2="477" y2="531" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00b8f9" />
+      <stop offset="0.8571428571428571" stop-color="#008ae6" />
+      <stop offset="0.9493087557603687" stop-color="#0082de" />
+      <stop offset="1" stop-color="#0072cb" />
+    </linearGradient>
+    <linearGradient id="playlist-rule-0" x1="350" y1="420.0" x2="350" y2="432.0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00c6ff" />
+      <stop offset="1" stop-color="#00a2e0" />
+    </linearGradient>
+    <linearGradient id="playlist-rule-1" x1="350" y1="348.0" x2="350" y2="360.0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00b0f5" />
+      <stop offset="1" stop-color="#0092db" />
+    </linearGradient>
+    <linearGradient id="playlist-rule-2" x1="350" y1="276.0" x2="350" y2="288.0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#00a4f1" />
+      <stop offset="1" stop-color="#0084d2" />
+    </linearGradient>
+    <radialGradient id="playlist-foot-light" cx="438" cy="494" r="57.5" gradientUnits="userSpaceOnUse" gradientTransform="translate(438 494) rotate(-20) scale(1 .66) translate(-438 -494)">
+      <stop offset="0" stop-color="#003973" stop-opacity="0" />
+      <stop offset="0.6086956521739131" stop-color="#003973" stop-opacity="0" />
+      <stop offset="0.7304347826086957" stop-color="#003973" stop-opacity="0.1" />
+      <stop offset="0.8695652173913044" stop-color="#003973" stop-opacity="0.2" />
+      <stop offset="1" stop-color="#003973" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <g id="document">
+    <path d="M174 42H486L660 216V660C660 697 634 726 594 726H174C134 726 108 697 108 660V108C108 72 133.5 42 174 42Z" fill="url(#page-rim)" />
+    <path d="M174 42H486L648 216V654C648 687.137 621.137 714 588 714H180C146.863 714 120 687.137 120 654V108C120 72 141 42 174 42Z" fill="url(#page)" />
+    <g id="paper-edge-shading" fill="url(#paper-side-shading)">
+      <path d="M174 42H180V714C146.863 714 120 687.137 120 654V108C120 72 141 42 174 42Z" fill="url(#paper-side-shading)" />
+      <path d="M588 216H648V654C648 687.137 621.137 714 588 714Z" fill="url(#paper-side-shading)" />
+    </g>
+    <path d="M448 42H486L660 216V264H534C485 264 448 220 448 174Z" fill="url(#fold-shadow)" />
+    <path id="fold-diagonal-rim" d="M486 42L660 216H534C507 216 486 195 486 168Z" fill="url(#fold-bevel)" />
+    <path id="folded-corner" d="M486 54L648 216H534C507 216 486 195 486 168Z" fill="url(#fold)" />
+  </g>
+  <path d="M476.5440 313.8863C480.6844 313.8712 484.6251 317.9806 485.0502 323.2492L485.0880 324.1903L485.0966 327.4784L485.1703 328.2718C485.2275 328.6926 485.3170 329.1493 485.4458 329.6407L485.7581 330.6690L486.1881 331.7873C486.2703 331.9811 486.3580 332.1785 486.4513 332.3795L487.0819 333.6282C489.7779 338.5775 495.7722 345.3788 508.2970 353.4363L510.1202 354.5784L511.7134 355.5168L513.3845 356.5721L514.7479 357.4778L516.2838 358.5436L517.9688 359.7680L519.7796 361.1497L521.6928 362.6871L523.6853 364.3790L525.7337 366.2238C532.9739 372.9467 540.8137 382.4542 544.7593 394.4724L545.6863 397.4653L546.1526 399.2544L546.5533 401.0698L546.8248 402.4942L547.0874 404.0830L547.3304 405.8300L547.5433 407.7293L547.7154 409.7747L547.8360 411.9603L547.8946 414.2801C547.9866 423.4218 546.4765 435.3870 540.6700 448.6457L539.8643 450.4287L539.6727 450.7443C539.1907 451.4568 537.8880 452.8968 535.6480 451.9983C534.1120 451.3797 533.9484 449.8721 534.0101 448.9358L534.0806 448.3635L534.1280 448.1423L534.7621 446.3908L535.3214 444.6734L535.9746 442.4585L536.4355 440.7337L536.8978 438.8300C536.9741 438.4987 537.0498 438.1607 537.1245 437.8163L537.5588 435.6761L537.9544 433.3993C539.1903 425.6010 539.5110 415.8086 536.2313 406.8410L535.6578 405.3227L535.1624 403.9686L534.4795 402.4173L533.7477 400.9598L532.8046 399.2809L532.0485 398.0522C531.9135 397.8407 531.7741 397.6260 531.6299 397.4081L530.7079 396.0655C530.3812 395.6066 530.0348 395.1367 529.6676 394.6572L528.5031 393.1913C528.0936 392.6940 527.6623 392.1884 527.2082 391.6760L525.7769 390.1194L524.2030 388.5298C516.7906 381.3142 505.5714 373.3419 486.6332 367.9613L484.5000 367.3743L484.5000 487.5000C484.3240 502.7320 470.5760 518.6543 451.1360 526.2223C427.4080 535.4543 402.6080 528.6223 395.7280 510.9743C388.8480 493.3103 402.2080 470.5583 426.2880 462.2543C441.9587 456.8570 455.7337 456.9995 466.5993 462.0762L468.0000 462.7663L468.0000 324.1903C468.0160 318.4783 472.1760 313.9023 476.5440 313.8863" fill="url(#playlist-note-blue)" id="playlist-musical-note" />
+  <path d="M432.0000 420.0000L432.0000 432.0000L264.0000 432.0000L264.0000 420.0000L432.0000 420.0000" fill="url(#playlist-rule-0)" id="rule-0" />
+  <path d="M432.0000 348.0000L432.0000 360.0000L264.0000 360.0000L264.0000 348.0000L432.0000 348.0000" fill="url(#playlist-rule-1)" id="rule-1" />
+  <path d="M432.0000 276.0000L432.0000 288.0000L264.0000 288.0000L264.0000 276.0000L432.0000 276.0000" fill="url(#playlist-rule-2)" id="rule-2" />
+  <path d="M476.5440 313.8863C480.6844 313.8712 484.6251 317.9806 485.0502 323.2492L485.0880 324.1903L485.0966 327.4784L485.1703 328.2718C485.2275 328.6926 485.3170 329.1493 485.4458 329.6407L485.7581 330.6690L486.1881 331.7873C486.2703 331.9811 486.3580 332.1785 486.4513 332.3795L487.0819 333.6282C489.7779 338.5775 495.7722 345.3788 508.2970 353.4363L510.1202 354.5784L511.7134 355.5168L513.3845 356.5721L514.7479 357.4778L516.2838 358.5436L517.9688 359.7680L519.7796 361.1497L521.6928 362.6871L523.6853 364.3790L525.7337 366.2238C532.9739 372.9467 540.8137 382.4542 544.7593 394.4724L545.6863 397.4653L546.1526 399.2544L546.5533 401.0698L546.8248 402.4942L547.0874 404.0830L547.3304 405.8300L547.5433 407.7293L547.7154 409.7747L547.8360 411.9603L547.8946 414.2801C547.9866 423.4218 546.4765 435.3870 540.6700 448.6457L539.8643 450.4287L539.6727 450.7443C539.1907 451.4568 537.8880 452.8968 535.6480 451.9983C534.1120 451.3797 533.9484 449.8721 534.0101 448.9358L534.0806 448.3635L534.1280 448.1423L534.7621 446.3908L535.3214 444.6734L535.9746 442.4585L536.4355 440.7337L536.8978 438.8300C536.9741 438.4987 537.0498 438.1607 537.1245 437.8163L537.5588 435.6761L537.9544 433.3993C539.1903 425.6010 539.5110 415.8086 536.2313 406.8410L535.6578 405.3227L535.1624 403.9686L534.4795 402.4173L533.7477 400.9598L532.8046 399.2809L532.0485 398.0522C531.9135 397.8407 531.7741 397.6260 531.6299 397.4081L530.7079 396.0655C530.3812 395.6066 530.0348 395.1367 529.6676 394.6572L528.5031 393.1913C528.0936 392.6940 527.6623 392.1884 527.2082 391.6760L525.7769 390.1194L524.2030 388.5298C516.7906 381.3142 505.5714 373.3419 486.6332 367.9613L484.5000 367.3743L484.5000 487.5000C484.3240 502.7320 470.5760 518.6543 451.1360 526.2223C427.4080 535.4543 402.6080 528.6223 395.7280 510.9743C388.8480 493.3103 402.2080 470.5583 426.2880 462.2543C441.9587 456.8570 455.7337 456.9995 466.5993 462.0762L468.0000 462.7663L468.0000 324.1903C468.0160 318.4783 472.1760 313.9023 476.5440 313.8863" fill="url(#playlist-foot-light)" id="playlist-note-surface-light" />
+</svg>

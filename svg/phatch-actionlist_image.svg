@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Phatch Action List</title>
+  <desc id="description">The original green eye and eight-tooth gear on a folded white document. The eye contour and gear cutout use the original native outlines. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="page-rim" x1="384" y1="42" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0000000" stop-color="#fff" />
+      <stop offset="0.0964912" stop-color="#e8ecf8" />
+      <stop offset="0.1578947" stop-color="#e4e9f4" />
+      <stop offset="0.3040936" stop-color="#d9e0ec" />
+      <stop offset="0.5233918" stop-color="#ccd4e3" />
+      <stop offset="0.6695906" stop-color="#c3cbdb" />
+      <stop offset="0.8450292" stop-color="#b7bfd2" />
+      <stop offset="0.9035088" stop-color="#b0bacd" />
+      <stop offset="0.9473684" stop-color="#a5b3cd" />
+      <stop offset="0.9824561" stop-color="#a5b0ca" />
+      <stop offset="1.0000000" stop-color="#9ca9c7" />
+    </linearGradient>
+    <linearGradient id="page" x1="384" y1="42" x2="384" y2="714" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0000000" stop-color="#fff" />
+      <stop offset="0.0267857" stop-color="#fff" />
+      <stop offset="0.0863095" stop-color="#fefefe" />
+      <stop offset="0.1607143" stop-color="#fbfdff" />
+      <stop offset="0.2351190" stop-color="#fbfdff" />
+      <stop offset="0.3095238" stop-color="#fafcff" />
+      <stop offset="0.3839286" stop-color="#f7fbfe" />
+      <stop offset="0.5327381" stop-color="#f6faff" />
+      <stop offset="0.6815476" stop-color="#f3f9ff" />
+      <stop offset="0.8303571" stop-color="#f1f6ff" />
+      <stop offset="0.8601190" stop-color="#eef6ff" />
+      <stop offset="0.9196429" stop-color="#eef6ff" />
+      <stop offset="0.9494048" stop-color="#edf4ff" />
+      <stop offset="0.9642857" stop-color="#e8f1fe" />
+      <stop offset="0.9791667" stop-color="#dfeafd" />
+      <stop offset="0.9940476" stop-color="#d1e1fb" />
+      <stop offset="1.0000000" stop-color="#c9defb" />
+    </linearGradient>
+    <radialGradient id="fold-shadow" cx="538" cy="174" r="90" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78849d" stop-opacity=".11" />
+      <stop offset=".5" stop-color="#78849d" stop-opacity=".065" />
+      <stop offset="1" stop-color="#78849d" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="fold" x1="520" y1="80" x2="600" y2="216" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset="1" stop-color="#fafbfd" />
+    </linearGradient>
+    <linearGradient id="fold-bevel" x1="486" y1="42" x2="660" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" />
+      <stop offset=".22" stop-color="#fafbfd" />
+      <stop offset=".56" stop-color="#f4f6fa" />
+      <stop offset="1" stop-color="#e8edf4" />
+    </linearGradient>
+    <linearGradient id="paper-side-shading" x1="120" y1="400" x2="648" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#809be0" stop-opacity=".09" />
+      <stop offset=".015" stop-color="#809be0" stop-opacity=".025" />
+      <stop offset=".031" stop-color="#809be0" stop-opacity="0" />
+      <stop offset=".969" stop-color="#809be0" stop-opacity="0" />
+      <stop offset=".985" stop-color="#809be0" stop-opacity=".025" />
+      <stop offset="1" stop-color="#809be0" stop-opacity=".09" />
+    </linearGradient>
+    <linearGradient id="phatch-green" x1="371" y1="324" x2="371" y2="516" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#50c957" />
+      <stop offset="1" stop-color="#249a0a" />
+    </linearGradient>
+  </defs>
+  <g id="document">
+    <path d="M174 42H486L660 216V660C660 697 634 726 594 726H174C134 726 108 697 108 660V108C108 72 133.5 42 174 42Z" fill="url(#page-rim)" />
+    <path d="M174 42H486L648 216V654C648 687.137 621.137 714 588 714H180C146.863 714 120 687.137 120 654V108C120 72 141 42 174 42Z" fill="url(#page)" />
+    <g id="paper-edge-shading" fill="url(#paper-side-shading)">
+      <path d="M174 42H180V714C146.863 714 120 687.137 120 654V108C120 72 141 42 174 42Z" fill="url(#paper-side-shading)" />
+      <path d="M588 216H648V654C648 687.137 621.137 714 588 714Z" fill="url(#paper-side-shading)" />
+    </g>
+    <path d="M448 42H486L660 216V264H534C485 264 448 220 448 174Z" fill="url(#fold-shadow)" />
+    <path id="fold-diagonal-rim" d="M486 42L660 216H534C507 216 486 195 486 168Z" fill="url(#fold-bevel)" />
+    <path id="folded-corner" d="M486 54L648 216H534C507 216 486 195 486 168Z" fill="url(#fold)" />
+  </g>
+  <path d="M365.9005 324.0268C481.4632 322.0054 562.0024 430.7640 576.0000 451.9993C552.0000 475.9992 459.5691 515.9990 365.9005 515.9990C303.4548 515.9990 245.4880 494.6658 192.0000 451.9993C193.7801 443.9357 241.6771 326.1995 365.9005 324.0268M371.3318 336.0000C366.4629 336.0000 361.6423 336.4555 357.0000 337.2503L357.0000 355.0960C349.3490 356.7947 342.2556 359.8806 335.8436 363.9621L323.1043 351.2314C315.1481 356.8093 308.2333 363.7568 302.6303 371.6915L315.3697 384.4222C311.2855 390.8299 308.1974 397.3542 306.4977 405.0000L288.5260 405.0000C287.7079 409.7034 287.2749 415.0628 287.2749 420.0000C287.2749 424.9373 287.7079 430.2966 288.5260 435.0000L306.4977 435.0000C308.1974 442.6459 311.2855 449.2838 315.3697 455.6915L302.6303 468.4222C308.2423 476.3695 315.2459 483.1862 323.2180 488.7686L335.8436 476.1515C342.2556 480.2329 349.3490 483.3190 357.0000 485.0176L357.0000 502.7496C361.6423 503.5444 366.4628 504.0000 371.3318 504.0000C376.3381 504.0000 380.7342 503.5889 385.5000 502.7496L385.5000 485.0176C393.1510 483.3190 400.7491 480.2330 407.1611 476.1515L419.5593 488.6549C427.5120 483.0469 434.5607 476.1616 440.1469 468.1949L427.6351 455.6915C431.7193 449.2838 434.8073 442.6459 436.5071 435.0000L454.0237 435.0000C454.8419 430.2966 455.2749 424.9371 455.2749 420.0000C455.2749 415.0630 454.8418 409.7034 454.0237 405.0000L436.5071 405.0000C434.8073 397.3541 431.7193 390.8298 427.6351 384.4222L440.1469 371.9188C434.5690 363.9638 427.6109 356.9488 419.6730 351.3451L407.1611 363.9621C400.7491 359.8807 393.1510 356.7947 385.5000 355.0960L385.5000 337.3640C380.7342 336.5247 376.3381 336.0000 371.3318 336.0000M371.2180 381.3532C392.5743 381.3532 410.0047 398.6581 410.0047 420.0000C410.0047 441.3419 392.5743 458.6468 371.2180 458.6468C349.8617 458.6468 332.5450 441.3419 332.5450 420.0000C332.5450 398.6582 349.8617 381.3532 371.2180 381.3532" fill="url(#phatch-green)" id="phatch-eye-gear" fill-rule="evenodd" />
+</svg>
