@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">BMP Image Document</title>
+  <desc id="description">The original green framed mountain image and outlined BMP format label, preserving the separate diagonal fold bevel, smooth paper edges and rounded lower band. Native vector artwork with a transparent exterior; no bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="page-rim" x1="384" y1="42" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0000000" stop-color="#fff" />
+      <stop offset="0.0964912" stop-color="#e8ecf8" />
+      <stop offset="0.1578947" stop-color="#e4e9f4" />
+      <stop offset="0.3040936" stop-color="#d9e0ec" />
+      <stop offset="0.5233918" stop-color="#ccd4e3" />
+      <stop offset="0.6695906" stop-color="#c3cbdb" />
+      <stop offset="0.8450292" stop-color="#b7bfd2" />
+      <stop offset="0.9035088" stop-color="#b0bacd" />
+      <stop offset="0.9473684" stop-color="#a5b3cd" />
+      <stop offset="0.9824561" stop-color="#a5b0ca" />
+      <stop offset="1.0000000" stop-color="#9ca9c7" />
+    </linearGradient>
+    <linearGradient id="page" x1="384" y1="42" x2="384" y2="714" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0000000" stop-color="#fff" />
+      <stop offset="0.0267857" stop-color="#fff" />
+      <stop offset="0.0863095" stop-color="#fefefe" />
+      <stop offset="0.1607143" stop-color="#fbfdff" />
+      <stop offset="0.2351190" stop-color="#fbfdff" />
+      <stop offset="0.3095238" stop-color="#fafcff" />
+      <stop offset="0.3839286" stop-color="#f7fbfe" />
+      <stop offset="0.5327381" stop-color="#f6faff" />
+      <stop offset="0.6815476" stop-color="#f3f9ff" />
+      <stop offset="0.8303571" stop-color="#f1f6ff" />
+      <stop offset="0.8601190" stop-color="#eef6ff" />
+      <stop offset="0.9196429" stop-color="#eef6ff" />
+      <stop offset="0.9494048" stop-color="#edf4ff" />
+      <stop offset="0.9642857" stop-color="#e8f1fe" />
+      <stop offset="0.9791667" stop-color="#dfeafd" />
+      <stop offset="0.9940476" stop-color="#d1e1fb" />
+      <stop offset="1.0000000" stop-color="#c9defb" />
+    </linearGradient>
+    <radialGradient id="fold-shadow" cx="538" cy="174" r="90" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78849d" stop-opacity=".11" />
+      <stop offset=".5" stop-color="#78849d" stop-opacity=".065" />
+      <stop offset="1" stop-color="#78849d" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="fold" x1="520" y1="80" x2="600" y2="216" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset="1" stop-color="#fafbfd" />
+    </linearGradient>
+    <linearGradient id="fold-bevel" x1="486" y1="42" x2="660" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" />
+      <stop offset=".22" stop-color="#fafbfd" />
+      <stop offset=".56" stop-color="#f4f6fa" />
+      <stop offset="1" stop-color="#e8edf4" />
+    </linearGradient>
+    <linearGradient id="paper-side-shading" x1="120" y1="400" x2="648" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#809be0" stop-opacity=".09" />
+      <stop offset=".015" stop-color="#809be0" stop-opacity=".025" />
+      <stop offset=".031" stop-color="#809be0" stop-opacity="0" />
+      <stop offset=".969" stop-color="#809be0" stop-opacity="0" />
+      <stop offset=".985" stop-color="#809be0" stop-opacity=".025" />
+      <stop offset="1" stop-color="#809be0" stop-opacity=".09" />
+    </linearGradient>
+    <linearGradient id="image-green" gradientUnits="userSpaceOnUse" x1="384" y1="240" x2="384" y2="462">
+      <stop offset="0.0" stop-color="#22b493" />
+      <stop offset="0.08108108108108109" stop-color="#00c197" />
+      <stop offset="0.1891891891891892" stop-color="#00bc9a" />
+      <stop offset="0.36036036036036034" stop-color="#00b69d" />
+      <stop offset="0.5405405405405406" stop-color="#00ada0" />
+      <stop offset="0.7207207207207207" stop-color="#00a5a2" />
+      <stop offset="0.8378378378378378" stop-color="#00a1a3" />
+      <stop offset="0.918918918918919" stop-color="#1a9199" />
+      <stop offset="0.9954954954954955" stop-color="#19909a" />
+    </linearGradient>
+    <linearGradient id="footer-rim" gradientUnits="userSpaceOnUse" x1="384" y1="540" x2="384" y2="726">
+      <stop offset="0" stop-color="#0ca984" />
+      <stop offset="0.65" stop-color="#038c85" />
+      <stop offset="1" stop-color="#007b84" />
+    </linearGradient>
+    <linearGradient id="footer-face" gradientUnits="userSpaceOnUse" x1="384" y1="540" x2="384" y2="714">
+      <stop offset="0.0" stop-color="#20c597" />
+      <stop offset="0.11494252873563218" stop-color="#01c09b" />
+      <stop offset="0.3448275862068966" stop-color="#00b69d" />
+      <stop offset="0.5747126436781609" stop-color="#00ada0" />
+      <stop offset="0.8045977011494253" stop-color="#00a4a4" />
+      <stop offset="0.9195402298850575" stop-color="#009fa4" />
+      <stop offset="0.9770114942528736" stop-color="#009da5" />
+      <stop offset="0.9942528735632183" stop-color="#0099a3" />
+    </linearGradient>
+  </defs>
+  <g id="document">
+    <path d="M174 42H486L660 216V660C660 697 634 726 594 726H174C134 726 108 697 108 660V108C108 72 133.5 42 174 42Z" fill="url(#page-rim)" />
+    <path d="M174 42H486L648 216V654C648 687.137 621.137 714 588 714H180C146.863 714 120 687.137 120 654V108C120 72 141 42 174 42Z" fill="url(#page)" />
+    <g id="paper-edge-shading" fill="url(#paper-side-shading)">
+      <path d="M174 42H180V714C146.863 714 120 687.137 120 654V108C120 72 141 42 174 42Z" fill="url(#paper-side-shading)" />
+      <path d="M588 216H648V654C648 687.137 621.137 714 588 714Z" fill="url(#paper-side-shading)" />
+    </g>
+    <path d="M448 42H486L660 216V264H534C485 264 448 220 448 174Z" fill="url(#fold-shadow)" />
+    <path id="fold-diagonal-rim" d="M486 42L660 216H534C507 216 486 195 486 168Z" fill="url(#fold-bevel)" />
+    <path id="folded-corner" d="M486 54L648 216H534C507 216 486 195 486 168Z" fill="url(#fold)" />
+  </g>
+  <path d="M252 240H516V462H252ZM270 258V444H498V258Z" fill="url(#image-green)" id="image-frame" fill-rule="evenodd" />
+  <path d="M288 426L352 282L392 362L421 318L480 426Z" fill="url(#image-green)" id="mountain-silhouette" />
+  <path d="M108 540H660V660C660 697 634 726 594 726H174C134 726 108 697 108 660Z" fill="url(#footer-rim)" id="format-band-edge" />
+  <path d="M120 540H648V654C648 687.137 621.137 714 588 714H180C146.863 714 120 687.137 120 654Z" fill="url(#footer-face)" id="format-band-face" />
+  <path d="M259.0000 638.1000L259.0000 684.2000L281.3000 683.8000C306.0000 683.3000 310.7000 682.4000 318.2000 676.7000C325.7000 670.9000 329.6000 659.5000 327.1000 650.2000C325.6000 644.7000 320.7000 639.2000 315.1000 636.7000L310.7000 634.8000L313.9000 632.8000C318.3000 630.0000 322.0000 623.2000 322.7000 616.7000C324.0000 604.3000 317.2000 596.1000 303.2000 593.1000C300.3000 592.5000 289.1000 592.0000 278.5000 592.0000L259.0000 592.0000L259.0000 638.1000M298.4000 607.4000C302.8000 609.2000 305.0000 612.6000 305.0000 617.5000C305.0000 625.8000 299.8000 629.0000 286.5000 629.0000L278.0000 629.0000L278.0000 617.5000L278.0000 606.0000L286.5000 606.0000C291.6000 606.0000 296.4000 606.6000 298.4000 607.4000M303.7000 645.3000C310.0000 648.6000 311.9000 656.9000 307.7000 663.1000C304.6000 667.8000 298.1000 669.9000 286.8000 670.0000L278.0000 670.0000L278.0000 656.4000L278.0000 642.8000L289.3000 643.2000C297.4000 643.5000 301.4000 644.1000 303.7000 645.3000M341.0000 638.0000L341.0000 684.0000L349.5000 684.0000L358.0000 684.0000L358.0000 662.0000C358.0000 650.0000 357.5000 635.6000 356.9000 630.1000C356.3000 624.6000 356.0000 619.3000 356.2000 618.3000C356.4000 617.3000 358.2000 621.5000 360.3000 627.5000C362.3000 633.6000 367.1000 646.8000 370.8000 657.0000L377.6000 675.5000L382.9000 675.5000L388.3000 675.5000L394.2000 659.5000C397.4000 650.7000 402.2000 637.4000 404.8000 630.0000C407.3000 622.6000 409.6000 617.3000 409.8000 618.3000C410.0000 619.2000 409.7000 624.8000 409.1000 630.7000C408.5000 636.5000 408.0000 650.9000 408.0000 662.7000L408.0000 684.0000L416.5000 684.0000L425.0000 684.0000L425.0000 638.0000L425.0000 592.0000L414.7000 592.0000L404.4000 592.0000L402.8000 596.7000C401.9000 599.4000 398.9000 608.0000 396.0000 616.0000C393.2000 624.0000 389.3000 635.4000 387.3000 641.4000C385.4000 647.3000 383.5000 651.8000 383.0000 651.4000C382.6000 650.9000 381.3000 647.3000 380.1000 643.5000C378.9000 639.6000 374.2000 626.5000 369.8000 614.2000L361.7000 592.0000L351.4000 592.0000L341.0000 592.0000L341.0000 638.0000M444.0000 638.0000L444.0000 684.0000L453.5000 684.0000L463.0000 684.0000L463.0000 667.6000L463.0000 651.3000L475.3000 650.8000C485.4000 650.4000 488.4000 649.9000 493.0000 647.8000C500.7000 644.3000 504.5000 640.8000 507.5000 634.4000C509.6000 630.0000 510.1000 627.3000 510.2000 621.6000C510.2000 617.6000 509.6000 612.5000 509.0000 610.2000C507.3000 604.8000 502.8000 599.5000 497.7000 596.8000C489.7000 592.8000 484.5000 592.0000 463.8000 592.0000L444.0000 592.0000L444.0000 638.0000M485.4000 608.5000C490.5000 610.9000 492.3000 614.3000 492.3000 621.3000C492.2000 625.6000 491.7000 628.0000 490.2000 629.9000C486.7000 634.6000 482.8000 636.1000 472.5000 636.7000L463.0000 637.3000L463.0000 621.5000L463.0000 605.7000L472.4000 606.3000C478.1000 606.6000 483.3000 607.5000 485.4000 608.5000" fill="#fffef4" fill-rule="evenodd" id="format-letterforms" />
+</svg>
