@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Mac Hard Disk</title>
+  <desc id="description">The original white Apple silhouette, preserving the separate leaf and smooth bite contour. Original green drive housing, pale cover, single recessed faceplate and activity lights. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="housing-rim" x1="384" y1="42" x2="384" y2="610" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#55bb8d" />
+      <stop offset=".4" stop-color="#188e78" />
+      <stop offset="1" stop-color="#006965" />
+    </linearGradient>
+    <linearGradient id="housing" x1="384" y1="48" x2="384" y2="582" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00a65f" />
+      <stop offset=".48" stop-color="#008d64" />
+      <stop offset="1" stop-color="#006f69" />
+    </linearGradient>
+    <linearGradient id="cover-rim" x1="384" y1="522" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9cc3b5" />
+      <stop offset=".5" stop-color="#a1bdb3" />
+      <stop offset="1" stop-color="#a9c0b6" />
+    </linearGradient>
+    <linearGradient id="cover" x1="384" y1="528" x2="384" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c6ebdf" />
+      <stop offset=".42" stop-color="#cceee3" />
+      <stop offset="1" stop-color="#e3f6ed" />
+    </linearGradient>
+    <linearGradient id="faceplate-rim" x1="384" y1="600" x2="384" y2="708" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#859f9c" />
+      <stop offset="1" stop-color="#9ab8ad" />
+    </linearGradient>
+    <linearGradient id="faceplate" x1="384" y1="606" x2="384" y2="702" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#abc9c7" />
+      <stop offset="1" stop-color="#acd0c5" />
+    </linearGradient>
+    <linearGradient id="blue-leds" x1="528" y1="630" x2="528" y2="678" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0083c8" />
+      <stop offset="1" stop-color="#0064ed" />
+    </linearGradient>
+    <linearGradient id="power-led" x1="162" y1="636" x2="174" y2="672" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#85fb4b" />
+      <stop offset="1" stop-color="#53e839" />
+    </linearGradient>
+  </defs>
+  <g id="drive-housing">
+    <path d="M96 582V144A102 102 0 0 1 198 42H570A102 102 0 0 1 672 144V582Z" fill="url(#housing-rim)" />
+    <path d="M102 582V144A96 96 0 0 1 198 48H570A96 96 0 0 1 666 144V582Z" fill="url(#housing)" />
+  </g>
+  <g id="front-cover">
+    <path d="M156 522H612A60 60 0 0 1 672 582V648A78 78 0 0 1 594 726H174A78 78 0 0 1 96 648V582A60 60 0 0 1 156 522Z" fill="url(#cover-rim)" />
+    <path d="M156 528H612A54 54 0 0 1 666 582V648A72 72 0 0 1 594 720H174A72 72 0 0 1 102 648V582A54 54 0 0 1 156 528Z" fill="url(#cover)" />
+  </g>
+  <g id="front-faceplate">
+    <rect x="114" y="600" width="540" height="108" rx="54" fill="url(#faceplate-rim)" />
+    <rect x="120" y="606" width="528" height="96" rx="48" fill="url(#faceplate)" />
+  </g>
+  <g id="power-indicator">
+    <circle cx="168" cy="654" r="24" fill="#5dbc36" />
+    <circle cx="168" cy="654" r="18" fill="url(#power-led)" />
+    <path d="M172.30385929559415 636.5221055283043A18 18 0 0 0 150.01614070440584 653.2378944716957A14 14 0 1 0 172.30385929559415 636.5221055283043Z" fill="#baff7b" id="power-reflection" />
+  </g>
+  <g id="activity-indicators" fill="url(#blue-leds)">
+    <rect x="462" y="630" width="12" height="48" rx="6" />
+    <rect x="486" y="630" width="12" height="48" rx="6" />
+    <rect x="510" y="630" width="12" height="48" rx="6" />
+    <rect x="534" y="630" width="12" height="48" rx="6" />
+    <rect x="558" y="630" width="12" height="48" rx="6" />
+    <rect x="582" y="630" width="12" height="48" rx="6" />
+  </g>
+  <g id="mac-symbol" transform="scale(3) translate(91.9987 49.9984)" fill="#FFFFFF">
+    <path d="M53.4613176,19.9154667 C59.1801747,19.9154667 65.2384604,23.0801333 69.5584604,28.5478 C55.4104604,36.4176889 57.7093176,56.9358 72.0013176,62.4191333 C70.0316033,66.8475778 69.0904604,68.8268 66.5601747,72.7382444 C63.021889,78.2059111 58.0436033,85.0104667 51.8670318,85.0679111 C46.3796033,85.1201333 44.9704604,81.4436889 37.5287461,81.4854667 C30.081889,81.5272444 28.5287461,85.1305778 23.0413176,85.0840336 C16.8647461,85.0261333 12.1436033,78.8795778 8.61046041,73.4119111 C-1.27925388,58.1316889 -2.31296816,40.1985778 3.78646041,30.6628 C8.12188898,23.8895778 14.9516033,19.9259111 21.3801747,19.9259111 C27.9270318,19.9259111 32.0413176,23.5658 37.4516033,23.5658 C42.6973176,23.5658 45.8961747,19.9154667 53.4613176,19.9154667 Z M51.7996604,2.27373675e-13 C52.5556604,5.17 50.4676604,10.2303333 47.7213747,13.8127778 C44.7796604,17.6511111 39.7088033,20.6225556 34.8076604,20.4711111 C33.9076604,15.5204444 36.2065176,10.4287778 38.9939461,6.99777778 C42.059089,3.21688889 47.3099461,0.313333333 51.7996604,2.27373675e-13 Z" id="mac-contour-0" />
+  </g>
+</svg>

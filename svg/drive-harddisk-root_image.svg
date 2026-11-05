@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Root File System Hard Disk</title>
+  <desc id="description">The original white circular root file system mark with its continuous curved cutouts. Original green drive housing, pale cover, single recessed faceplate and activity lights. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="housing-rim" x1="384" y1="42" x2="384" y2="610" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#55bb8d" />
+      <stop offset=".4" stop-color="#188e78" />
+      <stop offset="1" stop-color="#006965" />
+    </linearGradient>
+    <linearGradient id="housing" x1="384" y1="48" x2="384" y2="582" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00a65f" />
+      <stop offset=".48" stop-color="#008d64" />
+      <stop offset="1" stop-color="#006f69" />
+    </linearGradient>
+    <linearGradient id="cover-rim" x1="384" y1="522" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9cc3b5" />
+      <stop offset=".5" stop-color="#a1bdb3" />
+      <stop offset="1" stop-color="#a9c0b6" />
+    </linearGradient>
+    <linearGradient id="cover" x1="384" y1="528" x2="384" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c6ebdf" />
+      <stop offset=".42" stop-color="#cceee3" />
+      <stop offset="1" stop-color="#e3f6ed" />
+    </linearGradient>
+    <linearGradient id="faceplate-rim" x1="384" y1="600" x2="384" y2="708" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#859f9c" />
+      <stop offset="1" stop-color="#9ab8ad" />
+    </linearGradient>
+    <linearGradient id="faceplate" x1="384" y1="606" x2="384" y2="702" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#abc9c7" />
+      <stop offset="1" stop-color="#acd0c5" />
+    </linearGradient>
+    <linearGradient id="blue-leds" x1="528" y1="630" x2="528" y2="678" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0083c8" />
+      <stop offset="1" stop-color="#0064ed" />
+    </linearGradient>
+    <linearGradient id="power-led" x1="162" y1="636" x2="174" y2="672" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#85fb4b" />
+      <stop offset="1" stop-color="#53e839" />
+    </linearGradient>
+  </defs>
+  <g id="drive-housing">
+    <path d="M96 582V144A102 102 0 0 1 198 42H570A102 102 0 0 1 672 144V582Z" fill="url(#housing-rim)" />
+    <path d="M102 582V144A96 96 0 0 1 198 48H570A96 96 0 0 1 666 144V582Z" fill="url(#housing)" />
+  </g>
+  <g id="front-cover">
+    <path d="M156 522H612A60 60 0 0 1 672 582V648A78 78 0 0 1 594 726H174A78 78 0 0 1 96 648V582A60 60 0 0 1 156 522Z" fill="url(#cover-rim)" />
+    <path d="M156 528H612A54 54 0 0 1 666 582V648A72 72 0 0 1 594 720H174A72 72 0 0 1 102 648V582A54 54 0 0 1 156 528Z" fill="url(#cover)" />
+  </g>
+  <g id="front-faceplate">
+    <rect x="114" y="600" width="540" height="108" rx="54" fill="url(#faceplate-rim)" />
+    <rect x="120" y="606" width="528" height="96" rx="48" fill="url(#faceplate)" />
+  </g>
+  <g id="power-indicator">
+    <circle cx="168" cy="654" r="24" fill="#5dbc36" />
+    <circle cx="168" cy="654" r="18" fill="url(#power-led)" />
+    <path d="M172.30385929559415 636.5221055283043A18 18 0 0 0 150.01614070440584 653.2378944716957A14 14 0 1 0 172.30385929559415 636.5221055283043Z" fill="#baff7b" id="power-reflection" />
+  </g>
+  <g id="activity-indicators" fill="url(#blue-leds)">
+    <rect x="462" y="630" width="12" height="48" rx="6" />
+    <rect x="486" y="630" width="12" height="48" rx="6" />
+    <rect x="510" y="630" width="12" height="48" rx="6" />
+    <rect x="534" y="630" width="12" height="48" rx="6" />
+    <rect x="558" y="630" width="12" height="48" rx="6" />
+    <rect x="582" y="630" width="12" height="48" rx="6" />
+  </g>
+  <g id="root-symbol" transform="scale(3) translate(32 15)">
+    <path d="M96,120.75 C93.6027692,120.75 91.2564231,120.518192 88.9892308,120.077192 C98.5216154,117.408577 109.846269,110.816192 115.228731,100.232192 C115.228731,100.232192 126.265038,82.1455385 107.590385,65.8681154 C107.590385,65.8681154 112.3905,73.4216538 112.5375,81.0204231 C112.5375,81.0204231 113.679577,91.0107692 104.842615,97.2526154 C91.8105,106.451423 71.5075385,102.307154 62.8684615,99.9212308 C60.5503846,95.1041538 59.25,89.7047308 59.25,84 C59.25,75.4626923 62.1617308,67.6095 67.0466538,61.3676538 C69.4551923,72.9976154 74.4305769,82.7109231 77.7776538,86.3180769 C82.2385385,91.1181923 88.8083077,96.2179615 97.2438462,94.1147308 C105.673731,92.0058462 107.3925,82.7844231 107.3925,82.7844231 C109.258269,74.9425385 106.600962,65.625 106.459615,65.4271154 C106.318269,65.2292308 105.051808,65.0143846 105.051808,65.0143846 C106.374808,77.3680385 103.123846,82.8353077 103.123846,82.8353077 C98.3972308,92.5203462 91.4543077,89.5238077 91.4543077,89.5238077 C83.7368077,85.5887308 84.0986538,74.5015385 84.0986538,74.5015385 C83.8725,67.0667308 86.7050769,54.9561923 92.1666923,47.4478846 C93.4275,47.3178462 94.7052692,47.25 96,47.25 C100.918846,47.25 105.611538,48.2168077 109.902808,49.9751538 C105.345808,53.8028077 98.3237308,60.9662308 98.3237308,60.9662308 C86.9481923,71.5106538 89.1531923,80.3815385 89.1531923,80.3815385 C90.9624231,89.6990769 96.6049615,83.4233077 96.6049615,83.4233077 C102.535846,77.2945385 102.094846,65.0878846 102.094846,65.0878846 C99.6919615,65.478 98.1710769,66.801 98.1710769,66.801 C97.8770769,74.9425385 93.0713077,79.9914231 93.0713077,79.9914231 C91.2111923,82.0494231 89.8881923,80.0875385 89.8881923,80.0875385 C88.9100769,78.6175385 90.8663077,77.5885385 90.8663077,77.5885385 C93.6140769,75.1856538 94.4338846,71.0866154 94.3999615,69.5487692 C94.3603846,68.0052692 95.1801923,67.5868846 95.1801923,67.5868846 C99.0587308,64.596 102.931615,62.832 102.931615,62.832 C108.1275,60.1803462 117.394154,59.7393462 117.394154,59.7393462 C119.587846,59.8128462 121.691077,59.7280385 123.472038,59.5923462 C129.244615,66.0829615 132.75,74.6315769 132.75,84 C132.75,104.297308 116.297308,120.75 96,120.75 M54,84 C54,107.196 72.804,126 96,126 C119.196,126 138,107.196 138,84 C138,60.804 119.196,42 96,42 C72.804,42 54,60.804 54,84 Z" id="root-symbol-contour" fill="#FFFFFF" fill-rule="evenodd" />
+  </g>
+</svg>
