@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">LibreOffice Calc</title>
+  <desc id="description">The original white document frame and solid upper-right corner on its own diagonal color field. Continuous native curves preserve the shared LibreOffice geometry; no embedded bitmap or font dependency. Native vector artwork with transparency; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="office-field" gradientUnits="userSpaceOnUse" x1="618.8935631191491" y1="19.469666813424396" x2="149.10643688085082" y2="748.5303331865756">
+      <stop offset="0.0" stop-color="#19c242" />
+      <stop offset="0.5" stop-color="#0b9694" />
+      <stop offset="1.0" stop-color="#006ae3" />
+    </linearGradient>
+    <linearGradient id="office-rim" gradientUnits="userSpaceOnUse" x1="384" y1="64" x2="384" y2="704">
+      <stop offset="0.0" stop-color="#42bd81" />
+      <stop offset="0.1734375" stop-color="#329b9a" />
+      <stop offset="0.290625" stop-color="#2b909e" />
+      <stop offset="0.446875" stop-color="#2081a0" />
+      <stop offset="0.603125" stop-color="#1773a4" />
+      <stop offset="0.759375" stop-color="#0d64a6" />
+      <stop offset="0.8296875" stop-color="#085ea8" />
+      <stop offset="0.86875" stop-color="#065ba9" />
+      <stop offset="0.915625" stop-color="#0454a5" />
+      <stop offset="0.95625" stop-color="#0251a4" />
+      <stop offset="1.0" stop-color="#01558f" />
+    </linearGradient>
+    <linearGradient id="office-side-shade" gradientUnits="userSpaceOnUse" x1="88" y1="384" x2="680" y2="384">
+      <stop offset="0" stop-color="#000" stop-opacity="0.01420139561956888" />
+      <stop offset="0.08108108108108109" stop-color="#000" stop-opacity="0" />
+      <stop offset="0.918918918918919" stop-color="#000" stop-opacity="0" />
+      <stop offset="1" stop-color="#000" stop-opacity="0.018053141577720158" />
+    </linearGradient>
+    <linearGradient id="office-bottom-shade" gradientUnits="userSpaceOnUse" x1="384" y1="72" x2="384" y2="696">
+      <stop offset="0" stop-color="#000" stop-opacity="0.00020074273305493656" />
+      <stop offset="0.07692307692307693" stop-color="#000" stop-opacity="0" />
+      <stop offset="0.9102564102564102" stop-color="#000" stop-opacity="0" />
+      <stop offset="1" stop-color="#000" stop-opacity="0.05459871241083496" />
+    </linearGradient>
+  </defs>
+  <rect x="80" y="64" width="608" height="640" rx="104" fill="url(#office-rim)" id="office-tile-edge" />
+  <rect x="88" y="72" width="592" height="624" rx="96" fill="url(#office-field)" id="office-tile-face" />
+  <rect x="88" y="72" width="592" height="624" rx="96" fill="url(#office-side-shade)" />
+  <rect x="88" y="72" width="592" height="624" rx="96" fill="url(#office-bottom-shade)" />
+  <path d="M224 144H544C579.346 144 608 172.654 608 208V560C608 595.346 579.346 624 544 624H224C188.654 624 160 595.346 160 560V208C160 172.654 188.654 144 224 144ZM224 160H448V304H592V560C592 586.51 570.51 608 544 608H224C197.49 608 176 586.51 176 560V208C176 181.49 197.49 160 224 160Z" fill="#fff" id="document-symbol" fill-rule="evenodd" />
+</svg>
