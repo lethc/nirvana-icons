@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">gmusicbrowser</title>
+  <desc id="description">The original faceted brown music mascot with gray headphones, dark cable and two music notes. Native polygon joins and smooth headset contours preserve the original layering. Native vector artwork with transparency; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="tile-rim" gradientUnits="userSpaceOnUse" x1="384" y1="72" x2="384" y2="696">
+      <stop offset="0.003205128205128205" stop-color="#f8fafb" />
+      <stop offset="0.04807692307692308" stop-color="#f5f8fc" />
+      <stop offset="0.1282051282051282" stop-color="#e8ecef" />
+      <stop offset="0.2403846153846154" stop-color="#dadee1" />
+      <stop offset="0.40064102564102566" stop-color="#c8ced3" />
+      <stop offset="0.5608974358974359" stop-color="#bbc1c6" />
+      <stop offset="0.7211538461538461" stop-color="#afb6bd" />
+      <stop offset="0.9038461538461539" stop-color="#a2acb4" />
+      <stop offset="0.967948717948718" stop-color="#9da9b3" />
+      <stop offset="0.9951923076923077" stop-color="#9da9b3" />
+    </linearGradient>
+    <linearGradient id="tile-face" gradientUnits="userSpaceOnUse" x1="384" y1="80" x2="384" y2="688">
+      <stop offset="0.0" stop-color="#eff3f6" />
+      <stop offset="0.039473684210526314" stop-color="#eff3f6" />
+      <stop offset="0.11513157894736842" stop-color="#eff3f6" />
+      <stop offset="0.23355263157894737" stop-color="#ebeef3" />
+      <stop offset="0.3980263157894737" stop-color="#e6e8ed" />
+      <stop offset="0.5625" stop-color="#e5eaee" />
+      <stop offset="0.7269736842105263" stop-color="#e5ecf3" />
+      <stop offset="0.8980263157894737" stop-color="#e0e7ee" />
+      <stop offset="0.9605263157894737" stop-color="#d0dfe9" />
+      <stop offset="1.0" stop-color="#c7d8e6" />
+    </linearGradient>
+    <linearGradient id="tile-side-light" gradientUnits="userSpaceOnUse" x1="80" y1="384" x2="688" y2="384">
+      <stop offset="0.0" stop-color="#6e8ca5" stop-opacity="0.06157368483228361" />
+      <stop offset="0.015625" stop-color="#6e8ca5" stop-opacity="0.048566302627830946" />
+      <stop offset="0.03125" stop-color="#6e8ca5" stop-opacity="0.023831684110026882" />
+      <stop offset="0.046875" stop-color="#6e8ca5" stop-opacity="0.007275355514214443" />
+      <stop offset="0.0625" stop-color="#6e8ca5" stop-opacity="0.001381762815986229" />
+      <stop offset="0.078125" stop-color="#6e8ca5" stop-opacity="0.00016326480622369893" />
+      <stop offset="0.09375" stop-color="#6e8ca5" stop-opacity="1.2001387201294762e-05" />
+      <stop offset="0.109375" stop-color="#6e8ca5" stop-opacity="5.488455062252789e-07" />
+      <stop offset="0.125" stop-color="#6e8ca5" stop-opacity="1.5615236721533773e-08" />
+      <stop offset="0.140625" stop-color="#6e8ca5" stop-opacity="2.7639286436869416e-10" />
+      <stop offset="0.15625" stop-color="#6e8ca5" stop-opacity="3.0435810792461455e-12" />
+      <stop offset="0.171875" stop-color="#6e8ca5" stop-opacity="2.0850799835844242e-14" />
+      <stop offset="0.1875" stop-color="#6e8ca5" stop-opacity="8.886696684187492e-17" />
+      <stop offset="0.203125" stop-color="#6e8ca5" stop-opacity="2.356339101784509e-19" />
+      <stop offset="0.21875" stop-color="#6e8ca5" stop-opacity="3.887004268425872e-22" />
+      <stop offset="0.234375" stop-color="#6e8ca5" stop-opacity="3.9890735108816457e-25" />
+      <stop offset="0.25" stop-color="#6e8ca5" stop-opacity="2.5468821888061454e-28" />
+      <stop offset="0.265625" stop-color="#6e8ca5" stop-opacity="1.0116387762350936e-31" />
+      <stop offset="0.28125" stop-color="#6e8ca5" stop-opacity="2.499895607553199e-35" />
+      <stop offset="0.296875" stop-color="#6e8ca5" stop-opacity="3.843245028009394e-39" />
+      <stop offset="0.3125" stop-color="#6e8ca5" stop-opacity="3.6758185845023606e-43" />
+      <stop offset="0.328125" stop-color="#6e8ca5" stop-opacity="2.1872068580191815e-47" />
+      <stop offset="0.34375" stop-color="#6e8ca5" stop-opacity="8.096651440535224e-52" />
+      <stop offset="0.359375" stop-color="#6e8ca5" stop-opacity="1.864665014060177e-56" />
+      <stop offset="0.375" stop-color="#6e8ca5" stop-opacity="2.6716280592495053e-61" />
+      <stop offset="0.390625" stop-color="#6e8ca5" stop-opacity="2.3813924058930027e-66" />
+      <stop offset="0.40625" stop-color="#6e8ca5" stop-opacity="1.3205830760434718e-71" />
+      <stop offset="0.421875" stop-color="#6e8ca5" stop-opacity="4.555964011045793e-77" />
+      <stop offset="0.4375" stop-color="#6e8ca5" stop-opacity="9.778553967331333e-83" />
+      <stop offset="0.453125" stop-color="#6e8ca5" stop-opacity="1.3057161738422523e-88" />
+      <stop offset="0.46875" stop-color="#6e8ca5" stop-opacity="1.084682729079121e-94" />
+      <stop offset="0.484375" stop-color="#6e8ca5" stop-opacity="5.605785310000003e-101" />
+      <stop offset="0.5" stop-color="#6e8ca5" stop-opacity="3.604790148285994e-107" />
+      <stop offset="0.515625" stop-color="#6e8ca5" stop-opacity="5.605785310000003e-101" />
+      <stop offset="0.53125" stop-color="#6e8ca5" stop-opacity="1.084682729079121e-94" />
+      <stop offset="0.546875" stop-color="#6e8ca5" stop-opacity="1.3057161738422523e-88" />
+      <stop offset="0.5625" stop-color="#6e8ca5" stop-opacity="9.778553967331333e-83" />
+      <stop offset="0.578125" stop-color="#6e8ca5" stop-opacity="4.555964011045793e-77" />
+      <stop offset="0.59375" stop-color="#6e8ca5" stop-opacity="1.3205830760434718e-71" />
+      <stop offset="0.609375" stop-color="#6e8ca5" stop-opacity="2.3813924058930027e-66" />
+      <stop offset="0.625" stop-color="#6e8ca5" stop-opacity="2.6716280592495053e-61" />
+      <stop offset="0.640625" stop-color="#6e8ca5" stop-opacity="1.864665014060177e-56" />
+      <stop offset="0.65625" stop-color="#6e8ca5" stop-opacity="8.096651440535224e-52" />
+      <stop offset="0.671875" stop-color="#6e8ca5" stop-opacity="2.1872068580191815e-47" />
+      <stop offset="0.6875" stop-color="#6e8ca5" stop-opacity="3.6758185845023606e-43" />
+      <stop offset="0.703125" stop-color="#6e8ca5" stop-opacity="3.843245028009394e-39" />
+      <stop offset="0.71875" stop-color="#6e8ca5" stop-opacity="2.499895607553199e-35" />
+      <stop offset="0.734375" stop-color="#6e8ca5" stop-opacity="1.0116387762350936e-31" />
+      <stop offset="0.75" stop-color="#6e8ca5" stop-opacity="2.5468821888061454e-28" />
+      <stop offset="0.765625" stop-color="#6e8ca5" stop-opacity="3.9890735108816457e-25" />
+      <stop offset="0.78125" stop-color="#6e8ca5" stop-opacity="3.887004268425872e-22" />
+      <stop offset="0.796875" stop-color="#6e8ca5" stop-opacity="2.356339101784509e-19" />
+      <stop offset="0.8125" stop-color="#6e8ca5" stop-opacity="8.886696684187492e-17" />
+      <stop offset="0.828125" stop-color="#6e8ca5" stop-opacity="2.0850799835844242e-14" />
+      <stop offset="0.84375" stop-color="#6e8ca5" stop-opacity="3.0435810792461455e-12" />
+      <stop offset="0.859375" stop-color="#6e8ca5" stop-opacity="2.7639286436869416e-10" />
+      <stop offset="0.875" stop-color="#6e8ca5" stop-opacity="1.5615236721533773e-08" />
+      <stop offset="0.890625" stop-color="#6e8ca5" stop-opacity="5.488455062252789e-07" />
+      <stop offset="0.90625" stop-color="#6e8ca5" stop-opacity="1.2001387201294762e-05" />
+      <stop offset="0.921875" stop-color="#6e8ca5" stop-opacity="0.00016326480622369893" />
+      <stop offset="0.9375" stop-color="#6e8ca5" stop-opacity="0.001381762815986229" />
+      <stop offset="0.953125" stop-color="#6e8ca5" stop-opacity="0.007275355514214443" />
+      <stop offset="0.96875" stop-color="#6e8ca5" stop-opacity="0.023831684110026882" />
+      <stop offset="0.984375" stop-color="#6e8ca5" stop-opacity="0.048566302627830946" />
+      <stop offset="1.0" stop-color="#6e8ca5" stop-opacity="0.06157368483228361" />
+    </linearGradient>
+  </defs>
+  <path d="M176 72H592C654.4 72 696 113.6 696 176V592C696 654.4 654.4 696 592 696H176C113.6 696 72 654.4 72 592V176C72 113.6 113.6 72 176 72Z" fill="url(#tile-rim)" id="tile-perimeter" />
+  <path d="M176 80H592C649.6 80 688 118.4 688 176V592C688 649.6 649.6 688 592 688H176C118.4 688 80 649.6 80 592V176C80 118.4 118.4 80 176 80Z" fill="url(#tile-face)" id="tile-surface" />
+  <path d="M176 80H592C649.6 80 688 118.4 688 176V592C688 649.6 649.6 688 592 688H176C118.4 688 80 649.6 80 592V176C80 118.4 118.4 80 176 80Z" fill="url(#tile-side-light)" />
+  <path d="M305.4160 297.0526L305.4160 328.1053L218.3186 346.7368L143.6637 421.2632L125.0000 458.5263L125.0000 545.4737L156.1062 620.0000L180.9912 620.0000L236.9824 564.1053L286.7523 564.1053L342.7435 613.7895L417.3984 620.0000L504.4958 607.5789C504.4958 607.5789 572.9294 582.7368 560.4869 477.1579C548.0445 371.5789 523.1595 352.9474 523.1595 352.9474L417.3984 259.7895L336.5222 272.2105L305.4160 297.0526" fill="#4C4026" fill-rule="evenodd" id="music-mascot-piece-0" />
+  <path d="M193.0417 459.2467L261.4754 521.3520L280.1391 502.0000L280.1391 477.8783L292.5816 477.8783L298.8028 508.9309L268.0886 539.2632L336.1303 526.8421L398.7346 484.0888L398.7346 427.4737L354.7940 372.2994L342.3515 397.1415L336.1303 353.6678L323.6878 366.0888L305.0241 428.1941L261.4754 471.6678L249.0329 484.0888L242.8117 453.0362L193.0417 459.2467" fill="#A58660" fill-rule="evenodd" id="music-mascot-piece-1" />
+  <path d="M317.8585 533.0526L392.5134 483.3684L392.5134 433.6842L448.5046 402.6316L411.1771 371.5789L373.8497 352.9474L348.9647 346.7368L342.7435 340.5263L386.2922 321.8947L317.8585 290.8421C317.8585 290.8421 349.8162 251.7949 404.9559 266.0000C460.0956 280.2051 510.7170 340.5263 510.7170 340.5263L554.2657 421.2632L566.7082 520.6316L554.2657 576.5263C554.2657 576.5263 535.6020 607.5789 504.4958 613.7895C473.3895 620.0000 417.3984 613.7895 417.3984 613.7895L367.6284 607.5789L336.5222 570.3158L398.7346 564.1053L411.1771 533.0526L398.7346 533.0526L386.2922 551.6842C386.2922 551.6842 335.6424 553.3332 324.0797 551.6842C306.9322 549.2388 317.8585 533.0526 317.8585 533.0526" fill="#866E53" fill-rule="evenodd" id="music-mascot-piece-2" />
+  <path d="M156.1062 557.8947C156.1062 557.8947 224.5399 576.5263 261.8673 520.6316C261.8673 520.6316 193.4337 477.1579 174.7699 408.8421C174.7699 408.8421 143.6637 427.4737 143.6637 439.8947L168.5487 446.1053C168.5487 446.1053 143.6637 483.3684 143.6637 514.4211C143.6637 514.4211 156.1062 489.5789 187.2124 477.1579L156.1062 557.8947" fill="#746043" fill-rule="evenodd" id="music-mascot-piece-3" />
+  <path d="M187.2124 458.5263L205.8761 470.9474L243.2036 458.5263L243.2036 489.5789L311.6373 439.8947C311.6373 439.8947 324.0797 371.5789 348.9647 340.5263C348.9647 340.5263 243.2036 334.3158 212.0974 365.3684C212.0974 365.3684 255.6461 415.0526 255.6461 415.0526L187.2124 458.5263" fill="#B89873" fill-rule="evenodd" id="music-mascot-piece-4" />
+  <path d="M252.9025 553.8206L292.9735 514.4211L363.4975 541.3996L377.3274 553.8206L252.9025 553.8206" fill="#B09A7F" fill-rule="evenodd" id="music-mascot-piece-5" />
+  <path d="M367.6284 384.0000L361.4072 402.6316L392.5134 433.6842L448.5046 402.6316L436.0621 390.2105L367.6284 384.0000" fill="#20170F" fill-rule="evenodd" id="music-mascot-piece-6" />
+  <path d="M448.5046 402.6316L448.5046 514.4211L498.2745 545.4737L473.3895 427.4737L448.5046 402.6316" fill="#B9956E" fill-rule="evenodd" id="music-mascot-piece-7" />
+  <path d="M305.4160 297.0526C305.4160 297.0526 404.9559 234.9474 467.1683 334.3158C523.1595 352.9474 510.7170 340.5263 510.7170 303.2632C380.0709 166.6316 305.4160 297.0526 305.4160 297.0526" fill="#C8C8C8" fill-rule="evenodd" id="music-mascot-piece-8" />
+  <path d="M342.7435 421.2632L324.0797 352.9474L348.9647 340.5263C348.9647 340.5263 411.1771 346.7368 436.0621 390.2105C436.0621 390.2105 373.8497 390.2105 373.8497 390.2105L342.7435 421.2632" fill="#746043" fill-rule="evenodd" id="music-mascot-piece-9" />
+  <path d="M542.3865 408.8166C542.3973 408.8148 542.3973 408.8148 542.8912 408.7862C549.5124 408.4628 557.8534 409.5328 565.7293 413.1352C585.1341 422.0108 593.9204 442.8862 585.5100 482.0671C576.0435 526.1679 586.8590 557.9107 610.7943 578.5899C621.5304 587.8655 632.2773 592.9110 639.7262 594.9391L643.0000 582.9557C641.6740 582.5947 639.1109 581.6802 635.7303 580.0930C630.0089 577.4069 624.2761 573.8108 618.9368 569.1978C598.4176 551.4700 589.1659 524.3167 597.6763 484.6697C607.2428 440.1030 595.9618 413.3006 570.9121 401.8430C560.9305 397.2775 550.7213 395.9678 542.2832 396.3800C541.5165 396.4240 541.5165 396.4240 541.2600 396.4466L542.3865 408.8166" fill="#000" fill-rule="evenodd" id="music-mascot-piece-10" />
+  <path d="M560.4869 365.3684C560.4869 406.5282 535.4188 439.8947 504.4958 439.8947C473.5727 439.8947 448.5046 406.5282 448.5046 365.3684C448.5046 324.2087 473.5727 290.8421 504.4958 290.8421C535.4188 290.8421 560.4869 324.2087 560.4869 365.3684" fill="#D8D8D8" fill-rule="evenodd" id="music-mascot-piece-11" />
+  <path d="M560.4869 365.3684C560.4869 392.8083 543.7749 415.0526 523.1595 415.0526C502.5441 415.0526 485.8320 392.8083 485.8320 365.3684C485.8320 337.9286 502.5441 315.6842 523.1595 315.6842C543.7749 315.6842 560.4869 337.9286 560.4869 365.3684" fill="#898888" fill-rule="evenodd" id="music-mascot-piece-12" />
+  <path d="M560.4869 365.3684C560.4869 385.9483 546.5602 402.6316 529.3807 402.6316C512.2012 402.6316 498.2745 385.9483 498.2745 365.3684C498.2745 344.7885 512.2012 328.1053 529.3807 328.1053C546.5602 328.1053 560.4869 344.7885 560.4869 365.3684" fill="#5E5D5D" fill-rule="evenodd" id="music-mascot-piece-13" />
+  <path d="M261.8673 179.0526C263.4731 179.3106 274.3098 179.0526 280.5310 191.4737C288.3660 207.1165 305.1962 200.3536 305.1962 200.3536C286.7523 197.6842 295.9549 182.0288 280.5310 166.6316C274.3098 160.4211 261.8673 154.2105 261.8673 154.2105C261.8673 150.7805 259.1055 148.0000 255.6610 148.0000L255.0508 148.0000C251.6231 148.0000 248.8445 150.7493 248.8445 154.3216L248.8445 225.2484C243.7486 222.3358 237.5055 220.6216 230.7611 220.6216C213.5816 220.6216 199.6549 231.7438 199.6549 245.4637C199.6549 259.1837 213.5816 270.3059 230.7611 270.3059C247.9406 270.3059 261.8673 259.1837 261.8673 245.4637L261.8673 179.0526M605.3769 188.4074L572.1179 171.4903L549.5228 215.7592C547.8282 219.0794 541.3103 223.1033 531.9727 223.1033C521.6650 223.1033 513.3089 217.5422 513.3089 210.6823C513.3089 203.8223 521.6650 198.2612 531.9727 198.2612C536.1744 198.2612 540.0519 199.1853 543.1713 200.7447L569.6340 149.3161L624.9364 177.4456L596.6925 232.7818C593.8681 238.3154 587.6053 243.3791 578.2285 243.3791C567.9208 243.3791 559.5648 237.8180 559.5648 230.9580C559.5648 224.0981 567.9208 218.5370 578.2285 218.5370C582.4303 218.5370 585.3112 220.0497 588.4306 221.6091L605.3769 188.4074" fill="#000" fill-rule="evenodd" id="music-mascot-piece-14" />
+</svg>
