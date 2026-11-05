@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" role="img" aria-labelledby="title description">
+  <title id="title">Intranet Update Notification</title>
+  <desc id="description">The original white orbital security symbol, keyhole and two curved update arrows on a blue circular status badge. Smooth native curves preserve all apertures and clean intersections. Native vector artwork with transparency; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="badge-rim" gradientUnits="userSpaceOnUse" x1="72" y1="6" x2="72" y2="138">
+      <stop offset="0.0" stop-color="#68c4e0" />
+      <stop offset="0.09090909090909091" stop-color="#67bbd9" />
+      <stop offset="0.19696969696969696" stop-color="#64accd" />
+      <stop offset="0.3181818181818182" stop-color="#5f9bbf" />
+      <stop offset="0.4393939393939394" stop-color="#5a8ab0" />
+      <stop offset="0.5606060606060606" stop-color="#53789f" />
+      <stop offset="0.6818181818181818" stop-color="#4c658f" />
+      <stop offset="0.803030303030303" stop-color="#45527e" />
+      <stop offset="0.9242424242424242" stop-color="#3d406d" />
+      <stop offset="1.0" stop-color="#393664" />
+    </linearGradient>
+    <linearGradient id="badge-blue" gradientUnits="userSpaceOnUse" x1="72" y1="9" x2="72" y2="135">
+      <stop offset="0.007936507936507936" stop-color="#29acd4" />
+      <stop offset="0.047619047619047616" stop-color="#2aaad4" />
+      <stop offset="0.12698412698412698" stop-color="#2ca5d1" />
+      <stop offset="0.20634920634920634" stop-color="#2f9fce" />
+      <stop offset="0.2857142857142857" stop-color="#3099cc" />
+      <stop offset="0.36507936507936506" stop-color="#3293c9" />
+      <stop offset="0.4444444444444444" stop-color="#358ec7" />
+      <stop offset="0.5238095238095238" stop-color="#3788c4" />
+      <stop offset="0.6031746031746031" stop-color="#3882c1" />
+      <stop offset="0.6825396825396826" stop-color="#397cbf" />
+      <stop offset="0.7619047619047619" stop-color="#3b77bc" />
+      <stop offset="0.8412698412698413" stop-color="#3d71b9" />
+      <stop offset="0.9206349206349206" stop-color="#3b66b1" />
+      <stop offset="0.9841269841269841" stop-color="#375da9" />
+    </linearGradient>
+  </defs>
+  <circle cx="72" cy="72" r="66" fill="url(#badge-rim)" id="disc-bevel" />
+  <circle cx="72" cy="72" r="63" fill="url(#badge-blue)" id="disc-surface" />
+  <ellipse cx="72" cy="72" rx="18" ry="38" fill="none" stroke="#fff" stroke-width="5.5" transform="rotate(-45 72 72)" />
+  <ellipse cx="72" cy="72" rx="18" ry="38" fill="none" stroke="#fff" stroke-width="5.5" transform="rotate(45 72 72)" />
+  <path d="M20.5 71.7A51.5 51.5 0 0 1 120 54.5" fill="none" stroke="#fff" stroke-width="5.3" stroke-linecap="round" id="upper-update-arc" />
+  <path d="M18 80L18.8 62L29.5 65Z" fill="#fff" id="upper-arrow-tip" />
+  <path d="M123.5 72A51.5 51.5 0 0 1 24 91.5" fill="none" stroke="#fff" stroke-width="5.3" stroke-linecap="round" id="lower-update-arc" />
+  <path d="M126 64L115 79L125 81Z" fill="#fff" id="lower-arrow-tip" />
+  <circle cx="71.5" cy="67.5" r="4.8" fill="#fff" id="keyhole-head" />
+  <path d="M69.5 70.5H73.5L75.5 81H67.5Z" fill="#fff" id="keyhole-stem" />
+</svg>
