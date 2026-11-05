@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">FireWire Hard Disk</title>
+  <desc id="description">Original white FireWire symbol. Original green drive housing, pale cover, single recessed faceplate and activity lights. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="housing-rim" x1="384" y1="42" x2="384" y2="610" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#55bb8d" />
+      <stop offset=".4" stop-color="#188e78" />
+      <stop offset="1" stop-color="#006965" />
+    </linearGradient>
+    <linearGradient id="housing" x1="384" y1="48" x2="384" y2="582" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00a65f" />
+      <stop offset=".48" stop-color="#008d64" />
+      <stop offset="1" stop-color="#006f69" />
+    </linearGradient>
+    <linearGradient id="cover-rim" x1="384" y1="522" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9cc3b5" />
+      <stop offset=".5" stop-color="#a1bdb3" />
+      <stop offset="1" stop-color="#a9c0b6" />
+    </linearGradient>
+    <linearGradient id="cover" x1="384" y1="528" x2="384" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c6ebdf" />
+      <stop offset=".42" stop-color="#cceee3" />
+      <stop offset="1" stop-color="#e3f6ed" />
+    </linearGradient>
+    <linearGradient id="faceplate-rim" x1="384" y1="600" x2="384" y2="708" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#859f9c" />
+      <stop offset="1" stop-color="#9ab8ad" />
+    </linearGradient>
+    <linearGradient id="faceplate" x1="384" y1="606" x2="384" y2="702" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#abc9c7" />
+      <stop offset="1" stop-color="#acd0c5" />
+    </linearGradient>
+    <linearGradient id="blue-leds" x1="528" y1="630" x2="528" y2="678" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0083c8" />
+      <stop offset="1" stop-color="#0064ed" />
+    </linearGradient>
+    <linearGradient id="power-led" x1="162" y1="636" x2="174" y2="672" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#85fb4b" />
+      <stop offset="1" stop-color="#53e839" />
+    </linearGradient>
+  </defs>
+  <g id="drive-housing">
+    <path d="M96 582V144A102 102 0 0 1 198 42H570A102 102 0 0 1 672 144V582Z" fill="url(#housing-rim)" />
+    <path d="M102 582V144A96 96 0 0 1 198 48H570A96 96 0 0 1 666 144V582Z" fill="url(#housing)" />
+  </g>
+  <g id="front-cover">
+    <path d="M156 522H612A60 60 0 0 1 672 582V648A78 78 0 0 1 594 726H174A78 78 0 0 1 96 648V582A60 60 0 0 1 156 522Z" fill="url(#cover-rim)" />
+    <path d="M156 528H612A54 54 0 0 1 666 582V648A72 72 0 0 1 594 720H174A72 72 0 0 1 102 648V582A54 54 0 0 1 156 528Z" fill="url(#cover)" />
+  </g>
+  <g id="front-faceplate">
+    <rect x="114" y="600" width="540" height="108" rx="54" fill="url(#faceplate-rim)" />
+    <rect x="120" y="606" width="528" height="96" rx="48" fill="url(#faceplate)" />
+  </g>
+  <g id="power-indicator">
+    <circle cx="168" cy="654" r="24" fill="#5dbc36" />
+    <circle cx="168" cy="654" r="18" fill="url(#power-led)" />
+    <path d="M172.30385929559415 636.5221055283043A18 18 0 0 0 150.01614070440584 653.2378944716957A14 14 0 1 0 172.30385929559415 636.5221055283043Z" fill="#baff7b" id="power-reflection" />
+  </g>
+  <g id="activity-indicators" fill="url(#blue-leds)">
+    <rect x="462" y="630" width="12" height="48" rx="6" />
+    <rect x="486" y="630" width="12" height="48" rx="6" />
+    <rect x="510" y="630" width="12" height="48" rx="6" />
+    <rect x="534" y="630" width="12" height="48" rx="6" />
+    <rect x="558" y="630" width="12" height="48" rx="6" />
+    <rect x="582" y="630" width="12" height="48" rx="6" />
+  </g>
+  <g id="ieee1394-symbol">
+    <path d="M436.3 294.5A51.5 50.8 0 1 0 333.3 294.5A51.5 50.8 0 1 0 436.3 294.5ZM423.5 294.5A38.7 38 0 1 0 346.1 294.5A38.7 38 0 1 0 423.5 294.5Z" fill="#fff" fill-rule="evenodd" />
+    <path d="M267 225L321 171L330 180L276 234Z" fill="#fff" />
+    <path d="M294 252L348 198L357 207L303 261Z" fill="#fff" />
+    <path d="M412.5 208L448.5 172L503 226L467 262Z" fill="#fff" />
+    <rect x="336" y="372" width="96" height="12" fill="#fff" />
+    <rect x="336" y="402" width="96" height="12" fill="#fff" />
+  </g>
+</svg>

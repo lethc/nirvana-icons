@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Encrypted Hard Disk</title>
+  <desc id="description">Original white Encrypted symbol. Original green drive housing, pale cover, single recessed faceplate and activity lights. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="housing-rim" x1="384" y1="42" x2="384" y2="610" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#55bb8d" />
+      <stop offset=".4" stop-color="#188e78" />
+      <stop offset="1" stop-color="#006965" />
+    </linearGradient>
+    <linearGradient id="housing" x1="384" y1="48" x2="384" y2="582" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00a65f" />
+      <stop offset=".48" stop-color="#008d64" />
+      <stop offset="1" stop-color="#006f69" />
+    </linearGradient>
+    <linearGradient id="cover-rim" x1="384" y1="522" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9cc3b5" />
+      <stop offset=".5" stop-color="#a1bdb3" />
+      <stop offset="1" stop-color="#a9c0b6" />
+    </linearGradient>
+    <linearGradient id="cover" x1="384" y1="528" x2="384" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c6ebdf" />
+      <stop offset=".42" stop-color="#cceee3" />
+      <stop offset="1" stop-color="#e3f6ed" />
+    </linearGradient>
+    <linearGradient id="faceplate-rim" x1="384" y1="600" x2="384" y2="708" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#859f9c" />
+      <stop offset="1" stop-color="#9ab8ad" />
+    </linearGradient>
+    <linearGradient id="faceplate" x1="384" y1="606" x2="384" y2="702" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#abc9c7" />
+      <stop offset="1" stop-color="#acd0c5" />
+    </linearGradient>
+    <linearGradient id="blue-leds" x1="528" y1="630" x2="528" y2="678" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0083c8" />
+      <stop offset="1" stop-color="#0064ed" />
+    </linearGradient>
+    <linearGradient id="power-led" x1="162" y1="636" x2="174" y2="672" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#85fb4b" />
+      <stop offset="1" stop-color="#53e839" />
+    </linearGradient>
+  </defs>
+  <g id="drive-housing">
+    <path d="M96 582V144A102 102 0 0 1 198 42H570A102 102 0 0 1 672 144V582Z" fill="url(#housing-rim)" />
+    <path d="M102 582V144A96 96 0 0 1 198 48H570A96 96 0 0 1 666 144V582Z" fill="url(#housing)" />
+  </g>
+  <g id="front-cover">
+    <path d="M156 522H612A60 60 0 0 1 672 582V648A78 78 0 0 1 594 726H174A78 78 0 0 1 96 648V582A60 60 0 0 1 156 522Z" fill="url(#cover-rim)" />
+    <path d="M156 528H612A54 54 0 0 1 666 582V648A72 72 0 0 1 594 720H174A72 72 0 0 1 102 648V582A54 54 0 0 1 156 528Z" fill="url(#cover)" />
+  </g>
+  <g id="front-faceplate">
+    <rect x="114" y="600" width="540" height="108" rx="54" fill="url(#faceplate-rim)" />
+    <rect x="120" y="606" width="528" height="96" rx="48" fill="url(#faceplate)" />
+  </g>
+  <g id="power-indicator">
+    <circle cx="168" cy="654" r="24" fill="#5dbc36" />
+    <circle cx="168" cy="654" r="18" fill="url(#power-led)" />
+    <path d="M172.30385929559415 636.5221055283043A18 18 0 0 0 150.01614070440584 653.2378944716957A14 14 0 1 0 172.30385929559415 636.5221055283043Z" fill="#baff7b" id="power-reflection" />
+  </g>
+  <g id="activity-indicators" fill="url(#blue-leds)">
+    <rect x="462" y="630" width="12" height="48" rx="6" />
+    <rect x="486" y="630" width="12" height="48" rx="6" />
+    <rect x="510" y="630" width="12" height="48" rx="6" />
+    <rect x="534" y="630" width="12" height="48" rx="6" />
+    <rect x="558" y="630" width="12" height="48" rx="6" />
+    <rect x="582" y="630" width="12" height="48" rx="6" />
+  </g>
+  <g id="encrypted-symbol">
+    <circle cx="384" cy="312" r="120" fill="none" stroke="#fff" stroke-width="12" />
+    <path d="M382.5000 220.0000L385.5000 220.0000L385.5000 229.0000L382.5000 229.0000Z" fill="#fff" />
+    <path d="M398.4984 221.1372L401.4528 221.6582L399.8900 230.5214L396.9356 230.0005Z" fill="#fff" />
+    <path d="M414.0563 225.0352L416.8754 226.0613L413.7972 234.5185L410.9781 233.4925Z" fill="#fff" />
+    <path d="M428.7010 231.5757L431.2990 233.0757L426.7990 240.8699L424.2010 239.3699Z" fill="#fff" />
+    <path d="M441.9874 240.5597L444.2855 242.4881L438.5004 249.3825L436.2023 247.4541Z" fill="#fff" />
+    <path d="M453.5119 251.7145L455.4403 254.0126L448.5459 259.7977L446.6175 257.4996Z" fill="#fff" />
+    <path d="M462.9243 264.7010L464.4243 267.2990L456.6301 271.7990L455.1301 269.2010Z" fill="#fff" />
+    <path d="M469.9387 279.1246L470.9648 281.9437L462.5075 285.0219L461.4815 282.2028Z" fill="#fff" />
+    <path d="M474.3418 294.5472L474.8628 297.5016L465.9995 299.0644L465.4786 296.1100Z" fill="#fff" />
+    <path d="M476.0000 310.5000L476.0000 313.5000L467.0000 313.5000L467.0000 310.5000Z" fill="#fff" />
+    <path d="M474.8628 326.4984L474.3418 329.4528L465.4786 327.8900L465.9995 324.9356Z" fill="#fff" />
+    <path d="M470.9648 342.0563L469.9387 344.8754L461.4815 341.7972L462.5075 338.9781Z" fill="#fff" />
+    <path d="M464.4243 356.7010L462.9243 359.2990L455.1301 354.7990L456.6301 352.2010Z" fill="#fff" />
+    <path d="M455.4403 369.9874L453.5119 372.2855L446.6175 366.5004L448.5459 364.2023Z" fill="#fff" />
+    <path d="M444.2855 381.5119L441.9874 383.4403L436.2023 376.5459L438.5004 374.6175Z" fill="#fff" />
+    <path d="M431.2990 390.9243L428.7010 392.4243L424.2010 384.6301L426.7990 383.1301Z" fill="#fff" />
+    <path d="M416.8754 397.9387L414.0563 398.9648L410.9781 390.5075L413.7972 389.4815Z" fill="#fff" />
+    <path d="M401.4528 402.3418L398.4984 402.8628L396.9356 393.9995L399.8900 393.4786Z" fill="#fff" />
+    <path d="M385.5000 404.0000L382.5000 404.0000L382.5000 395.0000L385.5000 395.0000Z" fill="#fff" />
+    <path d="M369.5016 402.8628L366.5472 402.3418L368.1100 393.4786L371.0644 393.9995Z" fill="#fff" />
+    <path d="M353.9437 398.9648L351.1246 397.9387L354.2028 389.4815L357.0219 390.5075Z" fill="#fff" />
+    <path d="M339.2990 392.4243L336.7010 390.9243L341.2010 383.1301L343.7990 384.6301Z" fill="#fff" />
+    <path d="M326.0126 383.4403L323.7145 381.5119L329.4996 374.6175L331.7977 376.5459Z" fill="#fff" />
+    <path d="M314.4881 372.2855L312.5597 369.9874L319.4541 364.2023L321.3825 366.5004Z" fill="#fff" />
+    <path d="M305.0757 359.2990L303.5757 356.7010L311.3699 352.2010L312.8699 354.7990Z" fill="#fff" />
+    <path d="M298.0613 344.8754L297.0352 342.0563L305.4925 338.9781L306.5185 341.7972Z" fill="#fff" />
+    <path d="M293.6582 329.4528L293.1372 326.4984L302.0005 324.9356L302.5214 327.8900Z" fill="#fff" />
+    <path d="M292.0000 313.5000L292.0000 310.5000L301.0000 310.5000L301.0000 313.5000Z" fill="#fff" />
+    <path d="M293.1372 297.5016L293.6582 294.5472L302.5214 296.1100L302.0005 299.0644Z" fill="#fff" />
+    <path d="M297.0352 281.9437L298.0613 279.1246L306.5185 282.2028L305.4925 285.0219Z" fill="#fff" />
+    <path d="M303.5757 267.2990L305.0757 264.7010L312.8699 269.2010L311.3699 271.7990Z" fill="#fff" />
+    <path d="M312.5597 254.0126L314.4881 251.7145L321.3825 257.4996L319.4541 259.7977Z" fill="#fff" />
+    <path d="M323.7145 242.4881L326.0126 240.5597L331.7977 247.4541L329.4996 249.3825Z" fill="#fff" />
+    <path d="M336.7010 233.0757L339.2990 231.5757L343.7990 239.3699L341.2010 240.8699Z" fill="#fff" />
+    <path d="M351.1246 226.0613L353.9437 225.0352L357.0219 233.4925L354.2028 234.5185Z" fill="#fff" />
+    <path d="M366.5472 221.6582L369.5016 221.1372L371.0644 230.0005L368.1100 230.5214Z" fill="#fff" />
+    <path d="M442.5 312A58.5 58.5 0 1 0 325.5 312A58.5 58.5 0 1 0 442.5 312ZM366 300V294A18 18 0 0 1 402 294V300H408Q414 300 414 306V336Q414 342 408 342H360Q354 342 354 336V306Q354 300 360 300ZM372 300H396V294A12 12 0 0 0 372 294Z" fill="#fff" fill-rule="evenodd" />
+  </g>
+</svg>
