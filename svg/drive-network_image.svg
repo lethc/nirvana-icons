@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Network Drive</title>
+  <desc id="description">Green network drive with the original white globe and three connected nodes. Native vector artwork; smooth original housing, separate cover and recessed faceplate; transparent exterior.</desc>
+  <defs>
+    <linearGradient id="housing-rim" x1="384" y1="42" x2="384" y2="610" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#55bb8d" />
+      <stop offset=".4" stop-color="#188e78" />
+      <stop offset="1" stop-color="#006965" />
+    </linearGradient>
+    <linearGradient id="housing" x1="384" y1="48" x2="384" y2="582" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00a65f" />
+      <stop offset=".48" stop-color="#008d64" />
+      <stop offset="1" stop-color="#006f69" />
+    </linearGradient>
+    <linearGradient id="cover-rim" x1="384" y1="522" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9cc3b5" />
+      <stop offset=".5" stop-color="#a1bdb3" />
+      <stop offset="1" stop-color="#a9c0b6" />
+    </linearGradient>
+    <linearGradient id="cover" x1="384" y1="528" x2="384" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c6ebdf" />
+      <stop offset=".42" stop-color="#cceee3" />
+      <stop offset="1" stop-color="#e3f6ed" />
+    </linearGradient>
+    <linearGradient id="faceplate-rim" x1="384" y1="600" x2="384" y2="708" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#859f9c" />
+      <stop offset="1" stop-color="#9ab8ad" />
+    </linearGradient>
+    <linearGradient id="faceplate" x1="384" y1="606" x2="384" y2="702" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#abc9c7" />
+      <stop offset="1" stop-color="#acd0c5" />
+    </linearGradient>
+    <linearGradient id="blue-leds" x1="528" y1="630" x2="528" y2="678" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0083c8" />
+      <stop offset="1" stop-color="#0064ed" />
+    </linearGradient>
+    <linearGradient id="power-led" x1="162" y1="636" x2="174" y2="672" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#85fb4b" />
+      <stop offset="1" stop-color="#53e839" />
+    </linearGradient>
+  </defs>
+  <g id="drive-housing">
+    <path d="M96 582V144A102 102 0 0 1 198 42H570A102 102 0 0 1 672 144V582Z" fill="url(#housing-rim)" />
+    <path d="M102 582V144A96 96 0 0 1 198 48H570A96 96 0 0 1 666 144V582Z" fill="url(#housing)" />
+  </g>
+  <g id="front-cover">
+    <path d="M156 522H612A60 60 0 0 1 672 582V648A78 78 0 0 1 594 726H174A78 78 0 0 1 96 648V582A60 60 0 0 1 156 522Z" fill="url(#cover-rim)" />
+    <path d="M156 528H612A54 54 0 0 1 666 582V648A72 72 0 0 1 594 720H174A72 72 0 0 1 102 648V582A54 54 0 0 1 156 528Z" fill="url(#cover)" />
+  </g>
+  <g id="front-faceplate">
+    <rect x="114" y="600" width="540" height="108" rx="54" fill="url(#faceplate-rim)" />
+    <rect x="120" y="606" width="528" height="96" rx="48" fill="url(#faceplate)" />
+  </g>
+  <g id="power-indicator">
+    <circle cx="168" cy="654" r="24" fill="#5dbc36" />
+    <circle cx="168" cy="654" r="18" fill="url(#power-led)" />
+    <path d="M172.30385929559415 636.5221055283043A18 18 0 0 0 150.01614070440584 653.2378944716957A14 14 0 1 0 172.30385929559415 636.5221055283043Z" fill="#baff7b" id="power-reflection" />
+  </g>
+  <g id="activity-indicators" fill="url(#blue-leds)">
+    <rect x="462" y="630" width="12" height="48" rx="6" />
+    <rect x="486" y="630" width="12" height="48" rx="6" />
+    <rect x="510" y="630" width="12" height="48" rx="6" />
+    <rect x="534" y="630" width="12" height="48" rx="6" />
+    <rect x="558" y="630" width="12" height="48" rx="6" />
+    <rect x="582" y="630" width="12" height="48" rx="6" />
+  </g>
+  <g id="network-globe" transform="scale(3) translate(88 58)" fill="none">
+    <path d="M79.6571429,39.8285714 C79.6571429,61.8233143 61.8233143,79.6571429 39.8285714,79.6571429 C17.8338286,79.6571429 0,61.8233143 0,39.8285714 C0,17.8338286 17.8338286,0 39.8285714,0 C61.8233143,0 79.6571429,17.8338286 79.6571429,39.8285714 L79.6571429,39.8285714 Z" id="globe-surface-0" stroke="#FFFFFF" stroke-width="4.9088" />
+    <path d="M78.36576,49.9033257 C31.3914743,58.5344114 10.30576,28.7192114 5.24518857,20.0412686" id="globe-surface-1" stroke="#FFFFFF" stroke-width="5.2" />
+    <path d="M6.26948571,61.2732114 C8.19531429,51.1848686 17.8619429,17.1759543 61.6124571,6.48784" id="globe-surface-2" stroke="#FFFFFF" stroke-width="5.2" />
+    <path d="M61.2118286,73.4298286 C64.9041714,27.88 33.3974286,8.1344 23.9885143,3.28468571" id="globe-surface-3" stroke="#FFFFFF" stroke-width="5.2" />
+    <path d="M60.1448914,51.4289943 C60.1448914,51.4289943 39.1716343,62.35608 27.69632,77.7673943" id="globe-surface-4" stroke="#FFFFFF" stroke-width="5.2" />
+    <path d="M46.7653029,14.95024 C46.7653029,18.8300114 43.6165029,21.9788114 39.7367314,21.9788114 C35.85696,21.9788114 32.70816,18.8300114 32.70816,14.95024 C32.70816,11.0704686 35.85696,7.92166857 39.7367314,7.92166857 C43.6165029,7.92166857 46.7653029,11.0704686 46.7653029,14.95024" id="globe-surface-5" fill="#FFFFFF" />
+    <path d="M24.9317486,34.5983771 C24.9317486,38.4781486 21.7829486,41.6269486 17.9031771,41.6269486 C14.0234057,41.6269486 10.8746057,38.4781486 10.8746057,34.5983771 C10.8746057,30.7186057 14.0234057,27.5698057 17.9031771,27.5698057 C21.7829486,27.5698057 24.9317486,30.7186057 24.9317486,34.5983771" id="globe-surface-6" fill="#FFFFFF" />
+    <path d="M67.1734629,51.4542971 C67.1734629,55.3340686 64.0246629,58.4828686 60.1448914,58.4828686 C56.26512,58.4828686 53.11632,55.3340686 53.11632,51.4542971 C53.11632,47.5745257 56.26512,44.4257257 60.1448914,44.4257257 C64.0246629,44.4257257 67.1734629,47.5745257 67.1734629,51.4542971" id="globe-surface-7" fill="#FFFFFF" />
+  </g>
+</svg>

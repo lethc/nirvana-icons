@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" role="img" aria-labelledby="title description">
+  <title id="title">Drive Mount Failed Notification</title>
+  <desc id="description">White drive outline and eject mark with the original overlapping warning badge on a red notification disc. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="disc-rim" gradientUnits="userSpaceOnUse" x1="72" y1="6" x2="72" y2="138">
+      <stop offset="0.007575757575757576" stop-color="#f8957f" />
+      <stop offset="0.10606060606060606" stop-color="#ed8777" />
+      <stop offset="0.25757575757575757" stop-color="#dc726a" />
+      <stop offset="0.4090909090909091" stop-color="#cc5c5b" />
+      <stop offset="0.5606060606060606" stop-color="#b9454b" />
+      <stop offset="0.7121212121212122" stop-color="#a72f3a" />
+      <stop offset="0.8636363636363636" stop-color="#951929" />
+      <stop offset="0.9848484848484849" stop-color="#870f1b" />
+    </linearGradient>
+    <linearGradient id="disc-face" gradientUnits="userSpaceOnUse" x1="72" y1="9" x2="72" y2="135">
+      <stop offset="0.0" stop-color="#f86b4a" />
+      <stop offset="0.16666666666666666" stop-color="#f15d45" />
+      <stop offset="0.40476190476190477" stop-color="#e6473f" />
+      <stop offset="0.6428571428571429" stop-color="#db3139" />
+      <stop offset="0.8333333333333334" stop-color="#d01f34" />
+      <stop offset="1.0" stop-color="#c21c2e" />
+    </linearGradient>
+    <radialGradient id="disc-light" gradientUnits="userSpaceOnUse" cx="72" cy="63.08584491366321" r="84" gradientTransform="matrix(0.885518364827339 0 0 1 8.24267773243159 0)">
+      <stop offset="0" stop-color="#6e0012" stop-opacity="0.0" />
+      <stop offset="0.65" stop-color="#6e0012" stop-opacity="0.0" />
+      <stop offset="0.7" stop-color="#6e0012" stop-opacity="0.007241939406963743" />
+      <stop offset="0.75" stop-color="#6e0012" stop-opacity="0.028967757627855032" />
+      <stop offset="0.8" stop-color="#6e0012" stop-opacity="0.06517745466267387" />
+      <stop offset="0.85" stop-color="#6e0012" stop-opacity="0.11587103051142013" />
+      <stop offset="0.9" stop-color="#6e0012" stop-opacity="0.18104848517409403" />
+      <stop offset="0.95" stop-color="#6e0012" stop-opacity="0.2607098186506953" />
+      <stop offset="1" stop-color="#6e0012" stop-opacity="0.3548550309412243" />
+    </radialGradient>
+  </defs>
+  <circle cx="72" cy="72" r="66" fill="url(#disc-rim)" id="disc-bevel" />
+  <circle cx="72" cy="72" r="63" fill="url(#disc-face)" id="disc-surface" />
+  <circle cx="72" cy="72" r="63" fill="url(#disc-light)" />
+  <path d="M100.5 72V34.5H43.5V109.5H78" fill="none" stroke="#fff" stroke-width="3" stroke-linejoin="round" id="drive-outline" />
+  <path d="M70.3 54.8Q72 52.8 73.7 54.8L86.3 72.3Q88.5 75 85 75H59Q55.5 75 57.7 72.3Z" fill="#fff" id="eject-triangle" />
+  <rect x="57" y="78" width="30" height="3" rx="1.5" fill="#fff" id="eject-bar" />
+  <circle cx="48.5" cy="103.5" r="1.5" fill="#fff" id="activity-light" />
+  <path d="M114 96A18 18 0 1 0 78 96A18 18 0 1 0 114 96ZM96 84H96C97.65685425 84 99 85.34314575 99 87V99C99 100.65685425 97.65685425 102 96 102H96C94.34314575 102 93 100.65685425 93 99V87C93 85.34314575 94.34314575 84 96 84ZM99 108A3 3 0 1 0 93 108A3 3 0 1 0 99 108Z" fill="#fff" fill-rule="evenodd" id="warning-badge" />
+</svg>

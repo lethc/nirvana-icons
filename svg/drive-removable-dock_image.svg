@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" role="img" aria-labelledby="title description">
+  <title id="title">Eject Drive Notification</title>
+  <desc id="description">White rounded eject mark on the original orange-red notification disc. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="disc-rim" gradientUnits="userSpaceOnUse" x1="72" y1="6" x2="72" y2="138">
+      <stop offset="0.007575757575757576" stop-color="#f29c6d" />
+      <stop offset="0.10606060606060606" stop-color="#e88c65" />
+      <stop offset="0.25757575757575757" stop-color="#d7725c" />
+      <stop offset="0.4090909090909091" stop-color="#c45b4f" />
+      <stop offset="0.5606060606060606" stop-color="#b14242" />
+      <stop offset="0.7121212121212122" stop-color="#9f2a35" />
+      <stop offset="0.8636363636363636" stop-color="#8e1326" />
+      <stop offset="0.9848484848484849" stop-color="#800e19" />
+    </linearGradient>
+    <linearGradient id="disc-face" gradientUnits="userSpaceOnUse" x1="72" y1="9" x2="72" y2="135">
+      <stop offset="0.0" stop-color="#f37629" />
+      <stop offset="0.16666666666666666" stop-color="#ee6422" />
+      <stop offset="0.40476190476190477" stop-color="#e5491b" />
+      <stop offset="0.6428571428571429" stop-color="#dc2c12" />
+      <stop offset="0.8333333333333334" stop-color="#d31b0c" />
+      <stop offset="1.0" stop-color="#c21f24" />
+    </linearGradient>
+    <radialGradient id="disc-light" gradientUnits="userSpaceOnUse" cx="72" cy="62.962103991614626" r="84" gradientTransform="matrix(0.9038723294582507 0 0 1 6.92119227900595 0)">
+      <stop offset="0" stop-color="#6e0012" stop-opacity="0.0" />
+      <stop offset="0.65" stop-color="#6e0012" stop-opacity="0.0" />
+      <stop offset="0.7" stop-color="#6e0012" stop-opacity="0.014847548118999913" />
+      <stop offset="0.75" stop-color="#6e0012" stop-opacity="0.059390192475999776" />
+      <stop offset="0.8" stop-color="#6e0012" stop-opacity="0.1336279330709996" />
+      <stop offset="0.85" stop-color="#6e0012" stop-opacity="0.2375607699039991" />
+      <stop offset="0.9" stop-color="#6e0012" stop-opacity="0.3711887029749988" />
+      <stop offset="0.95" stop-color="#6e0012" stop-opacity="0.534511732283998" />
+      <stop offset="1" stop-color="#6e0012" stop-opacity="0.7275298578309976" />
+    </radialGradient>
+  </defs>
+  <circle cx="72" cy="72" r="66" fill="url(#disc-rim)" id="disc-bevel" />
+  <circle cx="72" cy="72" r="63" fill="url(#disc-face)" id="disc-surface" />
+  <circle cx="72" cy="72" r="63" fill="url(#disc-light)" />
+  <path d="M69.5 42.5Q72 39.5 74.5 42.5L98 76Q100.5 81 95.5 81H48.5Q43.5 81 46 76Z" fill="#fff" id="eject-triangle" />
+  <rect x="42" y="90" width="60" height="6" rx="3" fill="#fff" id="eject-bar" />
+</svg>

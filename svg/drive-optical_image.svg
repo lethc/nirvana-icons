@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Optical Drive</title>
+  <desc id="description">Green optical drive with a white disc, two translucent reflections and a blue tray slot. Native vector artwork; smooth original housing, separate cover and recessed faceplate; transparent exterior.</desc>
+  <defs>
+    <linearGradient id="housing-rim" x1="384" y1="42" x2="384" y2="610" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#55bb8d" />
+      <stop offset=".4" stop-color="#188e78" />
+      <stop offset="1" stop-color="#006965" />
+    </linearGradient>
+    <linearGradient id="housing" x1="384" y1="48" x2="384" y2="582" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00a65f" />
+      <stop offset=".48" stop-color="#008d64" />
+      <stop offset="1" stop-color="#006f69" />
+    </linearGradient>
+    <linearGradient id="cover-rim" x1="384" y1="522" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9cc3b5" />
+      <stop offset=".5" stop-color="#a1bdb3" />
+      <stop offset="1" stop-color="#a9c0b6" />
+    </linearGradient>
+    <linearGradient id="cover" x1="384" y1="528" x2="384" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#c6ebdf" />
+      <stop offset=".42" stop-color="#cceee3" />
+      <stop offset="1" stop-color="#e3f6ed" />
+    </linearGradient>
+    <linearGradient id="faceplate-rim" x1="384" y1="600" x2="384" y2="708" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#859f9c" />
+      <stop offset="1" stop-color="#9ab8ad" />
+    </linearGradient>
+    <linearGradient id="faceplate" x1="384" y1="606" x2="384" y2="702" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#abc9c7" />
+      <stop offset="1" stop-color="#acd0c5" />
+    </linearGradient>
+    <linearGradient id="blue-leds" x1="528" y1="630" x2="528" y2="678" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0083c8" />
+      <stop offset="1" stop-color="#0064ed" />
+    </linearGradient>
+    <linearGradient id="power-led" x1="162" y1="636" x2="174" y2="672" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#85fb4b" />
+      <stop offset="1" stop-color="#53e839" />
+    </linearGradient>
+  </defs>
+  <g id="drive-housing">
+    <path d="M96 582V144A102 102 0 0 1 198 42H570A102 102 0 0 1 672 144V582Z" fill="url(#housing-rim)" />
+    <path d="M102 582V144A96 96 0 0 1 198 48H570A96 96 0 0 1 666 144V582Z" fill="url(#housing)" />
+  </g>
+  <g id="front-cover">
+    <path d="M156 522H612A60 60 0 0 1 672 582V648A78 78 0 0 1 594 726H174A78 78 0 0 1 96 648V582A60 60 0 0 1 156 522Z" fill="url(#cover-rim)" />
+    <path d="M156 528H612A54 54 0 0 1 666 582V648A72 72 0 0 1 594 720H174A72 72 0 0 1 102 648V582A54 54 0 0 1 156 528Z" fill="url(#cover)" />
+  </g>
+  <g id="front-faceplate">
+    <rect x="114" y="600" width="540" height="108" rx="54" fill="url(#faceplate-rim)" />
+    <rect x="120" y="606" width="528" height="96" rx="48" fill="url(#faceplate)" />
+  </g>
+  <rect x="156" y="642" width="456" height="24" rx="12" fill="#0069ff" id="tray-slot-rim" />
+  <rect x="162" y="648" width="444" height="12" rx="6" fill="#00acff" id="tray-slot" />
+  <g id="disc-symbol" transform="scale(3) translate(87.6875 60)" fill="none">
+    <circle id="disc-surface-2" fill="#FFFFFF" cx="40.253375" cy="40.307125" r="6.149" />
+    <path d="M59.65175,32.4437292 L75.868125,24.225125 C71.94975,15.57675 64.98375,8.6215 56.33,4.713875 L48.23525,20.6615 C53.35225,23.08025 59.67325,32.49725 59.65175,32.4437292 L59.65175,32.4437292 Z" id="disc-surface-3" fill="#FFFFFF" opacity="0.5" />
+    <path d="M21.5,47.810625 L4.713875,56.373 C8.616125,65.00525 15.55525,71.94975 24.182125,75.868125 L32.857375,59.54425 C27.815625,57.15775 23.762875,52.9975 21.5,47.810625 L21.5,47.810625 Z" id="disc-surface-4" fill="#FFFFFF" opacity="0.5" />
+    <circle id="disc-surface-6" stroke="#FFFFFF" stroke-width="5.32" cx="40.3125" cy="40.3125" r="40.3125" />
+    <circle id="disc-surface-7" stroke="#FFFFFF" stroke-width="5.32" cx="40.3125" cy="40.3125" r="18.8125" />
+  </g>
+</svg>
