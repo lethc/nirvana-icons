@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Open Folder</title>
+  <desc>Native vector open folder with an inclined cover, continuous curled fold and smooth original blue lighting. Transparent exterior; no bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="backLeaf" x1="384" y1="90" x2="384" y2="672" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5c97fa" />
+      <stop offset=".37" stop-color="#3e75e0" />
+      <stop offset="1" stop-color="#0d3dbf" />
+    </linearGradient>
+    <linearGradient id="frontEdge" x1="384" y1="240" x2="384" y2="671" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#c1e2ff" />
+      <stop offset="0.02320185614849188" stop-color="#a7d4ff" />
+      <stop offset="0.05568445475638051" stop-color="#9bcfff" />
+      <stop offset="0.09280742459396751" stop-color="#9acdff" />
+      <stop offset="0.18561484918793503" stop-color="#95caff" />
+      <stop offset="0.37122969837587005" stop-color="#8ac2ff" />
+      <stop offset="0.6032482598607889" stop-color="#75b6ff" />
+      <stop offset="0.7888631090487239" stop-color="#5dabfe" />
+      <stop offset="0.8816705336426914" stop-color="#50a4fd" />
+      <stop offset="0.9234338747099768" stop-color="#428ffd" />
+      <stop offset="0.951276102088167" stop-color="#3278fd" />
+      <stop offset="0.974477958236659" stop-color="#225ef3" />
+      <stop offset="0.9930394431554525" stop-color="#184ff1" />
+      <stop offset="1.0" stop-color="#164ac8" />
+    </linearGradient>
+    <linearGradient id="frontLeaf" x1="384" y1="228" x2="384" y2="671" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#b6d6ff" />
+      <stop offset="0.013544018058690745" stop-color="#a6cdff" />
+      <stop offset="0.02708803611738149" stop-color="#8bbdfe" />
+      <stop offset="0.040632054176072234" stop-color="#71afff" />
+      <stop offset="0.05869074492099323" stop-color="#65a9fd" />
+      <stop offset="0.08126410835214447" stop-color="#64a8fe" />
+      <stop offset="0.1399548532731377" stop-color="#61a5fe" />
+      <stop offset="0.27539503386004516" stop-color="#5c9efe" />
+      <stop offset="0.5011286681715575" stop-color="#4c94ff" />
+      <stop offset="0.7268623024830699" stop-color="#398afe" />
+      <stop offset="0.8397291196388262" stop-color="#2f84fb" />
+      <stop offset="0.90744920993228" stop-color="#2b7cf9" />
+      <stop offset="0.9345372460496614" stop-color="#2975fb" />
+      <stop offset="0.9525959367945824" stop-color="#276efb" />
+      <stop offset="0.9751693002257337" stop-color="#205af7" />
+      <stop offset="0.9932279909706546" stop-color="#194df2" />
+      <stop offset="1.0" stop-color="#1849c8" />
+    </linearGradient>
+    <linearGradient id="frontLeftReflection" x1="102" y1="400" x2="116" y2="400" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.9433962264150944 0 -0.11290322580645161 1 78.93487522824101 0)">
+      <stop offset="0" stop-color="#d4efff" stop-opacity=".18" />
+      <stop offset="1" stop-color="#d4efff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="continuousFold" x1="54" y1="648" x2="102" y2="648" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#063ec2" />
+      <stop offset=".25" stop-color="#0a43cf" />
+      <stop offset=".5" stop-color="#1049df" />
+      <stop offset=".75" stop-color="#1755f2" />
+      <stop offset="1" stop-color="#1755f2" />
+    </linearGradient>
+    <linearGradient id="inclinedFold" x1="54" y1="648" x2="102" y2="648" gradientUnits="userSpaceOnUse" gradientTransform="matrix(0.9433962264150944 0 -0.11290322580645161 1 78.93487522824101 0)">
+      <stop offset="0" stop-color="#063ec2" />
+      <stop offset=".25" stop-color="#0a43cf" />
+      <stop offset=".5" stop-color="#1049df" />
+      <stop offset=".75" stop-color="#1755f2" />
+      <stop offset="1" stop-color="#1755f2" />
+    </linearGradient>
+  </defs>
+  <path d="M102.0000 90.0000L340.0000 90.0000C367.0000 90.0000 390.0000 108.0000 403.0000 133.0000C410.0000 153.0000 428.0000 162.0000 450.0000 162.0000L594.0000 162.0000C624.0000 162.0000 648.0000 186.0000 648.0000 216.0000L648.0000 650.0000C648.0000 664.6667 640.6667 672.0000 626.0000 672.0000L78.0000 672.0000C64.7450 672.0000 54.0000 661.2550 54.0000 648.0000L54.0000 138.0000C54.0000 106.0000 70.0000 90.0000 102.0000 90.0000" fill="url(#continuousFold)" />
+  <path d="M114.0000 90.0000L340.0000 90.0000C367.0000 90.0000 390.0000 108.0000 403.0000 133.0000C410.0000 153.0000 428.0000 162.0000 450.0000 162.0000L594.0000 162.0000C624.0000 162.0000 648.0000 186.0000 648.0000 216.0000L648.0000 648.0000L90.0000 648.0000C90.0000 654.6270 84.6270 660.0000 78.0000 660.0000C71.3730 660.0000 66.0000 654.6270 66.0000 648.0000L66.0000 138.0000C66.0000 106.0000 82.0000 90.0000 114.0000 90.0000" fill="url(#backLeaf)" />
+  <path d="M183.3816 228.0000L687.1552 228.0000C713.5703 228.0000 725.1972 242.0000 722.0359 270.0000L681.3907 630.0000C678.2295 658.0000 663.4413 672.0000 637.0262 672.0000L76.6488 672.0000C82.9007 672.0000 89.1827 661.2550 90.6792 648.0000L132.6792 276.0000C136.2921 244.0000 153.1929 228.0000 183.3816 228.0000" fill="url(#inclinedFold)" />
+  <path d="M194.7024 228.0000L692.8156 228.0000C723.0043 228.0000 736.2921 244.0000 732.6792 276.0000L693.3889 624.0000C689.7760 656.0000 672.8752 672.0000 642.6865 672.0000L76.6488 672.0000C89.1535 672.0000 100.5035 661.2550 102.0000 648.0000L144.0000 276.0000C147.6129 244.0000 164.5137 228.0000 194.7024 228.0000" fill="url(#frontEdge)" />
+  <path d="M194.7024 228.0000L656.9665 228.0000C684.6395 228.0000 696.8200 242.6667 693.5082 272.0000L653.3147 628.0000C650.0028 657.3333 634.5104 672.0000 606.8375 672.0000L76.6488 672.0000C89.1535 672.0000 100.5035 661.2550 102.0000 648.0000L144.0000 276.0000C147.6129 244.0000 164.5137 228.0000 194.7024 228.0000" fill="url(#frontLeaf)" />
+  <path d="M194.7024 228.0000L656.9665 228.0000C684.6395 228.0000 696.8200 242.6667 693.5082 272.0000L653.3147 628.0000C650.0028 657.3333 634.5104 672.0000 606.8375 672.0000L76.6488 672.0000C89.1535 672.0000 100.5035 661.2550 102.0000 648.0000L144.0000 276.0000C147.6129 244.0000 164.5137 228.0000 194.7024 228.0000" fill="url(#frontLeftReflection)" />
+</svg>
