@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">GNOME Sudoku</title>
+  <desc id="description">The original magenta tile, rounded white Sudoku grid with the 5, 2, 3 and 9 numerals, and diagonal yellow pencil. Native outlines keep the number counters, pencil faces and eraser corners clean. Native vector artwork with transparency; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="tile-rim" gradientUnits="userSpaceOnUse" x1="384" y1="72" x2="384" y2="696">
+      <stop offset="0.003205128205128205" stop-color="#db58cf" />
+      <stop offset="0.04807692307692308" stop-color="#df59d4" />
+      <stop offset="0.1282051282051282" stop-color="#dc59d1" />
+      <stop offset="0.2403846153846154" stop-color="#d759cc" />
+      <stop offset="0.40064102564102566" stop-color="#c24cb8" />
+      <stop offset="0.5608974358974359" stop-color="#aa399f" />
+      <stop offset="0.7211538461538461" stop-color="#902886" />
+      <stop offset="0.9038461538461539" stop-color="#74146b" />
+      <stop offset="0.967948717948718" stop-color="#670c5f" />
+      <stop offset="0.9951923076923077" stop-color="#5d0a55" />
+    </linearGradient>
+    <linearGradient id="tile-face" gradientUnits="userSpaceOnUse" x1="384" y1="80" x2="384" y2="688">
+      <stop offset="0.0" stop-color="#c500b4" />
+      <stop offset="0.039473684210526314" stop-color="#c200b1" />
+      <stop offset="0.11513157894736842" stop-color="#c801b8" />
+      <stop offset="0.23355263157894737" stop-color="#c001aa" />
+      <stop offset="0.3980263157894737" stop-color="#b600a5" />
+      <stop offset="0.5625" stop-color="#ac009d" />
+      <stop offset="0.7269736842105263" stop-color="#a10092" />
+      <stop offset="0.8980263157894737" stop-color="#960088" />
+      <stop offset="0.9605263157894737" stop-color="#8a007d" />
+      <stop offset="1.0" stop-color="#88007a" />
+    </linearGradient>
+    <linearGradient id="tile-side-light" gradientUnits="userSpaceOnUse" x1="80" y1="384" x2="688" y2="384">
+      <stop offset="0.0" stop-color="#000" stop-opacity="0.062983340507754" />
+      <stop offset="0.015625" stop-color="#000" stop-opacity="0.05876468465384634" />
+      <stop offset="0.03125" stop-color="#000" stop-opacity="0.047729684852079894" />
+      <stop offset="0.046875" stop-color="#000" stop-opacity="0.033747543173852444" />
+      <stop offset="0.0625" stop-color="#000" stop-opacity="0.020771946449903017" />
+      <stop offset="0.078125" stop-color="#000" stop-opacity="0.011129961573517224" />
+      <stop offset="0.09375" stop-color="#000" stop-opacity="0.005191484640488168" />
+      <stop offset="0.109375" stop-color="#000" stop-opacity="0.002108001520941745" />
+      <stop offset="0.125" stop-color="#000" stop-opacity="0.0007451294083724823" />
+      <stop offset="0.140625" stop-color="#000" stop-opacity="0.00022928409336894835" />
+      <stop offset="0.15625" stop-color="#000" stop-opacity="6.141827104685782e-05" />
+      <stop offset="0.171875" stop-color="#000" stop-opacity="1.4321967529890485e-05" />
+      <stop offset="0.1875" stop-color="#000" stop-opacity="2.9072957992984455e-06" />
+      <stop offset="0.203125" stop-color="#000" stop-opacity="5.137563404573e-07" />
+      <stop offset="0.21875" stop-color="#000" stop-opacity="7.903266133174408e-08" />
+      <stop offset="0.234375" stop-color="#000" stop-opacity="1.0583698421258397e-08" />
+      <stop offset="0.25" stop-color="#000" stop-opacity="1.2338141423462367e-09" />
+      <stop offset="0.265625" stop-color="#000" stop-opacity="1.252112841181263e-10" />
+      <stop offset="0.28125" stop-color="#000" stop-opacity="1.10616174007241e-11" />
+      <stop offset="0.296875" stop-color="#000" stop-opacity="8.506976525873417e-13" />
+      <stop offset="0.3125" stop-color="#000" stop-opacity="5.695256307843201e-14" />
+      <stop offset="0.328125" stop-color="#000" stop-opacity="3.319194872797044e-15" />
+      <stop offset="0.34375" stop-color="#000" stop-opacity="1.6839673472106197e-16" />
+      <stop offset="0.359375" stop-color="#000" stop-opacity="7.437312314417166e-18" />
+      <stop offset="0.375" stop-color="#000" stop-opacity="2.859432244007751e-19" />
+      <stop offset="0.390625" stop-color="#000" stop-opacity="9.570288699844626e-21" />
+      <stop offset="0.40625" stop-color="#000" stop-opacity="2.7883783741348456e-22" />
+      <stop offset="0.421875" stop-color="#000" stop-opacity="7.07228592664649e-24" />
+      <stop offset="0.4375" stop-color="#000" stop-opacity="1.561526479487896e-25" />
+      <stop offset="0.453125" stop-color="#000" stop-opacity="3.0013755040481865e-27" />
+      <stop offset="0.46875" stop-color="#000" stop-opacity="5.021954350330067e-29" />
+      <stop offset="0.484375" stop-color="#000" stop-opacity="7.315893745392854e-31" />
+      <stop offset="0.5" stop-color="#000" stop-opacity="1.8550341044705314e-32" />
+      <stop offset="0.515625" stop-color="#000" stop-opacity="7.315893745392854e-31" />
+      <stop offset="0.53125" stop-color="#000" stop-opacity="5.021954350330067e-29" />
+      <stop offset="0.546875" stop-color="#000" stop-opacity="3.0013755040481865e-27" />
+      <stop offset="0.5625" stop-color="#000" stop-opacity="1.561526479487896e-25" />
+      <stop offset="0.578125" stop-color="#000" stop-opacity="7.07228592664649e-24" />
+      <stop offset="0.59375" stop-color="#000" stop-opacity="2.7883783741348456e-22" />
+      <stop offset="0.609375" stop-color="#000" stop-opacity="9.570288699844626e-21" />
+      <stop offset="0.625" stop-color="#000" stop-opacity="2.859432244007751e-19" />
+      <stop offset="0.640625" stop-color="#000" stop-opacity="7.437312314417166e-18" />
+      <stop offset="0.65625" stop-color="#000" stop-opacity="1.6839673472106197e-16" />
+      <stop offset="0.671875" stop-color="#000" stop-opacity="3.319194872797044e-15" />
+      <stop offset="0.6875" stop-color="#000" stop-opacity="5.695256307843201e-14" />
+      <stop offset="0.703125" stop-color="#000" stop-opacity="8.506976525873417e-13" />
+      <stop offset="0.71875" stop-color="#000" stop-opacity="1.10616174007241e-11" />
+      <stop offset="0.734375" stop-color="#000" stop-opacity="1.252112841181263e-10" />
+      <stop offset="0.75" stop-color="#000" stop-opacity="1.2338141423462367e-09" />
+      <stop offset="0.765625" stop-color="#000" stop-opacity="1.0583698421258397e-08" />
+      <stop offset="0.78125" stop-color="#000" stop-opacity="7.903266133174408e-08" />
+      <stop offset="0.796875" stop-color="#000" stop-opacity="5.137563404573e-07" />
+      <stop offset="0.8125" stop-color="#000" stop-opacity="2.9072957992984455e-06" />
+      <stop offset="0.828125" stop-color="#000" stop-opacity="1.4321967529890485e-05" />
+      <stop offset="0.84375" stop-color="#000" stop-opacity="6.141827104685782e-05" />
+      <stop offset="0.859375" stop-color="#000" stop-opacity="0.00022928409336894835" />
+      <stop offset="0.875" stop-color="#000" stop-opacity="0.0007451294083724823" />
+      <stop offset="0.890625" stop-color="#000" stop-opacity="0.002108001520941745" />
+      <stop offset="0.90625" stop-color="#000" stop-opacity="0.005191484640488168" />
+      <stop offset="0.921875" stop-color="#000" stop-opacity="0.011129961573517224" />
+      <stop offset="0.9375" stop-color="#000" stop-opacity="0.020771946449903017" />
+      <stop offset="0.953125" stop-color="#000" stop-opacity="0.033747543173852444" />
+      <stop offset="0.96875" stop-color="#000" stop-opacity="0.047729684852079894" />
+      <stop offset="0.984375" stop-color="#000" stop-opacity="0.05876468465384634" />
+      <stop offset="1.0" stop-color="#000" stop-opacity="0.062983340507754" />
+    </linearGradient>
+  </defs>
+  <path d="M176 72H592C654.4 72 696 113.6 696 176V592C696 654.4 654.4 696 592 696H176C113.6 696 72 654.4 72 592V176C72 113.6 113.6 72 176 72Z" fill="url(#tile-rim)" id="tile-perimeter" />
+  <path d="M176 80H592C649.6 80 688 118.4 688 176V592C688 649.6 649.6 688 592 688H176C118.4 688 80 649.6 80 592V176C80 118.4 118.4 80 176 80Z" fill="url(#tile-face)" id="tile-surface" />
+  <path d="M176 80H592C649.6 80 688 118.4 688 176V592C688 649.6 649.6 688 592 688H176C118.4 688 80 649.6 80 592V176C80 118.4 118.4 80 176 80Z" fill="url(#tile-side-light)" />
+  <path d="M264 112H584C627.2 112 656 140.8 656 184V584C656 627.2 627.2 656 584 656H264C220.8 656 192 627.2 192 584V184C192 140.8 220.8 112 264 112Z" fill="#f7f7f7" id="sudoku-paper" />
+  <path d="M336 128H352V288H496V128H512V288H640V304H512V480H640V496H512V640H496V496H352V640H336V496H208V480H336V304H208V288H336ZM352 304V480H496V304Z" fill="#aaa9bd" id="sudoku-grid" fill-rule="evenodd" />
+  <path d="M234.0000 249.5501C241.3252 254.3016 248.9710 256.6695 256.9054 256.6695C264.4230 256.6695 270.4819 254.5877 275.0822 250.4083C279.6825 246.2447 281.9907 240.7145 281.9907 233.8336C281.9907 226.8890 279.6505 221.5178 274.9700 217.7038C270.3056 213.8899 263.5253 211.9830 254.6453 211.9830C250.3656 211.9830 244.6112 212.3167 237.3821 212.9682L237.3821 158.0000L291.0791 158.0000L291.0791 170.0774L250.2213 170.0774L250.2213 200.6683C254.2927 200.4299 257.3702 200.3187 259.4380 200.3187C270.9467 200.3187 279.9069 203.2109 286.3506 208.9795C292.7942 214.7480 296.0000 222.7096 296.0000 232.8642C296.0000 243.3366 292.5538 251.8067 285.6453 258.2904C278.7368 264.7741 269.2156 268.0000 257.0496 268.0000C246.8552 268.0000 239.1774 266.5062 234.0000 263.5345L234.0000 249.5501" fill="#000" fill-rule="evenodd" id="sudoku-number-5" />
+  <path d="M456.0114 266.0000L390.0000 266.0000L390.0000 254.1292L421.5388 222.7755C430.2287 214.1147 436.0485 207.2655 438.9824 202.2121C441.9481 197.1745 443.3991 191.9463 443.3991 186.5432C443.3991 180.3932 441.6771 175.6735 438.2170 172.3999C434.7570 169.1104 429.7663 167.4736 423.2289 167.4736C413.5664 167.4736 404.3184 171.5735 395.5488 179.7576L395.5488 165.8526C404.1111 159.2895 414.0447 156.0000 425.4134 156.0000C435.1556 156.0000 442.8729 158.6380 448.5174 163.8980C454.1618 169.1580 457.0000 176.2297 457.0000 185.1289C457.0000 191.8350 455.1982 198.4140 451.5628 204.8500C447.9434 211.3019 441.1030 219.5019 431.0100 229.4658L406.2637 253.5571L406.2637 253.8431L456.0114 253.8431L456.0114 266.0000" fill="#000" fill-rule="evenodd" id="sudoku-number-2" />
+  <path d="M392.0161 436.0574C399.4916 441.7871 407.9478 444.6679 417.3685 444.6679C424.9083 444.6679 430.8726 442.8376 435.2776 439.1769C439.6664 435.5163 441.8689 430.5983 441.8689 424.4547C441.8689 410.7512 431.9658 403.8914 412.1276 403.8914L403.0284 403.8914L403.0284 392.5593L411.7096 392.5593C429.2811 392.5593 438.0749 386.1293 438.0749 373.2534C438.0749 361.3642 431.3549 355.4117 417.9312 355.4117C410.2467 355.4117 403.0284 357.9741 396.2442 363.0990L396.2442 350.1594C403.3821 346.0531 411.7578 344.0000 421.3233 344.0000C430.6476 344.0000 438.1392 346.4192 443.7820 351.2417C449.4408 356.0801 452.2542 362.3351 452.2542 370.0225C452.2542 384.2035 444.9555 393.3074 430.3582 397.3659L430.3582 397.6524C438.2678 398.4959 444.5215 401.2653 449.1193 405.9446C453.7011 410.6398 456.0000 416.4809 456.0000 423.4680C456.0000 433.2085 452.4632 441.0709 445.3735 447.0394C438.2999 453.0078 428.8631 456.0000 417.0791 456.0000C406.7099 456.0000 398.3502 454.0901 392.0000 450.2703L392.0000 436.0574L392.0161 436.0574" fill="#000" fill-rule="evenodd" id="sudoku-number-3" />
+  <path d="M549.9936 618.5065C556.0032 621.9612 562.4776 623.6806 569.4327 623.6806C579.1923 623.6806 586.7724 619.8597 592.1571 612.2020C597.5256 604.5602 600.2179 593.6866 600.2179 579.5970C600.1218 579.6925 600.0256 579.6925 599.9295 579.5970C595.1378 588.6398 587.0769 593.1771 575.7788 593.1771C566.6122 593.1771 559.0321 590.0567 553.0224 583.8000C547.0128 577.5433 544.0000 569.4398 544.0000 559.4577C544.0000 548.8229 547.2853 540.0985 553.8558 533.2527C560.4263 526.4070 568.9359 523.0000 579.4327 523.0000C590.2660 523.0000 598.7436 527.2348 604.8494 535.6886C610.9551 544.1582 614.0000 556.4806 614.0000 572.6716C614.0000 592.6836 610.0577 608.0786 602.1731 618.8408C594.2885 629.6030 583.3750 635.0000 569.4167 635.0000C561.7564 635.0000 555.2821 633.7582 549.9776 631.2905L549.9776 618.5065L549.9936 618.5065M557.9583 557.7065C557.9583 564.9821 559.8333 570.7612 563.5994 575.0119C567.3494 579.2945 572.5417 581.4119 579.1763 581.4119C584.8814 581.4119 589.7051 579.4697 593.5994 575.5692C597.4936 571.6846 599.4487 566.9562 599.4487 561.4000C599.4487 553.6149 597.5096 547.1512 593.6314 542.0567C589.7692 536.9463 584.6410 534.3990 578.3269 534.3990C572.4455 534.3990 567.5897 536.6119 563.7436 541.0378C559.8974 545.4637 557.9583 551.0358 557.9583 557.7065" fill="#000" fill-rule="evenodd" id="sudoku-number-9" />
+  <path d="M133.4997 324.1888L410.9953 602.3180L522.0000 650.0000L474.4266 538.7419L196.9309 260.6127L133.4997 324.1888" fill="#FFEA91" fill-rule="evenodd" id="pencil-surface-0" />
+  <path d="M196.9309 260.6127L157.2864 220.8777C144.1462 207.7074 122.8532 207.7074 109.7130 220.8777L93.8552 236.7717C80.7149 249.9419 80.7149 271.2835 93.8552 284.4537L133.4997 324.1888L196.9309 260.6127" fill="#FF3737" fill-rule="evenodd" id="pencil-surface-1" />
+  <path d="M522.0000 650.0000L498.3891 642.1011L514.1990 626.2551L522.0000 650.0000" fill="#231815" fill-rule="evenodd" id="pencil-surface-2" />
+  <path d="M410.9945 602.3183L133.4913 324.1816L196.9158 260.6123L474.4190 538.7491L410.9945 602.3183" fill="#F0CE00" fill-rule="evenodd" id="pencil-surface-3" />
+  <path d="M434.7718 578.4787L157.2686 300.3420L181.0514 276.5049L458.5546 554.6417L434.7718 578.4787" fill="#FBE557" fill-rule="evenodd" id="pencil-surface-4" />
+  <path d="M117.2857 307.9389L180.7101 244.3697L196.9195 260.6160L133.4950 324.1853L117.2857 307.9389" fill="#96A8A8" fill-rule="evenodd" id="pencil-surface-5" />
+  <path d="M141.4220 284.4432L165.2048 260.6061L181.0637 276.5013L157.2810 300.3383L141.4220 284.4432" fill="#CDE5E5" fill-rule="evenodd" id="pencil-surface-6" />
+</svg>

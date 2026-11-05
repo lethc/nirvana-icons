@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Gnote</title>
+  <desc id="description">The original white note emblem on the green tile, including its elliptical opening, horizontal cut and short lower tail. Smooth native curves preserve the asymmetrical silhouette. Native vector artwork with transparency; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="tile-rim" gradientUnits="userSpaceOnUse" x1="384" y1="72" x2="384" y2="696">
+      <stop offset="0.003205128205128205" stop-color="#b7e07a" />
+      <stop offset="0.04807692307692308" stop-color="#a4d376" />
+      <stop offset="0.1282051282051282" stop-color="#90c26d" />
+      <stop offset="0.2403846153846154" stop-color="#7bb460" />
+      <stop offset="0.40064102564102566" stop-color="#5da151" />
+      <stop offset="0.5608974358974359" stop-color="#419245" />
+      <stop offset="0.7211538461538461" stop-color="#28823f" />
+      <stop offset="0.9038461538461539" stop-color="#0b6f3a" />
+      <stop offset="0.967948717948718" stop-color="#026739" />
+      <stop offset="0.9951923076923077" stop-color="#056837" />
+    </linearGradient>
+    <linearGradient id="tile-face" gradientUnits="userSpaceOnUse" x1="384" y1="80" x2="384" y2="688">
+      <stop offset="0.0" stop-color="#86cd19" />
+      <stop offset="0.039473684210526314" stop-color="#85d01a" />
+      <stop offset="0.11513157894736842" stop-color="#7ccd1e" />
+      <stop offset="0.23355263157894737" stop-color="#6dc826" />
+      <stop offset="0.3980263157894737" stop-color="#57c12f" />
+      <stop offset="0.5625" stop-color="#46b833" />
+      <stop offset="0.7269736842105263" stop-color="#2fb23d" />
+      <stop offset="0.8980263157894737" stop-color="#16a33f" />
+      <stop offset="0.9605263157894737" stop-color="#0b9043" />
+      <stop offset="1.0" stop-color="#068445" />
+    </linearGradient>
+    <linearGradient id="tile-side-light" gradientUnits="userSpaceOnUse" x1="80" y1="384" x2="688" y2="384">
+      <stop offset="0.0" stop-color="#000" stop-opacity="0.09080255720034941" />
+      <stop offset="0.015625" stop-color="#000" stop-opacity="0.08410683691843976" />
+      <stop offset="0.03125" stop-color="#000" stop-opacity="0.0668391569367683" />
+      <stop offset="0.046875" stop-color="#000" stop-opacity="0.04557189292923891" />
+      <stop offset="0.0625" stop-color="#000" stop-opacity="0.026658125936989407" />
+      <stop offset="0.078125" stop-color="#000" stop-opacity="0.01337915250794251" />
+      <stop offset="0.09375" stop-color="#000" stop-opacity="0.005760949061515839" />
+      <stop offset="0.109375" stop-color="#000" stop-opacity="0.002128266005347058" />
+      <stop offset="0.125" stop-color="#000" stop-opacity="0.0006745656509823693" />
+      <stop offset="0.140625" stop-color="#000" stop-opacity="0.0001834378619969621" />
+      <stop offset="0.15625" stop-color="#000" stop-opacity="4.279767523929102e-05" />
+      <stop offset="0.171875" stop-color="#000" stop-opacity="8.56678405674031e-06" />
+      <stop offset="0.1875" stop-color="#000" stop-opacity="1.4712345075203456e-06" />
+      <stop offset="0.203125" stop-color="#000" stop-opacity="2.1677661354438875e-07" />
+      <stop offset="0.21875" stop-color="#000" stop-opacity="2.7403711983091048e-08" />
+      <stop offset="0.234375" stop-color="#000" stop-opacity="2.97216423057574e-09" />
+      <stop offset="0.25" stop-color="#000" stop-opacity="2.7656846166828683e-10" />
+      <stop offset="0.265625" stop-color="#000" stop-opacity="2.207999378917403e-11" />
+      <stop offset="0.28125" stop-color="#000" stop-opacity="1.5123826333091999e-12" />
+      <stop offset="0.296875" stop-color="#000" stop-opacity="8.887730118828633e-14" />
+      <stop offset="0.3125" stop-color="#000" stop-opacity="4.4811190019727304e-15" />
+      <stop offset="0.328125" stop-color="#000" stop-opacity="1.9384229281918048e-16" />
+      <stop offset="0.34375" stop-color="#000" stop-opacity="7.194109451217638e-18" />
+      <stop offset="0.359375" stop-color="#000" stop-opacity="2.2907198841925815e-19" />
+      <stop offset="0.375" stop-color="#000" stop-opacity="6.257968495082307e-21" />
+      <stop offset="0.390625" stop-color="#000" stop-opacity="1.4667672388598162e-22" />
+      <stop offset="0.40625" stop-color="#000" stop-opacity="2.9495480256057917e-24" />
+      <stop offset="0.421875" stop-color="#000" stop-opacity="5.0888093980721577e-26" />
+      <stop offset="0.4375" stop-color="#000" stop-opacity="7.5325728287517705e-28" />
+      <stop offset="0.453125" stop-color="#000" stop-opacity="9.56614448447265e-30" />
+      <stop offset="0.46875" stop-color="#000" stop-opacity="1.0423101719154281e-31" />
+      <stop offset="0.484375" stop-color="#000" stop-opacity="9.744227681510638e-34" />
+      <stop offset="0.5" stop-color="#000" stop-opacity="1.562954638729195e-35" />
+      <stop offset="0.515625" stop-color="#000" stop-opacity="9.744227681510638e-34" />
+      <stop offset="0.53125" stop-color="#000" stop-opacity="1.0423101719154281e-31" />
+      <stop offset="0.546875" stop-color="#000" stop-opacity="9.56614448447265e-30" />
+      <stop offset="0.5625" stop-color="#000" stop-opacity="7.5325728287517705e-28" />
+      <stop offset="0.578125" stop-color="#000" stop-opacity="5.0888093980721577e-26" />
+      <stop offset="0.59375" stop-color="#000" stop-opacity="2.9495480256057917e-24" />
+      <stop offset="0.609375" stop-color="#000" stop-opacity="1.4667672388598162e-22" />
+      <stop offset="0.625" stop-color="#000" stop-opacity="6.257968495082307e-21" />
+      <stop offset="0.640625" stop-color="#000" stop-opacity="2.2907198841925815e-19" />
+      <stop offset="0.65625" stop-color="#000" stop-opacity="7.194109451217638e-18" />
+      <stop offset="0.671875" stop-color="#000" stop-opacity="1.9384229281918048e-16" />
+      <stop offset="0.6875" stop-color="#000" stop-opacity="4.4811190019727304e-15" />
+      <stop offset="0.703125" stop-color="#000" stop-opacity="8.887730118828633e-14" />
+      <stop offset="0.71875" stop-color="#000" stop-opacity="1.5123826333091999e-12" />
+      <stop offset="0.734375" stop-color="#000" stop-opacity="2.207999378917403e-11" />
+      <stop offset="0.75" stop-color="#000" stop-opacity="2.7656846166828683e-10" />
+      <stop offset="0.765625" stop-color="#000" stop-opacity="2.97216423057574e-09" />
+      <stop offset="0.78125" stop-color="#000" stop-opacity="2.7403711983091048e-08" />
+      <stop offset="0.796875" stop-color="#000" stop-opacity="2.1677661354438875e-07" />
+      <stop offset="0.8125" stop-color="#000" stop-opacity="1.4712345075203456e-06" />
+      <stop offset="0.828125" stop-color="#000" stop-opacity="8.56678405674031e-06" />
+      <stop offset="0.84375" stop-color="#000" stop-opacity="4.279767523929102e-05" />
+      <stop offset="0.859375" stop-color="#000" stop-opacity="0.0001834378619969621" />
+      <stop offset="0.875" stop-color="#000" stop-opacity="0.0006745656509823693" />
+      <stop offset="0.890625" stop-color="#000" stop-opacity="0.002128266005347058" />
+      <stop offset="0.90625" stop-color="#000" stop-opacity="0.005760949061515839" />
+      <stop offset="0.921875" stop-color="#000" stop-opacity="0.01337915250794251" />
+      <stop offset="0.9375" stop-color="#000" stop-opacity="0.026658125936989407" />
+      <stop offset="0.953125" stop-color="#000" stop-opacity="0.04557189292923891" />
+      <stop offset="0.96875" stop-color="#000" stop-opacity="0.0668391569367683" />
+      <stop offset="0.984375" stop-color="#000" stop-opacity="0.08410683691843976" />
+      <stop offset="1.0" stop-color="#000" stop-opacity="0.09080255720034941" />
+    </linearGradient>
+  </defs>
+  <path d="M176 72H592C654.4 72 696 113.6 696 176V592C696 654.4 654.4 696 592 696H176C113.6 696 72 654.4 72 592V176C72 113.6 113.6 72 176 72Z" fill="url(#tile-rim)" id="tile-perimeter" />
+  <path d="M176 80H592C649.6 80 688 118.4 688 176V592C688 649.6 649.6 688 592 688H176C118.4 688 80 649.6 80 592V176C80 118.4 118.4 80 176 80Z" fill="url(#tile-face)" id="tile-surface" />
+  <path d="M176 80H592C649.6 80 688 118.4 688 176V592C688 649.6 649.6 688 592 688H176C118.4 688 80 649.6 80 592V176C80 118.4 118.4 80 176 80Z" fill="url(#tile-side-light)" />
+  <path d="M593.1070 246.6729C578.2759 221.8227 557.1471 202.9737 531.7174 188.8074C529.5499 187.5733 527.3313 186.8633 525.0955 185.7307C524.4470 185.3926 523.7984 185.2573 523.1499 184.9361C522.0235 184.3952 520.8629 183.9895 519.7194 183.4654C452.2541 151.9546 359.6834 156.0456 275.6973 201.2156C151.2286 268.1591 92.8087 399.9837 145.2381 495.6318C196.0291 588.3046 332.2228 608.9117 453.8584 549.4909C447.4242 561.3074 440.3243 578.5842 432.6613 578.5842L587.0141 578.5842C612.3755 544.7744 630.0568 495.2599 635.9448 441.8403C636.0472 440.9781 636.0814 443.3448 636.1667 443.3448L432.6272 443.3448C429.1455 460.2498 406.6173 478.6254 379.0201 478.6254C349.0336 478.6254 324.7133 458.2719 324.7133 434.5036C324.7133 410.7352 349.0336 392.5793 379.0201 392.5793C404.5180 392.5793 425.7663 409.5519 431.6032 426.4568L637.3102 426.4568C641.7305 358.8202 624.6636 293.8715 593.1070 246.6729" fill="#fff" fill-rule="evenodd" id="note-emblem" />
+</svg>
