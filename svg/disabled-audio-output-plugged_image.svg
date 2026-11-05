@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" role="img" aria-labelledby="title description">
+  <title id="title">Audio Output Disabled</title>
+  <desc id="description">Original circular body, one continuous bevel and original foreground geometry. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="disc-rim" gradientUnits="userSpaceOnUse" x1="72.0" y1="6.0" x2="72.0" y2="138.0">
+      <stop offset="0.007575757575757576" stop-color="#bd76fc" />
+      <stop offset="0.13068181818181818" stop-color="#a274f0" />
+      <stop offset="0.2537878787878788" stop-color="#8e64e6" />
+      <stop offset="0.3768939393939394" stop-color="#8263d3" />
+      <stop offset="0.5" stop-color="#735ac3" />
+      <stop offset="0.6231060606060606" stop-color="#654ead" />
+      <stop offset="0.7462121212121212" stop-color="#5740a3" />
+      <stop offset="0.8693181818181818" stop-color="#47308a" />
+      <stop offset="0.9924242424242424" stop-color="#401d6e" />
+    </linearGradient>
+    <linearGradient id="disc-face" gradientUnits="userSpaceOnUse" x1="114.86294244034151" y1="25.828925014074343" x2="29.137057559658487" y2="118.17107498592566">
+      <stop offset="0.0" stop-color="#a237fe" />
+      <stop offset="0.16666666666666666" stop-color="#9637ff" />
+      <stop offset="0.3333333333333333" stop-color="#8937ff" />
+      <stop offset="0.5" stop-color="#7d37ff" />
+      <stop offset="0.6666666666666666" stop-color="#703bff" />
+      <stop offset="0.8333333333333334" stop-color="#6240ff" />
+      <stop offset="1.0" stop-color="#5249ff" />
+    </linearGradient>
+    <radialGradient id="disc-shading" gradientUnits="userSpaceOnUse" cx="72.0" cy="63.92327882188169" r="83.82000000000001" gradientTransform="matrix(0.9695767645415025 0 0 1 2.1904729530118168 0)">
+      <stop offset="0" stop-color="#24005a" stop-opacity="0.0" />
+      <stop offset="0.65" stop-color="#24005a" stop-opacity="0.0" />
+      <stop offset="0.7" stop-color="#24005a" stop-opacity="0.0103631552890242" />
+      <stop offset="0.75" stop-color="#24005a" stop-opacity="0.04145262115609688" />
+      <stop offset="0.8" stop-color="#24005a" stop-opacity="0.09326839760121805" />
+      <stop offset="0.85" stop-color="#24005a" stop-opacity="0.16581048462438752" />
+      <stop offset="0.9" stop-color="#24005a" stop-opacity="0.2590788822256056" />
+      <stop offset="0.95" stop-color="#24005a" stop-opacity="0.3730735904048719" />
+      <stop offset="1" stop-color="#24005a" stop-opacity="0.507794609162187" />
+    </radialGradient>
+  </defs>
+  <circle cx="72.0" cy="72.0" r="66" fill="url(#disc-rim)" id="disc-bevel" />
+  <circle cx="72.0" cy="72.0" r="63" fill="url(#disc-face)" id="disc-surface" />
+  <circle cx="72.0" cy="72.0" r="63" fill="url(#disc-shading)" id="disc-lighting" />
+  <g id="audio-symbol" transform="scale(3) translate(4 4)">
+    <path d="M24,22 C27.3136847,22 30,24.6863153 30,28 C30,31.3136847 27.3136847,34 24,34 C20.6863153,34 18,31.3136847 18,28 C18,24.6863153 20.6863153,22 24,22 Z M20.5532437,25.9690263 C20.2017099,26.564321 20,27.2586075 20,28 C20,30.2091153 21.7908847,32 24,32 C24.7413925,32 25.435679,31.7982901 26.0309737,31.4467563 L20.5532437,25.9690263 Z M24,24 C23.2586075,24 22.564321,24.2017099 21.9690263,24.5532437 L27.4467563,30.0309737 C27.7982901,29.435679 28,28.7413925 28,28 C28,25.7908847 26.2091153,24 24,24 Z M27.9935846,7.88584712 L28,8.00095017 L28.0001494,21.0703553 C26.8234199,20.389615 25.4572068,20 24,20 C19.6806342,20 16.1607508,23.4232083 16.005352,27.7046226 L13.7829708,26.8409285 C13.5905935,26.9228532 13.3827535,26.9755041 13.1650446,26.9932875 L13,27 L7,27 C5.9456382,27 5.08183488,26.1841222 5.00548574,25.1492623 L5,25 L5,14 C5,12.9456382 5.81587779,12.0818349 6.85073766,12.0054857 L7,12 L13,12 C13.2361622,12 13.4627641,12.0409323 13.6730982,12.1160895 L13.7530025,12.0796043 L26.6375537,7.0689455 C27.2566721,6.82817724 27.9216131,7.24613667 27.9935846,7.88584712 Z M34,25.0106588 C34.5522847,25.0106588 35,25.4583741 35,26.0106588 C35,26.5234947 34.6139598,26.946166 34.1166211,27.0039311 L34,27.0106588 L32.5683832,27.0106588 C32.0160984,27.0106588 31.5683832,26.5629436 31.5683832,26.0106588 C31.5683832,25.497823 31.9544234,25.0751517 32.4517621,25.0173866 L32.5683832,25.0106588 L34,25.0106588 Z M13,14 L7,14 L7,25 L13,25 L13,14 Z M35,19 C35.5522847,19 36,19.4477153 36,20 C36,20.5128358 35.6139598,20.9355072 35.1166211,20.9932723 L35,21 L31.420958,21 C30.8686732,21 30.420958,20.5522847 30.420958,20 C30.420958,19.4871642 30.8069982,19.0644928 31.3043369,19.0067277 L31.420958,19 L35,19 Z M34,12.9893412 C34.5522847,12.9893412 35,13.4370564 35,13.9893412 C35,14.502177 34.6139598,14.9248483 34.1166211,14.9826134 L34,14.9893412 L32.5683832,14.9893412 C32.0160984,14.9893412 31.5683832,14.5416259 31.5683832,13.9893412 C31.5683832,13.4765053 31.9544234,13.053834 32.4517621,12.9960689 L32.5683832,12.9893412 L34,12.9893412 Z" fill="#fff" fill-rule="evenodd" />
+  </g>
+</svg>
