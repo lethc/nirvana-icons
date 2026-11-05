@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Photoshop Image Document</title>
+  <desc id="description">The original blue Ps letterforms on the folded pale document. Native Bezier outlines preserve the P counter, curved s and continuous blue gradient. Native vector artwork with a transparent exterior; no bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="page-rim" x1="384" y1="42" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0000000" stop-color="#fff" />
+      <stop offset="0.0964912" stop-color="#e8ecf8" />
+      <stop offset="0.1578947" stop-color="#e4e9f4" />
+      <stop offset="0.3040936" stop-color="#d9e0ec" />
+      <stop offset="0.5233918" stop-color="#ccd4e3" />
+      <stop offset="0.6695906" stop-color="#c3cbdb" />
+      <stop offset="0.8450292" stop-color="#b7bfd2" />
+      <stop offset="0.9035088" stop-color="#b0bacd" />
+      <stop offset="0.9473684" stop-color="#a5b3cd" />
+      <stop offset="0.9824561" stop-color="#a5b0ca" />
+      <stop offset="1.0000000" stop-color="#9ca9c7" />
+    </linearGradient>
+    <linearGradient id="page" x1="384" y1="42" x2="384" y2="714" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0000000" stop-color="#fff" />
+      <stop offset="0.0267857" stop-color="#fff" />
+      <stop offset="0.0863095" stop-color="#fefefe" />
+      <stop offset="0.1607143" stop-color="#fbfdff" />
+      <stop offset="0.2351190" stop-color="#fbfdff" />
+      <stop offset="0.3095238" stop-color="#fafcff" />
+      <stop offset="0.3839286" stop-color="#f7fbfe" />
+      <stop offset="0.5327381" stop-color="#f6faff" />
+      <stop offset="0.6815476" stop-color="#f3f9ff" />
+      <stop offset="0.8303571" stop-color="#f1f6ff" />
+      <stop offset="0.8601190" stop-color="#eef6ff" />
+      <stop offset="0.9196429" stop-color="#eef6ff" />
+      <stop offset="0.9494048" stop-color="#edf4ff" />
+      <stop offset="0.9642857" stop-color="#e8f1fe" />
+      <stop offset="0.9791667" stop-color="#dfeafd" />
+      <stop offset="0.9940476" stop-color="#d1e1fb" />
+      <stop offset="1.0000000" stop-color="#c9defb" />
+    </linearGradient>
+    <radialGradient id="fold-shadow" cx="538" cy="174" r="90" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78849d" stop-opacity=".11" />
+      <stop offset=".5" stop-color="#78849d" stop-opacity=".065" />
+      <stop offset="1" stop-color="#78849d" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="fold" x1="520" y1="80" x2="600" y2="216" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset="1" stop-color="#fafbfd" />
+    </linearGradient>
+    <linearGradient id="fold-bevel" x1="486" y1="42" x2="660" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" />
+      <stop offset=".22" stop-color="#fafbfd" />
+      <stop offset=".56" stop-color="#f4f6fa" />
+      <stop offset="1" stop-color="#e8edf4" />
+    </linearGradient>
+    <linearGradient id="paper-side-shading" x1="120" y1="400" x2="648" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#809be0" stop-opacity=".09" />
+      <stop offset=".015" stop-color="#809be0" stop-opacity=".025" />
+      <stop offset=".031" stop-color="#809be0" stop-opacity="0" />
+      <stop offset=".969" stop-color="#809be0" stop-opacity="0" />
+      <stop offset=".985" stop-color="#809be0" stop-opacity=".025" />
+      <stop offset="1" stop-color="#809be0" stop-opacity=".09" />
+    </linearGradient>
+    <linearGradient id="photoshop-blue" gradientUnits="userSpaceOnUse" x1="384" y1="300" x2="384" y2="528">
+      <stop offset="0" stop-color="#2466ec" />
+      <stop offset="1" stop-color="#1c36e5" />
+    </linearGradient>
+  </defs>
+  <g id="document">
+    <path d="M174 42H486L660 216V660C660 697 634 726 594 726H174C134 726 108 697 108 660V108C108 72 133.5 42 174 42Z" fill="url(#page-rim)" />
+    <path d="M174 42H486L648 216V654C648 687.137 621.137 714 588 714H180C146.863 714 120 687.137 120 654V108C120 72 141 42 174 42Z" fill="url(#page)" />
+    <g id="paper-edge-shading" fill="url(#paper-side-shading)">
+      <path d="M174 42H180V714C146.863 714 120 687.137 120 654V108C120 72 141 42 174 42Z" fill="url(#paper-side-shading)" />
+      <path d="M588 216H648V654C648 687.137 621.137 714 588 714Z" fill="url(#paper-side-shading)" />
+    </g>
+    <path d="M448 42H486L660 216V264H534C485 264 448 220 448 174Z" fill="url(#fold-shadow)" />
+    <path id="fold-diagonal-rim" d="M486 42L660 216H534C507 216 486 195 486 168Z" fill="url(#fold-bevel)" />
+    <path id="folded-corner" d="M486 54L648 216H534C507 216 486 195 486 168Z" fill="url(#fold)" />
+  </g>
+  <path d="M252.0000 300.0000L252.0000 528.0000L276.0000 528.0000L276.0000 432.0000L332.0009 432.0000C367.2055 432.0000 396.0000 402.7169 396.0000 366.1714C396.0000 329.7003 367.3466 300.0000 332.0009 300.0000L252.0000 300.0000M460.0848 360.0000C498.5959 360.0000 519.6567 376.2083 523.8688 409.5000L500.4011 409.5000C498.2950 399.6358 494.3838 392.3670 488.3664 388.0514C481.7473 383.1193 472.1195 380.6532 459.7840 380.6532C448.9527 380.6532 440.5284 382.5028 434.5111 386.8183C427.8920 390.8257 424.5824 396.3743 424.5824 403.4642C424.5824 410.2459 428.7946 416.1028 437.8206 420.7266C443.5371 423.5009 454.3683 426.8917 470.0135 431.2073C488.6673 435.8312 501.9055 440.7633 510.0289 446.0037C522.3645 454.0183 528.6827 464.8073 528.6827 478.6789C528.6827 511.3541 506.7193 528.0000 462.7926 528.0000C421.8746 528.0000 399.6104 509.1826 396.0000 472.5000L419.4677 472.5000C421.2729 485.1385 425.7859 494.4000 432.4050 499.9486C439.0241 504.8807 448.9527 507.3468 462.1909 507.3468C489.8707 507.3468 504.0115 498.0991 504.0115 480.2202C504.0115 471.2807 498.8968 464.4991 489.2690 459.5670C484.1543 457.1009 473.0222 453.7101 456.1736 449.3945C437.8206 444.7706 424.8833 440.1468 417.6625 435.2147C405.6278 427.8165 399.9113 417.6440 399.9113 404.0807C399.9113 390.5174 405.6278 380.0367 417.3616 372.0220C428.1929 364.0073 442.6345 360.0000 460.0848 360.0000M333.6011 324.0000C354.7716 324.0000 372.0000 342.8584 372.0000 366.0000C372.0000 389.1179 354.7103 408.0000 333.6011 408.0000L276.0000 408.0000L276.0000 324.0000L333.6011 324.0000" fill="url(#photoshop-blue)" fill-rule="evenodd" id="photoshop-letterforms" />
+</svg>
