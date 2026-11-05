@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Remote Folder</title>
+  <desc>Faithful native vector recreation. Continuous folder fold, smooth lighting, transparent exterior; no embedded bitmap or fonts.</desc>
+  <defs>
+    <linearGradient id="backLeaf" x1="384" y1="90" x2="384" y2="672" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5c97fa" />
+      <stop offset=".37" stop-color="#3e75e0" />
+      <stop offset="1" stop-color="#0d3dbf" />
+    </linearGradient>
+    <linearGradient id="frontEdge" x1="384" y1="240" x2="384" y2="671" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#c1e2ff" />
+      <stop offset="0.02320185614849188" stop-color="#a7d4ff" />
+      <stop offset="0.05568445475638051" stop-color="#9bcfff" />
+      <stop offset="0.09280742459396751" stop-color="#9acdff" />
+      <stop offset="0.18561484918793503" stop-color="#95caff" />
+      <stop offset="0.37122969837587005" stop-color="#8ac2ff" />
+      <stop offset="0.6032482598607889" stop-color="#75b6ff" />
+      <stop offset="0.7888631090487239" stop-color="#5dabfe" />
+      <stop offset="0.8816705336426914" stop-color="#50a4fd" />
+      <stop offset="0.9234338747099768" stop-color="#428ffd" />
+      <stop offset="0.951276102088167" stop-color="#3278fc" />
+      <stop offset="0.974477958236659" stop-color="#225ef3" />
+      <stop offset="0.9930394431554525" stop-color="#184ff1" />
+      <stop offset="1.0" stop-color="#164ac8" />
+    </linearGradient>
+    <linearGradient id="frontLeaf" x1="384" y1="228" x2="384" y2="671" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#b6d6ff" />
+      <stop offset="0.013544018058690745" stop-color="#a6cdff" />
+      <stop offset="0.02708803611738149" stop-color="#8bbdfe" />
+      <stop offset="0.040632054176072234" stop-color="#71afff" />
+      <stop offset="0.05869074492099323" stop-color="#65a9fd" />
+      <stop offset="0.08126410835214447" stop-color="#64a8fe" />
+      <stop offset="0.1399548532731377" stop-color="#61a5fe" />
+      <stop offset="0.27539503386004516" stop-color="#5c9efe" />
+      <stop offset="0.5011286681715575" stop-color="#4c94ff" />
+      <stop offset="0.7268623024830699" stop-color="#398afe" />
+      <stop offset="0.8397291196388262" stop-color="#2f84fb" />
+      <stop offset="0.90744920993228" stop-color="#2b7cf9" />
+      <stop offset="0.9345372460496614" stop-color="#2975fb" />
+      <stop offset="0.9525959367945824" stop-color="#276efb" />
+      <stop offset="0.9751693002257337" stop-color="#205af7" />
+      <stop offset="0.9932279909706546" stop-color="#194df2" />
+      <stop offset="1.0" stop-color="#1849c8" />
+    </linearGradient>
+    <linearGradient id="frontLeftReflection" x1="102" y1="400" x2="116" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d4efff" stop-opacity=".18" />
+      <stop offset="1" stop-color="#d4efff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="continuousFold" x1="54" y1="648" x2="102" y2="648" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#063ec2" />
+      <stop offset=".25" stop-color="#0a43cf" />
+      <stop offset=".5" stop-color="#1049df" />
+      <stop offset=".75" stop-color="#1755f2" />
+      <stop offset="1" stop-color="#1755f2" />
+    </linearGradient>
+    <linearGradient id="wifi" gradientUnits="userSpaceOnUse" x1="411" y1="330" x2="411" y2="564">
+      <stop offset="0" stop-color="#fcffff" />
+      <stop offset="0.45" stop-color="#e1edff" />
+      <stop offset="1" stop-color="#a8cfff" />
+    </linearGradient>
+  </defs>
+  <path d="M102 90H340C367 90 390 108 403 133C410 153 428 162 450 162H630C660 162 684 186 684 216V650Q684 672 662 672H78C64.745 672 54 661.255 54 648V138Q54 90 102 90Z" fill="url(#continuousFold)" />
+  <path d="M114 90H340C367 90 390 108 403 133C410 153 428 162 450 162H630C660 162 684 186 684 216V648H90C90 654.627 84.627 660 78 660C71.373 660 66 654.627 66 648V138Q66 90 114 90Z" fill="url(#backLeaf)" />
+  <path d="M138 228H672Q714 228 714 270V630Q714 672 672 672H78C84.627 672 90 661.255 90 648V276Q90 228 138 228Z" fill="url(#continuousFold)" />
+  <path d="M150 228H678Q726 228 726 276V624Q726 672 678 672H78C91.255 672 102 661.255 102 648V276Q102 228 150 228Z" fill="url(#frontEdge)" />
+  <path d="M150 228H640Q684 228 684 272V628Q684 672 640 672H78C91.255 672 102 661.255 102 648V276Q102 228 150 228Z" fill="url(#frontLeaf)" />
+  <path d="M150 228H640Q684 228 684 272V628Q684 672 640 672H78C91.255 672 102 661.255 102 648V276Q102 228 150 228Z" fill="url(#frontLeftReflection)" />
+  <path d="M394.1287 523.3225C384.8093 532.7478 384.5731 547.7969 393.7413 557.0693C403.0622 566.4960 418.4070 566.2497 427.8717 556.6775C437.1911 547.2522 437.4273 532.2031 428.2590 522.9307C418.9382 513.5040 403.5933 513.7503 394.1287 523.3225M410.7249 450.0000C438.1765 450.0000 464.2838 459.2033 485.6617 475.9084C489.5783 478.9689 490.2723 484.6249 487.2118 488.5415C484.1513 492.4581 478.4952 493.1521 474.5786 490.0916C456.3303 475.8321 434.1128 468.0000 410.7249 468.0000C387.5570 468.0000 365.5358 475.6847 347.3789 489.6974C343.4439 492.7342 337.7921 492.0061 334.7553 488.0711C331.7184 484.1361 332.4465 478.4843 336.3815 475.4475C357.6540 459.0304 383.5315 450.0000 410.7249 450.0000M410.2587 390.0000C453.1540 390.0000 493.7932 405.7980 526.3581 434.2193C530.1030 437.4877 530.4893 443.1730 527.2209 446.9179C523.9525 450.6628 518.2671 451.0491 514.5223 447.7807C485.1805 422.1724 448.7229 408.0000 410.2587 408.0000C372.4184 408.0000 336.5147 421.7140 307.4035 446.5650C303.6231 449.7922 297.9423 449.3437 294.7151 445.5633C291.4879 441.7828 291.9364 436.1020 295.7168 432.8748C328.0322 405.2885 368.0580 390.0000 410.2587 390.0000M410.4558 330.0000C466.1828 330.0000 518.9311 350.1001 560.8695 386.1771C564.6376 389.4187 565.0646 395.1011 561.8230 398.8693C558.5815 402.6375 552.8991 403.0644 549.1309 399.8229C510.4164 366.5191 461.8170 348.0000 410.4558 348.0000C359.5650 348.0000 311.3809 366.1797 272.8267 398.9286C269.0384 402.1465 263.3587 401.6841 260.1408 397.8958C256.9229 394.1075 257.3853 388.4278 261.1736 385.2098C302.9402 349.7322 355.2390 330.0000 410.4558 330.0000" fill="url(#wifi)" fill-rule="evenodd" />
+</svg>
