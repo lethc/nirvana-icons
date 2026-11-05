@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 72 72" role="img" aria-labelledby="title description">
+  <title id="title">Symbolic Link Emblem</title>
+  <desc id="description">Blue curved link arrow on the original white circular badge. Native vector geometry; transparent exterior, no embedded bitmap or font dependency.</desc>
+  <circle cx="36" cy="36" r="27" fill="#ffffff" id="badge" />
+  <g transform="translate(9 9) scale(3)" fill-rule="evenodd">
+    <path fill="#0065db" d="M10,10.0005786 L10,12.9975267 C10,13.544239 10.3238562,13.6866168 10.723353,13.300039 L15.8398639,8.34898673 C16.0341657,8.16096825 16.038762,7.8444456 15.8398639,7.65194766 L10.723353,2.70007678 C10.3159827,2.30581499 10,2.44882258 10,3.00247329 L10,6 C9.9996839,5.99997743 3,5.50019192 3,14 C3.99997742,9.98356176 9.99972905,10.0005778 9.99999999,10.0005786 L10,10.0005786 Z" id="symbol" />
+  </g>
+</svg>

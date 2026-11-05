@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="72" viewBox="0 0 72 72" role="img" aria-labelledby="title description">
+  <title id="title">Encrypted Emblem</title>
+  <desc id="description">White closed padlock with an open keyhole on the original green circular badge. Native vector geometry; transparent exterior, no embedded bitmap or font dependency.</desc>
+  <circle cx="36" cy="36" r="27" fill="#17af00" id="badge" />
+  <path d="M27 30V24A9 9 0 0 1 45 24V30H42V24A6 6 0 0 0 30 24V30Z" fill="#ffffff" id="shackle" />
+  <rect x="21" y="30" width="30" height="21" rx="1.5" fill="#ffffff" id="lock-body" />
+  <circle cx="36" cy="37.5" r="4.5" fill="#17af00" id="keyhole-head" />
+  <path d="M34.8 40H37.2L39 48H33Z" fill="#17af00" id="keyhole-stem" />
+</svg>
