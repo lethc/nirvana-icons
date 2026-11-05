@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Printer Status Monitor</title>
+  <desc id="description">The original cyan-blue tile with a pale display, dark continuous frame, tapered monitor stand and green pulse trace. Native vector artwork with transparency; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="tile-rim" gradientUnits="userSpaceOnUse" x1="384" y1="72" x2="384" y2="696">
+      <stop offset="0.0" stop-color="#66bbd1" />
+      <stop offset="0.16506410256410256" stop-color="#589ab6" />
+      <stop offset="0.28525641025641024" stop-color="#4d8aac" />
+      <stop offset="0.44551282051282054" stop-color="#3d739e" />
+      <stop offset="0.6057692307692307" stop-color="#2b5b8f" />
+      <stop offset="0.7660256410256411" stop-color="#19447e" />
+      <stop offset="0.8381410256410257" stop-color="#123776" />
+      <stop offset="0.8782051282051282" stop-color="#0e2e70" />
+      <stop offset="0.9262820512820513" stop-color="#072569" />
+      <stop offset="0.967948717948718" stop-color="#031f63" />
+      <stop offset="1.0" stop-color="#001b61" />
+    </linearGradient>
+    <linearGradient id="tile-surface" gradientUnits="userSpaceOnUse" x1="384" y1="80" x2="384" y2="688">
+      <stop offset="0.0" stop-color="#0a93b6" />
+      <stop offset="0.03289473684210526" stop-color="#0098bb" />
+      <stop offset="0.11513157894736842" stop-color="#0092b7" />
+      <stop offset="0.19736842105263158" stop-color="#018ab2" />
+      <stop offset="0.27960526315789475" stop-color="#0183ad" />
+      <stop offset="0.3618421052631579" stop-color="#017ba9" />
+      <stop offset="0.4440789473684211" stop-color="#0176a5" />
+      <stop offset="0.5263157894736842" stop-color="#016fa0" />
+      <stop offset="0.6085526315789473" stop-color="#01689c" />
+      <stop offset="0.6907894736842105" stop-color="#006297" />
+      <stop offset="0.7730263157894737" stop-color="#005b93" />
+      <stop offset="0.8552631578947368" stop-color="#01508a" />
+      <stop offset="0.8881578947368421" stop-color="#004f88" />
+      <stop offset="0.9375" stop-color="#00437c" />
+      <stop offset="0.9802631578947368" stop-color="#00366b" />
+      <stop offset="0.9983552631578947" stop-color="#003067" />
+    </linearGradient>
+    <linearGradient id="tile-side-light" gradientUnits="userSpaceOnUse" x1="80" y1="384" x2="688" y2="384">
+      <stop offset="0" stop-color="#163569" stop-opacity="0.18" />
+      <stop offset="0.085" stop-color="#163569" stop-opacity="0" />
+      <stop offset="0.915" stop-color="#163569" stop-opacity="0" />
+      <stop offset="1" stop-color="#163569" stop-opacity="0.18" />
+    </linearGradient>
+    <linearGradient id="stand-light" gradientUnits="userSpaceOnUse" x1="384" y1="504" x2="384" y2="592">
+      <stop offset="0" stop-color="#edf6ff" />
+      <stop offset="0.5" stop-color="#dcebf6" />
+      <stop offset="1" stop-color="#a9c8df" />
+    </linearGradient>
+    <linearGradient id="monitor-frame" gradientUnits="userSpaceOnUse" x1="384" y1="184" x2="384" y2="512">
+      <stop offset="0" stop-color="#46464b" />
+      <stop offset="1" stop-color="#35375d" />
+    </linearGradient>
+    <linearGradient id="display-surface" gradientUnits="userSpaceOnUse" x1="384" y1="200" x2="384" y2="496">
+      <stop offset="0" stop-color="#f2f8ff" />
+      <stop offset="0.7" stop-color="#e6f2ff" />
+      <stop offset="0.86" stop-color="#dcebf9" />
+      <stop offset="1" stop-color="#b0cbdf" />
+    </linearGradient>
+    <linearGradient id="display-side-light" gradientUnits="userSpaceOnUse" x1="152" y1="350" x2="616" y2="350">
+      <stop offset="0" stop-color="#8ca7c7" stop-opacity="0.18" />
+      <stop offset="0.1" stop-color="#8ca7c7" stop-opacity="0" />
+      <stop offset="0.9" stop-color="#8ca7c7" stop-opacity="0" />
+      <stop offset="1" stop-color="#8ca7c7" stop-opacity="0.18" />
+    </linearGradient>
+    <linearGradient id="green-pulse" gradientUnits="userSpaceOnUse" x1="384" y1="232" x2="384" y2="442">
+      <stop offset="0" stop-color="#61d900" />
+      <stop offset="1" stop-color="#22bf00" />
+    </linearGradient>
+  </defs>
+  <rect x="72" y="72" width="624" height="624" rx="104" fill="url(#tile-rim)" id="tile-outline" />
+  <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#tile-surface)" id="tile-face" />
+  <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#tile-side-light)" />
+  <path d="M338 504H430L435 554C437 570 443 580 451 587Q455 592 449 592H320Q312 592 317 586C326 576 332 566 334 554Z" fill="url(#stand-light)" id="monitor-stand" />
+  <rect x="136" y="184" width="496" height="328" rx="32" fill="url(#monitor-frame)" id="monitor-frame-shape" />
+  <rect x="152" y="200" width="464" height="296" rx="16" fill="url(#display-surface)" id="display" />
+  <rect x="152" y="200" width="464" height="296" rx="16" fill="url(#display-side-light)" />
+  <path d="M200 344H282L309 392L381 240L456 434L490 344H576" fill="none" id="pulse-trace" stroke="url(#green-pulse)" stroke-width="15" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
