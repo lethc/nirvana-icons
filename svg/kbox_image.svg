@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">KBox</title>
+  <desc id="description">The original green Android head peeking out of a golden pocket, with separate rear and front surfaces, one continuous pale lip and softly shaded side edges. Native vector artwork with transparency; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="back-rim" gradientUnits="userSpaceOnUse" x1="384" y1="72" x2="384" y2="696">
+      <stop offset="0.0" stop-color="#e1c5a3" />
+      <stop offset="0.16506410256410256" stop-color="#be9d79" />
+      <stop offset="0.28525641025641024" stop-color="#ab8860" />
+      <stop offset="0.44551282051282054" stop-color="#d4be9f" />
+      <stop offset="0.6057692307692307" stop-color="#b69b78" />
+      <stop offset="0.7660256410256411" stop-color="#9f7c58" />
+      <stop offset="0.8381410256410257" stop-color="#966e48" />
+      <stop offset="0.8782051282051282" stop-color="#90633e" />
+      <stop offset="0.9262820512820513" stop-color="#865933" />
+      <stop offset="0.967948717948718" stop-color="#80512c" />
+      <stop offset="1.0" stop-color="#7d4f2a" />
+    </linearGradient>
+    <linearGradient id="back-face" gradientUnits="userSpaceOnUse" x1="384" y1="80" x2="384" y2="370">
+      <stop offset="0" stop-color="#ca9753" />
+      <stop offset="0.6" stop-color="#b47b25" />
+      <stop offset="1" stop-color="#975d0b" />
+    </linearGradient>
+    <linearGradient id="back-side-light" gradientUnits="userSpaceOnUse" x1="80" y1="240" x2="688" y2="240">
+      <stop offset="0" stop-color="#68400d" stop-opacity="0.25" />
+      <stop offset="0.12" stop-color="#68400d" stop-opacity="0" />
+      <stop offset="0.88" stop-color="#68400d" stop-opacity="0" />
+      <stop offset="1" stop-color="#68400d" stop-opacity="0.25" />
+    </linearGradient>
+    <linearGradient id="android-green" gradientUnits="userSpaceOnUse" x1="384" y1="145" x2="384" y2="368">
+      <stop offset="0" stop-color="#c4ee8b" />
+      <stop offset="0.4" stop-color="#98cb52" />
+      <stop offset="1" stop-color="#529d00" />
+    </linearGradient>
+    <linearGradient id="pocket-lip" gradientUnits="userSpaceOnUse" x1="384" y1="300" x2="384" y2="696">
+      <stop offset="0" stop-color="#f2d39a" />
+      <stop offset="0.5" stop-color="#d5ad76" />
+      <stop offset="1" stop-color="#95683f" />
+    </linearGradient>
+    <linearGradient id="pocket-face" gradientUnits="userSpaceOnUse" x1="384" y1="306" x2="384" y2="690">
+      <stop offset="0" stop-color="#eac98b" />
+      <stop offset="0.17708333333333334" stop-color="#e2bc7c" />
+      <stop offset="0.24479166666666666" stop-color="#e6c180" />
+      <stop offset="0.375" stop-color="#e5bb7c" />
+      <stop offset="0.5052083333333334" stop-color="#e1b476" />
+      <stop offset="0.6354166666666666" stop-color="#ddac6f" />
+      <stop offset="0.765625" stop-color="#d7a468" />
+      <stop offset="0.8958333333333334" stop-color="#c28951" />
+      <stop offset="0.9739583333333334" stop-color="#af733f" />
+      <stop offset="0.9921875" stop-color="#aa6d3c" />
+    </linearGradient>
+    <linearGradient id="pocket-side-light" gradientUnits="userSpaceOnUse" x1="78" y1="500" x2="690" y2="500">
+      <stop offset="0" stop-color="#80501e" stop-opacity="0.2" />
+      <stop offset="0.1" stop-color="#80501e" stop-opacity="0" />
+      <stop offset="0.9" stop-color="#80501e" stop-opacity="0" />
+      <stop offset="1" stop-color="#80501e" stop-opacity="0.2" />
+    </linearGradient>
+  </defs>
+  <rect x="72" y="72" width="624" height="624" rx="104" fill="url(#back-rim)" />
+  <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#back-face)" />
+  <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#back-side-light)" />
+  <path d="M242.7000 145.7000C241.0000 146.0000 237.8000 148.2000 234.9000 150.9000C230.4000 155.2000 230.0000 156.0000 230.0000 160.2000C230.0000 166.2000 232.3000 169.0000 255.9000 192.5000C265.9000 202.4000 274.0000 211.0000 274.0000 211.6000C274.0000 212.2000 272.3000 214.0000 270.3000 215.6000C233.7000 242.9000 208.3000 287.7000 202.4000 335.5000C201.8000 340.4000 201.9000 340.7000 207.7000 348.6000C214.4000 357.6000 219.9000 362.1000 227.4000 364.7000C232.2000 366.4000 241.4000 366.5000 384.5000 366.5000L536.5000 366.5000L542.5000 364.1000C549.4000 361.3000 556.3000 354.9000 562.7000 345.1000C567.8000 337.5000 567.8000 338.2000 562.5000 315.7000C559.1000 301.5000 554.2000 288.5000 546.7000 274.0000C542.4000 265.8000 534.8000 253.5000 533.1000 252.0000C532.8000 251.7000 530.5000 248.9000 528.1000 245.8000C523.1000 239.1000 501.5000 218.0000 497.1000 215.4000C495.4000 214.4000 493.8000 212.9000 493.5000 212.1000C493.1000 211.1000 499.9000 203.7000 513.9000 189.6000C525.4000 178.0000 535.4000 167.2000 535.9000 165.7000C538.3000 159.5000 536.1000 152.7000 530.3000 148.3000C527.6000 146.2000 525.7000 145.6000 522.0000 145.7000C519.3000 145.7000 516.2000 146.5000 515.0000 147.3000C513.7000 148.2000 502.3000 159.3000 489.5000 171.9000C476.7000 184.6000 465.7000 195.0000 465.1000 195.0000C464.4000 195.0000 461.8000 194.0000 459.2000 192.9000C456.6000 191.7000 452.6000 189.9000 450.4000 188.9000C444.1000 186.1000 428.4000 181.2000 420.5000 179.6000C410.5000 177.6000 394.9000 176.0000 384.4000 176.0000C373.9000 176.0000 355.7000 177.8000 348.0000 179.5000C339.1000 181.6000 335.7000 182.5000 329.1000 184.7000C321.5000 187.1000 313.7000 190.4000 306.6000 194.1000L302.7000 196.1000L277.5000 171.0000C260.7000 154.4000 251.6000 146.0000 250.2000 146.0000C249.1000 146.0000 247.6000 145.8000 246.8000 145.7000C246.1000 145.5000 244.2000 145.5000 242.7000 145.7000" fill="url(#android-green)" fill-rule="evenodd" id="android-head" />
+  <ellipse cx="306" cy="278.5" rx="22" ry="22" fill="#fff9c6" />
+  <ellipse cx="463" cy="278.5" rx="22" ry="22" fill="#fff9c6" />
+  <path d="M72 300H155C171 300 182 307 191 320L208 345C217 360 226 366 245 366H523C541 366 551 360 560 345L578 320C587 307 599 300 614 300H696V592C696 660 660 696 592 696H176C108 696 72 660 72 592Z" fill="url(#pocket-lip)" id="front-pocket-edge" />
+  <path d="M78 306H155C169 306 178 312 186 324L203 349C214 366 226 372 245 372H523C544 372 556 365 565 349L583 324C591 312 601 306 614 306H690V592C690 657 657 690 592 690H176C111 690 78 655 78 592Z" fill="url(#pocket-face)" id="front-pocket" />
+  <path d="M78 306H155C169 306 178 312 186 324L203 349C214 366 226 372 245 372H523C544 372 556 365 565 349L583 324C591 312 601 306 614 306H690V592C690 657 657 690 592 690H176C111 690 78 655 78 592Z" fill="url(#pocket-side-light)" />
+</svg>

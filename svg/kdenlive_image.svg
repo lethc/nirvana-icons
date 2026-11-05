@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Kdenlive</title>
+  <desc id="description">The original blue audio bars, orange timeline marker and rounded blue play triangle on the pale tile, preserving their spacing, corners and continuous gradients. Native vector artwork with transparency; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="tile-rim" gradientUnits="userSpaceOnUse" x1="384" y1="72" x2="384" y2="696">
+      <stop offset="0.0" stop-color="#e7e8eb" />
+      <stop offset="0.16506410256410256" stop-color="#d0d6dd" />
+      <stop offset="0.28525641025641024" stop-color="#c7cdda" />
+      <stop offset="0.44551282051282054" stop-color="#b9c4d3" />
+      <stop offset="0.6057692307692307" stop-color="#aebbcf" />
+      <stop offset="0.7660256410256411" stop-color="#9fafca" />
+      <stop offset="0.8381410256410257" stop-color="#98aac4" />
+      <stop offset="0.8782051282051282" stop-color="#93a5c1" />
+      <stop offset="0.9262820512820513" stop-color="#8a9ebc" />
+      <stop offset="0.967948717948718" stop-color="#8699b6" />
+      <stop offset="1.0" stop-color="#8398b5" />
+    </linearGradient>
+    <linearGradient id="tile-face" gradientUnits="userSpaceOnUse" x1="384" y1="80" x2="384" y2="688">
+      <stop offset="0.0" stop-color="#e5e5e5" />
+      <stop offset="0.03289473684210526" stop-color="#e7eae9" />
+      <stop offset="0.11513157894736842" stop-color="#e5e9ec" />
+      <stop offset="0.27960526315789475" stop-color="#dfe7ef" />
+      <stop offset="0.4440789473684211" stop-color="#d9e5f3" />
+      <stop offset="0.6085526315789473" stop-color="#d4e3f7" />
+      <stop offset="0.7730263157894737" stop-color="#cde2fb" />
+      <stop offset="0.8552631578947368" stop-color="#c7ddfa" />
+      <stop offset="0.8881578947368421" stop-color="#c3d9f9" />
+      <stop offset="0.9375" stop-color="#bbd3f4" />
+      <stop offset="0.9802631578947368" stop-color="#acc6ea" />
+      <stop offset="0.9983552631578947" stop-color="#a7c1e4" />
+    </linearGradient>
+    <linearGradient id="tile-side-light" gradientUnits="userSpaceOnUse" x1="80" y1="384" x2="688" y2="384">
+      <stop offset="0" stop-color="#7898b5" stop-opacity="0.18" />
+      <stop offset="0.082" stop-color="#7898b5" stop-opacity="0" />
+      <stop offset="0.918" stop-color="#7898b5" stop-opacity="0" />
+      <stop offset="1" stop-color="#7898b5" stop-opacity="0.18" />
+    </linearGradient>
+    <linearGradient id="timeline-orange" gradientUnits="userSpaceOnUse" x1="384" y1="208" x2="384" y2="576">
+      <stop offset="0" stop-color="#ed8c00" />
+      <stop offset="1" stop-color="#e15f00" />
+    </linearGradient>
+    <linearGradient id="play-blue" gradientUnits="userSpaceOnUse" x1="432" y1="396" x2="620" y2="396">
+      <stop offset="0" stop-color="#044e9f" />
+      <stop offset="1" stop-color="#0086bd" />
+    </linearGradient>
+  </defs>
+  <rect x="72" y="72" width="624" height="624" rx="104" fill="url(#tile-rim)" />
+  <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#tile-face)" />
+  <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#tile-side-light)" />
+  <rect x="320" y="264" width="24" height="16" rx="0" fill="#569bfa" />
+  <rect x="296" y="296" width="48" height="16" rx="0" fill="#569bfa" />
+  <rect x="240" y="328" width="104" height="16" rx="0" fill="#569bfa" />
+  <rect x="184" y="360" width="160" height="16" rx="0" fill="#569bfa" />
+  <rect x="144" y="392" width="200" height="16" rx="0" fill="#569bfa" />
+  <rect x="208" y="424" width="136" height="16" rx="0" fill="#569bfa" />
+  <rect x="264" y="456" width="80" height="16" rx="0" fill="#569bfa" />
+  <rect x="240" y="488" width="104" height="16" rx="0" fill="#569bfa" />
+  <rect x="296" y="520" width="48" height="16" rx="0" fill="#569bfa" />
+  <path d="M361 208H407C415 208 418 214 413 221L392 253V568Q392 576 384 576Q376 576 376 568V253L355 221C350 214 353 208 361 208Z" fill="url(#timeline-orange)" id="timeline-marker" />
+  <path d="M432 288C432 274 445 266 458 275L612 382C623 390 623 401 612 410L458 518C446 527 432 519 432 505Z" fill="url(#play-blue)" id="play-triangle" />
+</svg>

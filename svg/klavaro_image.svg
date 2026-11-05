@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Klavaro</title>
+  <desc id="description">The original rounded keyboard with seven pale circular keys, recessed space bar and overlapping blue-green K badge. Each perimeter follows a physical surface. Native vector artwork with transparency; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="keyboard-rim" gradientUnits="userSpaceOnUse" x1="384" y1="248" x2="384" y2="704">
+      <stop offset="0" stop-color="#b8d0d6" />
+      <stop offset="0.5" stop-color="#72939c" />
+      <stop offset="1" stop-color="#38575e" />
+    </linearGradient>
+    <linearGradient id="keyboard-face" gradientUnits="userSpaceOnUse" x1="384" y1="256" x2="384" y2="696">
+      <stop offset="0" stop-color="#96b3bb" />
+      <stop offset="1" stop-color="#62818a" />
+    </linearGradient>
+    <linearGradient id="spacebar" gradientUnits="userSpaceOnUse" x1="384" y1="576" x2="384" y2="656">
+      <stop offset="0" stop-color="#6c8790" />
+      <stop offset="1" stop-color="#49656e" />
+    </linearGradient>
+    <linearGradient id="badge-rim" gradientUnits="userSpaceOnUse" x1="384" y1="48" x2="384" y2="448">
+      <stop offset="0" stop-color="#55a7da" />
+      <stop offset="1" stop-color="#169d5e" />
+    </linearGradient>
+    <linearGradient id="badge-face" gradientUnits="userSpaceOnUse" x1="384" y1="56" x2="384" y2="440">
+      <stop offset="0" stop-color="#007bc1" />
+      <stop offset="0.5" stop-color="#00a99e" />
+      <stop offset="1" stop-color="#00d46e" />
+    </linearGradient>
+  </defs>
+  <rect x="48" y="248" width="672" height="456" rx="104" fill="url(#keyboard-rim)" id="keyboard-outline" />
+  <rect x="56" y="256" width="656" height="440" rx="96" fill="url(#keyboard-face)" id="keyboard-body" />
+  <ellipse cx="200" cy="408" rx="40" ry="40" fill="#f7f8f8" />
+  <ellipse cx="568" cy="408" rx="40" ry="40" fill="#f7f8f8" />
+  <ellipse cx="144" cy="504" rx="40" ry="40" fill="#f7f8f8" />
+  <ellipse cx="264" cy="504" rx="40" ry="40" fill="#f7f8f8" />
+  <ellipse cx="384" cy="504" rx="40" ry="40" fill="#f7f8f8" />
+  <ellipse cx="504" cy="504" rx="40" ry="40" fill="#f7f8f8" />
+  <ellipse cx="624" cy="504" rx="40" ry="40" fill="#f7f8f8" />
+  <rect x="120" y="576" width="528" height="80" rx="32" fill="url(#spacebar)" id="spacebar-shape" />
+  <path d="M272 48H496C527 48 552 73 552 104V321C552 344 540 359 522 370L412 439C394 450 375 450 357 439L246 370C227 358 216 343 216 321V104C216 73 241 48 272 48Z" fill="url(#badge-rim)" id="badge-outline" />
+  <path d="M272 56H496C523 56 544 79 544 104V321C544 340 534 353 518 363L408 432C392 443 376 443 361 432L250 363C232 352 224 339 224 321V104C224 77 245 56 272 56Z" fill="url(#badge-face)" id="badge-surface" />
+  <path d="M312 112H352V205L424 112H474L406 203L474 328H427L379 232L352 265V328H312Z" fill="#fff" id="k-letterform" />
+</svg>

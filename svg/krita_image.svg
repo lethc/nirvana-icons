@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Krita</title>
+  <desc id="description">The original pastel palette, translucent blue paint sweep and three-part dark brush. Smooth native curves and continuous color fields retain the clean contacts between handle, metal ferrule and bristles. Native vector artwork with transparency; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="palette-color" gradientUnits="userSpaceOnUse" x1="410" y1="72" x2="410" y2="696">
+      <stop offset="0.0" stop-color="#ed52ee" />
+      <stop offset="0.33499999999999996" stop-color="#f28dc1" />
+      <stop offset="0.665" stop-color="#f7c797" />
+      <stop offset="1.0" stop-color="#ffff65" />
+    </linearGradient>
+    <linearGradient id="palette-cyan-wash" gradientUnits="userSpaceOnUse" x1="447.70726462177555" y1="336.4129943804793" x2="234.5839548551175" y2="605.3770850204555">
+      <stop offset="0" stop-color="#bff3fc" stop-opacity="0" />
+      <stop offset="1" stop-color="#bff3fc" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="palette-rim" gradientUnits="userSpaceOnUse" x1="410" y1="72" x2="410" y2="696">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.45" />
+      <stop offset="0.5" stop-color="#a1b3b3" stop-opacity="0.13" />
+      <stop offset="1" stop-color="#345949" stop-opacity="0.25" />
+    </linearGradient>
+    <linearGradient id="blue-paint" gradientUnits="userSpaceOnUse" x1="145" y1="530" x2="545" y2="530">
+      <stop offset="0" stop-color="#8ed5e6" stop-opacity="0" />
+      <stop offset="0.3" stop-color="#8acbe0" stop-opacity="0.55" />
+      <stop offset="0.65" stop-color="#64a8dd" stop-opacity="0.85" />
+      <stop offset="1" stop-color="#5098e7" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="handle-light" gradientUnits="userSpaceOnUse" x1="202.9300324682394" y1="329.734320410327" x2="282.55943486203324" y2="194.84584231087905">
+      <stop offset="0" stop-color="#191b1b" />
+      <stop offset="1" stop-color="#696b68" />
+    </linearGradient>
+    <linearGradient id="metal-ferrule" gradientUnits="userSpaceOnUse" x1="455" y1="361" x2="492" y2="473">
+      <stop offset="0" stop-color="#c2c4c3" />
+      <stop offset="0.5" stop-color="#a5a7a6" />
+      <stop offset="1" stop-color="#727574" />
+    </linearGradient>
+    <radialGradient id="bristle-light" cx="550" cy="460" r="145" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3b3b39" stop-opacity="1" />
+      <stop offset="0.5" stop-color="#242625" stop-opacity="1" />
+      <stop offset="1" stop-color="#000" stop-opacity="1" />
+    </radialGradient>
+  </defs>
+  <ellipse cx="410" cy="384" rx="312" ry="312" fill="url(#palette-color)" />
+  <ellipse cx="410" cy="384" rx="312" ry="312" fill="url(#palette-cyan-wash)" />
+  <path d="M722 384A312 312 0 1 0 98 384A312 312 0 1 0 722 384ZM714 384A304 304 0 1 0 106 384A304 304 0 1 0 714 384Z" fill="url(#palette-rim)" fill-rule="evenodd" id="palette-edge" />
+  <path d="M144 448C216 497 282 538 360 529C411 526 462 504 496 477L547 583L532 607C452 654 359 646 287 618C218 591 171 536 144 448Z" fill="url(#blue-paint)" id="blue-paint-sweep" />
+  <path d="M55.4000 80.1000C50.2000 81.6000 48.5000 84.4000 48.5000 91.4000C48.6000 96.4000 49.3000 98.8000 52.3000 104.9000C59.9000 119.8000 74.5000 138.8000 98.3000 164.5000C104.3000 171.1000 133.5000 201.0000 163.0000 231.0000C234.8000 304.0000 243.6000 313.4000 270.7000 346.5000C283.9000 362.7000 296.4000 375.6000 307.6000 384.7000C327.7000 401.1000 353.5000 413.7000 376.5000 418.5000C385.5000 420.4000 410.0000 421.8000 410.0000 420.4000C410.0000 419.9000 409.3000 417.3000 408.5000 414.6000C406.5000 408.0000 406.6000 401.4000 408.9000 394.1000C411.5000 385.8000 415.1000 380.0000 421.0000 374.7000C427.3000 369.0000 434.1000 365.6000 444.4000 363.0000C448.8000 361.9000 452.6000 360.7000 452.9000 360.4000C453.7000 359.6000 450.2000 350.4000 445.4000 340.7000C433.5000 317.0000 411.7000 291.5000 387.0000 272.5000C375.5000 263.7000 362.9000 255.8000 346.5000 247.2000C313.4000 229.9000 288.0000 213.7000 188.1000 146.7000C146.5000 118.9000 106.1000 95.0000 85.9000 86.5000C79.9000 84.0000 71.6000 81.3000 67.4000 80.5000C58.9000 78.8000 59.6000 78.9000 55.4000 80.1000" fill="url(#handle-light)" fill-rule="evenodd" id="brush-handle" />
+  <path d="M455 361L532 438C510 439 497 453 492 473L410 421C401 410 407 385 424 372C434 365 446 363 455 361Z" fill="url(#metal-ferrule)" id="metal-ferrule-shape" />
+  <path d="M528.3000 435.5000C513.7000 438.7000 501.8000 447.5000 495.8000 459.7000C492.9000 465.6000 492.5000 467.6000 492.2000 475.8000C491.5000 493.7000 496.9000 506.8000 511.5000 523.0000C535.7000 549.8000 545.6000 579.9000 536.7000 599.4000C535.2000 602.6000 534.2000 605.5000 534.5000 605.8000C536.3000 607.7000 554.8000 591.0000 565.2000 578.1000C578.4000 561.7000 590.4000 540.7000 594.4000 526.9000C599.6000 508.5000 597.4000 486.6000 588.4000 468.7000C581.8000 455.5000 573.0000 446.0000 562.1000 440.1000C551.0000 434.2000 540.7000 432.8000 528.3000 435.5000" fill="url(#bristle-light)" fill-rule="evenodd" id="brush-bristles" />
+</svg>

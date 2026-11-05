@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Kodi</title>
+  <desc id="description">The original four-part blue Kodi mark on a softly shaded pale tile, with native cubic contours and a continuous vertical color field. Native vector artwork with transparency; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="tile-rim" gradientUnits="userSpaceOnUse" x1="384" y1="72" x2="384" y2="696">
+      <stop offset="0.0" stop-color="#f1f7fc" />
+      <stop offset="0.16506410256410256" stop-color="#d6e0ea" />
+      <stop offset="0.28525641025641024" stop-color="#cdd8e6" />
+      <stop offset="0.44551282051282054" stop-color="#beccdc" />
+      <stop offset="0.6057692307692307" stop-color="#b1c0d4" />
+      <stop offset="0.7660256410256411" stop-color="#a4b4cc" />
+      <stop offset="0.8381410256410257" stop-color="#9cacc6" />
+      <stop offset="0.8782051282051282" stop-color="#93a5c1" />
+      <stop offset="0.9262820512820513" stop-color="#8ca0bb" />
+      <stop offset="0.967948717948718" stop-color="#869ab8" />
+      <stop offset="1.0" stop-color="#8398b5" />
+    </linearGradient>
+    <linearGradient id="tile-face" gradientUnits="userSpaceOnUse" x1="384" y1="80" x2="384" y2="688">
+      <stop offset="0.0" stop-color="#f0f9fd" />
+      <stop offset="0.03289473684210526" stop-color="#f2fafe" />
+      <stop offset="0.11513157894736842" stop-color="#eef8fe" />
+      <stop offset="0.27960526315789475" stop-color="#e7f3ff" />
+      <stop offset="0.4440789473684211" stop-color="#e0efff" />
+      <stop offset="0.6085526315789473" stop-color="#d9eaff" />
+      <stop offset="0.7730263157894737" stop-color="#d1e7ff" />
+      <stop offset="0.8552631578947368" stop-color="#cae1fe" />
+      <stop offset="0.8881578947368421" stop-color="#c5dcf9" />
+      <stop offset="0.9375" stop-color="#bed4f6" />
+      <stop offset="0.9802631578947368" stop-color="#afc7ea" />
+      <stop offset="0.9983552631578947" stop-color="#a7c1e4" />
+    </linearGradient>
+    <linearGradient id="tile-side-light" gradientUnits="userSpaceOnUse" x1="80" y1="384" x2="688" y2="384">
+      <stop offset="0" stop-color="#7898b5" stop-opacity="0.18" />
+      <stop offset="0.082" stop-color="#7898b5" stop-opacity="0" />
+      <stop offset="0.918" stop-color="#7898b5" stop-opacity="0" />
+      <stop offset="1" stop-color="#7898b5" stop-opacity="0.18" />
+    </linearGradient>
+    <linearGradient id="kodi-blue" gradientUnits="userSpaceOnUse" x1="384" y1="144" x2="384" y2="624">
+      <stop offset="0.016666666666666666" stop-color="#00b7ff" />
+      <stop offset="0.06458333333333334" stop-color="#01b4fd" />
+      <stop offset="0.16875" stop-color="#01a6f5" />
+      <stop offset="0.27291666666666664" stop-color="#009bed" />
+      <stop offset="0.3770833333333333" stop-color="#018de6" />
+      <stop offset="0.48125" stop-color="#0080dd" />
+      <stop offset="0.5854166666666667" stop-color="#0173d5" />
+      <stop offset="0.6895833333333333" stop-color="#0167cd" />
+      <stop offset="0.79375" stop-color="#0059c6" />
+      <stop offset="0.8979166666666667" stop-color="#004dbb" />
+      <stop offset="0.9708333333333333" stop-color="#0044b8" />
+      <stop offset="0.9875" stop-color="#0042b6" />
+    </linearGradient>
+  </defs>
+  <rect x="72" y="72" width="624" height="624" rx="104" fill="url(#tile-rim)" />
+  <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#tile-face)" />
+  <rect x="80" y="80" width="608" height="608" rx="96" fill="url(#tile-side-light)" />
+  <path d="M390.3027 424.0789L491.8040 525.5826L400.0289 617.3599C391.1756 626.2134 376.8244 626.2134 367.9711 617.3599L282.4987 531.8855L390.3027 424.0789M531.8876 282.4906L617.3600 367.9650C626.2133 376.8186 626.2133 391.1701 617.3600 400.0236L531.8876 485.4980L430.3863 383.9943L531.8876 282.4906M225.2980 293.3053L225.2980 474.6834L150.6400 400.0236C141.7867 391.1701 141.7867 376.8186 150.6400 367.9650L225.2980 293.3053M367.9711 150.6401C376.8244 141.7866 391.1756 141.7866 400.0289 150.6401L491.8040 242.4174L281.9773 452.2492L281.9773 236.6247L367.9711 150.6401" fill="url(#kodi-blue)" fill-rule="evenodd" id="kodi-emblem" />
+</svg>
