@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">USB Removable Drive</title>
+  <desc id="description">Purple removable drive with a separate pale cover, one recessed faceplate, power light and six vertical activity lights. Native vector artwork with transparency; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="housing-rim" gradientUnits="userSpaceOnUse" x1="384" y1="42" x2="384" y2="582">
+      <stop offset="0" stop-color="#c858f9" />
+      <stop offset="0.18" stop-color="#b349e6" />
+      <stop offset="0.48" stop-color="#9533cb" />
+      <stop offset="0.85" stop-color="#6b11a3" />
+      <stop offset="1" stop-color="#660ea0" />
+    </linearGradient>
+    <linearGradient id="housing" gradientUnits="userSpaceOnUse" x1="384" y1="48" x2="384" y2="582">
+      <stop offset="0.0" stop-color="#b622f8" />
+      <stop offset="0.0599250936329588" stop-color="#b41ff5" />
+      <stop offset="0.17228464419475656" stop-color="#ac1bf0" />
+      <stop offset="0.2846441947565543" stop-color="#a518e9" />
+      <stop offset="0.47191011235955055" stop-color="#9911e3" />
+      <stop offset="0.6591760299625468" stop-color="#8b0ad7" />
+      <stop offset="0.846441947565543" stop-color="#8004cf" />
+      <stop offset="1.0" stop-color="#7d03ce" />
+    </linearGradient>
+    <linearGradient id="cover-rim" gradientUnits="userSpaceOnUse" x1="384" y1="522" x2="384" y2="726">
+      <stop offset="0" stop-color="#b3b3b3" />
+      <stop offset="0.5" stop-color="#adadad" />
+      <stop offset="1" stop-color="#a6a6a6" />
+    </linearGradient>
+    <linearGradient id="cover" gradientUnits="userSpaceOnUse" x1="384" y1="528" x2="384" y2="720">
+      <stop offset="0" stop-color="#e9e9e9" />
+      <stop offset="0.3" stop-color="#e2e2e2" />
+      <stop offset="0.65" stop-color="#dadada" />
+      <stop offset="1" stop-color="#d2d2d2" />
+    </linearGradient>
+    <linearGradient id="faceplate-rim" gradientUnits="userSpaceOnUse" x1="384" y1="600" x2="384" y2="708">
+      <stop offset="0" stop-color="#95959f" />
+      <stop offset="0.5" stop-color="#a29fae" />
+      <stop offset="1" stop-color="#acacbc" />
+    </linearGradient>
+    <linearGradient id="faceplate" gradientUnits="userSpaceOnUse" x1="384" y1="606" x2="384" y2="702">
+      <stop offset="0" stop-color="#c3c5d4" />
+      <stop offset="0.5" stop-color="#c0c2d2" />
+      <stop offset="1" stop-color="#bfbed0" />
+    </linearGradient>
+    <linearGradient id="blue-leds" gradientUnits="userSpaceOnUse" x1="528" y1="630" x2="528" y2="678">
+      <stop offset="0" stop-color="#9130dc" />
+      <stop offset="1" stop-color="#7c2ac7" />
+    </linearGradient>
+    <linearGradient id="power-led" gradientUnits="userSpaceOnUse" x1="162" y1="636" x2="174" y2="672">
+      <stop offset="0" stop-color="#d248ff" />
+      <stop offset="1" stop-color="#c53aff" />
+    </linearGradient>
+  </defs>
+  <g id="drive-housing">
+    <path d="M96 582V144A102 102 0 0 1 198 42H570A102 102 0 0 1 672 144V582Z" fill="url(#housing-rim)" />
+    <path d="M102 582V144A96 96 0 0 1 198 48H570A96 96 0 0 1 666 144V582Z" fill="url(#housing)" />
+  </g>
+  <g id="front-cover">
+    <path d="M156 522H612A60 60 0 0 1 672 582V648A78 78 0 0 1 594 726H174A78 78 0 0 1 96 648V582A60 60 0 0 1 156 522Z" fill="url(#cover-rim)" />
+    <path d="M156 528H612A54 54 0 0 1 666 582V648A72 72 0 0 1 594 720H174A72 72 0 0 1 102 648V582A54 54 0 0 1 156 528Z" fill="url(#cover)" />
+  </g>
+  <g id="front-faceplate">
+    <rect x="114" y="600" width="540" height="108" rx="54" fill="url(#faceplate-rim)" />
+    <rect x="120" y="606" width="528" height="96" rx="48" fill="url(#faceplate)" />
+  </g>
+  <g id="power-indicator">
+    <circle cx="168" cy="654" r="24" fill="#a509fd" />
+    <circle cx="168" cy="654" r="18" fill="url(#power-led)" />
+    <path d="M172.30385929559415 636.5221055283043A18 18 0 0 0 150.01614070440584 653.2378944716957A14 14 0 1 0 172.30385929559415 636.5221055283043Z" fill="#f076ff" id="power-reflection" />
+  </g>
+  <g id="activity-indicators" fill="url(#blue-leds)">
+    <rect x="462" y="630" width="12" height="48" rx="6" />
+    <rect x="486" y="630" width="12" height="48" rx="6" />
+    <rect x="510" y="630" width="12" height="48" rx="6" />
+    <rect x="534" y="630" width="12" height="48" rx="6" />
+    <rect x="558" y="630" width="12" height="48" rx="6" />
+    <rect x="582" y="630" width="12" height="48" rx="6" />
+  </g>
+  <circle cx="384" cy="420" r="30" fill="#fff" />
+  <path d="M354 192L384 144L414 192Z" fill="#fff" />
+  <rect x="378" y="180" width="12" height="240" fill="#fff" />
+  <circle cx="329.6" cy="260.5" r="23.6" fill="#fff" />
+  <rect x="420" y="222" width="42" height="42" fill="#fff" />
+  <path d="M432 258V282Q432 290 425 296L384 330V345L433 305Q444 296 444 282V258Z" fill="#fff" />
+  <path d="M324 276V317Q324 332 337 340L378 368V353L344 330Q336 325 336 317V276Z" fill="#fff" />
+</svg>
