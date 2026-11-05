@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" role="img" aria-labelledby="title description">
+  <title id="title">Confirmation Dialog</title>
+  <desc id="description">Original circular body, one continuous bevel and original foreground geometry. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="disc-rim" gradientUnits="userSpaceOnUse" x1="96.0" y1="9.0" x2="96.0" y2="183.0">
+      <stop offset="0.005747126436781609" stop-color="#6bc94e" />
+      <stop offset="0.12931034482758622" stop-color="#62bf49" />
+      <stop offset="0.25287356321839083" stop-color="#58b243" />
+      <stop offset="0.3764367816091954" stop-color="#4fa43b" />
+      <stop offset="0.5" stop-color="#459535" />
+      <stop offset="0.6235632183908046" stop-color="#3a842a" />
+      <stop offset="0.7471264367816092" stop-color="#2e7521" />
+      <stop offset="0.8706896551724138" stop-color="#236518" />
+      <stop offset="0.9942528735632183" stop-color="#18540d" />
+    </linearGradient>
+    <linearGradient id="disc-face" gradientUnits="userSpaceOnUse" x1="95.42152361639789" y1="12.00199189817883" x2="96.57847638360211" y2="179.99800810182117">
+      <stop offset="0.0" stop-color="#2cb600" />
+      <stop offset="0.16666666666666666" stop-color="#25b201" />
+      <stop offset="0.3333333333333333" stop-color="#1eaf02" />
+      <stop offset="0.5" stop-color="#17ac04" />
+      <stop offset="0.6666666666666666" stop-color="#0fa804" />
+      <stop offset="0.8333333333333334" stop-color="#07a505" />
+      <stop offset="1.0" stop-color="#00a10f" />
+    </linearGradient>
+    <radialGradient id="disc-shading" gradientUnits="userSpaceOnUse" cx="96.0" cy="89.60040208594853" r="110.49" gradientTransform="matrix(1.0068810346856267 0 0 1 -0.6605793298201661 0)">
+      <stop offset="0" stop-color="#004300" stop-opacity="0.0" />
+      <stop offset="0.65" stop-color="#004300" stop-opacity="0.0" />
+      <stop offset="0.7" stop-color="#004300" stop-opacity="0.01930322653826883" />
+      <stop offset="0.75" stop-color="#004300" stop-opacity="0.07721290615307547" />
+      <stop offset="0.8" stop-color="#004300" stop-opacity="0.17372903884441995" />
+      <stop offset="0.85" stop-color="#004300" stop-opacity="0.30885162461230187" />
+      <stop offset="0.9" stop-color="#004300" stop-opacity="0.4825806634567219" />
+      <stop offset="0.95" stop-color="#004300" stop-opacity="0.6949161553776793" />
+      <stop offset="1" stop-color="#004300" stop-opacity="0.9458581003751749" />
+    </radialGradient>
+  </defs>
+  <circle cx="96.0" cy="96.0" r="87" fill="url(#disc-rim)" id="disc-bevel" />
+  <circle cx="96.0" cy="96.0" r="84" fill="url(#disc-face)" id="disc-surface" />
+  <circle cx="96.0" cy="96.0" r="84" fill="url(#disc-shading)" id="disc-lighting" />
+  <g id="dialog-symbol" transform="scale(3)" fill-rule="evenodd">
+    <polyline id="confirmation-check" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" points="18 32 27.5104121 42.0104121 46 23" fill="none" />
+  </g>
+</svg>

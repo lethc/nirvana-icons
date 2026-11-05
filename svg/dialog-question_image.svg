@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192" role="img" aria-labelledby="title description">
+  <title id="title">Question Dialog</title>
+  <desc id="description">Original circular body, one continuous bevel and original foreground geometry. Native vector artwork with a transparent exterior; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="disc-rim" gradientUnits="userSpaceOnUse" x1="96.0" y1="9.0" x2="96.0" y2="183.0">
+      <stop offset="0.005747126436781609" stop-color="#4db2f8" />
+      <stop offset="0.12931034482758622" stop-color="#4aa0ec" />
+      <stop offset="0.25287356321839083" stop-color="#478cdd" />
+      <stop offset="0.3764367816091954" stop-color="#4377cb" />
+      <stop offset="0.5" stop-color="#3e64b8" />
+      <stop offset="0.6235632183908046" stop-color="#384fa5" />
+      <stop offset="0.7471264367816092" stop-color="#313d92" />
+      <stop offset="0.8706896551724138" stop-color="#292b80" />
+      <stop offset="0.9942528735632183" stop-color="#20196d" />
+    </linearGradient>
+    <linearGradient id="disc-face" gradientUnits="userSpaceOnUse" x1="95.46334820315735" y1="12.001714274343996" x2="96.53665179684265" y2="179.998285725656">
+      <stop offset="0.0" stop-color="#0098fd" />
+      <stop offset="0.16666666666666666" stop-color="#0589fe" />
+      <stop offset="0.3333333333333333" stop-color="#0b79ff" />
+      <stop offset="0.5" stop-color="#0e69ff" />
+      <stop offset="0.6666666666666666" stop-color="#1359ff" />
+      <stop offset="0.8333333333333334" stop-color="#1748ff" />
+      <stop offset="1.0" stop-color="#1a3bed" />
+    </linearGradient>
+    <radialGradient id="disc-shading" gradientUnits="userSpaceOnUse" cx="96.0" cy="82.40627685128045" r="110.49" gradientTransform="matrix(0.9308099581170526 0 0 1 6.642244020762952 0)">
+      <stop offset="0" stop-color="#000a6e" stop-opacity="0.0" />
+      <stop offset="0.65" stop-color="#000a6e" stop-opacity="0.0" />
+      <stop offset="0.7" stop-color="#000a6e" stop-opacity="0.019387755102040768" />
+      <stop offset="0.75" stop-color="#000a6e" stop-opacity="0.07755102040816322" />
+      <stop offset="0.8" stop-color="#000a6e" stop-opacity="0.1744897959183674" />
+      <stop offset="0.85" stop-color="#000a6e" stop-opacity="0.3102040816326529" />
+      <stop offset="0.9" stop-color="#000a6e" stop-opacity="0.4846938775510204" />
+      <stop offset="0.95" stop-color="#000a6e" stop-opacity="0.6979591836734691" />
+      <stop offset="1" stop-color="#000a6e" stop-opacity="0.95" />
+    </radialGradient>
+  </defs>
+  <circle cx="96.0" cy="96.0" r="87" fill="url(#disc-rim)" id="disc-bevel" />
+  <circle cx="96.0" cy="96.0" r="84" fill="url(#disc-face)" id="disc-surface" />
+  <circle cx="96.0" cy="96.0" r="84" fill="url(#disc-shading)" id="disc-lighting" />
+  <g id="dialog-symbol" transform="scale(3)" fill-rule="evenodd">
+    <path d="M32,40 C30.3153053,40 29,41.3153053 29,43 C29,44.6605881 30.3264079,46 32,46 C33.6735921,46 35,44.6605881 35,43 C35,41.3153053 33.6846947,40 32,40 Z" id="symbol-contour-8" fill="#FFFFFF" />
+    <path d="M32.468,16.96 C27.4238833,16.96 23.58,20.0244775 23.58,24.1702907 C23.58,26.1861804 25.003148,27.77337 27.032,27.77337 C28.9057249,27.77337 30.124,26.4889526 30.124,24.7281068 C30.124,23.0803988 29.3642533,22.3265653 27.8296148,21.9566688 C27.4706135,21.8638914 27.316,21.7167857 27.316,21.4183975 C27.316,20.1849102 29.1314221,18.7367478 31.64,18.7367478 C34.4418576,18.7367478 36.072,20.4206734 36.072,23.4265357 C36.072,25.5483621 35.3753311,26.8992916 33.4522353,29.2779172 C33.2518819,29.5253283 30,32.5 30,35 C30,35.916658 30,37 31,37.5 C32,38 32.1923697,36.5680604 32.6329793,35.0204247 C33.0706287,34.087734 34.2408493,32.7804809 37.3328167,31.0068188 C40.882884,28.675952 41.968,26.858853 41.968,23.9843519 C41.968,19.7046154 38.1785728,16.96 32.468,16.96 Z" id="symbol-contour-9" fill="#FFFFFF" />
+  </g>
+</svg>
