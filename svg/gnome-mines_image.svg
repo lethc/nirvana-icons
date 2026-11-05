@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">GNOME Mines</title>
+  <desc id="description">The original dark mine and twelve softly rounded gray projections and surface marks. The body has one continuous vertical color field and native curved silhouettes. Native vector artwork with transparency; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="tile-rim" gradientUnits="userSpaceOnUse" x1="384" y1="72" x2="384" y2="696">
+      <stop offset="0.003205128205128205" stop-color="#f2f8fd" />
+      <stop offset="0.04807692307692308" stop-color="#f0f5fd" />
+      <stop offset="0.1282051282051282" stop-color="#e3e9f0" />
+      <stop offset="0.2403846153846154" stop-color="#d3dbe2" />
+      <stop offset="0.40064102564102566" stop-color="#c1ccd4" />
+      <stop offset="0.5608974358974359" stop-color="#b3bdc8" />
+      <stop offset="0.7211538461538461" stop-color="#abb5c1" />
+      <stop offset="0.9038461538461539" stop-color="#99a8b6" />
+      <stop offset="0.967948717948718" stop-color="#93a4b3" />
+      <stop offset="0.9951923076923077" stop-color="#92a4b5" />
+    </linearGradient>
+    <linearGradient id="tile-face" gradientUnits="userSpaceOnUse" x1="384" y1="80" x2="384" y2="688">
+      <stop offset="0.0" stop-color="#e5f0fe" />
+      <stop offset="0.039473684210526314" stop-color="#e6f2fe" />
+      <stop offset="0.11513157894736842" stop-color="#e6f2fe" />
+      <stop offset="0.23355263157894737" stop-color="#e6f2ff" />
+      <stop offset="0.3980263157894737" stop-color="#e5f1ff" />
+      <stop offset="0.5625" stop-color="#e5f0ff" />
+      <stop offset="0.7269736842105263" stop-color="#e4f1ff" />
+      <stop offset="0.8980263157894737" stop-color="#deecfd" />
+      <stop offset="0.9605263157894737" stop-color="#c7dcf0" />
+      <stop offset="1.0" stop-color="#b9d2e9" />
+    </linearGradient>
+    <linearGradient id="tile-side-light" gradientUnits="userSpaceOnUse" x1="80" y1="384" x2="688" y2="384">
+      <stop offset="0.0" stop-color="#6e8ca5" stop-opacity="0.12393995517204187" />
+      <stop offset="0.015625" stop-color="#6e8ca5" stop-opacity="0.11235496142524233" />
+      <stop offset="0.03125" stop-color="#6e8ca5" stop-opacity="0.08370184203576926" />
+      <stop offset="0.046875" stop-color="#6e8ca5" stop-opacity="0.05124359815188575" />
+      <stop offset="0.0625" stop-color="#6e8ca5" stop-opacity="0.02578137396510919" />
+      <stop offset="0.078125" stop-color="#6e8ca5" stop-opacity="0.01065943880193982" />
+      <stop offset="0.09375" stop-color="#6e8ca5" stop-opacity="0.0036217999893947616" />
+      <stop offset="0.109375" stop-color="#6e8ca5" stop-opacity="0.0010112916610976895" />
+      <stop offset="0.125" stop-color="#6e8ca5" stop-opacity="0.0002320546255529967" />
+      <stop offset="0.140625" stop-color="#6e8ca5" stop-opacity="4.3758847336638067e-05" />
+      <stop offset="0.15625" stop-color="#6e8ca5" stop-opacity="6.781150107729249e-06" />
+      <stop offset="0.171875" stop-color="#6e8ca5" stop-opacity="8.635802130760502e-07" />
+      <stop offset="0.1875" stop-color="#6e8ca5" stop-opacity="9.037823345336443e-08" />
+      <stop offset="0.203125" stop-color="#6e8ca5" stop-opacity="7.772967540502115e-09" />
+      <stop offset="0.21875" stop-color="#6e8ca5" stop-opacity="5.493785520742234e-10" />
+      <stop offset="0.234375" stop-color="#6e8ca5" stop-opacity="3.190938156102335e-11" />
+      <stop offset="0.25" stop-color="#6e8ca5" stop-opacity="1.523094726325752e-12" />
+      <stop offset="0.265625" stop-color="#6e8ca5" stop-opacity="5.97444107470623e-14" />
+      <stop offset="0.28125" stop-color="#6e8ca5" stop-opacity="1.925881184642486e-15" />
+      <stop offset="0.296875" stop-color="#6e8ca5" stop-opacity="5.1018012852048674e-17" />
+      <stop offset="0.3125" stop-color="#6e8ca5" stop-opacity="1.1106556441494474e-18" />
+      <stop offset="0.328125" stop-color="#6e8ca5" stop-opacity="1.9869967534071528e-20" />
+      <stop offset="0.34375" stop-color="#6e8ca5" stop-opacity="2.9213038262300444e-22" />
+      <stop offset="0.359375" stop-color="#6e8ca5" stop-opacity="3.529540243256225e-24" />
+      <stop offset="0.375" stop-color="#6e8ca5" stop-opacity="3.504462272891743e-26" />
+      <stop offset="0.390625" stop-color="#6e8ca5" stop-opacity="2.8594761618941944e-28" />
+      <stop offset="0.40625" stop-color="#6e8ca5" stop-opacity="1.9174030429788044e-30" />
+      <stop offset="0.421875" stop-color="#6e8ca5" stop-opacity="1.0565795108890166e-32" />
+      <stop offset="0.4375" stop-color="#6e8ca5" stop-opacity="4.7846788986127127e-35" />
+      <stop offset="0.453125" stop-color="#6e8ca5" stop-opacity="1.7805954149450127e-37" />
+      <stop offset="0.46875" stop-color="#6e8ca5" stop-opacity="5.445522345369606e-40" />
+      <stop offset="0.484375" stop-color="#6e8ca5" stop-opacity="1.3686020971332794e-42" />
+      <stop offset="0.5" stop-color="#6e8ca5" stop-opacity="5.653321042937088e-45" />
+      <stop offset="0.515625" stop-color="#6e8ca5" stop-opacity="1.3686020971332794e-42" />
+      <stop offset="0.53125" stop-color="#6e8ca5" stop-opacity="5.445522345369606e-40" />
+      <stop offset="0.546875" stop-color="#6e8ca5" stop-opacity="1.7805954149450127e-37" />
+      <stop offset="0.5625" stop-color="#6e8ca5" stop-opacity="4.7846788986127127e-35" />
+      <stop offset="0.578125" stop-color="#6e8ca5" stop-opacity="1.0565795108890166e-32" />
+      <stop offset="0.59375" stop-color="#6e8ca5" stop-opacity="1.9174030429788044e-30" />
+      <stop offset="0.609375" stop-color="#6e8ca5" stop-opacity="2.8594761618941944e-28" />
+      <stop offset="0.625" stop-color="#6e8ca5" stop-opacity="3.504462272891743e-26" />
+      <stop offset="0.640625" stop-color="#6e8ca5" stop-opacity="3.529540243256225e-24" />
+      <stop offset="0.65625" stop-color="#6e8ca5" stop-opacity="2.9213038262300444e-22" />
+      <stop offset="0.671875" stop-color="#6e8ca5" stop-opacity="1.9869967534071528e-20" />
+      <stop offset="0.6875" stop-color="#6e8ca5" stop-opacity="1.1106556441494474e-18" />
+      <stop offset="0.703125" stop-color="#6e8ca5" stop-opacity="5.1018012852048674e-17" />
+      <stop offset="0.71875" stop-color="#6e8ca5" stop-opacity="1.925881184642486e-15" />
+      <stop offset="0.734375" stop-color="#6e8ca5" stop-opacity="5.97444107470623e-14" />
+      <stop offset="0.75" stop-color="#6e8ca5" stop-opacity="1.523094726325752e-12" />
+      <stop offset="0.765625" stop-color="#6e8ca5" stop-opacity="3.190938156102335e-11" />
+      <stop offset="0.78125" stop-color="#6e8ca5" stop-opacity="5.493785520742234e-10" />
+      <stop offset="0.796875" stop-color="#6e8ca5" stop-opacity="7.772967540502115e-09" />
+      <stop offset="0.8125" stop-color="#6e8ca5" stop-opacity="9.037823345336443e-08" />
+      <stop offset="0.828125" stop-color="#6e8ca5" stop-opacity="8.635802130760502e-07" />
+      <stop offset="0.84375" stop-color="#6e8ca5" stop-opacity="6.781150107729249e-06" />
+      <stop offset="0.859375" stop-color="#6e8ca5" stop-opacity="4.3758847336638067e-05" />
+      <stop offset="0.875" stop-color="#6e8ca5" stop-opacity="0.0002320546255529967" />
+      <stop offset="0.890625" stop-color="#6e8ca5" stop-opacity="0.0010112916610976895" />
+      <stop offset="0.90625" stop-color="#6e8ca5" stop-opacity="0.0036217999893947616" />
+      <stop offset="0.921875" stop-color="#6e8ca5" stop-opacity="0.01065943880193982" />
+      <stop offset="0.9375" stop-color="#6e8ca5" stop-opacity="0.02578137396510919" />
+      <stop offset="0.953125" stop-color="#6e8ca5" stop-opacity="0.05124359815188575" />
+      <stop offset="0.96875" stop-color="#6e8ca5" stop-opacity="0.08370184203576926" />
+      <stop offset="0.984375" stop-color="#6e8ca5" stop-opacity="0.11235496142524233" />
+      <stop offset="1.0" stop-color="#6e8ca5" stop-opacity="0.12393995517204187" />
+    </linearGradient>
+    <linearGradient id="mine-body-gray" gradientUnits="userSpaceOnUse" x1="384" y1="177.5417802584309" x2="384" y2="590.6079418009627">
+      <stop offset="0.0" stop-color="#464646" />
+      <stop offset="0.16666666666666663" stop-color="#414141" />
+      <stop offset="0.33333333333333326" stop-color="#3d3d3d" />
+      <stop offset="0.5" stop-color="#373737" />
+      <stop offset="0.6666666666666666" stop-color="#313131" />
+      <stop offset="0.8333333333333334" stop-color="#2c2c2c" />
+      <stop offset="1.0" stop-color="#282828" />
+    </linearGradient>
+  </defs>
+  <path d="M176 72H592C654.4 72 696 113.6 696 176V592C696 654.4 654.4 696 592 696H176C113.6 696 72 654.4 72 592V176C72 113.6 113.6 72 176 72Z" fill="url(#tile-rim)" id="tile-perimeter" />
+  <path d="M176 80H592C649.6 80 688 118.4 688 176V592C688 649.6 649.6 688 592 688H176C118.4 688 80 649.6 80 592V176C80 118.4 118.4 80 176 80Z" fill="url(#tile-face)" id="tile-surface" />
+  <path d="M176 80H592C649.6 80 688 118.4 688 176V592C688 649.6 649.6 688 592 688H176C118.4 688 80 649.6 80 592V176C80 118.4 118.4 80 176 80Z" fill="url(#tile-side-light)" />
+  <path d="M588.5847 384.0749C588.5847 498.1399 496.8793 590.6079 383.7549 590.6079C270.6306 590.6079 178.9251 498.1399 178.9251 384.0749C178.9251 270.0098 270.6306 177.5418 383.7549 177.5418C496.8793 177.5418 588.5847 270.0098 588.5847 384.0749" fill="url(#mine-body-gray)" fill-rule="evenodd" id="mine-body" />
+  <path d="M366.0381 148.9827C357.5361 168.2386 355.4365 176.5206 354.9775 179.0980C354.8628 179.7624 355.4135 179.6707 356.0675 179.8311L369.0212 182.8438C379.0950 185.1806 389.5704 185.1691 399.6443 182.8094L413.0799 179.6593C413.0799 179.6593 417.1874 181.2630 400.9867 148.6620C382.2732 110.9864 366.0381 148.9827 366.0381 148.9827M411.9440 588.1799L398.9903 585.1672C388.9164 582.8304 378.4410 582.8418 368.3672 585.2016L354.9316 588.3517C354.9316 588.3517 350.8241 586.7480 367.0248 619.3490C385.7383 657.0131 401.9619 619.0054 401.9619 619.0054C410.4639 599.7495 412.5635 591.4675 413.0225 588.8901C413.1487 588.2486 412.5980 588.3403 411.9440 588.1799M193.4980 306.8902C194.0143 307.3255 194.2093 306.7986 194.6683 306.3060L203.7324 296.4891C210.7772 288.8600 216.0092 279.7075 219.0038 269.7301L223.0081 256.4194C223.0081 256.4194 226.4387 253.6358 190.3427 251.4823C148.6361 248.9965 173.1667 282.1703 173.1667 282.1703C185.4550 299.2268 191.5130 305.2064 193.4980 306.8902M594.8333 485.8292C582.5450 468.7841 576.4870 462.8046 574.5020 461.1093C573.9857 460.6740 573.7907 461.2009 573.3317 461.6935L564.2676 471.5104C557.2228 479.1395 551.9908 488.2921 548.9962 498.2694L544.9919 511.5801C544.9919 511.5801 541.5613 514.3637 577.6573 516.5172C619.3639 519.0030 594.8333 485.8292 594.8333 485.8292M218.7055 497.6737C215.6764 487.7078 210.4330 478.5667 203.3653 470.9606L193.9454 460.8114C193.9454 460.8114 193.2685 456.4242 173.3732 486.8716C150.3801 522.0386 191.1344 517.2160 191.1344 517.2160C211.9246 515.0166 220.0823 512.7027 222.5262 511.8207C223.1572 511.5916 222.8015 511.1563 222.6065 510.5034L218.7055 497.6737M549.2945 270.3373C552.3236 280.3031 557.5670 289.4442 564.6347 297.0504L574.0546 307.1995C574.0546 307.1995 574.7315 311.5868 594.6268 281.1393C617.6199 245.9724 576.8656 250.7950 576.8656 250.7950C556.0754 253.0058 547.9177 255.3083 545.4738 256.1903C544.8428 256.4194 545.1985 256.8547 545.3935 257.5076L549.2945 270.3373M326.3738 280.7957C337.8933 274.0830 346.6706 267.6568 338.7538 253.8306C333.3498 244.3916 308.6586 223.0394 297.1391 229.7406C285.6195 236.4533 291.7350 268.8825 297.0243 278.1267C304.3789 290.9678 314.8543 287.5083 326.3738 280.7957M259.4597 360.2592C248.6516 360.2592 217.9597 371.1415 217.9597 384.5553C217.9597 397.9692 248.8811 408.8514 259.4597 408.8514C274.1689 408.8514 276.4292 397.9692 276.4292 384.5553C276.4292 371.1415 275.3048 360.2592 259.4597 360.2592M508.0469 360.2592C493.3377 360.2592 491.0774 371.1415 491.0774 384.5553C491.0774 397.9692 492.2133 408.8514 508.0469 408.8514C518.8551 408.8514 549.5470 397.9692 549.5470 384.5553C549.5470 371.1415 518.6256 360.2592 508.0469 360.2592M441.8442 476.1154C430.3247 482.8280 421.5474 489.2543 429.4642 503.0805C434.8682 512.5194 459.5594 533.8716 471.0789 527.1704C482.5984 520.4578 476.4830 488.0286 471.1937 478.7844C463.8506 465.9548 453.3752 469.4142 441.8442 476.1154M441.6606 280.6926C453.2260 287.4282 463.1851 291.8956 471.1363 278.0121C476.5633 268.5274 482.5870 236.1669 471.0216 229.4313C459.4447 222.6958 434.5470 244.3458 429.2347 253.6129C421.8457 266.5113 430.0952 273.9570 441.6606 280.6926M326.5574 476.2185C314.9920 469.4829 305.0329 465.0154 297.0817 478.8989C291.6547 488.3837 285.6310 520.7441 297.1964 527.4797C308.7618 534.2153 333.6710 512.5653 338.9833 503.2981C346.3723 490.3998 338.1228 482.9540 326.5574 476.2185" fill="#585959" fill-rule="evenodd" id="mine-detail-1" />
+  <path d="M412.1950 383.8355C412.1950 399.6757 399.4620 412.5168 383.7549 412.5168C368.0479 412.5168 355.3148 399.6757 355.3148 383.8355C355.3148 367.9952 368.0479 355.1541 383.7549 355.1541C399.4620 355.1541 412.1950 367.9952 412.1950 383.8355" fill="#585959" fill-rule="evenodd" id="mine-detail-2" />
+</svg>

@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">GNOME Mahjongg</title>
+  <desc id="description">The original five yellow game tiles with gold rims and orange circular marks. Shared borders overlap without doubling the rim width, including the small partially hidden rear mark. Native vector artwork with transparency; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="tile-rim" gradientUnits="userSpaceOnUse" x1="384" y1="72" x2="384" y2="696">
+      <stop offset="0.003205128205128205" stop-color="#fafbf6" />
+      <stop offset="0.04807692307692308" stop-color="#f7f8f3" />
+      <stop offset="0.1282051282051282" stop-color="#f5f3ee" />
+      <stop offset="0.2403846153846154" stop-color="#f4f2ee" />
+      <stop offset="0.40064102564102566" stop-color="#eae9e3" />
+      <stop offset="0.5608974358974359" stop-color="#dfded5" />
+      <stop offset="0.7211538461538461" stop-color="#d6d5cc" />
+      <stop offset="0.9038461538461539" stop-color="#c9c8bd" />
+      <stop offset="0.967948717948718" stop-color="#c6c3b6" />
+      <stop offset="0.9951923076923077" stop-color="#c4c2b5" />
+    </linearGradient>
+    <linearGradient id="tile-face" gradientUnits="userSpaceOnUse" x1="384" y1="80" x2="384" y2="688">
+      <stop offset="0.0" stop-color="#fbfaf5" />
+      <stop offset="0.039473684210526314" stop-color="#fcfbf6" />
+      <stop offset="0.11513157894736842" stop-color="#fdfcf4" />
+      <stop offset="0.23355263157894737" stop-color="#fffcf3" />
+      <stop offset="0.3980263157894737" stop-color="#fdfbf0" />
+      <stop offset="0.5625" stop-color="#fcfaed" />
+      <stop offset="0.7269736842105263" stop-color="#fcf9ea" />
+      <stop offset="0.8980263157894737" stop-color="#f3f2e4" />
+      <stop offset="0.9605263157894737" stop-color="#e7e6d6" />
+      <stop offset="1.0" stop-color="#e1decd" />
+    </linearGradient>
+    <linearGradient id="tile-side-light" gradientUnits="userSpaceOnUse" x1="80" y1="384" x2="688" y2="384">
+      <stop offset="0.0" stop-color="#6e8ca5" stop-opacity="0.09705860156555299" />
+      <stop offset="0.015625" stop-color="#6e8ca5" stop-opacity="0.09045147796430172" />
+      <stop offset="0.03125" stop-color="#6e8ca5" stop-opacity="0.07320834370589886" />
+      <stop offset="0.046875" stop-color="#6e8ca5" stop-opacity="0.051459880209377064" />
+      <stop offset="0.0625" stop-color="#6e8ca5" stop-opacity="0.0314152294697484" />
+      <stop offset="0.078125" stop-color="#6e8ca5" stop-opacity="0.016656163587639206" />
+      <stop offset="0.09375" stop-color="#6e8ca5" stop-opacity="0.007669604950409593" />
+      <stop offset="0.109375" stop-color="#6e8ca5" stop-opacity="0.00306714485713202" />
+      <stop offset="0.125" stop-color="#6e8ca5" stop-opacity="0.001065267938925102" />
+      <stop offset="0.140625" stop-color="#6e8ca5" stop-opacity="0.0003213266164630846" />
+      <stop offset="0.15625" stop-color="#6e8ca5" stop-opacity="8.417784849676081e-05" />
+      <stop offset="0.171875" stop-color="#6e8ca5" stop-opacity="1.915191553370139e-05" />
+      <stop offset="0.1875" stop-color="#6e8ca5" stop-opacity="3.7843377482068527e-06" />
+      <stop offset="0.203125" stop-color="#6e8ca5" stop-opacity="6.494277435312071e-07" />
+      <stop offset="0.21875" stop-color="#6e8ca5" stop-opacity="9.67910188763453e-08" />
+      <stop offset="0.234375" stop-color="#6e8ca5" stop-opacity="1.2528600500838105e-08" />
+      <stop offset="0.25" stop-color="#6e8ca5" stop-opacity="1.4084237392268222e-09" />
+      <stop offset="0.265625" stop-color="#6e8ca5" stop-opacity="1.3750781711118933e-10" />
+      <stop offset="0.28125" stop-color="#6e8ca5" stop-opacity="1.1659628549709513e-11" />
+      <stop offset="0.296875" stop-color="#6e8ca5" stop-opacity="8.586285360515029e-13" />
+      <stop offset="0.3125" stop-color="#6e8ca5" stop-opacity="5.4914773506466594e-14" />
+      <stop offset="0.328125" stop-color="#6e8ca5" stop-opacity="3.0502564302704805e-15" />
+      <stop offset="0.34375" stop-color="#6e8ca5" stop-opacity="1.4714543113277696e-16" />
+      <stop offset="0.359375" stop-color="#6e8ca5" stop-opacity="6.1648212417214785e-18" />
+      <stop offset="0.375" stop-color="#6e8ca5" stop-opacity="2.2431456318625294e-19" />
+      <stop offset="0.390625" stop-color="#6e8ca5" stop-opacity="7.088555241462613e-21" />
+      <stop offset="0.40625" stop-color="#6e8ca5" stop-opacity="1.945455323993772e-22" />
+      <stop offset="0.421875" stop-color="#6e8ca5" stop-opacity="4.637117190295141e-24" />
+      <stop offset="0.4375" stop-color="#6e8ca5" stop-opacity="9.599268890174695e-26" />
+      <stop offset="0.453125" stop-color="#6e8ca5" stop-opacity="1.7258041874022485e-27" />
+      <stop offset="0.46875" stop-color="#6e8ca5" stop-opacity="2.6946859740485487e-29" />
+      <stop offset="0.484375" stop-color="#6e8ca5" stop-opacity="3.6546044719102515e-31" />
+      <stop offset="0.5" stop-color="#6e8ca5" stop-opacity="8.607187286129702e-33" />
+      <stop offset="0.515625" stop-color="#6e8ca5" stop-opacity="3.6546044719102515e-31" />
+      <stop offset="0.53125" stop-color="#6e8ca5" stop-opacity="2.6946859740485487e-29" />
+      <stop offset="0.546875" stop-color="#6e8ca5" stop-opacity="1.7258041874022485e-27" />
+      <stop offset="0.5625" stop-color="#6e8ca5" stop-opacity="9.599268890174695e-26" />
+      <stop offset="0.578125" stop-color="#6e8ca5" stop-opacity="4.637117190295141e-24" />
+      <stop offset="0.59375" stop-color="#6e8ca5" stop-opacity="1.945455323993772e-22" />
+      <stop offset="0.609375" stop-color="#6e8ca5" stop-opacity="7.088555241462613e-21" />
+      <stop offset="0.625" stop-color="#6e8ca5" stop-opacity="2.2431456318625294e-19" />
+      <stop offset="0.640625" stop-color="#6e8ca5" stop-opacity="6.1648212417214785e-18" />
+      <stop offset="0.65625" stop-color="#6e8ca5" stop-opacity="1.4714543113277696e-16" />
+      <stop offset="0.671875" stop-color="#6e8ca5" stop-opacity="3.0502564302704805e-15" />
+      <stop offset="0.6875" stop-color="#6e8ca5" stop-opacity="5.4914773506466594e-14" />
+      <stop offset="0.703125" stop-color="#6e8ca5" stop-opacity="8.586285360515029e-13" />
+      <stop offset="0.71875" stop-color="#6e8ca5" stop-opacity="1.1659628549709513e-11" />
+      <stop offset="0.734375" stop-color="#6e8ca5" stop-opacity="1.3750781711118933e-10" />
+      <stop offset="0.75" stop-color="#6e8ca5" stop-opacity="1.4084237392268222e-09" />
+      <stop offset="0.765625" stop-color="#6e8ca5" stop-opacity="1.2528600500838105e-08" />
+      <stop offset="0.78125" stop-color="#6e8ca5" stop-opacity="9.67910188763453e-08" />
+      <stop offset="0.796875" stop-color="#6e8ca5" stop-opacity="6.494277435312071e-07" />
+      <stop offset="0.8125" stop-color="#6e8ca5" stop-opacity="3.7843377482068527e-06" />
+      <stop offset="0.828125" stop-color="#6e8ca5" stop-opacity="1.915191553370139e-05" />
+      <stop offset="0.84375" stop-color="#6e8ca5" stop-opacity="8.417784849676081e-05" />
+      <stop offset="0.859375" stop-color="#6e8ca5" stop-opacity="0.0003213266164630846" />
+      <stop offset="0.875" stop-color="#6e8ca5" stop-opacity="0.001065267938925102" />
+      <stop offset="0.890625" stop-color="#6e8ca5" stop-opacity="0.00306714485713202" />
+      <stop offset="0.90625" stop-color="#6e8ca5" stop-opacity="0.007669604950409593" />
+      <stop offset="0.921875" stop-color="#6e8ca5" stop-opacity="0.016656163587639206" />
+      <stop offset="0.9375" stop-color="#6e8ca5" stop-opacity="0.0314152294697484" />
+      <stop offset="0.953125" stop-color="#6e8ca5" stop-opacity="0.051459880209377064" />
+      <stop offset="0.96875" stop-color="#6e8ca5" stop-opacity="0.07320834370589886" />
+      <stop offset="0.984375" stop-color="#6e8ca5" stop-opacity="0.09045147796430172" />
+      <stop offset="1.0" stop-color="#6e8ca5" stop-opacity="0.09705860156555299" />
+    </linearGradient>
+  </defs>
+  <path d="M176 72H592C654.4 72 696 113.6 696 176V592C696 654.4 654.4 696 592 696H176C113.6 696 72 654.4 72 592V176C72 113.6 113.6 72 176 72Z" fill="url(#tile-rim)" id="tile-perimeter" />
+  <path d="M176 80H592C649.6 80 688 118.4 688 176V592C688 649.6 649.6 688 592 688H176C118.4 688 80 649.6 80 592V176C80 118.4 118.4 80 176 80Z" fill="url(#tile-face)" id="tile-surface" />
+  <path d="M176 80H592C649.6 80 688 118.4 688 176V592C688 649.6 649.6 688 592 688H176C118.4 688 80 649.6 80 592V176C80 118.4 118.4 80 176 80Z" fill="url(#tile-side-light)" />
+  <path d="M180 304H268C294.4 304 312 321.6 312 348V564C312 590.4 294.4 608 268 608H180C153.6 608 136 590.4 136 564V348C136 321.6 153.6 304 180 304Z" fill="#c6a302" id="rear-left-rim" />
+  <path d="M180 320H268C284.8 320 296 331.2 296 348V564C296 580.8 284.8 592 268 592H180C163.2 592 152 580.8 152 564V348C152 331.2 163.2 320 180 320Z" fill="#fbe72a" id="rear-left-face" />
+  <path d="M340 304H428C454.4 304 472 321.6 472 348V564C472 590.4 454.4 608 428 608H340C313.6 608 296 590.4 296 564V348C296 321.6 313.6 304 340 304Z" fill="#c6a302" id="rear-center-rim" />
+  <path d="M340 320H428C444.8 320 456 331.2 456 348V564C456 580.8 444.8 592 428 592H340C323.2 592 312 580.8 312 564V348C312 331.2 323.2 320 340 320Z" fill="#fbe72a" id="rear-center-face" />
+  <path d="M500 304H588C614.4 304 632 321.6 632 348V564C632 590.4 614.4 608 588 608H500C473.6 608 456 590.4 456 564V348C456 321.6 473.6 304 500 304Z" fill="#c6a302" id="rear-right-rim" />
+  <path d="M500 320H588C604.8 320 616 331.2 616 348V564C616 580.8 604.8 592 588 592H500C483.2 592 472 580.8 472 564V348C472 331.2 483.2 320 500 320Z" fill="#fbe72a" id="rear-right-face" />
+  <circle cx="196" cy="428" r="20" fill="#e27300" />
+  <circle cx="196" cy="492" r="20" fill="#e27300" />
+  <circle cx="260" cy="492" r="20" fill="#e27300" />
+  <circle cx="356" cy="428" r="20" fill="#e27300" />
+  <circle cx="356" cy="492" r="20" fill="#e27300" />
+  <circle cx="420" cy="492" r="20" fill="#e27300" />
+  <circle cx="532" cy="436" r="20" fill="#e27300" />
+  <circle cx="508" cy="492" r="20" fill="#e27300" />
+  <circle cx="572" cy="492" r="20" fill="#e27300" />
+  <path d="M260 160H348C374.4 160 392 177.6 392 204V420C392 446.4 374.4 464 348 464H260C233.6 464 216 446.4 216 420V204C216 177.6 233.6 160 260 160Z" fill="#c6a302" id="front-left-rim" />
+  <path d="M260 176H348C364.8 176 376 187.2 376 204V420C376 436.8 364.8 448 348 448H260C243.2 448 232 436.8 232 420V204C232 187.2 243.2 176 260 176Z" fill="#fbe72a" id="front-left-face" />
+  <path d="M420 160H508C534.4 160 552 177.6 552 204V420C552 446.4 534.4 464 508 464H420C393.6 464 376 446.4 376 420V204C376 177.6 393.6 160 420 160Z" fill="#c6a302" id="front-right-rim" />
+  <path d="M420 176H508C524.8 176 536 187.2 536 204V420C536 436.8 524.8 448 508 448H420C403.2 448 392 436.8 392 420V204C392 187.2 403.2 176 420 176Z" fill="#fbe72a" id="front-right-face" />
+  <circle cx="308" cy="276" r="20" fill="#e27300" />
+  <circle cx="308" cy="340" r="20" fill="#e27300" />
+  <circle cx="460" cy="308" r="20" fill="#e27300" />
+</svg>
