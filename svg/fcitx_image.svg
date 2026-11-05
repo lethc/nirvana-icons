@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Fcitx</title>
+  <desc id="description">Gray keyboard with ten rounded keys, space bar and a green Chinese input badge. The letterform is vector geometry. Native vector artwork with transparency; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="keyboard-rim" gradientUnits="userSpaceOnUse" x1="384" y1="264" x2="384" y2="696">
+      <stop offset="0" stop-color="#999a9c" />
+      <stop offset="0.55" stop-color="#53565a" />
+      <stop offset="1" stop-color="#292f3b" />
+    </linearGradient>
+    <linearGradient id="keyboard" gradientUnits="userSpaceOnUse" x1="384" y1="270" x2="384" y2="690">
+      <stop offset="0" stop-color="#626263" />
+      <stop offset="0.55" stop-color="#4c4c4d" />
+      <stop offset="1" stop-color="#373a3e" />
+    </linearGradient>
+    <linearGradient id="badge-rim" gradientUnits="userSpaceOnUse" x1="384" y1="48" x2="384" y2="472">
+      <stop offset="0" stop-color="#75cbb2" />
+      <stop offset="0.5" stop-color="#2b9d7f" />
+      <stop offset="1" stop-color="#007d70" />
+    </linearGradient>
+    <linearGradient id="badge" gradientUnits="userSpaceOnUse" x1="384" y1="54" x2="384" y2="460">
+      <stop offset="0.0" stop-color="#33b889" />
+      <stop offset="0.16666666666666669" stop-color="#2bb286" />
+      <stop offset="0.33333333333333337" stop-color="#22aa81" />
+      <stop offset="0.5" stop-color="#1da57f" />
+      <stop offset="0.6666666666666667" stop-color="#149e7d" />
+      <stop offset="0.8333333333333335" stop-color="#0c977a" />
+      <stop offset="1.0" stop-color="#069177" />
+    </linearGradient>
+  </defs>
+  <path d="M160 264H608C660.8 264 696 299.2 696 352V608C696 660.8 660.8 696 608 696H160C107.2 696 72 660.8 72 608V352C72 299.2 107.2 264 160 264Z" fill="url(#keyboard-rim)" />
+  <path d="M160 270H608C657.2 270 690 302.8 690 352V608C690 657.2 657.2 690 608 690H160C110.80000000000001 690 78 657.2 78 608V352C78 302.8 110.80000000000001 270 160 270Z" fill="url(#keyboard)" />
+  <rect x="162" y="390" width="60" height="60" rx="20" fill="#9a9a9a" />
+  <rect x="258" y="390" width="60" height="60" rx="20" fill="#9a9a9a" />
+  <rect x="354" y="390" width="60" height="60" rx="20" fill="#9a9a9a" />
+  <rect x="450" y="390" width="60" height="60" rx="20" fill="#9a9a9a" />
+  <rect x="546" y="390" width="60" height="60" rx="20" fill="#9a9a9a" />
+  <rect x="162" y="486" width="60" height="60" rx="20" fill="#959595" />
+  <rect x="258" y="486" width="60" height="60" rx="20" fill="#959595" />
+  <rect x="354" y="486" width="60" height="60" rx="20" fill="#959595" />
+  <rect x="450" y="486" width="60" height="60" rx="20" fill="#959595" />
+  <rect x="546" y="486" width="60" height="60" rx="20" fill="#959595" />
+  <rect x="204" y="582" width="360" height="60" rx="24" fill="#8f8f8f" />
+  <path d="M252 48H516C556 48 588 80 588 120V312C588 341 575 358 550 374L426 458C400 476 370 476 344 458L218 374C193 358 180 341 180 312V120C180 80 212 48 252 48Z" fill="url(#badge-rim)" />
+  <path d="M252 54H516C553 54 582 83 582 120V312C582 338 570 354 547 369L423 453C399 469 372 469 347 453L221 369C198 354 186 338 186 312V120C186 83 215 54 252 54Z" fill="url(#badge)" />
+  <path d="M372 96H402V150H510V300H480V282H402V384H372V282H288V300H258V150H372ZM288 180V252H372V180ZM402 180V252H480V180Z" fill="#ffffff" fill-rule="evenodd" />
+</svg>

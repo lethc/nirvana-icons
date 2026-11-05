@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">FBReader</title>
+  <desc id="description">Open two-page book with six lines per page, a coral binding and a straight bookmark with a single notched end. Native vector artwork with transparency; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="binding-rim" gradientUnits="userSpaceOnUse" x1="384" y1="88" x2="384" y2="680">
+      <stop offset="0" stop-color="#f4988d" />
+      <stop offset="0.5" stop-color="#ca6358" />
+      <stop offset="1" stop-color="#ac3a30" />
+    </linearGradient>
+    <linearGradient id="binding" gradientUnits="userSpaceOnUse" x1="384" y1="96" x2="384" y2="672">
+      <stop offset="0" stop-color="#f36455" />
+      <stop offset="1" stop-color="#d6453c" />
+    </linearGradient>
+    <linearGradient id="bookmark" gradientUnits="userSpaceOnUse" x1="544" y1="112" x2="544" y2="400">
+      <stop offset="0" stop-color="#f36455" />
+      <stop offset="1" stop-color="#d6453c" />
+    </linearGradient>
+  </defs>
+  <path d="M152 88H616C678.4 88 720 129.6 720 192V576C720 638.4 678.4 680 616 680H152C89.6 680 48 638.4 48 576V192C48 129.6 89.6 88 152 88Z" fill="url(#binding-rim)" />
+  <path d="M152 96H616C673.6 96 712 134.4 712 192V576C712 633.6 673.6 672 616 672H152C94.4 672 56 633.6 56 576V192C56 134.4 94.4 96 152 96Z" fill="url(#binding)" />
+  <path d="M160 112H384V656H160C112 656 88 632 88 584V184C88 136 112 112 160 112Z" fill="#eaeaea" />
+  <path d="M384 112H608C656 112 680 136 680 184V584C680 632 656 656 608 656H384Z" fill="#f7f7f7" />
+  <rect x="128" y="216" width="208" height="16" rx="0" fill="#bfbfbf" />
+  <rect x="432" y="216" width="208" height="16" rx="0" fill="#bfbfbf" />
+  <rect x="128" y="280" width="208" height="16" rx="0" fill="#bfbfbf" />
+  <rect x="432" y="280" width="208" height="16" rx="0" fill="#bfbfbf" />
+  <rect x="128" y="344" width="208" height="16" rx="0" fill="#bfbfbf" />
+  <rect x="432" y="344" width="208" height="16" rx="0" fill="#bfbfbf" />
+  <rect x="128" y="408" width="208" height="16" rx="0" fill="#bfbfbf" />
+  <rect x="432" y="408" width="208" height="16" rx="0" fill="#bfbfbf" />
+  <rect x="128" y="472" width="208" height="16" rx="0" fill="#bfbfbf" />
+  <rect x="432" y="472" width="208" height="16" rx="0" fill="#bfbfbf" />
+  <rect x="128" y="536" width="208" height="16" rx="0" fill="#bfbfbf" />
+  <rect x="432" y="536" width="208" height="16" rx="0" fill="#bfbfbf" />
+  <path d="M496 96H592V400L544 368L496 400Z" fill="url(#bookmark)" />
+</svg>
