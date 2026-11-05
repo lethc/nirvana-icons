@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Gedit</title>
+  <desc id="description">The original rounded lined page, gray printed margin and diagonal pencil, including its pink eraser, metal band, gold barrel, wood and graphite tip. Color fields follow the original material lighting. Native vector artwork with transparency; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="tile-rim" gradientUnits="userSpaceOnUse" x1="384" y1="56" x2="384" y2="712">
+      <stop offset="0.003048780487804878" stop-color="#e9e8eb" />
+      <stop offset="0.04573170731707317" stop-color="#e0e3e5" />
+      <stop offset="0.12195121951219512" stop-color="#d5d9df" />
+      <stop offset="0.22865853658536586" stop-color="#cdd0d8" />
+      <stop offset="0.38109756097560976" stop-color="#c1c7d0" />
+      <stop offset="0.5335365853658537" stop-color="#b6bec9" />
+      <stop offset="0.6859756097560976" stop-color="#aab3c0" />
+      <stop offset="0.9085365853658537" stop-color="#919eb0" />
+      <stop offset="0.9695121951219512" stop-color="#8895aa" />
+      <stop offset="0.9954268292682927" stop-color="#8594a8" />
+    </linearGradient>
+    <linearGradient id="tile-face" gradientUnits="userSpaceOnUse" x1="384" y1="64" x2="384" y2="704">
+      <stop offset="0.0" stop-color="#e9eae9" />
+      <stop offset="0.0375" stop-color="#e9e8e9" />
+      <stop offset="0.109375" stop-color="#e5e7e9" />
+      <stop offset="0.221875" stop-color="#e3e5e8" />
+      <stop offset="0.378125" stop-color="#dde3ea" />
+      <stop offset="0.534375" stop-color="#d8e0e9" />
+      <stop offset="0.690625" stop-color="#d3dcea" />
+      <stop offset="0.903125" stop-color="#cbd9e9" />
+      <stop offset="0.9625" stop-color="#c3d1e5" />
+      <stop offset="1.0" stop-color="#adbcd6" />
+    </linearGradient>
+    <linearGradient id="tile-side-light" gradientUnits="userSpaceOnUse" x1="96" y1="384" x2="672" y2="384">
+      <stop offset="0.0" stop-color="#6e8ca5" stop-opacity="0.09185740800646292" />
+      <stop offset="0.015625" stop-color="#6e8ca5" stop-opacity="0.06674665218107956" />
+      <stop offset="0.03125" stop-color="#6e8ca5" stop-opacity="0.025607984069420543" />
+      <stop offset="0.046875" stop-color="#6e8ca5" stop-opacity="0.005187425786007581" />
+      <stop offset="0.0625" stop-color="#6e8ca5" stop-opacity="0.0005548288102254344" />
+      <stop offset="0.078125" stop-color="#6e8ca5" stop-opacity="3.1332620193036844e-05" />
+      <stop offset="0.09375" stop-color="#6e8ca5" stop-opacity="9.342541303423202e-07" />
+      <stop offset="0.109375" stop-color="#6e8ca5" stop-opacity="1.4708349498904005e-08" />
+      <stop offset="0.125" stop-color="#6e8ca5" stop-opacity="1.222625522957695e-10" />
+      <stop offset="0.140625" stop-color="#6e8ca5" stop-opacity="5.366035933409728e-13" />
+      <stop offset="0.15625" stop-color="#6e8ca5" stop-opacity="1.2434957282974908e-15" />
+      <stop offset="0.171875" stop-color="#6e8ca5" stop-opacity="1.5214778039843841e-18" />
+      <stop offset="0.1875" stop-color="#6e8ca5" stop-opacity="9.82918584664919e-22" />
+      <stop offset="0.203125" stop-color="#6e8ca5" stop-opacity="3.352741533030902e-25" />
+      <stop offset="0.21875" stop-color="#6e8ca5" stop-opacity="6.038279397949905e-29" />
+      <stop offset="0.234375" stop-color="#6e8ca5" stop-opacity="5.7419173471094585e-33" />
+      <stop offset="0.25" stop-color="#6e8ca5" stop-opacity="2.8829112384129337e-37" />
+      <stop offset="0.265625" stop-color="#6e8ca5" stop-opacity="7.642513382040574e-42" />
+      <stop offset="0.28125" stop-color="#6e8ca5" stop-opacity="1.0697240176177436e-46" />
+      <stop offset="0.296875" stop-color="#6e8ca5" stop-opacity="7.905655545032335e-52" />
+      <stop offset="0.3125" stop-color="#6e8ca5" stop-opacity="3.084854118653161e-57" />
+      <stop offset="0.328125" stop-color="#6e8ca5" stop-opacity="6.355679325565987e-63" />
+      <stop offset="0.34375" stop-color="#6e8ca5" stop-opacity="6.913849548309366e-69" />
+      <stop offset="0.359375" stop-color="#6e8ca5" stop-opacity="3.9710785223741215e-75" />
+      <stop offset="0.375" stop-color="#6e8ca5" stop-opacity="1.2042804244294348e-81" />
+      <stop offset="0.390625" stop-color="#6e8ca5" stop-opacity="1.9283123442750144e-88" />
+      <stop offset="0.40625" stop-color="#6e8ca5" stop-opacity="1.6302632481693257e-95" />
+      <stop offset="0.421875" stop-color="#6e8ca5" stop-opacity="7.277273497676061e-103" />
+      <stop offset="0.4375" stop-color="#6e8ca5" stop-opacity="1.7151821891701937e-110" />
+      <stop offset="0.453125" stop-color="#6e8ca5" stop-opacity="2.134432482890385e-118" />
+      <stop offset="0.46875" stop-color="#6e8ca5" stop-opacity="1.4024428970044923e-126" />
+      <stop offset="0.484375" stop-color="#6e8ca5" stop-opacity="4.865400047347349e-135" />
+      <stop offset="0.5" stop-color="#6e8ca5" stop-opacity="1.78243015429403e-143" />
+      <stop offset="0.515625" stop-color="#6e8ca5" stop-opacity="4.865400047347349e-135" />
+      <stop offset="0.53125" stop-color="#6e8ca5" stop-opacity="1.4024428970044923e-126" />
+      <stop offset="0.546875" stop-color="#6e8ca5" stop-opacity="2.134432482890385e-118" />
+      <stop offset="0.5625" stop-color="#6e8ca5" stop-opacity="1.7151821891701937e-110" />
+      <stop offset="0.578125" stop-color="#6e8ca5" stop-opacity="7.277273497676061e-103" />
+      <stop offset="0.59375" stop-color="#6e8ca5" stop-opacity="1.6302632481693257e-95" />
+      <stop offset="0.609375" stop-color="#6e8ca5" stop-opacity="1.9283123442750144e-88" />
+      <stop offset="0.625" stop-color="#6e8ca5" stop-opacity="1.2042804244294348e-81" />
+      <stop offset="0.640625" stop-color="#6e8ca5" stop-opacity="3.9710785223741215e-75" />
+      <stop offset="0.65625" stop-color="#6e8ca5" stop-opacity="6.913849548309366e-69" />
+      <stop offset="0.671875" stop-color="#6e8ca5" stop-opacity="6.355679325565987e-63" />
+      <stop offset="0.6875" stop-color="#6e8ca5" stop-opacity="3.084854118653161e-57" />
+      <stop offset="0.703125" stop-color="#6e8ca5" stop-opacity="7.905655545032335e-52" />
+      <stop offset="0.71875" stop-color="#6e8ca5" stop-opacity="1.0697240176177436e-46" />
+      <stop offset="0.734375" stop-color="#6e8ca5" stop-opacity="7.642513382040574e-42" />
+      <stop offset="0.75" stop-color="#6e8ca5" stop-opacity="2.8829112384129337e-37" />
+      <stop offset="0.765625" stop-color="#6e8ca5" stop-opacity="5.7419173471094585e-33" />
+      <stop offset="0.78125" stop-color="#6e8ca5" stop-opacity="6.038279397949905e-29" />
+      <stop offset="0.796875" stop-color="#6e8ca5" stop-opacity="3.352741533030902e-25" />
+      <stop offset="0.8125" stop-color="#6e8ca5" stop-opacity="9.82918584664919e-22" />
+      <stop offset="0.828125" stop-color="#6e8ca5" stop-opacity="1.5214778039843841e-18" />
+      <stop offset="0.84375" stop-color="#6e8ca5" stop-opacity="1.2434957282974908e-15" />
+      <stop offset="0.859375" stop-color="#6e8ca5" stop-opacity="5.366035933409728e-13" />
+      <stop offset="0.875" stop-color="#6e8ca5" stop-opacity="1.222625522957695e-10" />
+      <stop offset="0.890625" stop-color="#6e8ca5" stop-opacity="1.4708349498904005e-08" />
+      <stop offset="0.90625" stop-color="#6e8ca5" stop-opacity="9.342541303423202e-07" />
+      <stop offset="0.921875" stop-color="#6e8ca5" stop-opacity="3.1332620193036844e-05" />
+      <stop offset="0.9375" stop-color="#6e8ca5" stop-opacity="0.0005548288102254344" />
+      <stop offset="0.953125" stop-color="#6e8ca5" stop-opacity="0.005187425786007581" />
+      <stop offset="0.96875" stop-color="#6e8ca5" stop-opacity="0.025607984069420543" />
+      <stop offset="0.984375" stop-color="#6e8ca5" stop-opacity="0.06674665218107956" />
+      <stop offset="1.0" stop-color="#6e8ca5" stop-opacity="0.09185740800646292" />
+    </linearGradient>
+    <linearGradient id="pencil-material-0" gradientUnits="userSpaceOnUse" x1="286.8325420218069" y1="526.8882343385109" x2="256.6718411087434" y2="488.012911171538">
+      <stop offset="0" stop-color="#fb6e4f" />
+      <stop offset="1" stop-color="#ffd6cb" />
+    </linearGradient>
+    <linearGradient id="pencil-material-2" gradientUnits="userSpaceOnUse" x1="412.90204971820674" y1="421.284357295743" x2="364.85290234522205" y2="364.08149951002855">
+      <stop offset="0" stop-color="#ff7c00" />
+      <stop offset="1" stop-color="#ffd801" />
+    </linearGradient>
+    <linearGradient id="pencil-material-3" gradientUnits="userSpaceOnUse" x1="553.4818370674733" y1="268.8328902324883" x2="518.490653316945" y2="222.4337218444307">
+      <stop offset="0" stop-color="#fe4589" />
+      <stop offset="1" stop-color="#fcb1d3" />
+    </linearGradient>
+    <linearGradient id="pencil-material-4" gradientUnits="userSpaceOnUse" x1="518.8844469342006" y1="300.36616742001473" x2="481.9305235097615" y2="261.76839258124033">
+      <stop offset="0" stop-color="#9a9a9a" />
+      <stop offset="1" stop-color="#fcfcfc" />
+    </linearGradient>
+  </defs>
+  <path d="M192 56H576C638.4 56 680 97.6 680 160V608C680 670.4 638.4 712 576 712H192C129.6 712 88 670.4 88 608V160C88 97.6 129.6 56 192 56Z" fill="url(#tile-rim)" id="tile-perimeter" />
+  <path d="M192 64H576C633.6 64 672 102.4 672 160V608C672 665.6 633.6 704 576 704H192C134.4 704 96 665.6 96 608V160C96 102.4 134.4 64 192 64Z" fill="url(#tile-face)" id="tile-surface" />
+  <path d="M192 64H576C633.6 64 672 102.4 672 160V608C672 665.6 633.6 704 576 704H192C134.4 704 96 665.6 96 608V160C96 102.4 134.4 64 192 64Z" fill="url(#tile-side-light)" />
+  <path d="M192.0000 56.0000L192.0000 88.0000L632.0000 88.0000L632.0000 96.0000L192.0000 96.0000L192.0000 136.0000L632.0000 136.0000L632.0000 144.0000L192.0000 144.0000L192.0000 184.0000L632.0000 184.0000L632.0000 192.0000L192.0000 192.0000L192.0000 232.0000L632.0000 232.0000L632.0000 240.0000L192.0000 240.0000L192.0000 280.0000L632.0000 280.0000L632.0000 288.0000L192.0000 288.0000L192.0000 328.0000L632.0000 328.0000L632.0000 336.0000L192.0000 336.0000L192.0000 376.0000L632.0000 376.0000L632.0000 384.0000L192.0000 384.0000L192.0000 424.0000L632.0000 424.0000L632.0000 432.0000L192.0000 432.0000L192.0000 472.0000L632.0000 472.0000L632.0000 480.0000L192.0000 480.0000L192.0000 520.0000L632.0000 520.0000L632.0000 528.0000L192.0000 528.0000L192.0000 568.0000L632.0000 568.0000L632.0000 576.0000L192.0000 576.0000L192.0000 616.0000L632.0000 616.0000L632.0000 624.0000L192.0000 624.0000L192.0000 664.0000L632.0000 664.0000L632.0000 672.0000L192.0000 672.0000L192.0000 712.0000L189.0444 711.9686L186.1207 711.8749L184.0000 711.7607L184.0000 672.0000L136.0000 672.0000L136.0000 664.0000L184.0000 664.0000L184.0000 624.0000L136.0000 624.0000L136.0000 616.0000L184.0000 616.0000L184.0000 576.0000L136.0000 576.0000L136.0000 568.0000L184.0000 568.0000L184.0000 528.0000L136.0000 528.0000L136.0000 520.0000L184.0000 520.0000L184.0000 480.0000L136.0000 480.0000L136.0000 472.0000L184.0000 472.0000L184.0000 432.0000L136.0000 432.0000L136.0000 424.0000L184.0000 424.0000L184.0000 384.0000L136.0000 384.0000L136.0000 376.0000L184.0000 376.0000L184.0000 336.0000L136.0000 336.0000L136.0000 328.0000L184.0000 328.0000L184.0000 288.0000L136.0000 288.0000L136.0000 280.0000L184.0000 280.0000L184.0000 240.0000L136.0000 240.0000L136.0000 232.0000L184.0000 232.0000L184.0000 192.0000L136.0000 192.0000L136.0000 184.0000L184.0000 184.0000L184.0000 144.0000L136.0000 144.0000L136.0000 136.0000L184.0000 136.0000L184.0000 96.0000L136.0000 96.0000L136.0000 88.0000L184.0000 88.0000L184.0000 56.2393L186.1207 56.1251L189.0444 56.0314L192.0000 56.0000" fill="#000" fill-rule="evenodd" opacity=".10" id="printed-page-lines" />
+  <path d="M237.5506 523.4188L266.4088 473.4926L309.5418 516.7937L260.0773 546.0333L237.5506 523.4188" fill="url(#pencil-material-0)" fill-rule="evenodd" id="pencil-piece-0" />
+  <path d="M231.4975 533.8891L249.7034 552.1644L206.0000 578.0000L231.4975 533.8891" fill="#312F2F" fill-rule="evenodd" id="pencil-piece-1" />
+  <path d="M504.1822 321.3948L317.7666 508.5354L274.6351 465.2358L461.0492 278.0952L504.1822 321.3948" fill="url(#pencil-material-2)" fill-rule="evenodd" id="pencil-piece-2" />
+  <path d="M570.7683 234.0365C576.4106 239.7008 576.4106 248.8843 570.7683 254.5486L540.5619 284.8727L497.4296 241.5723L527.6360 211.2482C533.2783 205.5839 542.4262 205.5839 548.0684 211.2482L570.7683 234.0365" fill="url(#pencil-material-3)" fill-rule="evenodd" id="pencil-piece-3" />
+  <path d="M512.2655 313.2785L469.1340 269.9789L489.3445 249.6881L532.4775 292.9892L512.2655 313.2785" fill="url(#pencil-material-4)" fill-rule="evenodd" id="pencil-piece-4" />
+</svg>

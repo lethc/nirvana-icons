@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title description">
+  <title id="title">Geeqie</title>
+  <desc id="description">The original orange-red sky, pale sun, low dark landscape and magenta lower panel. The landscape has its native gently curved silhouette and the outer frame remains a single perimeter. Native vector artwork with transparency; no embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="tile-rim" gradientUnits="userSpaceOnUse" x1="384" y1="96" x2="384" y2="672">
+      <stop offset="0.003472222222222222" stop-color="#efa899" />
+      <stop offset="0.052083333333333336" stop-color="#e9a099" />
+      <stop offset="0.1388888888888889" stop-color="#df958e" />
+      <stop offset="0.2604166666666667" stop-color="#d38781" />
+      <stop offset="0.4340277777777778" stop-color="#c4736c" />
+      <stop offset="0.6076388888888888" stop-color="#b6605d" />
+      <stop offset="0.78125" stop-color="#a64a7b" />
+      <stop offset="0.8958333333333334" stop-color="#963f6e" />
+      <stop offset="0.9652777777777778" stop-color="#8c3867" />
+      <stop offset="0.9947916666666666" stop-color="#8b3667" />
+    </linearGradient>
+    <linearGradient id="tile-face" gradientUnits="userSpaceOnUse" x1="384" y1="104" x2="384" y2="664">
+      <stop offset="0.0" stop-color="#e8654a" />
+      <stop offset="0.04285714285714286" stop-color="#ea6348" />
+      <stop offset="0.125" stop-color="#e96147" />
+      <stop offset="0.25357142857142856" stop-color="#e95a43" />
+      <stop offset="0.43214285714285716" stop-color="#e85140" />
+      <stop offset="0.6107142857142858" stop-color="#e74e33" />
+      <stop offset="0.7892857142857143" stop-color="#e2338a" />
+      <stop offset="0.8892857142857142" stop-color="#dc3082" />
+      <stop offset="0.9571428571428572" stop-color="#c83181" />
+      <stop offset="1.0" stop-color="#bd317f" />
+    </linearGradient>
+    <linearGradient id="tile-side-light" gradientUnits="userSpaceOnUse" x1="56" y1="384" x2="712" y2="384">
+      <stop offset="0.0" stop-color="#000" stop-opacity="0.044042068509582574" />
+      <stop offset="0.015625" stop-color="#000" stop-opacity="0.0394512619041299" />
+      <stop offset="0.03125" stop-color="#000" stop-opacity="0.02835570651545378" />
+      <stop offset="0.046875" stop-color="#000" stop-opacity="0.016353338577240854" />
+      <stop offset="0.0625" stop-color="#000" stop-opacity="0.007567610417811696" />
+      <stop offset="0.078125" stop-color="#000" stop-opacity="0.0028099428471712955" />
+      <stop offset="0.09375" stop-color="#000" stop-opacity="0.0008371872184052105" />
+      <stop offset="0.109375" stop-color="#000" stop-opacity="0.00020014008230095608" />
+      <stop offset="0.125" stop-color="#000" stop-opacity="3.8391222453745e-05" />
+      <stop offset="0.140625" stop-color="#000" stop-opacity="5.9090299408202145e-06" />
+      <stop offset="0.15625" stop-color="#000" stop-opacity="7.297713714384984e-07" />
+      <stop offset="0.171875" stop-color="#000" stop-opacity="7.231757191895114e-08" />
+      <stop offset="0.1875" stop-color="#000" stop-opacity="5.750256696354766e-09" />
+      <stop offset="0.203125" stop-color="#000" stop-opacity="3.6687406427800565e-10" />
+      <stop offset="0.21875" stop-color="#000" stop-opacity="1.8781625288757333e-11" />
+      <stop offset="0.234375" stop-color="#000" stop-opacity="7.714996169802795e-13" />
+      <stop offset="0.25" stop-color="#000" stop-opacity="2.5428728221269918e-14" />
+      <stop offset="0.265625" stop-color="#000" stop-opacity="6.725118601553552e-16" />
+      <stop offset="0.28125" stop-color="#000" stop-opacity="1.427123763280779e-17" />
+      <stop offset="0.296875" stop-color="#000" stop-opacity="2.4300192272330404e-19" />
+      <stop offset="0.3125" stop-color="#000" stop-opacity="3.3200464846996713e-21" />
+      <stop offset="0.328125" stop-color="#000" stop-opacity="3.639695076264629e-23" />
+      <stop offset="0.34375" stop-color="#000" stop-opacity="3.2016379578370053e-25" />
+      <stop offset="0.359375" stop-color="#000" stop-opacity="2.259778235573634e-27" />
+      <stop offset="0.375" stop-color="#000" stop-opacity="1.2798109013720055e-29" />
+      <stop offset="0.390625" stop-color="#000" stop-opacity="5.815836262879421e-32" />
+      <stop offset="0.40625" stop-color="#000" stop-opacity="2.1206300890998795e-34" />
+      <stop offset="0.421875" stop-color="#000" stop-opacity="6.2044608663856155e-37" />
+      <stop offset="0.4375" stop-color="#000" stop-opacity="1.4565639682802459e-39" />
+      <stop offset="0.453125" stop-color="#000" stop-opacity="2.7437305404267934e-42" />
+      <stop offset="0.46875" stop-color="#000" stop-opacity="4.1470544224266615e-45" />
+      <stop offset="0.484375" stop-color="#000" stop-opacity="5.0294989786462916e-48" />
+      <stop offset="0.5" stop-color="#000" stop-opacity="9.788709312814606e-51" />
+      <stop offset="0.515625" stop-color="#000" stop-opacity="5.0294989786462916e-48" />
+      <stop offset="0.53125" stop-color="#000" stop-opacity="4.1470544224266615e-45" />
+      <stop offset="0.546875" stop-color="#000" stop-opacity="2.7437305404267934e-42" />
+      <stop offset="0.5625" stop-color="#000" stop-opacity="1.4565639682802459e-39" />
+      <stop offset="0.578125" stop-color="#000" stop-opacity="6.2044608663856155e-37" />
+      <stop offset="0.59375" stop-color="#000" stop-opacity="2.1206300890998795e-34" />
+      <stop offset="0.609375" stop-color="#000" stop-opacity="5.815836262879421e-32" />
+      <stop offset="0.625" stop-color="#000" stop-opacity="1.2798109013720055e-29" />
+      <stop offset="0.640625" stop-color="#000" stop-opacity="2.259778235573634e-27" />
+      <stop offset="0.65625" stop-color="#000" stop-opacity="3.2016379578370053e-25" />
+      <stop offset="0.671875" stop-color="#000" stop-opacity="3.639695076264629e-23" />
+      <stop offset="0.6875" stop-color="#000" stop-opacity="3.3200464846996713e-21" />
+      <stop offset="0.703125" stop-color="#000" stop-opacity="2.4300192272330404e-19" />
+      <stop offset="0.71875" stop-color="#000" stop-opacity="1.427123763280779e-17" />
+      <stop offset="0.734375" stop-color="#000" stop-opacity="6.725118601553552e-16" />
+      <stop offset="0.75" stop-color="#000" stop-opacity="2.5428728221269918e-14" />
+      <stop offset="0.765625" stop-color="#000" stop-opacity="7.714996169802795e-13" />
+      <stop offset="0.78125" stop-color="#000" stop-opacity="1.8781625288757333e-11" />
+      <stop offset="0.796875" stop-color="#000" stop-opacity="3.6687406427800565e-10" />
+      <stop offset="0.8125" stop-color="#000" stop-opacity="5.750256696354766e-09" />
+      <stop offset="0.828125" stop-color="#000" stop-opacity="7.231757191895114e-08" />
+      <stop offset="0.84375" stop-color="#000" stop-opacity="7.297713714384984e-07" />
+      <stop offset="0.859375" stop-color="#000" stop-opacity="5.9090299408202145e-06" />
+      <stop offset="0.875" stop-color="#000" stop-opacity="3.8391222453745e-05" />
+      <stop offset="0.890625" stop-color="#000" stop-opacity="0.00020014008230095608" />
+      <stop offset="0.90625" stop-color="#000" stop-opacity="0.0008371872184052105" />
+      <stop offset="0.921875" stop-color="#000" stop-opacity="0.0028099428471712955" />
+      <stop offset="0.9375" stop-color="#000" stop-opacity="0.007567610417811696" />
+      <stop offset="0.953125" stop-color="#000" stop-opacity="0.016353338577240854" />
+      <stop offset="0.96875" stop-color="#000" stop-opacity="0.02835570651545378" />
+      <stop offset="0.984375" stop-color="#000" stop-opacity="0.0394512619041299" />
+      <stop offset="1.0" stop-color="#000" stop-opacity="0.044042068509582574" />
+    </linearGradient>
+    <linearGradient id="orange-sky" gradientUnits="userSpaceOnUse" x1="512.8042404725136" y1="46.513761500003966" x2="268.10927867127265" y2="558.4683725734526">
+      <stop offset="0" stop-color="#ea6e4f" />
+      <stop offset="1" stop-color="#e53f33" />
+    </linearGradient>
+    <linearGradient id="magenta-panel" gradientUnits="userSpaceOnUse" x1="384.0199719151646" y1="660.074801024513" x2="383.9797082269777" y2="530.8990165377919">
+      <stop offset="0" stop-color="#c6307f" />
+      <stop offset="1" stop-color="#e83289" />
+    </linearGradient>
+    <linearGradient id="sunset-side-shade" gradientUnits="userSpaceOnUse" x1="56" y1="384" x2="712" y2="384">
+      <stop offset="0" stop-color="#641626" stop-opacity="0.08" />
+      <stop offset="0.08" stop-color="#641626" stop-opacity="0" />
+      <stop offset="0.92" stop-color="#641626" stop-opacity="0" />
+      <stop offset="1" stop-color="#641626" stop-opacity="0.08" />
+    </linearGradient>
+    <linearGradient id="sun-light" gradientUnits="userSpaceOnUse" x1="527" y1="216" x2="527" y2="406">
+      <stop offset="0" stop-color="#fffff3" />
+      <stop offset="1" stop-color="#f7f4aa" />
+    </linearGradient>
+  </defs>
+  <path d="M152 96H616C678.4 96 720 137.6 720 200V568C720 630.4 678.4 672 616 672H152C89.6 672 48 630.4 48 568V200C48 137.6 89.6 96 152 96Z" fill="url(#tile-rim)" id="tile-perimeter" />
+  <path d="M152 104H616C673.6 104 712 142.4 712 200V568C712 625.6 673.6 664 616 664H152C94.4 664 56 625.6 56 568V200C56 142.4 94.4 104 152 104Z" fill="url(#tile-face)" id="tile-surface" />
+  <path d="M152 104H616C673.6 104 712 142.4 712 200V568C712 625.6 673.6 664 616 664H152C94.4 664 56 625.6 56 568V200C56 142.4 94.4 104 152 104Z" fill="url(#tile-side-light)" />
+  <path d="M152.0000 104.0000L616.0000 104.0000C673.6000 104.0000 712.0000 142.4000 712.0000 200.0000L712.0000 528.0000L56.0000 528.0000L56.0000 200.0000C56.0000 142.4000 94.4000 104.0000 152.0000 104.0000" fill="url(#orange-sky)" fill-rule="evenodd" id="sunset-sky" />
+  <path d="M712.0000 528.0000L712.0000 568.0000C712.0000 625.6000 673.6000 664.0000 616.0000 664.0000L152.0000 664.0000C94.4000 664.0000 56.0000 625.6000 56.0000 568.0000L56.0000 528.0000" fill="url(#magenta-panel)" fill-rule="evenodd" id="lower-magenta-panel" />
+  <path d="M152.0000 104.0000L616.0000 104.0000C673.6000 104.0000 712.0000 142.4000 712.0000 200.0000L712.0000 568.0000C712.0000 625.6000 673.6000 664.0000 616.0000 664.0000L152.0000 664.0000C94.4000 664.0000 56.0000 625.6000 56.0000 568.0000L56.0000 200.0000C56.0000 142.4000 94.4000 104.0000 152.0000 104.0000" fill="url(#sunset-side-shade)" fill-rule="evenodd" />
+  <path d="M56.8049 499.4361C80.8324 483.1501 97.8882 472.2539 107.9723 466.7477C123.0985 458.4884 178.6488 470.9694 184.0902 476.3785C189.5316 481.7876 192.5315 481.7181 207.6577 481.7181C222.7839 481.7181 324.9920 472.9129 395.5127 481.7181C466.0333 490.5233 497.1331 499.4361 524.5024 499.4361C551.8718 499.4361 585.0072 480.8214 601.2989 476.3785C617.5906 471.9356 692.9164 494.8070 704.6855 499.4361C712.5316 502.5222 717.6364 510.4835 720.0000 523.3201L720.0000 528.0000L48.0000 528.0000L56.8049 499.4361" fill="#3f3f3f" fill-rule="evenodd" id="landscape-silhouette" />
+  <ellipse cx="527" cy="311" rx="92.5" ry="94.5" fill="url(#sun-light)" id="sun" />
+</svg>
