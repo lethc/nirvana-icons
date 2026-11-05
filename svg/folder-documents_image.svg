@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Documents Folder</title>
+  <desc>Faithful native vector recreation. Continuous folder fold, smooth lighting, transparent exterior; no embedded bitmap or fonts.</desc>
+  <defs>
+    <linearGradient id="backLeaf" x1="384" y1="90" x2="384" y2="672" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5c97fa" />
+      <stop offset=".37" stop-color="#3e75e0" />
+      <stop offset="1" stop-color="#0d3dbf" />
+    </linearGradient>
+    <linearGradient id="frontEdge" x1="384" y1="240" x2="384" y2="671" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#c1e2ff" />
+      <stop offset="0.02320185614849188" stop-color="#a7d4ff" />
+      <stop offset="0.05568445475638051" stop-color="#9bcfff" />
+      <stop offset="0.09280742459396751" stop-color="#9acdff" />
+      <stop offset="0.18561484918793503" stop-color="#95caff" />
+      <stop offset="0.37122969837587005" stop-color="#8ac2ff" />
+      <stop offset="0.6032482598607889" stop-color="#75b6ff" />
+      <stop offset="0.7888631090487239" stop-color="#5dabfe" />
+      <stop offset="0.8816705336426914" stop-color="#50a4fd" />
+      <stop offset="0.9234338747099768" stop-color="#428ffd" />
+      <stop offset="0.951276102088167" stop-color="#3278fc" />
+      <stop offset="0.974477958236659" stop-color="#225ef4" />
+      <stop offset="0.9930394431554525" stop-color="#184ff1" />
+      <stop offset="1.0" stop-color="#164ac8" />
+    </linearGradient>
+    <linearGradient id="frontLeaf" x1="384" y1="228" x2="384" y2="671" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#b6d6ff" />
+      <stop offset="0.013544018058690745" stop-color="#a6cdff" />
+      <stop offset="0.02708803611738149" stop-color="#8bbdfe" />
+      <stop offset="0.040632054176072234" stop-color="#71afff" />
+      <stop offset="0.05869074492099323" stop-color="#65a9fd" />
+      <stop offset="0.08126410835214447" stop-color="#64a8fe" />
+      <stop offset="0.1399548532731377" stop-color="#61a5fe" />
+      <stop offset="0.27539503386004516" stop-color="#5c9efe" />
+      <stop offset="0.5011286681715575" stop-color="#4c94ff" />
+      <stop offset="0.7268623024830699" stop-color="#398afe" />
+      <stop offset="0.8397291196388262" stop-color="#2f84fb" />
+      <stop offset="0.90744920993228" stop-color="#2b7cf9" />
+      <stop offset="0.9345372460496614" stop-color="#2975fb" />
+      <stop offset="0.9525959367945824" stop-color="#276efb" />
+      <stop offset="0.9751693002257337" stop-color="#205af7" />
+      <stop offset="0.9932279909706546" stop-color="#194df2" />
+      <stop offset="1.0" stop-color="#1849c8" />
+    </linearGradient>
+    <linearGradient id="frontLeftReflection" x1="102" y1="400" x2="116" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d4efff" stop-opacity=".18" />
+      <stop offset="1" stop-color="#d4efff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="continuousFold" x1="54" y1="648" x2="102" y2="648" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#063ec2" />
+      <stop offset=".25" stop-color="#0a43cf" />
+      <stop offset=".5" stop-color="#1049df" />
+      <stop offset=".75" stop-color="#1755f2" />
+      <stop offset="1" stop-color="#1755f2" />
+    </linearGradient>
+    <linearGradient id="sheet" gradientUnits="userSpaceOnUse" x1="399" y1="312" x2="399" y2="600">
+      <stop offset="0.0" stop-color="#effefe" />
+      <stop offset="0.027777777777777776" stop-color="#fefdff" />
+      <stop offset="0.08333333333333333" stop-color="#fafcff" />
+      <stop offset="0.125" stop-color="#f6faff" />
+      <stop offset="0.3055555555555556" stop-color="#eaf2ff" />
+      <stop offset="0.4791666666666667" stop-color="#deeaff" />
+      <stop offset="0.6527777777777778" stop-color="#cde1ff" />
+      <stop offset="0.8263888888888888" stop-color="#bcd8fe" />
+      <stop offset="0.9305555555555556" stop-color="#b2d1fd" />
+      <stop offset="0.9930555555555556" stop-color="#aacdff" />
+      <stop offset="1.0" stop-color="#aacdff" />
+    </linearGradient>
+    <linearGradient id="document-lines" gradientUnits="userSpaceOnUse" x1="384" y1="348" x2="384" y2="570">
+      <stop offset="0.0" stop-color="#b5d2ff" />
+      <stop offset="0.16666666666666666" stop-color="#b1cffe" />
+      <stop offset="0.3333333333333333" stop-color="#aacbff" />
+      <stop offset="0.5" stop-color="#a4c8ff" />
+      <stop offset="0.6666666666666666" stop-color="#9dc3ff" />
+      <stop offset="0.8333333333333334" stop-color="#98c0fe" />
+      <stop offset="1.0" stop-color="#91bcfe" />
+    </linearGradient>
+    <linearGradient id="photo" gradientUnits="userSpaceOnUse" x1="354" y1="348" x2="354" y2="432">
+      <stop offset="0" stop-color="#3e8ffd" />
+      <stop offset="0.5" stop-color="#4490fe" />
+      <stop offset="1" stop-color="#3d8cfc" />
+    </linearGradient>
+    <linearGradient id="photo-inset" gradientUnits="userSpaceOnUse" x1="300" y1="390" x2="408" y2="390">
+      <stop offset="0" stop-color="#0060d5" stop-opacity="0.16" />
+      <stop offset="0.1" stop-color="#0060d5" stop-opacity="0" />
+      <stop offset="0.9" stop-color="#0060d5" stop-opacity="0" />
+      <stop offset="1" stop-color="#0060d5" stop-opacity="0.16" />
+    </linearGradient>
+    <linearGradient id="mini-landscape" gradientUnits="userSpaceOnUse" x1="337" y1="375" x2="337" y2="408">
+      <stop offset="0" stop-color="#f5fbff" />
+      <stop offset="1" stop-color="#c4e1ff" />
+    </linearGradient>
+    <linearGradient id="pencil-body" gradientUnits="userSpaceOnUse" x1="552" y1="450" x2="570" y2="450">
+      <stop offset="0" stop-color="#c5d2e5" />
+      <stop offset="0.3333" stop-color="#dcebff" />
+      <stop offset="0.6667" stop-color="#deeaff" />
+      <stop offset="1" stop-color="#c5d2e6" />
+    </linearGradient>
+    <linearGradient id="pencil-cap" gradientUnits="userSpaceOnUse" x1="552" y1="582" x2="570" y2="582">
+      <stop offset="0" stop-color="#d1e5ff" />
+      <stop offset="0.5" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#a1c9fc" />
+    </linearGradient>
+    <linearGradient id="pencil-end" gradientUnits="userSpaceOnUse" x1="561" y1="594" x2="561" y2="612">
+      <stop offset="0" stop-color="#fbffff" />
+      <stop offset="1" stop-color="#cee8ff" />
+    </linearGradient>
+  </defs>
+  <path d="M102 90H340C367 90 390 108 403 133C410 153 428 162 450 162H630C660 162 684 186 684 216V650Q684 672 662 672H78C64.745 672 54 661.255 54 648V138Q54 90 102 90Z" fill="url(#continuousFold)" />
+  <path d="M114 90H340C367 90 390 108 403 133C410 153 428 162 450 162H630C660 162 684 186 684 216V648H90C90 654.627 84.627 660 78 660C71.373 660 66 654.627 66 648V138Q66 90 114 90Z" fill="url(#backLeaf)" />
+  <path d="M138 228H672Q714 228 714 270V630Q714 672 672 672H78C84.627 672 90 661.255 90 648V276Q90 228 138 228Z" fill="url(#continuousFold)" />
+  <path d="M150 228H678Q726 228 726 276V624Q726 672 678 672H78C91.255 672 102 661.255 102 648V276Q102 228 150 228Z" fill="url(#frontEdge)" />
+  <path d="M150 228H640Q684 228 684 272V628Q684 672 640 672H78C91.255 672 102 661.255 102 648V276Q102 228 150 228Z" fill="url(#frontLeaf)" />
+  <path d="M150 228H640Q684 228 684 272V628Q684 672 640 672H78C91.255 672 102 661.255 102 648V276Q102 228 150 228Z" fill="url(#frontLeftReflection)" />
+  <rect x="276" y="312" width="246" height="288" rx="24" fill="url(#sheet)" />
+  <rect x="420" y="348" width="78" height="12" rx="0" fill="url(#document-lines)" />
+  <rect x="420" y="372" width="78" height="12" rx="0" fill="url(#document-lines)" />
+  <rect x="420" y="396" width="78" height="12" rx="0" fill="url(#document-lines)" />
+  <rect x="420" y="420" width="78" height="12" rx="0" fill="url(#document-lines)" />
+  <rect x="300" y="444" width="198" height="12" rx="0" fill="url(#document-lines)" />
+  <rect x="300" y="468" width="198" height="12" rx="0" fill="url(#document-lines)" />
+  <rect x="300" y="492" width="198" height="12" rx="0" fill="url(#document-lines)" />
+  <rect x="300" y="558" width="198" height="12" rx="0" fill="url(#document-lines)" />
+  <rect x="300" y="516" width="108" height="12" rx="0" fill="url(#document-lines)" />
+  <rect x="300" y="348" width="108" height="84" rx="0" fill="url(#photo)" />
+  <rect x="300" y="348" width="108" height="84" rx="0" fill="url(#photo-inset)" />
+  <path d="M303 408L320 378Q324 371 328 379L334 391Q337 397 341 392L347 387Q351 383 354 388L369 408Z" fill="url(#mini-landscape)" />
+  <circle cx="389.5" cy="376" r="8" fill="#eff9ff" />
+  <rect x="552" y="324" width="18" height="258" rx="0" fill="url(#pencil-body)" />
+  <path d="M561 284L570 324H552Z" fill="#eefaff" />
+  <path d="M561 284L564 324H558Z" fill="#c7def4" />
+  <path d="M561 284L570 324H564Z" fill="#9abada" />
+  <rect x="552" y="582" width="18" height="12" rx="0" fill="url(#pencil-cap)" />
+  <path d="M552 594H570V606Q570 612 564 612H558Q552 612 552 606Z" fill="url(#pencil-end)" />
+</svg>

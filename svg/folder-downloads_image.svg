@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Downloads Folder</title>
+  <desc>Faithful native vector recreation. Continuous folder fold, smooth lighting, transparent exterior; no embedded bitmap or fonts.</desc>
+  <defs>
+    <linearGradient id="backLeaf" x1="384" y1="90" x2="384" y2="672" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5c97fa" />
+      <stop offset=".37" stop-color="#3e75e0" />
+      <stop offset="1" stop-color="#0d3dbf" />
+    </linearGradient>
+    <linearGradient id="frontEdge" x1="384" y1="240" x2="384" y2="671" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#c1e2ff" />
+      <stop offset="0.02320185614849188" stop-color="#a7d4ff" />
+      <stop offset="0.05568445475638051" stop-color="#9bcfff" />
+      <stop offset="0.09280742459396751" stop-color="#9acdff" />
+      <stop offset="0.18561484918793503" stop-color="#95caff" />
+      <stop offset="0.37122969837587005" stop-color="#8ac2ff" />
+      <stop offset="0.6032482598607889" stop-color="#75b6ff" />
+      <stop offset="0.7888631090487239" stop-color="#5dabfe" />
+      <stop offset="0.8816705336426914" stop-color="#50a4fd" />
+      <stop offset="0.9234338747099768" stop-color="#428ffd" />
+      <stop offset="0.951276102088167" stop-color="#3278fd" />
+      <stop offset="0.974477958236659" stop-color="#225ef3" />
+      <stop offset="0.9930394431554525" stop-color="#184ff1" />
+      <stop offset="1.0" stop-color="#164ac8" />
+    </linearGradient>
+    <linearGradient id="frontLeaf" x1="384" y1="228" x2="384" y2="671" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#b6d6ff" />
+      <stop offset="0.013544018058690745" stop-color="#a6cdff" />
+      <stop offset="0.02708803611738149" stop-color="#8bbdfe" />
+      <stop offset="0.040632054176072234" stop-color="#71afff" />
+      <stop offset="0.05869074492099323" stop-color="#65a9fd" />
+      <stop offset="0.08126410835214447" stop-color="#64a8fe" />
+      <stop offset="0.1399548532731377" stop-color="#61a5fe" />
+      <stop offset="0.27539503386004516" stop-color="#5c9efe" />
+      <stop offset="0.5011286681715575" stop-color="#4c94ff" />
+      <stop offset="0.7268623024830699" stop-color="#398afe" />
+      <stop offset="0.8397291196388262" stop-color="#2f84fb" />
+      <stop offset="0.90744920993228" stop-color="#2b7cf9" />
+      <stop offset="0.9345372460496614" stop-color="#2975fb" />
+      <stop offset="0.9525959367945824" stop-color="#276efb" />
+      <stop offset="0.9751693002257337" stop-color="#205bf6" />
+      <stop offset="0.9932279909706546" stop-color="#194df2" />
+      <stop offset="1.0" stop-color="#1849c8" />
+    </linearGradient>
+    <linearGradient id="frontLeftReflection" x1="102" y1="400" x2="116" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#d4efff" stop-opacity=".18" />
+      <stop offset="1" stop-color="#d4efff" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="continuousFold" x1="54" y1="648" x2="102" y2="648" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#063ec2" />
+      <stop offset=".25" stop-color="#0a43cf" />
+      <stop offset=".5" stop-color="#1049df" />
+      <stop offset=".75" stop-color="#1755f2" />
+      <stop offset="1" stop-color="#1755f2" />
+    </linearGradient>
+    <linearGradient id="download-disc" gradientUnits="userSpaceOnUse" x1="414" y1="300" x2="414" y2="588">
+      <stop offset="0" stop-color="#fcffff" />
+      <stop offset="0.38" stop-color="#e7f1ff" />
+      <stop offset="1" stop-color="#add0ff" />
+    </linearGradient>
+    <linearGradient id="download-arrow" gradientUnits="userSpaceOnUse" x1="384" y1="420" x2="384" y2="546">
+      <stop offset="0.0" stop-color="#428ffe" />
+      <stop offset="0.16666666666666666" stop-color="#4691fe" />
+      <stop offset="0.3333333333333333" stop-color="#4790fe" />
+      <stop offset="0.5" stop-color="#438fff" />
+      <stop offset="0.6666666666666666" stop-color="#418dff" />
+      <stop offset="0.8333333333333334" stop-color="#3b8afe" />
+      <stop offset="1.0" stop-color="#3587fe" />
+    </linearGradient>
+    <linearGradient id="download-bar-360" gradientUnits="userSpaceOnUse" x1="384" y1="360" x2="384" y2="372">
+      <stop offset="0.0" stop-color="#3c8dfc" />
+      <stop offset="0.16666666666666666" stop-color="#3c8dfc" />
+      <stop offset="0.3333333333333333" stop-color="#3c8dfc" />
+      <stop offset="0.5" stop-color="#3c8dfc" />
+      <stop offset="0.6666666666666666" stop-color="#3c8dfc" />
+      <stop offset="0.8333333333333334" stop-color="#3c8dfc" />
+      <stop offset="1.0" stop-color="#3c8dfc" />
+    </linearGradient>
+    <linearGradient id="download-bar-384" gradientUnits="userSpaceOnUse" x1="384" y1="384" x2="384" y2="408">
+      <stop offset="0.0" stop-color="#4792fd" />
+      <stop offset="0.16666666666666666" stop-color="#4792fd" />
+      <stop offset="0.3333333333333333" stop-color="#4792fd" />
+      <stop offset="0.5" stop-color="#4792fd" />
+      <stop offset="0.6666666666666666" stop-color="#4792fd" />
+      <stop offset="0.8333333333333334" stop-color="#4792fd" />
+      <stop offset="1.0" stop-color="#4792fd" />
+    </linearGradient>
+  </defs>
+  <path d="M102 90H340C367 90 390 108 403 133C410 153 428 162 450 162H630C660 162 684 186 684 216V650Q684 672 662 672H78C64.745 672 54 661.255 54 648V138Q54 90 102 90Z" fill="url(#continuousFold)" />
+  <path d="M114 90H340C367 90 390 108 403 133C410 153 428 162 450 162H630C660 162 684 186 684 216V648H90C90 654.627 84.627 660 78 660C71.373 660 66 654.627 66 648V138Q66 90 114 90Z" fill="url(#backLeaf)" />
+  <path d="M138 228H672Q714 228 714 270V630Q714 672 672 672H78C84.627 672 90 661.255 90 648V276Q90 228 138 228Z" fill="url(#continuousFold)" />
+  <path d="M150 228H678Q726 228 726 276V624Q726 672 678 672H78C91.255 672 102 661.255 102 648V276Q102 228 150 228Z" fill="url(#frontEdge)" />
+  <path d="M150 228H640Q684 228 684 272V628Q684 672 640 672H78C91.255 672 102 661.255 102 648V276Q102 228 150 228Z" fill="url(#frontLeaf)" />
+  <path d="M150 228H640Q684 228 684 272V628Q684 672 640 672H78C91.255 672 102 661.255 102 648V276Q102 228 150 228Z" fill="url(#frontLeftReflection)" />
+  <circle cx="414" cy="444" r="144" fill="url(#download-disc)" />
+  <path d="M387 420H447Q456 420 456 429V456Q456 462 462 462H480C490 462 493 472 486 480L423 543Q414 551 406 543L347 480C340 473 344 462 354 462H372Q378 462 378 456V429Q378 420 387 420Z" fill="url(#download-arrow)" />
+  <rect x="378" y="360" width="78" height="12" rx="6" fill="url(#download-bar-360)" />
+  <rect x="378" y="384" width="78" height="24" rx="9" fill="url(#download-bar-384)" />
+</svg>
