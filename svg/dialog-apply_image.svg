@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <title>Apply Dialog</title>
+  <desc>Faithful native vector artwork with smooth material gradients, continuous contours and a transparent exterior. No embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="disc-rim" gradientUnits="userSpaceOnUse" x1="96.0" y1="9.0" x2="96.0" y2="183.0">
+      <stop offset="0.005747126436781609" stop-color="#62c1ee" />
+      <stop offset="0.12931034482758622" stop-color="#5ab8e1" />
+      <stop offset="0.25287356321839083" stop-color="#52add2" />
+      <stop offset="0.3764367816091954" stop-color="#49a1c3" />
+      <stop offset="0.5" stop-color="#4093b2" />
+      <stop offset="0.6235632183908046" stop-color="#3584a1" />
+      <stop offset="0.7471264367816092" stop-color="#2c7591" />
+      <stop offset="0.8706896551724138" stop-color="#226681" />
+      <stop offset="0.9942528735632183" stop-color="#185670" />
+    </linearGradient>
+    <linearGradient id="disc-face" gradientUnits="userSpaceOnUse" x1="95.5927642307634" y1="12.000987154441788" x2="96.4072357692366" y2="179.9990128455582">
+      <stop offset="0.0" stop-color="#21abe8" />
+      <stop offset="0.16666666666666666" stop-color="#1bb0e0" />
+      <stop offset="0.3333333333333333" stop-color="#17b5d8" />
+      <stop offset="0.5" stop-color="#11b9d1" />
+      <stop offset="0.6666666666666666" stop-color="#0bbdc8" />
+      <stop offset="0.8333333333333334" stop-color="#05c0c0" />
+      <stop offset="1.0" stop-color="#00aaca" />
+    </linearGradient>
+    <radialGradient id="disc-shading" gradientUnits="userSpaceOnUse" cx="96.0" cy="83.41850042277949" r="110.49" gradientTransform="matrix(0.9269439054952422 0 0 1 7.0133850724567495 0)">
+      <stop offset="0.0" stop-color="#00485a" stop-opacity="0.0" />
+      <stop offset="0.025" stop-color="#00485a" stop-opacity="0.0" />
+      <stop offset="0.05" stop-color="#00485a" stop-opacity="0.0" />
+      <stop offset="0.07500000000000001" stop-color="#00485a" stop-opacity="0.0" />
+      <stop offset="0.1" stop-color="#00485a" stop-opacity="0.0" />
+      <stop offset="0.125" stop-color="#00485a" stop-opacity="0.0" />
+      <stop offset="0.15000000000000002" stop-color="#00485a" stop-opacity="0.0" />
+      <stop offset="0.17500000000000002" stop-color="#00485a" stop-opacity="0.0" />
+      <stop offset="0.2" stop-color="#00485a" stop-opacity="0.0" />
+      <stop offset="0.225" stop-color="#00485a" stop-opacity="0.0" />
+      <stop offset="0.25" stop-color="#00485a" stop-opacity="0.0" />
+      <stop offset="0.275" stop-color="#00485a" stop-opacity="0.0" />
+      <stop offset="0.30000000000000004" stop-color="#00485a" stop-opacity="0.0" />
+      <stop offset="0.325" stop-color="#00485a" stop-opacity="0.0" />
+      <stop offset="0.35000000000000003" stop-color="#00485a" stop-opacity="0.0" />
+      <stop offset="0.375" stop-color="#00485a" stop-opacity="0.0" />
+      <stop offset="0.4" stop-color="#00485a" stop-opacity="0.0" />
+      <stop offset="0.42500000000000004" stop-color="#00485a" stop-opacity="0.0" />
+      <stop offset="0.45" stop-color="#00485a" stop-opacity="0.0" />
+      <stop offset="0.47500000000000003" stop-color="#00485a" stop-opacity="0.0" />
+      <stop offset="0.5" stop-color="#00485a" stop-opacity="0.0" />
+      <stop offset="0.525" stop-color="#00485a" stop-opacity="0.0" />
+      <stop offset="0.55" stop-color="#00485a" stop-opacity="0.0" />
+      <stop offset="0.5750000000000001" stop-color="#00485a" stop-opacity="0.0" />
+      <stop offset="0.6000000000000001" stop-color="#00485a" stop-opacity="0.0" />
+      <stop offset="0.625" stop-color="#00485a" stop-opacity="0.0" />
+      <stop offset="0.65" stop-color="#00485a" stop-opacity="0.0" />
+      <stop offset="0.675" stop-color="#00485a" stop-opacity="0.0026867401942857376" />
+      <stop offset="0.7000000000000001" stop-color="#00485a" stop-opacity="0.01074696077714295" />
+      <stop offset="0.7250000000000001" stop-color="#00485a" stop-opacity="0.024180661748571645" />
+      <stop offset="0.75" stop-color="#00485a" stop-opacity="0.04298784310857171" />
+      <stop offset="0.775" stop-color="#00485a" stop-opacity="0.06716850485714333" />
+      <stop offset="0.8" stop-color="#00485a" stop-opacity="0.09672264699428643" />
+      <stop offset="0.8250000000000001" stop-color="#00485a" stop-opacity="0.13165026952000097" />
+      <stop offset="0.8500000000000001" stop-color="#00485a" stop-opacity="0.17195137243428701" />
+      <stop offset="0.875" stop-color="#00485a" stop-opacity="0.21762595573714433" />
+      <stop offset="0.9" stop-color="#00485a" stop-opacity="0.26867401942857333" />
+      <stop offset="0.925" stop-color="#00485a" stop-opacity="0.32509556350857377" />
+      <stop offset="0.9500000000000001" stop-color="#00485a" stop-opacity="0.3868905879771457" />
+      <stop offset="0.9750000000000001" stop-color="#00485a" stop-opacity="0.45405909283428914" />
+      <stop offset="1.0" stop-color="#00485a" stop-opacity="0.5266010780800037" />
+    </radialGradient>
+  </defs>
+  <circle cx="96.0" cy="96.0" r="87" fill="url(#disc-rim)" id="disc-bevel" />
+  <circle cx="96.0" cy="96.0" r="84" fill="url(#disc-face)" id="disc-surface" />
+  <circle cx="96.0" cy="96.0" r="84" fill="url(#disc-shading)" id="disc-lighting" />
+  <g id="dialog-symbol" transform="scale(3)" fill="none">
+    <polyline id="symbol-8" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" points="44 22 44 34 27 34" />
+    <path d="M15.5810585,35.2161988 C14.707864,34.5445108 14.7174539,33.4481124 15.5810585,32.7838012 L25.4189415,25.2161988 C26.292136,24.5445108 27,24.8982124 27,25.9907951 L27,42.0092049 C27,43.1086907 26.2825461,43.4481124 25.4189415,42.7838012 L15.5810585,35.2161988 Z" id="symbol-9" fill="#FFFFFF" />
+  </g>
+</svg>
