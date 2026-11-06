@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Wine Package Builder</title>
+  <desc>Faithful native vector artwork with smooth material gradients, continuous contours and a transparent exterior. No embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="back-pocket" gradientUnits="userSpaceOnUse" x1="384" y1="240" x2="384" y2="330">
+      <stop offset="0" stop-color="#b58135" />
+      <stop offset="1" stop-color="#9f6928" />
+    </linearGradient>
+    <linearGradient id="green-sheet" gradientUnits="userSpaceOnUse" x1="384" y1="60" x2="384" y2="140">
+      <stop offset="0" stop-color="#a8d958" />
+      <stop offset="1" stop-color="#83b735" />
+    </linearGradient>
+    <linearGradient id="yellow-sheet" gradientUnits="userSpaceOnUse" x1="384" y1="132" x2="384" y2="212">
+      <stop offset="0" stop-color="#ffe970" />
+      <stop offset="1" stop-color="#ffcd21" />
+    </linearGradient>
+    <linearGradient id="pale-sheet" gradientUnits="userSpaceOnUse" x1="384" y1="204" x2="384" y2="384">
+      <stop offset="0" stop-color="#eaffff" />
+      <stop offset="1" stop-color="#cdf5ff" />
+    </linearGradient>
+    <linearGradient id="pocket-rim" gradientUnits="userSpaceOnUse" x1="384" y1="324" x2="384" y2="696">
+      <stop offset="0" stop-color="#f6dca6" />
+      <stop offset="0.4" stop-color="#cba76c" />
+      <stop offset="1" stop-color="#9a723e" />
+    </linearGradient>
+    <linearGradient id="pocket-face" gradientUnits="userSpaceOnUse" x1="384.0" y1="330.0" x2="384.0" y2="690.0">
+      <stop offset="0.0" stop-color="#f6d08c" />
+      <stop offset="0.125" stop-color="#fcd692" />
+      <stop offset="0.25" stop-color="#f7d28d" />
+      <stop offset="0.375" stop-color="#f4cc89" />
+      <stop offset="0.5" stop-color="#f0c882" />
+      <stop offset="0.625" stop-color="#ebc27d" />
+      <stop offset="0.75" stop-color="#e6bc77" />
+      <stop offset="0.875" stop-color="#d0a363" />
+      <stop offset="1.0" stop-color="#af7b43" />
+    </linearGradient>
+    <linearGradient id="pocket-face-side-lighting" gradientUnits="userSpaceOnUse" x1="78.0" y1="510.0" x2="690.0" y2="510.0">
+      <stop offset="0.0" stop-color="#000" stop-opacity="0.12875617310027998" />
+      <stop offset="0.015625" stop-color="#000" stop-opacity="0.11961154512077449" />
+      <stop offset="0.03125" stop-color="#000" stop-opacity="0.09589329064576409" />
+      <stop offset="0.046875" stop-color="#000" stop-opacity="0.0663457983532404" />
+      <stop offset="0.0625" stop-color="#000" stop-opacity="0.03961400096201558" />
+      <stop offset="0.078125" stop-color="#000" stop-opacity="0.02041240009319012" />
+      <stop offset="0.09375" stop-color="#000" stop-opacity="0.009077150108902607" />
+      <stop offset="0.109375" stop-color="#000" stop-opacity="0.0034834938144453404" />
+      <stop offset="0.125" stop-color="#000" stop-opacity="0.0011536940449793226" />
+      <stop offset="0.140625" stop-color="#000" stop-opacity="0.0003297435727173142" />
+      <stop offset="0.15625" stop-color="#000" stop-opacity="8.133399567466315e-05" />
+      <stop offset="0.171875" stop-color="#000" stop-opacity="1.731322441548053e-05" />
+      <stop offset="0.1875" stop-color="#000" stop-opacity="3.180488938839896e-06" />
+      <stop offset="0.203125" stop-color="#000" stop-opacity="5.042198066961995e-07" />
+      <stop offset="0.21875" stop-color="#000" stop-opacity="6.898521062170188e-08" />
+      <stop offset="0.234375" stop-color="#000" stop-opacity="8.14520780191382e-09" />
+      <stop offset="0.25" stop-color="#000" stop-opacity="8.299624108208394e-10" />
+      <stop offset="0.265625" stop-color="#000" stop-opacity="7.298351224580327e-11" />
+      <stop offset="0.28125" stop-color="#000" stop-opacity="5.538614984541543e-12" />
+      <stop offset="0.296875" stop-color="#000" stop-opacity="3.6273350648758604e-13" />
+      <stop offset="0.3125" stop-color="#000" stop-opacity="2.050143463966341e-14" />
+      <stop offset="0.328125" stop-color="#000" stop-opacity="9.999790760392224e-16" />
+      <stop offset="0.34375" stop-color="#000" stop-opacity="4.2092784263463377e-17" />
+      <stop offset="0.359375" stop-color="#000" stop-opacity="1.5290950245541028e-18" />
+      <stop offset="0.375" stop-color="#000" stop-opacity="4.793705810096341e-20" />
+      <stop offset="0.390625" stop-color="#000" stop-opacity="1.29693545060053e-21" />
+      <stop offset="0.40625" stop-color="#000" stop-opacity="3.028136346676913e-23" />
+      <stop offset="0.421875" stop-color="#000" stop-opacity="6.101583678060823e-25" />
+      <stop offset="0.4375" stop-color="#000" stop-opacity="1.0610107842613673e-26" />
+      <stop offset="0.453125" stop-color="#000" stop-opacity="1.5922347779389589e-28" />
+      <stop offset="0.46875" stop-color="#000" stop-opacity="2.062075189338646e-30" />
+      <stop offset="0.484375" stop-color="#000" stop-opacity="2.3048720968851214e-32" />
+      <stop offset="0.5" stop-color="#000" stop-opacity="4.445898152306554e-34" />
+      <stop offset="0.515625" stop-color="#000" stop-opacity="2.3048720968851214e-32" />
+      <stop offset="0.53125" stop-color="#000" stop-opacity="2.062075189338646e-30" />
+      <stop offset="0.546875" stop-color="#000" stop-opacity="1.5922347779389589e-28" />
+      <stop offset="0.5625" stop-color="#000" stop-opacity="1.0610107842613673e-26" />
+      <stop offset="0.578125" stop-color="#000" stop-opacity="6.101583678060823e-25" />
+      <stop offset="0.59375" stop-color="#000" stop-opacity="3.028136346676913e-23" />
+      <stop offset="0.609375" stop-color="#000" stop-opacity="1.29693545060053e-21" />
+      <stop offset="0.625" stop-color="#000" stop-opacity="4.793705810096341e-20" />
+      <stop offset="0.640625" stop-color="#000" stop-opacity="1.5290950245541028e-18" />
+      <stop offset="0.65625" stop-color="#000" stop-opacity="4.2092784263463377e-17" />
+      <stop offset="0.671875" stop-color="#000" stop-opacity="9.999790760392224e-16" />
+      <stop offset="0.6875" stop-color="#000" stop-opacity="2.050143463966341e-14" />
+      <stop offset="0.703125" stop-color="#000" stop-opacity="3.6273350648758604e-13" />
+      <stop offset="0.71875" stop-color="#000" stop-opacity="5.538614984541543e-12" />
+      <stop offset="0.734375" stop-color="#000" stop-opacity="7.298351224580327e-11" />
+      <stop offset="0.75" stop-color="#000" stop-opacity="8.299624108208394e-10" />
+      <stop offset="0.765625" stop-color="#000" stop-opacity="8.14520780191382e-09" />
+      <stop offset="0.78125" stop-color="#000" stop-opacity="6.898521062170188e-08" />
+      <stop offset="0.796875" stop-color="#000" stop-opacity="5.042198066961995e-07" />
+      <stop offset="0.8125" stop-color="#000" stop-opacity="3.180488938839896e-06" />
+      <stop offset="0.828125" stop-color="#000" stop-opacity="1.731322441548053e-05" />
+      <stop offset="0.84375" stop-color="#000" stop-opacity="8.133399567466315e-05" />
+      <stop offset="0.859375" stop-color="#000" stop-opacity="0.0003297435727173142" />
+      <stop offset="0.875" stop-color="#000" stop-opacity="0.0011536940449793226" />
+      <stop offset="0.890625" stop-color="#000" stop-opacity="0.0034834938144453404" />
+      <stop offset="0.90625" stop-color="#000" stop-opacity="0.009077150108902607" />
+      <stop offset="0.921875" stop-color="#000" stop-opacity="0.02041240009319012" />
+      <stop offset="0.9375" stop-color="#000" stop-opacity="0.03961400096201558" />
+      <stop offset="0.953125" stop-color="#000" stop-opacity="0.0663457983532404" />
+      <stop offset="0.96875" stop-color="#000" stop-opacity="0.09589329064576409" />
+      <stop offset="0.984375" stop-color="#000" stop-opacity="0.11961154512077449" />
+      <stop offset="1.0" stop-color="#000" stop-opacity="0.12875617310027998" />
+    </linearGradient>
+    <linearGradient id="uos-lettering" gradientUnits="userSpaceOnUse" x1="384" y1="462" x2="384" y2="576">
+      <stop offset="0" stop-color="#a28a56" />
+      <stop offset="1" stop-color="#b49860" />
+    </linearGradient>
+  </defs>
+  <path d="M72 324V318C72 268 104 240 154 240H614C664 240 696 268 696 318V324Z" fill="url(#back-pocket)" id="rear-pocket" />
+  <path d="M192.00000 60.00000L576.00000 60.00000C622.80000 60.00000 654.00000 91.20000 654.00000 138.00000L654.00000 312.00000C654.00000 358.80000 622.80000 390.00000 576.00000 390.00000L192.00000 390.00000C145.20000 390.00000 114.00000 358.80000 114.00000 312.00000L114.00000 138.00000C114.00000 91.20000 145.20000 60.00000 192.00000 60.00000" fill="url(#green-sheet)" id="green-sheet-surface" />
+  <path d="M192.00000 132.00000L576.00000 132.00000C622.80000 132.00000 654.00000 163.20000 654.00000 210.00000L654.00000 384.00000C654.00000 430.80000 622.80000 462.00000 576.00000 462.00000L192.00000 462.00000C145.20000 462.00000 114.00000 430.80000 114.00000 384.00000L114.00000 210.00000C114.00000 163.20000 145.20000 132.00000 192.00000 132.00000" fill="url(#yellow-sheet)" id="yellow-sheet-surface" />
+  <path d="M192.00000 204.00000L576.00000 204.00000C622.80000 204.00000 654.00000 235.20000 654.00000 282.00000L654.00000 456.00000C654.00000 502.80000 622.80000 534.00000 576.00000 534.00000L192.00000 534.00000C145.20000 534.00000 114.00000 502.80000 114.00000 456.00000L114.00000 282.00000C114.00000 235.20000 145.20000 204.00000 192.00000 204.00000" fill="url(#pale-sheet)" id="pale-sheet-surface" />
+  <path d="M72.00000 324.00000L246.00000 324.00000C270.00000 324.00000 292.00000 334.00000 306.00000 354.00000C326.00000 378.00000 351.00000 390.00000 384.00000 390.00000C417.00000 390.00000 442.00000 378.00000 462.00000 354.00000C476.00000 336.00000 500.00000 324.00000 522.00000 324.00000L696.00000 324.00000L696.00000 592.00000C696.00000 656.00000 660.00000 696.00000 592.00000 696.00000L176.00000 696.00000C108.00000 696.00000 72.00000 656.00000 72.00000 592.00000L72.00000 324.00000" fill="url(#pocket-rim)" id="pocket-edge" />
+  <path d="M78.00000 330.00000L246.00000 330.00000C268.00000 330.00000 288.00000 340.00000 301.00000 358.00000C324.00000 384.00000 349.00000 396.00000 384.00000 396.00000C419.00000 396.00000 445.00000 384.00000 467.00000 358.00000C480.00000 340.00000 502.00000 330.00000 522.00000 330.00000L690.00000 330.00000L690.00000 592.00000C690.00000 652.00000 656.00000 690.00000 592.00000 690.00000L176.00000 690.00000C112.00000 690.00000 78.00000 652.00000 78.00000 592.00000L78.00000 330.00000" fill="url(#pocket-face)" id="pocket-face-surface" />
+  <path d="M78.00000 330.00000L246.00000 330.00000C268.00000 330.00000 288.00000 340.00000 301.00000 358.00000C324.00000 384.00000 349.00000 396.00000 384.00000 396.00000C419.00000 396.00000 445.00000 384.00000 467.00000 358.00000C480.00000 340.00000 502.00000 330.00000 522.00000 330.00000L690.00000 330.00000L690.00000 592.00000C690.00000 652.00000 656.00000 690.00000 592.00000 690.00000L176.00000 690.00000C112.00000 690.00000 78.00000 652.00000 78.00000 592.00000L78.00000 330.00000" fill="url(#pocket-face-side-lighting)" />
+  <path d="M252 462H270V552Q270 558 276 558H306Q312 558 312 552V462H330V568Q330 576 322 576H260Q252 576 252 568ZM356 462H418Q426 462 426 470V568Q426 576 418 576H356Q348 576 348 568V470Q348 462 356 462ZM372 480Q366 480 366 486V552Q366 558 372 558H402Q408 558 408 552V486Q408 480 402 480ZM452 462H516V480H468Q462 480 462 486V504Q462 510 468 510H508Q516 510 516 518V568Q516 576 508 576H444V558H492Q498 558 498 552V534Q498 528 492 528H452Q444 528 444 520V470Q444 462 452 462Z" fill="url(#uos-lettering)" id="uos-mark" fill-rule="evenodd" />
+</svg>

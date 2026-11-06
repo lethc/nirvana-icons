@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Voice Recorder</title>
+  <desc>Faithful native vector artwork with smooth material gradients, continuous contours and a transparent exterior. No embedded bitmap or font dependency.</desc>
+  <defs>
+    <linearGradient id="disc-rim" gradientUnits="userSpaceOnUse" x1="384.0" y1="40.0" x2="384.0" y2="728.0">
+      <stop offset="0.0014534883720930232" stop-color="#e76a92" />
+      <stop offset="0.12609011627906977" stop-color="#e06184" />
+      <stop offset="0.2507267441860465" stop-color="#d55671" />
+      <stop offset="0.37536337209302323" stop-color="#cd4c60" />
+      <stop offset="0.5" stop-color="#c43f51" />
+      <stop offset="0.6246366279069767" stop-color="#ba3341" />
+      <stop offset="0.7492732558139535" stop-color="#af2731" />
+      <stop offset="0.8739098837209303" stop-color="#a51b21" />
+      <stop offset="0.998546511627907" stop-color="#830d12" />
+    </linearGradient>
+    <linearGradient id="disc-face" gradientUnits="userSpaceOnUse" x1="383.9572605266791" y1="48.00000271824791" x2="384.0427394733209" y2="719.999997281752">
+      <stop offset="0.0" stop-color="#e12d68" />
+      <stop offset="0.16666666666666666" stop-color="#e1295d" />
+      <stop offset="0.3333333333333333" stop-color="#e22552" />
+      <stop offset="0.5" stop-color="#e32145" />
+      <stop offset="0.6666666666666666" stop-color="#e31e3a" />
+      <stop offset="0.8333333333333334" stop-color="#e3192c" />
+      <stop offset="1.0" stop-color="#de1b21" />
+    </linearGradient>
+    <radialGradient id="disc-shading" gradientUnits="userSpaceOnUse" cx="384.0" cy="355.0183804860104" r="436.88" gradientTransform="matrix(0.9643765982221094 0 0 1 13.679386282709984 0)">
+      <stop offset="0.0" stop-color="#73000a" stop-opacity="0.0" />
+      <stop offset="0.025" stop-color="#73000a" stop-opacity="0.0" />
+      <stop offset="0.05" stop-color="#73000a" stop-opacity="0.0" />
+      <stop offset="0.07500000000000001" stop-color="#73000a" stop-opacity="0.0" />
+      <stop offset="0.1" stop-color="#73000a" stop-opacity="0.0" />
+      <stop offset="0.125" stop-color="#73000a" stop-opacity="0.0" />
+      <stop offset="0.15000000000000002" stop-color="#73000a" stop-opacity="0.0" />
+      <stop offset="0.17500000000000002" stop-color="#73000a" stop-opacity="0.0" />
+      <stop offset="0.2" stop-color="#73000a" stop-opacity="0.0" />
+      <stop offset="0.225" stop-color="#73000a" stop-opacity="0.0" />
+      <stop offset="0.25" stop-color="#73000a" stop-opacity="0.0" />
+      <stop offset="0.275" stop-color="#73000a" stop-opacity="0.0" />
+      <stop offset="0.30000000000000004" stop-color="#73000a" stop-opacity="0.0" />
+      <stop offset="0.325" stop-color="#73000a" stop-opacity="0.0" />
+      <stop offset="0.35000000000000003" stop-color="#73000a" stop-opacity="0.0" />
+      <stop offset="0.375" stop-color="#73000a" stop-opacity="0.0" />
+      <stop offset="0.4" stop-color="#73000a" stop-opacity="0.0" />
+      <stop offset="0.42500000000000004" stop-color="#73000a" stop-opacity="0.0" />
+      <stop offset="0.45" stop-color="#73000a" stop-opacity="0.0" />
+      <stop offset="0.47500000000000003" stop-color="#73000a" stop-opacity="0.0" />
+      <stop offset="0.5" stop-color="#73000a" stop-opacity="0.0" />
+      <stop offset="0.525" stop-color="#73000a" stop-opacity="0.0" />
+      <stop offset="0.55" stop-color="#73000a" stop-opacity="0.0" />
+      <stop offset="0.5750000000000001" stop-color="#73000a" stop-opacity="0.0" />
+      <stop offset="0.6000000000000001" stop-color="#73000a" stop-opacity="0.0" />
+      <stop offset="0.625" stop-color="#73000a" stop-opacity="0.0" />
+      <stop offset="0.65" stop-color="#73000a" stop-opacity="0.0" />
+      <stop offset="0.675" stop-color="#73000a" stop-opacity="0.003833832176996456" />
+      <stop offset="0.7000000000000001" stop-color="#73000a" stop-opacity="0.015335328707985823" />
+      <stop offset="0.7250000000000001" stop-color="#73000a" stop-opacity="0.03450448959296811" />
+      <stop offset="0.75" stop-color="#73000a" stop-opacity="0.061341314831943154" />
+      <stop offset="0.775" stop-color="#73000a" stop-opacity="0.09584580442491122" />
+      <stop offset="0.8" stop-color="#73000a" stop-opacity="0.1380179583718722" />
+      <stop offset="0.8250000000000001" stop-color="#73000a" stop-opacity="0.18785777667282608" />
+      <stop offset="0.8500000000000001" stop-color="#73000a" stop-opacity="0.24536525932777287" />
+      <stop offset="0.875" stop-color="#73000a" stop-opacity="0.31054040633671226" />
+      <stop offset="0.9" stop-color="#73000a" stop-opacity="0.3833832176996449" />
+      <stop offset="0.925" stop-color="#73000a" stop-opacity="0.46389369341657044" />
+      <stop offset="0.9500000000000001" stop-color="#73000a" stop-opacity="0.5520718334874888" />
+      <stop offset="0.9750000000000001" stop-color="#73000a" stop-opacity="0.6479176379124002" />
+      <stop offset="1.0" stop-color="#73000a" stop-opacity="0.751431106691304" />
+    </radialGradient>
+  </defs>
+  <circle cx="384.0" cy="384.0" r="344" fill="url(#disc-rim)" id="disc-bevel" />
+  <circle cx="384.0" cy="384.0" r="336" fill="url(#disc-face)" id="disc-surface" />
+  <circle cx="384.0" cy="384.0" r="336" fill="url(#disc-shading)" id="disc-lighting" />
+  <path d="M296 328V248A88 88 0 0 1 472 248V328ZM400 264A16 16 0 1 0 368 264A16 16 0 1 0 400 264Z" fill="#fff" id="microphone-head" fill-rule="evenodd" />
+  <path d="M296 344H472V424A88 88 0 0 1 296 424Z" fill="#fff" id="microphone-body" />
+  <path d="M240 344H272V424A112 112 0 0 0 496 424V344H528V424A144 144 0 0 1 400 567.11V584H448A16 16 0 0 1 448 616H320A16 16 0 0 1 320 584H368V567.11A144 144 0 0 1 240 424Z" fill="#fff" id="microphone-cradle" />
+</svg>
