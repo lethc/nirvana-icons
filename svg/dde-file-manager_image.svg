@@ -2,7 +2,8 @@
   <title>Deepin File Manager</title>
   <defs>
     <linearGradient id="back-edge" gradientUnits="userSpaceOnUse" x1="0.00000" y1="39.00000" x2="0.00000" y2="339.00000">
-      <stop offset="0.00000" stop-color="#0961ff" />
+      <stop offset="0.00000" stop-color="#0266ff" />
+      <stop offset="0.57000" stop-color="#0063ff" />
       <stop offset="0.77000" stop-color="#005dfd" />
       <stop offset="1.00000" stop-color="#075afa" />
     </linearGradient>
