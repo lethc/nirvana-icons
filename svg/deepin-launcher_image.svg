@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Deepin Launcher</title>
+  <defs>
+    <linearGradient id="porcelain-rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="72.00000" x2="0.00000" y2="696.00000">
+      <stop offset="0.00000" stop-color="#ffffff" />
+      <stop offset="0.23397" stop-color="#e1eaf4" />
+      <stop offset="0.66987" stop-color="#c5d5e6" />
+      <stop offset="1.00000" stop-color="#91adc5" />
+    </linearGradient>
+    <linearGradient id="porcelain-face" gradientUnits="userSpaceOnUse" x1="0.00000" y1="78.00000" x2="0.00000" y2="690.00000">
+      <stop offset="0.00000" stop-color="#f7fafc" />
+      <stop offset="0.06863" stop-color="#ffffff" />
+      <stop offset="0.30556" stop-color="#f5f9fc" />
+      <stop offset="0.59150" stop-color="#edf4ff" />
+      <stop offset="0.84641" stop-color="#e5f0ff" />
+      <stop offset="0.89379" stop-color="#daeafa" />
+      <stop offset="0.94281" stop-color="#c9e0f1" />
+      <stop offset="1.00000" stop-color="#adc8e1" />
+    </linearGradient>
+    <linearGradient id="side-light" gradientUnits="userSpaceOnUse" x1="78.00000" y1="0.00000" x2="690.00000" y2="0.00000">
+      <stop offset="0.00000" stop-color="#a8bfd6" stop-opacity="0.47000" />
+      <stop offset="0.03571" stop-color="#a8bfd6" stop-opacity="0.37221" />
+      <stop offset="0.07143" stop-color="#a8bfd6" stop-opacity="0.18487" />
+      <stop offset="0.10714" stop-color="#a8bfd6" stop-opacity="0.05759" />
+      <stop offset="0.14286" stop-color="#a8bfd6" stop-opacity="0.01125" />
+      <stop offset="0.17857" stop-color="#a8bfd6" stop-opacity="0.00138" />
+      <stop offset="0.21429" stop-color="#a8bfd6" stop-opacity="0.00011" />
+      <stop offset="0.25000" stop-color="#a8bfd6" stop-opacity="0.00001" />
+      <stop offset="0.28571" stop-color="#a8bfd6" stop-opacity="0.00000" />
+      <stop offset="0.32143" stop-color="#a8bfd6" stop-opacity="0.00000" />
+      <stop offset="0.35714" stop-color="#a8bfd6" stop-opacity="0.00000" />
+      <stop offset="0.39286" stop-color="#a8bfd6" stop-opacity="0.00000" />
+      <stop offset="0.42857" stop-color="#a8bfd6" stop-opacity="0.00000" />
+      <stop offset="0.46429" stop-color="#a8bfd6" stop-opacity="0.00000" />
+      <stop offset="0.50000" stop-color="#a8bfd6" stop-opacity="0.00000" />
+      <stop offset="0.53571" stop-color="#a8bfd6" stop-opacity="0.00000" />
+      <stop offset="0.57143" stop-color="#a8bfd6" stop-opacity="0.00000" />
+      <stop offset="0.60714" stop-color="#a8bfd6" stop-opacity="0.00000" />
+      <stop offset="0.64286" stop-color="#a8bfd6" stop-opacity="0.00000" />
+      <stop offset="0.67857" stop-color="#a8bfd6" stop-opacity="0.00000" />
+      <stop offset="0.71429" stop-color="#a8bfd6" stop-opacity="0.00000" />
+      <stop offset="0.75000" stop-color="#a8bfd6" stop-opacity="0.00001" />
+      <stop offset="0.78571" stop-color="#a8bfd6" stop-opacity="0.00011" />
+      <stop offset="0.82143" stop-color="#a8bfd6" stop-opacity="0.00138" />
+      <stop offset="0.85714" stop-color="#a8bfd6" stop-opacity="0.01125" />
+      <stop offset="0.89286" stop-color="#a8bfd6" stop-opacity="0.05759" />
+      <stop offset="0.92857" stop-color="#a8bfd6" stop-opacity="0.18487" />
+      <stop offset="0.96429" stop-color="#a8bfd6" stop-opacity="0.37221" />
+      <stop offset="1.00000" stop-color="#a8bfd6" stop-opacity="0.47000" />
+    </linearGradient>
+    <linearGradient id="cell-0" gradientUnits="userSpaceOnUse" x1="192.00000" y1="294.00000" x2="300.00000" y2="186.00000">
+      <stop offset="0.00000" stop-color="#43c7af" />
+      <stop offset="1.00000" stop-color="#d5d84a" />
+    </linearGradient>
+    <linearGradient id="cell-0-edge" gradientUnits="userSpaceOnUse" x1="192.00000" y1="294.00000" x2="300.00000" y2="186.00000">
+      <stop offset="0.00000" stop-color="#349987" />
+      <stop offset="1.00000" stop-color="#a4a639" />
+    </linearGradient>
+    <linearGradient id="cell-1" gradientUnits="userSpaceOnUse" x1="313.63247" y1="240.00000" x2="390.00000" y2="316.36753">
+      <stop offset="0.00000" stop-color="#ff696e" />
+      <stop offset="1.00000" stop-color="#e333a3" />
+    </linearGradient>
+    <linearGradient id="cell-1-edge" gradientUnits="userSpaceOnUse" x1="313.63247" y1="240.00000" x2="390.00000" y2="316.36753">
+      <stop offset="0.00000" stop-color="#c45155" />
+      <stop offset="1.00000" stop-color="#af277e" />
+    </linearGradient>
+    <linearGradient id="cell-2" gradientUnits="userSpaceOnUse" x1="480.00000" y1="186.00000" x2="588.00000" y2="294.00000">
+      <stop offset="0.00000" stop-color="#ffc033" />
+      <stop offset="1.00000" stop-color="#ff426e" />
+    </linearGradient>
+    <linearGradient id="cell-2-edge" gradientUnits="userSpaceOnUse" x1="480.00000" y1="186.00000" x2="588.00000" y2="294.00000">
+      <stop offset="0.00000" stop-color="#c49427" />
+      <stop offset="1.00000" stop-color="#c43355" />
+    </linearGradient>
+    <linearGradient id="cell-3" gradientUnits="userSpaceOnUse" x1="192.00000" y1="330.00000" x2="300.00000" y2="438.00000">
+      <stop offset="0.00000" stop-color="#ffc033" />
+      <stop offset="1.00000" stop-color="#ff426e" />
+    </linearGradient>
+    <linearGradient id="cell-3-edge" gradientUnits="userSpaceOnUse" x1="192.00000" y1="330.00000" x2="300.00000" y2="438.00000">
+      <stop offset="0.00000" stop-color="#c49427" />
+      <stop offset="1.00000" stop-color="#c43355" />
+    </linearGradient>
+    <linearGradient id="cell-4" gradientUnits="userSpaceOnUse" x1="336.00000" y1="330.00000" x2="444.00000" y2="438.00000">
+      <stop offset="0.00000" stop-color="#593de5" />
+      <stop offset="1.00000" stop-color="#d31fb6" />
+    </linearGradient>
+    <linearGradient id="cell-4-edge" gradientUnits="userSpaceOnUse" x1="336.00000" y1="330.00000" x2="444.00000" y2="438.00000">
+      <stop offset="0.00000" stop-color="#452fb0" />
+      <stop offset="1.00000" stop-color="#a2188c" />
+    </linearGradient>
+    <linearGradient id="cell-5" gradientUnits="userSpaceOnUse" x1="480.00000" y1="330.00000" x2="588.00000" y2="438.00000">
+      <stop offset="0.00000" stop-color="#08a8de" />
+      <stop offset="1.00000" stop-color="#4162eb" />
+    </linearGradient>
+    <linearGradient id="cell-5-edge" gradientUnits="userSpaceOnUse" x1="480.00000" y1="330.00000" x2="588.00000" y2="438.00000">
+      <stop offset="0.00000" stop-color="#0681ab" />
+      <stop offset="1.00000" stop-color="#324bb5" />
+    </linearGradient>
+    <linearGradient id="cell-6" gradientUnits="userSpaceOnUse" x1="169.63247" y1="528.00000" x2="246.00000" y2="604.36753">
+      <stop offset="0.00000" stop-color="#00b1d6" />
+      <stop offset="1.00000" stop-color="#4659de" />
+    </linearGradient>
+    <linearGradient id="cell-6-edge" gradientUnits="userSpaceOnUse" x1="169.63247" y1="528.00000" x2="246.00000" y2="604.36753">
+      <stop offset="0.00000" stop-color="#0088a5" />
+      <stop offset="1.00000" stop-color="#3645ab" />
+    </linearGradient>
+    <linearGradient id="cell-7" gradientUnits="userSpaceOnUse" x1="336.00000" y1="582.00000" x2="444.00000" y2="474.00000">
+      <stop offset="0.00000" stop-color="#43c7af" />
+      <stop offset="1.00000" stop-color="#d5d84a" />
+    </linearGradient>
+    <linearGradient id="cell-7-edge" gradientUnits="userSpaceOnUse" x1="336.00000" y1="582.00000" x2="444.00000" y2="474.00000">
+      <stop offset="0.00000" stop-color="#349987" />
+      <stop offset="1.00000" stop-color="#a4a639" />
+    </linearGradient>
+    <linearGradient id="cell-8" gradientUnits="userSpaceOnUse" x1="480.00000" y1="474.00000" x2="588.00000" y2="582.00000">
+      <stop offset="0.00000" stop-color="#fa6a6d" />
+      <stop offset="1.00000" stop-color="#ee269f" />
+    </linearGradient>
+    <linearGradient id="cell-8-edge" gradientUnits="userSpaceOnUse" x1="480.00000" y1="474.00000" x2="588.00000" y2="582.00000">
+      <stop offset="0.00000" stop-color="#c05254" />
+      <stop offset="1.00000" stop-color="#b71d7a" />
+    </linearGradient>
+  </defs>
+  <path d="M180 72H588C652.8 72 696 115.2 696 180V588C696 652.8 652.8 696 588 696H180C115.2 696 72 652.8 72 588V180C72 115.2 115.2 72 180 72Z" fill="url(#porcelain-rim)" />
+  <path d="M180 78H588C649.2 78 690 118.80000000000001 690 180V588C690 649.2 649.2 690 588 690H180C118.80000000000001 690 78 649.2 78 588V180C78 118.80000000000001 118.80000000000001 78 180 78Z" fill="url(#porcelain-face)" />
+  <path d="M180 78H588C649.2 78 690 118.80000000000001 690 180V588C690 649.2 649.2 690 588 690H180C118.80000000000001 690 78 649.2 78 588V180C78 118.80000000000001 118.80000000000001 78 180 78Z" fill="url(#side-light)" />
+  <path d="M215 186H277C290.8 186 300 195.2 300 209V271C300 284.8 290.8 294 277 294H215C201.2 294 192 284.8 192 271V209C192 195.2 201.2 186 215 186Z" fill="url(#cell-0-edge)" />
+  <path d="M215 192H277C287.2 192 294 198.8 294 209V271C294 281.2 287.2 288 277 288H215C204.8 288 198 281.2 198 271V209C198 198.8 204.8 192 215 192Z" fill="url(#cell-0)" />
+  <rect x="344.0" y="194.0" width="92" height="92" rx="18" fill="url(#cell-1-edge)" transform="rotate(45 390 240)" />
+  <rect x="350.0" y="200.0" width="80" height="80" rx="12" fill="url(#cell-1)" transform="rotate(45 390 240)" />
+  <path d="M503 186H565C578.8 186 588 195.2 588 209V271C588 284.8 578.8 294 565 294H503C489.2 294 480 284.8 480 271V209C480 195.2 489.2 186 503 186Z" fill="url(#cell-2-edge)" />
+  <path d="M503 192H565C575.2 192 582 198.8 582 209V271C582 281.2 575.2 288 565 288H503C492.8 288 486 281.2 486 271V209C486 198.8 492.8 192 503 192Z" fill="url(#cell-2)" />
+  <path d="M215 330H277C290.8 330 300 339.2 300 353V415C300 428.8 290.8 438 277 438H215C201.2 438 192 428.8 192 415V353C192 339.2 201.2 330 215 330Z" fill="url(#cell-3-edge)" />
+  <path d="M215 336H277C287.2 336 294 342.8 294 353V415C294 425.2 287.2 432 277 432H215C204.8 432 198 425.2 198 415V353C198 342.8 204.8 336 215 336Z" fill="url(#cell-3)" />
+  <path d="M359 330H421C434.8 330 444 339.2 444 353V415C444 428.8 434.8 438 421 438H359C345.2 438 336 428.8 336 415V353C336 339.2 345.2 330 359 330Z" fill="url(#cell-4-edge)" />
+  <path d="M359 336H421C431.2 336 438 342.8 438 353V415C438 425.2 431.2 432 421 432H359C348.8 432 342 425.2 342 415V353C342 342.8 348.8 336 359 336Z" fill="url(#cell-4)" />
+  <circle cx="534" cy="384" r="54" fill="url(#cell-5-edge)" />
+  <circle cx="534" cy="384" r="48" fill="url(#cell-5)" />
+  <rect x="200.0" y="482.0" width="92" height="92" rx="18" fill="url(#cell-6-edge)" transform="rotate(45 246 528)" />
+  <rect x="206.0" y="488.0" width="80" height="80" rx="12" fill="url(#cell-6)" transform="rotate(45 246 528)" />
+  <path d="M359 474H421C434.8 474 444 483.2 444 497V559C444 572.8 434.8 582 421 582H359C345.2 582 336 572.8 336 559V497C336 483.2 345.2 474 359 474Z" fill="url(#cell-7-edge)" />
+  <path d="M359 480H421C431.2 480 438 486.8 438 497V559C438 569.2 431.2 576 421 576H359C348.8 576 342 569.2 342 559V497C342 486.8 348.8 480 359 480Z" fill="url(#cell-7)" />
+  <path d="M503 474H565C578.8 474 588 483.2 588 497V559C588 572.8 578.8 582 565 582H503C489.2 582 480 572.8 480 559V497C480 483.2 489.2 474 503 474Z" fill="url(#cell-8-edge)" />
+  <path d="M503 480H565C575.2 480 582 486.8 582 497V559C582 569.2 575.2 576 565 576H503C492.8 576 486 569.2 486 559V497C486 486.8 492.8 480 503 480Z" fill="url(#cell-8)" />
+</svg>

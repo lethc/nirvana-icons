@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Deepin Log Viewer</title>
+  <defs>
+    <linearGradient id="frame-bevel" gradientUnits="userSpaceOnUse" x1="0.00000" y1="78.00000" x2="0.00000" y2="666.00000">
+      <stop offset="0.00000" stop-color="#676767" />
+      <stop offset="0.48810" stop-color="#4c4c4c" />
+      <stop offset="0.86224" stop-color="#323232" />
+      <stop offset="1.00000" stop-color="#181818" />
+    </linearGradient>
+    <linearGradient id="frame" gradientUnits="userSpaceOnUse" x1="0.00000" y1="84.00000" x2="0.00000" y2="660.00000">
+      <stop offset="0.00000" stop-color="#3b3b3b" />
+      <stop offset="0.60069" stop-color="#363636" />
+      <stop offset="1.00000" stop-color="#242424" />
+    </linearGradient>
+    <linearGradient id="screen" gradientUnits="userSpaceOnUse" x1="85.00000" y1="112.00000" x2="674.00000" y2="625.00000">
+      <stop offset="0.00000" stop-color="#9e52d0" />
+      <stop offset="0.12500" stop-color="#9b57de" />
+      <stop offset="0.25000" stop-color="#8958d3" />
+      <stop offset="0.37500" stop-color="#785acb" />
+      <stop offset="0.50000" stop-color="#6a5bc5" />
+      <stop offset="0.62500" stop-color="#5e5dc0" />
+      <stop offset="0.75000" stop-color="#525fbc" />
+      <stop offset="0.87500" stop-color="#4161b5" />
+      <stop offset="1.00000" stop-color="#3063ae" />
+    </linearGradient>
+    <linearGradient id="panels" gradientUnits="userSpaceOnUse" x1="0.00000" y1="138.00000" x2="0.00000" y2="444.00000">
+      <stop offset="0.00000" stop-color="#e3c8ff" stop-opacity="0.28000" />
+      <stop offset="0.58000" stop-color="#e3c8ff" stop-opacity="0.13000" />
+      <stop offset="1.00000" stop-color="#e3c8ff" stop-opacity="0.02500" />
+    </linearGradient>
+    <linearGradient id="binary-ink" gradientUnits="userSpaceOnUse" x1="0.00000" y1="132.00000" x2="0.00000" y2="410.00000">
+      <stop offset="0.00000" stop-color="#e6d9ff" stop-opacity="0.44000" />
+      <stop offset="0.29000" stop-color="#e6d9ff" stop-opacity="0.33000" />
+      <stop offset="0.52000" stop-color="#e6d9ff" stop-opacity="0.20000" />
+      <stop offset="0.75000" stop-color="#e6d9ff" stop-opacity="0.09000" />
+      <stop offset="1.00000" stop-color="#e6d9ff" stop-opacity="0.00000" />
+    </linearGradient>
+    <linearGradient id="dock" gradientUnits="userSpaceOnUse" x1="198.00000" y1="0.00000" x2="529.00000" y2="0.00000">
+      <stop offset="0.00000" stop-color="#dcd4ed" stop-opacity="0.51000" />
+      <stop offset="0.55000" stop-color="#d9ceef" stop-opacity="0.47000" />
+      <stop offset="1.00000" stop-color="#8c91d0" stop-opacity="0.30000" />
+    </linearGradient>
+    <linearGradient id="clock-bezel" gradientUnits="userSpaceOnUse" x1="0.00000" y1="437.00000" x2="0.00000" y2="718.00000">
+      <stop offset="0.00000" stop-color="#a5cbff" />
+      <stop offset="0.38790" stop-color="#74aefa" />
+      <stop offset="0.76157" stop-color="#469bf6" />
+      <stop offset="1.00000" stop-color="#197ce7" />
+    </linearGradient>
+  </defs>
+  <path d="M120 78H648C691.2 78 720 106.80000000000001 720 150V594C720 637.2 691.2 666 648 666H120C76.80000000000001 666 48 637.2 48 594V150C48 106.80000000000001 76.80000000000001 78 120 78Z" fill="url(#frame-bevel)" />
+  <path d="M120 84H648C687.6 84 714 110.4 714 150V594C714 633.6 687.6 660 648 660H120C80.4 660 54 633.6 54 594V150C54 110.4 80.4 84 120 84Z" fill="url(#frame)" />
+  <path d="M120 96H648C680.4 96 702 117.6 702 150V594C702 626.4 680.4 648 648 648H120C87.6 648 66 626.4 66 594V150C66 117.6 87.6 96 120 96Z" fill="url(#screen)" />
+  <path d="M138 138H232Q234 138 234 140V442Q234 444 232 444H138C123 444 114 435 114 420V162C114 147 123 138 138 138Z" fill="url(#panels)" />
+  <rect x="252" y="138" width="90" height="30" rx="2" fill="url(#panels)" />
+  <rect x="252" y="198" width="90" height="246" rx="2" fill="url(#panels)" />
+  <path d="M447 132A33 33 0 0 1 480 165v18a33 33 0 0 1-66 0v-18A33 33 0 0 1 447 132ZM447 156a9 9 0 0 1 9 9v12a9 9 0 0 1-18 0v-12a9 9 0 0 1 9-9Z" fill="url(#binary-ink)" fill-rule="evenodd" />
+  <path d="M603 132A33 33 0 0 1 636 165v18a33 33 0 0 1-66 0v-18A33 33 0 0 1 603 132ZM603 156a9 9 0 0 1 9 9v12a9 9 0 0 1-18 0v-12a9 9 0 0 1 9-9Z" fill="url(#binary-ink)" fill-rule="evenodd" />
+  <path d="M507 246A33 33 0 0 1 540 279v18a33 33 0 0 1-66 0v-18A33 33 0 0 1 507 246ZM507 270a9 9 0 0 1 9 9v12a9 9 0 0 1-18 0v-12a9 9 0 0 1 9-9Z" fill="url(#binary-ink)" fill-rule="evenodd" />
+  <path d="M603 246A33 33 0 0 1 636 279v18a33 33 0 0 1-66 0v-18A33 33 0 0 1 603 246ZM603 270a9 9 0 0 1 9 9v12a9 9 0 0 1-18 0v-12a9 9 0 0 1 9-9Z" fill="url(#binary-ink)" fill-rule="evenodd" />
+  <path d="M387 354A33 33 0 0 1 420 387v18a33 33 0 0 1-66 0v-18A33 33 0 0 1 387 354ZM387 378a9 9 0 0 1 9 9v12a9 9 0 0 1-18 0v-12a9 9 0 0 1 9-9Z" fill="url(#binary-ink)" fill-rule="evenodd" />
+  <path d="M483 354A33 33 0 0 1 516 387v18a33 33 0 0 1-66 0v-18A33 33 0 0 1 483 354ZM483 378a9 9 0 0 1 9 9v12a9 9 0 0 1-18 0v-12a9 9 0 0 1 9-9Z" fill="url(#binary-ink)" fill-rule="evenodd" />
+  <path d="M579 354A33 33 0 0 1 612 387v18a33 33 0 0 1-66 0v-18A33 33 0 0 1 579 354ZM579 378a9 9 0 0 1 9 9v12a9 9 0 0 1-18 0v-12a9 9 0 0 1 9-9Z" fill="url(#binary-ink)" fill-rule="evenodd" />
+  <rect x="354" y="132" width="30" height="84" rx="15" fill="url(#binary-ink)" />
+  <rect x="510" y="132" width="30" height="84" rx="15" fill="url(#binary-ink)" />
+  <rect x="414" y="246" width="30" height="84" rx="15" fill="url(#binary-ink)" />
+  <path d="M354 246C374 246 390 261 390 282V294C390 315 374 330 354 330V306H357Q366 306 366 296V286Q366 276 357 276H354Z" fill="url(#binary-ink)" />
+  <rect x="198" y="558" width="330" height="66" rx="16" fill="url(#dock)" />
+  <rect x="216" y="576" width="60" height="30" rx="8" fill="#8e83bb" />
+  <rect x="306" y="576" width="30" height="30" rx="8" fill="#76ffab" />
+  <rect x="354" y="576" width="30" height="30" rx="8" fill="#ffb556" />
+  <circle cx="411" cy="591" r="15" fill="#492ac4" />
+  <rect x="444" y="576" width="30" height="30" rx="8" fill="#ff796e" />
+  <circle cx="590.4" cy="577.6" r="140.4" fill="url(#clock-bezel)" />
+  <circle cx="590.4" cy="577.6" r="124.4" fill="#fefefe" />
+  <path d="M585.6999999999999 453.2888A124.4 124.4 0 0 1 595.1 453.2888V477.6H585.6999999999999Z" fill="#92a7fa" transform="rotate(0 590.4 577.6)" />
+  <path d="M585.6999999999999 453.2888A124.4 124.4 0 0 1 595.1 453.2888V477.6H585.6999999999999Z" fill="#92a7fa" transform="rotate(30 590.4 577.6)" />
+  <path d="M585.6999999999999 453.2888A124.4 124.4 0 0 1 595.1 453.2888V477.6H585.6999999999999Z" fill="#92a7fa" transform="rotate(60 590.4 577.6)" />
+  <path d="M585.6999999999999 453.2888A124.4 124.4 0 0 1 595.1 453.2888V477.6H585.6999999999999Z" fill="#92a7fa" transform="rotate(90 590.4 577.6)" />
+  <path d="M585.6999999999999 453.2888A124.4 124.4 0 0 1 595.1 453.2888V477.6H585.6999999999999Z" fill="#92a7fa" transform="rotate(120 590.4 577.6)" />
+  <path d="M585.6999999999999 453.2888A124.4 124.4 0 0 1 595.1 453.2888V477.6H585.6999999999999Z" fill="#92a7fa" transform="rotate(150 590.4 577.6)" />
+  <path d="M585.6999999999999 453.2888A124.4 124.4 0 0 1 595.1 453.2888V477.6H585.6999999999999Z" fill="#92a7fa" transform="rotate(180 590.4 577.6)" />
+  <path d="M585.6999999999999 453.2888A124.4 124.4 0 0 1 595.1 453.2888V477.6H585.6999999999999Z" fill="#92a7fa" transform="rotate(210 590.4 577.6)" />
+  <path d="M585.6999999999999 453.2888A124.4 124.4 0 0 1 595.1 453.2888V477.6H585.6999999999999Z" fill="#92a7fa" transform="rotate(240 590.4 577.6)" />
+  <path d="M585.6999999999999 453.2888A124.4 124.4 0 0 1 595.1 453.2888V477.6H585.6999999999999Z" fill="#92a7fa" transform="rotate(270 590.4 577.6)" />
+  <path d="M585.6999999999999 453.2888A124.4 124.4 0 0 1 595.1 453.2888V477.6H585.6999999999999Z" fill="#92a7fa" transform="rotate(300 590.4 577.6)" />
+  <path d="M585.6999999999999 453.2888A124.4 124.4 0 0 1 595.1 453.2888V477.6H585.6999999999999Z" fill="#92a7fa" transform="rotate(330 590.4 577.6)" />
+  <path d="M561 551L578 589H640" fill="none" stroke="#e7e7e7" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M583 579H645" fill="none" stroke="#fe6c6b" stroke-width="18" stroke-linecap="round" />
+  <path d="M568 537L586 577" fill="none" stroke="#808181" stroke-width="24" stroke-linecap="round" />
+  <circle cx="585" cy="575.5" r="13.5" fill="#4b4c4c" />
+</svg>

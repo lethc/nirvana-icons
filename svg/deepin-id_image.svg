@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Deepin ID</title>
+  <defs>
+    <linearGradient id="identity-rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="36.00000" x2="0.00000" y2="732.00000">
+      <stop offset="0.00000" stop-color="#69c8ff" />
+      <stop offset="0.31897" stop-color="#4394e9" />
+      <stop offset="0.63793" stop-color="#3467c1" />
+      <stop offset="1.00000" stop-color="#172890" />
+    </linearGradient>
+    <linearGradient id="identity-blue" gradientUnits="userSpaceOnUse" x1="0.00000" y1="42.00000" x2="0.00000" y2="726.00000">
+      <stop offset="0.00000" stop-color="#009cff" />
+      <stop offset="0.11404" stop-color="#0592fd" />
+      <stop offset="0.36257" stop-color="#0e7ff6" />
+      <stop offset="0.61404" stop-color="#1a66ef" />
+      <stop offset="0.78947" stop-color="#2053e8" />
+      <stop offset="0.88889" stop-color="#264ae7" />
+      <stop offset="0.96199" stop-color="#2944e3" />
+      <stop offset="1.00000" stop-color="#263ccc" />
+    </linearGradient>
+    <radialGradient id="blue-perimeter" gradientUnits="userSpaceOnUse" cx="384.00000" cy="338.00000" r="420.00000">
+      <stop offset="0.00000" stop-color="#092c7f" stop-opacity="0.00000" />
+      <stop offset="0.72000" stop-color="#092c7f" stop-opacity="0.00000" />
+      <stop offset="0.89000" stop-color="#092c7f" stop-opacity="0.12000" />
+      <stop offset="1.00000" stop-color="#092c7f" stop-opacity="0.17000" />
+    </radialGradient>
+    <linearGradient id="cloud" gradientUnits="userSpaceOnUse" x1="0.00000" y1="210.00000" x2="0.00000" y2="510.00000">
+      <stop offset="0.00000" stop-color="#f9ffff" />
+      <stop offset="0.23333" stop-color="#eaf7ff" />
+      <stop offset="0.63333" stop-color="#dbf3ff" />
+      <stop offset="1.00000" stop-color="#caedff" />
+    </linearGradient>
+    <linearGradient id="emblem-ice" gradientUnits="userSpaceOnUse" x1="0.00000" y1="216.00000" x2="0.00000" y2="510.00000">
+      <stop offset="0.00000" stop-color="#d3edff" />
+      <stop offset="0.34014" stop-color="#b7defc" />
+      <stop offset="0.72789" stop-color="#a5d1f6" />
+      <stop offset="1.00000" stop-color="#8ec3ee" />
+    </linearGradient>
+  </defs>
+  <circle cx="384" cy="384" r="348" fill="url(#identity-rim)" />
+  <circle cx="384" cy="384" r="342" fill="url(#identity-blue)" />
+  <circle cx="384" cy="384" r="342" fill="url(#blue-perimeter)" />
+  <path d="M234 510C178 510 132 466 132 414C132 371 160 333 206 319C208.88000 307.96000 213.66080 297.61120 219.96915 288.25773C239.94560 258.63840 275.24000 239.00000 314.00000 239.00000Q326.42000 239.00000 337.67360 241.33280Q347.26000 243.32000 356.00000 247.00000C380 223 411 210 443 210C455.24000 210.00000 467.09120 211.65240 478.31449 214.74142C507.96891 222.90328 533.23966 241.09465 549.71603 265.33512C561.64720 282.88856 568.96680 303.61400 570.00000 326.00000C609 340 636 374 636 415C636 467 592 510 536 510Z" fill="url(#cloud)" />
+  <path d="M219.96915 288.25773C239.94560 258.63840 275.24000 239.00000 314.00000 239.00000Q326.42000 239.00000 337.67360 241.33280C321 294 314 357 324 401C333 443 356 457 386 446C428 430 452 376 447 295L456 298C473 370 467 429 431 460C396 490 347 483 302 447C258 412 233 350 219.96915 288.25773Z" fill="url(#emblem-ice)" />
+  <path d="M478.31449 214.74142C507.96891 222.90328 533.23966 241.09465 549.71603 265.33512C503 268 452 280 414 300C394 311 386 319 386 331C384 353 373 375 359 388C350 397 360 408 370 402C391 389 405 348 411 315C419 309 429 305 436 303C436 351 424 391 402 417C387 434 370 438 360 426C339 403 351 365 366 338C384 302 426 262 478.31449 214.74142Z" fill="url(#emblem-ice)" />
+  <path d="M463 295C526 360 555 429 515 510H421C504 467 517 404 463 295Z" fill="url(#emblem-ice)" />
+</svg>
