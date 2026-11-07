@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Deepin Reader</title>
+  <defs>
+    <linearGradient id="bottom-sheets" gradientUnits="userSpaceOnUse" x1="0.00000" y1="84.00000" x2="0.00000" y2="696.00000">
+      <stop offset="0.00000" stop-color="#fdfbfc" />
+      <stop offset="0.90000" stop-color="#d7d7d7" />
+      <stop offset="0.97600" stop-color="#d5d5d5" />
+      <stop offset="1.00000" stop-color="#e3e3e3" />
+    </linearGradient>
+    <linearGradient id="middle-sheets" gradientUnits="userSpaceOnUse" x1="0.00000" y1="84.00000" x2="0.00000" y2="678.00000">
+      <stop offset="0.00000" stop-color="#fdfbfc" />
+      <stop offset="0.92000" stop-color="#efeded" />
+      <stop offset="1.00000" stop-color="#e3e3e3" />
+    </linearGradient>
+    <linearGradient id="top-sheet" gradientUnits="userSpaceOnUse" x1="0.00000" y1="84.00000" x2="0.00000" y2="666.00000">
+      <stop offset="0.00000" stop-color="#fffdfd" />
+      <stop offset="0.60000" stop-color="#f5f1f1" />
+      <stop offset="1.00000" stop-color="#f1eeee" />
+    </linearGradient>
+    <linearGradient id="bookmark-edge" gradientUnits="userSpaceOnUse" x1="0.00000" y1="648.00000" x2="0.00000" y2="720.00000">
+      <stop offset="0.00000" stop-color="#db7339" />
+      <stop offset="0.57000" stop-color="#f0a03b" />
+      <stop offset="1.00000" stop-color="#bd8c2d" />
+    </linearGradient>
+    <linearGradient id="bookmark-face" gradientUnits="userSpaceOnUse" x1="0.00000" y1="648.00000" x2="0.00000" y2="703.00000">
+      <stop offset="0.00000" stop-color="#dc773d" />
+      <stop offset="0.40000" stop-color="#f7943f" />
+      <stop offset="1.00000" stop-color="#ffac43" />
+    </linearGradient>
+    <linearGradient id="print" gradientUnits="userSpaceOnUse" x1="0.00000" y1="216.00000" x2="0.00000" y2="528.00000">
+      <stop offset="0.00000" stop-color="#efedee" />
+      <stop offset="1.00000" stop-color="#e0dede" />
+    </linearGradient>
+    <radialGradient id="fold-shadow" gradientUnits="userSpaceOnUse" cx="0.00000" cy="0.00000" r="1.00000">
+      <stop offset="0.00000" stop-color="#655d66" stop-opacity="0.30000" />
+      <stop offset="0.55000" stop-color="#655d66" stop-opacity="0.15000" />
+      <stop offset="1.00000" stop-color="#655d66" stop-opacity="0.00000" />
+    </radialGradient>
+    <linearGradient id="cover-edge" gradientUnits="userSpaceOnUse" x1="0.00000" y1="84.00000" x2="0.00000" y2="648.00000">
+      <stop offset="0.00000" stop-color="#ea8b83" />
+      <stop offset="0.44000" stop-color="#bb2d49" />
+      <stop offset="1.00000" stop-color="#8c1646" />
+    </linearGradient>
+    <linearGradient id="cover" gradientUnits="userSpaceOnUse" x1="0.00000" y1="90.00000" x2="0.00000" y2="642.00000">
+      <stop offset="0.00000" stop-color="#f65349" />
+      <stop offset="0.24000" stop-color="#f04b51" />
+      <stop offset="0.54000" stop-color="#d93652" />
+      <stop offset="1.00000" stop-color="#be1055" />
+    </linearGradient>
+    <linearGradient id="spine" gradientUnits="userSpaceOnUse" x1="0.00000" y1="90.00000" x2="0.00000" y2="642.00000">
+      <stop offset="0.00000" stop-color="#da4c42" />
+      <stop offset="0.56000" stop-color="#c02a49" />
+      <stop offset="1.00000" stop-color="#ae1249" />
+    </linearGradient>
+    <linearGradient id="curl-cover-contact" gradientUnits="userSpaceOnUse" x1="236.00000" y1="0.00000" x2="266.00000" y2="0.00000">
+      <stop offset="0.00000" stop-color="#5d1746" stop-opacity="0.00000" />
+      <stop offset="0.64000" stop-color="#5d1746" stop-opacity="0.08000" />
+      <stop offset="1.00000" stop-color="#5d1746" stop-opacity="0.20000" />
+    </linearGradient>
+    <radialGradient id="curl-contact-base" gradientUnits="userSpaceOnUse" cx="0.00000" cy="0.00000" r="1.00000">
+      <stop offset="0.00000" stop-color="#38304c" stop-opacity="0.20000" />
+      <stop offset="0.65000" stop-color="#38304c" stop-opacity="0.14000" />
+      <stop offset="0.80000" stop-color="#38304c" stop-opacity="0.05000" />
+      <stop offset="1.00000" stop-color="#38304c" stop-opacity="0.00000" />
+    </radialGradient>
+    <linearGradient id="turned-paper" gradientUnits="userSpaceOnUse" x1="264.00000" y1="0.00000" x2="443.00000" y2="0.00000">
+      <stop offset="0.00000" stop-color="#fff" />
+      <stop offset="0.29000" stop-color="#fbfbfb" />
+      <stop offset="0.68000" stop-color="#efefef" />
+      <stop offset="1.00000" stop-color="#e5e5e5" />
+    </linearGradient>
+  </defs>
+  <path d="M172 84H594C662 84 696 124 696 184V594C696 662 662 696 594 696H172C105 696 72 662 72 594V184C72 118 111 84 172 84Z" fill="url(#bottom-sheets)" />
+  <path d="M172 84H594C662 84 696 124 696 184V576C696 644 662 678 594 678H172C105 678 72 644 72 576V184C72 118 111 84 172 84Z" fill="url(#middle-sheets)" />
+  <path d="M172 84H594C662 84 696 124 696 184V564C696 632 662 666 594 666H172C105 666 72 632 72 564V184C72 118 111 84 172 84Z" fill="url(#top-sheet)" />
+  <path d="M204 638H294V715Q294 722 287 720L249 710 211 720Q204 722 204 715Z" fill="url(#bookmark-edge)" />
+  <path d="M204 643H294V703L249 692 204 704Z" fill="url(#bookmark-face)" />
+  <rect x="430" y="216" width="194" height="132" rx="6" fill="url(#print)" />
+  <rect x="430" y="378" width="188" height="30" rx="6" fill="url(#print)" />
+  <rect x="444" y="438" width="72" height="30" rx="6" fill="url(#print)" />
+  <rect x="546" y="438" width="72" height="30" rx="6" fill="url(#print)" />
+  <rect x="474" y="498" width="150" height="30" rx="6" fill="url(#print)" />
+  <g transform="translate(433 357) scale(53 277)">
+    <circle cx="0" cy="0" r="1" fill="url(#fold-shadow)" />
+  </g>
+  <path d="M264 84H169C115 84 72 130 72 184V548C72 601 112 648 168 648H325C390 648 443 617 443 574C443 548 417 538 364 531L311 523C281 518 264 506 264 484Z" fill="url(#cover-edge)" />
+  <path d="M264 90H169C118 90 78 132 78 184V548C78 599 115 642 168 642H325C388 642 437 614 437 575C437 550 416 541 364 534L311 526C280 521 263 508 263 484Z" fill="url(#cover)" />
+  <path d="M162 90C113 94 78 135 78 184V548C78 596 114 639 162 642Z" fill="url(#spine)" />
+  <path d="M236 90H264V484C264 503 276 514 300 521C260 521 236 510 236 484Z" fill="url(#curl-cover-contact)" />
+  <g transform="translate(334 521) scale(106 33)">
+    <circle cx="0" cy="0" r="1" fill="url(#curl-contact-base)" />
+  </g>
+  <path d="M284 50C348 46 393 50 426 82C437 94 443 108 443 120V574C443 546 413 538 364 531L311 523C281 518 264 506 264 484V67Q264 51 284 50Z" fill="url(#turned-paper)" />
+</svg>
