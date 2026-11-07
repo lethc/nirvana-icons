@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Deepin License Activator</title>
+  <defs>
+    <linearGradient id="blue-rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="36.00000" x2="0.00000" y2="732.00000">
+      <stop offset="0.00000" stop-color="#4ca7e7" />
+      <stop offset="0.35057" stop-color="#3a7ac5" />
+      <stop offset="0.66092" stop-color="#22599e" />
+      <stop offset="1.00000" stop-color="#0a2869" />
+    </linearGradient>
+    <linearGradient id="blue-face" gradientUnits="userSpaceOnUse" x1="0.00000" y1="42.00000" x2="0.00000" y2="726.00000">
+      <stop offset="0.00000" stop-color="#1293ee" />
+      <stop offset="0.14327" stop-color="#138ced" />
+      <stop offset="0.50292" stop-color="#146de8" />
+      <stop offset="0.82895" stop-color="#1552e2" />
+      <stop offset="0.94298" stop-color="#1244cd" />
+      <stop offset="1.00000" stop-color="#0c369f" />
+    </linearGradient>
+    <radialGradient id="spherical-shade" gradientUnits="userSpaceOnUse" cx="384.00000" cy="341.00000" r="408.00000">
+      <stop offset="0.00000" stop-color="#061c57" stop-opacity="0.00000" />
+      <stop offset="0.68000" stop-color="#061c57" stop-opacity="0.00000" />
+      <stop offset="0.82000" stop-color="#061c57" stop-opacity="0.04000" />
+      <stop offset="0.94000" stop-color="#061c57" stop-opacity="0.20000" />
+      <stop offset="1.00000" stop-color="#061c57" stop-opacity="0.30000" />
+    </radialGradient>
+  </defs>
+  <circle cx="384" cy="384" r="348" fill="url(#blue-rim)" />
+  <circle cx="384" cy="384" r="342" fill="url(#blue-face)" />
+  <circle cx="384" cy="384" r="342" fill="url(#spherical-shade)" />
+  <path d="M222 216A30 30 0 0 1 252 246V402A132 132 0 0 0 516 402V246A30 30 0 0 1 576 246V402A192 192 0 0 1 192 402V246A30 30 0 0 1 222 216Z" fill="#fefefe" />
+</svg>

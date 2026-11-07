@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Deepin Movie</title>
+  <defs>
+    <linearGradient id="frame" gradientUnits="userSpaceOnUse" x1="0.00000" y1="78.00000" x2="0.00000" y2="690.00000">
+      <stop offset="0.00000" stop-color="#868689" />
+      <stop offset="0.27288" stop-color="#68696b" />
+      <stop offset="0.66503" stop-color="#4a4d52" />
+      <stop offset="1.00000" stop-color="#292b35" />
+    </linearGradient>
+    <linearGradient id="graphite" gradientUnits="userSpaceOnUse" x1="0.00000" y1="84.00000" x2="0.00000" y2="684.00000">
+      <stop offset="0.00000" stop-color="#646667" />
+      <stop offset="0.08500" stop-color="#646464" />
+      <stop offset="0.31667" stop-color="#5a5a5a" />
+      <stop offset="0.59833" stop-color="#4d4d4d" />
+      <stop offset="0.84667" stop-color="#434343" />
+      <stop offset="0.92667" stop-color="#3c3e42" />
+      <stop offset="1.00000" stop-color="#333944" />
+    </linearGradient>
+    <linearGradient id="side-light" gradientUnits="userSpaceOnUse" x1="72.00000" y1="0.00000" x2="696.00000" y2="0.00000">
+      <stop offset="0.00000" stop-color="#536578" stop-opacity="0.25000" />
+      <stop offset="0.03571" stop-color="#536578" stop-opacity="0.14966" />
+      <stop offset="0.07143" stop-color="#536578" stop-opacity="0.03211" />
+      <stop offset="0.10714" stop-color="#536578" stop-opacity="0.00247" />
+      <stop offset="0.14286" stop-color="#536578" stop-opacity="0.00007" />
+      <stop offset="0.17857" stop-color="#536578" stop-opacity="0.00000" />
+      <stop offset="0.21429" stop-color="#536578" stop-opacity="0.00000" />
+      <stop offset="0.25000" stop-color="#536578" stop-opacity="0.00000" />
+      <stop offset="0.28571" stop-color="#536578" stop-opacity="0.00000" />
+      <stop offset="0.32143" stop-color="#536578" stop-opacity="0.00000" />
+      <stop offset="0.35714" stop-color="#536578" stop-opacity="0.00000" />
+      <stop offset="0.39286" stop-color="#536578" stop-opacity="0.00000" />
+      <stop offset="0.42857" stop-color="#536578" stop-opacity="0.00000" />
+      <stop offset="0.46429" stop-color="#536578" stop-opacity="0.00000" />
+      <stop offset="0.50000" stop-color="#536578" stop-opacity="0.00000" />
+      <stop offset="0.53571" stop-color="#536578" stop-opacity="0.00000" />
+      <stop offset="0.57143" stop-color="#536578" stop-opacity="0.00000" />
+      <stop offset="0.60714" stop-color="#536578" stop-opacity="0.00000" />
+      <stop offset="0.64286" stop-color="#536578" stop-opacity="0.00000" />
+      <stop offset="0.67857" stop-color="#536578" stop-opacity="0.00000" />
+      <stop offset="0.71429" stop-color="#536578" stop-opacity="0.00000" />
+      <stop offset="0.75000" stop-color="#536578" stop-opacity="0.00000" />
+      <stop offset="0.78571" stop-color="#536578" stop-opacity="0.00000" />
+      <stop offset="0.82143" stop-color="#536578" stop-opacity="0.00000" />
+      <stop offset="0.85714" stop-color="#536578" stop-opacity="0.00007" />
+      <stop offset="0.89286" stop-color="#536578" stop-opacity="0.00247" />
+      <stop offset="0.92857" stop-color="#536578" stop-opacity="0.03211" />
+      <stop offset="0.96429" stop-color="#536578" stop-opacity="0.14966" />
+      <stop offset="1.00000" stop-color="#536578" stop-opacity="0.25000" />
+    </linearGradient>
+    <linearGradient id="film-120" gradientUnits="userSpaceOnUse" x1="0.00000" y1="120.00000" x2="0.00000" y2="210.00000">
+      <stop offset="0.00000" stop-color="#757575" />
+      <stop offset="1.00000" stop-color="#707070" />
+    </linearGradient>
+    <linearGradient id="film-264" gradientUnits="userSpaceOnUse" x1="0.00000" y1="264.00000" x2="0.00000" y2="354.00000">
+      <stop offset="0.00000" stop-color="#6c6c6c" />
+      <stop offset="1.00000" stop-color="#626262" />
+    </linearGradient>
+    <linearGradient id="film-408" gradientUnits="userSpaceOnUse" x1="0.00000" y1="408.00000" x2="0.00000" y2="498.00000">
+      <stop offset="0.00000" stop-color="#626262" />
+      <stop offset="1.00000" stop-color="#5a5a5a" />
+    </linearGradient>
+    <linearGradient id="film-558" gradientUnits="userSpaceOnUse" x1="0.00000" y1="558.00000" x2="0.00000" y2="648.00000">
+      <stop offset="0.00000" stop-color="#5a5a5a" />
+      <stop offset="1.00000" stop-color="#50525a" />
+    </linearGradient>
+    <linearGradient id="play-three-tones" gradientUnits="userSpaceOnUse" x1="240.00000" y1="384.00000" x2="546.00000" y2="384.00000">
+      <stop offset="0.00000" stop-color="#ffffff" />
+      <stop offset="0.33333" stop-color="#ffffff" />
+      <stop offset="0.33333" stop-color="#cbcbcb" />
+      <stop offset="0.62745" stop-color="#cbcbcb" />
+      <stop offset="0.62745" stop-color="#a8a8a8" />
+      <stop offset="1.00000" stop-color="#a8a8a8" />
+    </linearGradient>
+  </defs>
+  <path d="M174 78H594C658.8 78 702 121.2 702 186V582C702 646.8 658.8 690 594 690H174C109.2 690 66 646.8 66 582V186C66 121.2 109.2 78 174 78Z" fill="url(#frame)" />
+  <path d="M174 84H594C655.2 84 696 124.80000000000001 696 186V582C696 643.2 655.2 684 594 684H174C112.80000000000001 684 72 643.2 72 582V186C72 124.80000000000001 112.80000000000001 84 174 84Z" fill="url(#graphite)" />
+  <path d="M174 84H594C655.2 84 696 124.80000000000001 696 186V582C696 643.2 655.2 684 594 684H174C112.80000000000001 684 72 643.2 72 582V186C72 124.80000000000001 112.80000000000001 84 174 84Z" fill="url(#side-light)" />
+  <path d="M145 120H192Q210 120 210 138V192Q210 210 192 210H126Q108 210 108 192V157Q108 120 145 120Z" fill="url(#film-120)" />
+  <path d="M623 120H576Q558 120 558 138V192Q558 210 576 210H642Q660 210 660 192V157Q660 120 623 120Z" fill="url(#film-120)" />
+  <rect x="108" y="264" width="102" height="90" rx="17" fill="url(#film-264)" />
+  <rect x="558" y="264" width="102" height="90" rx="17" fill="url(#film-264)" />
+  <rect x="108" y="408" width="102" height="90" rx="17" fill="url(#film-408)" />
+  <rect x="558" y="408" width="102" height="90" rx="17" fill="url(#film-408)" />
+  <path d="M126 558H192Q210 558 210 576V630Q210 648 192 648H145Q108 648 108 611V576Q108 558 126 558Z" fill="url(#film-558)" />
+  <path d="M642 558H576Q558 558 558 576V630Q558 648 576 648H623Q660 648 660 611V576Q660 558 642 558Z" fill="url(#film-558)" />
+  <path d="M240 252C240 219 259 198 291 216L518 348C556 370 556 398 518 420L294 551C260 571 240 551 240 516Z" fill="url(#play-three-tones)" />
+</svg>
