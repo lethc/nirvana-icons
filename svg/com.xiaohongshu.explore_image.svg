@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Xiaohongshu</title>
+  <defs>
+    <linearGradient id="face" gradientUnits="userSpaceOnUse" x1="0.00000" y1="80.00000" x2="0.00000" y2="688.00000">
+      <stop offset="0.00000" stop-color="#f65b43" />
+      <stop offset="0.07401" stop-color="#f35945" />
+      <stop offset="0.18092" stop-color="#f05248" />
+      <stop offset="0.31250" stop-color="#ee4b49" />
+      <stop offset="0.50164" stop-color="#e93f4d" />
+      <stop offset="0.69079" stop-color="#e73350" />
+      <stop offset="0.83882" stop-color="#e22a53" />
+      <stop offset="0.88816" stop-color="#df2753" />
+      <stop offset="0.92763" stop-color="#d8214f" />
+      <stop offset="0.96217" stop-color="#cf1f4b" />
+      <stop offset="0.98684" stop-color="#c81b48" />
+      <stop offset="1.00000" stop-color="#bd1c47" />
+    </linearGradient>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="72.00000" x2="0.00000" y2="696.00000">
+      <stop offset="0.00000" stop-color="#f68e7c" />
+      <stop offset="0.15865" stop-color="#ec7568" />
+      <stop offset="0.47756" stop-color="#cb4a57" />
+      <stop offset="0.83013" stop-color="#a32b49" />
+      <stop offset="0.98878" stop-color="#931332" />
+      <stop offset="0.99359" stop-color="#931332" />
+      <stop offset="1.00000" stop-color="#7e1d34" />
+    </linearGradient>
+    <linearGradient id="side-light" gradientUnits="userSpaceOnUse" x1="80.00000" y1="0.00000" x2="688.00000" y2="0.00000">
+      <stop offset="0.00000" stop-color="#8f142b" stop-opacity="0.24000" />
+      <stop offset="0.03571" stop-color="#8f142b" stop-opacity="0.11593" />
+      <stop offset="0.07143" stop-color="#8f142b" stop-opacity="0.01307" />
+      <stop offset="0.10714" stop-color="#8f142b" stop-opacity="0.00034" />
+      <stop offset="0.14286" stop-color="#8f142b" stop-opacity="0.00000" />
+      <stop offset="0.17857" stop-color="#8f142b" stop-opacity="0.00000" />
+      <stop offset="0.21429" stop-color="#8f142b" stop-opacity="0.00000" />
+      <stop offset="0.25000" stop-color="#8f142b" stop-opacity="0.00000" />
+      <stop offset="0.28571" stop-color="#8f142b" stop-opacity="0.00000" />
+      <stop offset="0.32143" stop-color="#8f142b" stop-opacity="0.00000" />
+      <stop offset="0.35714" stop-color="#8f142b" stop-opacity="0.00000" />
+      <stop offset="0.39286" stop-color="#8f142b" stop-opacity="0.00000" />
+      <stop offset="0.42857" stop-color="#8f142b" stop-opacity="0.00000" />
+      <stop offset="0.46429" stop-color="#8f142b" stop-opacity="0.00000" />
+      <stop offset="0.50000" stop-color="#8f142b" stop-opacity="0.00000" />
+      <stop offset="0.53571" stop-color="#8f142b" stop-opacity="0.00000" />
+      <stop offset="0.57143" stop-color="#8f142b" stop-opacity="0.00000" />
+      <stop offset="0.60714" stop-color="#8f142b" stop-opacity="0.00000" />
+      <stop offset="0.64286" stop-color="#8f142b" stop-opacity="0.00000" />
+      <stop offset="0.67857" stop-color="#8f142b" stop-opacity="0.00000" />
+      <stop offset="0.71429" stop-color="#8f142b" stop-opacity="0.00000" />
+      <stop offset="0.75000" stop-color="#8f142b" stop-opacity="0.00000" />
+      <stop offset="0.78571" stop-color="#8f142b" stop-opacity="0.00000" />
+      <stop offset="0.82143" stop-color="#8f142b" stop-opacity="0.00000" />
+      <stop offset="0.85714" stop-color="#8f142b" stop-opacity="0.00000" />
+      <stop offset="0.89286" stop-color="#8f142b" stop-opacity="0.00034" />
+      <stop offset="0.92857" stop-color="#8f142b" stop-opacity="0.01307" />
+      <stop offset="0.96429" stop-color="#8f142b" stop-opacity="0.11593" />
+      <stop offset="1.00000" stop-color="#8f142b" stop-opacity="0.24000" />
+    </linearGradient>
+  </defs>
+  <path d="M180 72H588C652.8 72 696 115.2 696 180V588C696 652.8 652.8 696 588 696H180C115.2 696 72 652.8 72 588V180C72 115.2 115.2 72 180 72Z" fill="url(#rim)" />
+  <path d="M180 80H588C648.0 80 688 120.0 688 180V588C688 648.0 648.0 688 588 688H180C120.0 688 80 648.0 80 588V180C80 120.0 120.0 80 180 80Z" fill="url(#face)" />
+  <path d="M180 80H588C648.0 80 688 120.0 688 180V588C688 648.0 648.0 688 588 688H180C120.0 688 80 648.0 80 588V180C80 120.0 120.0 80 180 80Z" fill="url(#side-light)" />
+  <g id="mark" transform="translate(0.000000,768.000000) scale(0.100000,-0.100000)" fill="#fdfdfd" fill-rule="evenodd">
+    <path d="M2000 4000 l0 -720 -115 0 -115 0 0 -40 c0 -53 32 -136 71 -183 17 -21 54 -51 83 -67 44 -26 61 -30 127 -30 113 0 166 23 217 94 51 73 52 82 52 904 l0 762 -160 0 -160 0 0 -720z" />
+    <path d="M3191 4441 c-181 -360 -196 -412 -134 -461 23 -18 41 -20 153 -20 l128 0 -85 -157 c-47 -87 -92 -175 -99 -197 -20 -54 -18 -109 5 -137 19 -24 20 -24 232 -24 l213 0 68 108 c37 59 68 112 68 117 0 6 -43 10 -99 10 -82 0 -100 3 -105 16 -4 10 47 131 130 308 75 160 139 297 141 304 4 10 -26 12 -143 10 l-148 -3 -23 -40 c-23 -42 -49 -51 -66 -24 -8 13 15 64 106 238 64 122 117 224 117 226 0 3 -72 5 -160 5 l-160 0 -139 -279z" />
+    <path d="M5120 4680 l0 -40 -120 0 -120 0 0 -160 0 -160 120 0 120 0 0 -160 0 -160 -200 0 -200 0 0 -160 0 -160 200 0 200 0 0 -360 0 -360 160 0 160 0 0 360 0 360 255 0 256 0 24 -25 c25 -24 25 -27 25 -200 l0 -175 -151 0 -151 0 7 -42 c18 -113 108 -230 200 -261 73 -25 238 -23 310 4 73 27 137 92 165 166 20 54 21 72 18 342 -3 268 -4 289 -25 333 -52 113 -161 185 -298 195 l-73 6 -4 156 c-3 151 -4 158 -35 223 -42 90 -110 160 -192 201 -62 30 -72 32 -198 35 l-133 4 0 39 0 39 -160 0 -160 0 0 -40z m560 -520 l0 -160 -120 0 -120 0 0 160 0 160 120 0 120 0 0 -160z" />
+    <path d="M6229 4643 c-41 -6 -107 -68 -119 -111 -5 -20 -10 -76 -10 -124 l0 -88 100 0 c82 0 108 4 141 20 68 35 102 116 80 190 -12 41 -80 110 -109 110 -9 0 -26 2 -37 4 -11 2 -32 1 -46 -1z" />
+    <path d="M3840 4480 l0 -160 120 0 120 0 0 -520 0 -520 -158 0 -157 0 -78 -155 c-42 -85 -77 -157 -77 -160 0 -3 250 -5 555 -5 l555 0 0 160 0 160 -160 0 -160 0 0 520 0 520 120 0 120 0 0 160 0 160 -400 0 -400 0 0 -160z" />
+    <path d="M1420 4142 c0 -192 -17 -357 -55 -546 l-24 -120 92 -168 c104 -190 100 -188 164 -94 90 131 163 568 163 969 l0 137 -170 0 -170 0 0 -178z" />
+    <path d="M2514 4138 c19 -511 88 -855 193 -963 19 -20 39 -33 43 -28 5 4 47 80 95 167 l88 160 -23 115 c-38 195 -50 308 -57 524 l-6 207 -170 0 -170 0 7 -182z" />
+    <path d="M3010 3158 l-83 -161 23 -19 c20 -16 44 -18 250 -18 l227 0 86 158 86 157 -227 5 c-190 4 -232 8 -253 22 l-26 16 -83 -160z" />
+  </g>
+</svg>
