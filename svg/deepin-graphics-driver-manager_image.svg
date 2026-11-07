@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Deepin Graphics Driver Manager</title>
+  <defs>
+    <linearGradient id="board-edge" gradientUnits="userSpaceOnUse" x1="0.00000" y1="78.00000" x2="0.00000" y2="690.00000">
+      <stop offset="0.00000" stop-color="#3db744" />
+      <stop offset="0.29739" stop-color="#299a34" />
+      <stop offset="1.00000" stop-color="#025f16" />
+    </linearGradient>
+    <linearGradient id="board" gradientUnits="userSpaceOnUse" x1="0.00000" y1="84.00000" x2="0.00000" y2="684.00000">
+      <stop offset="0.00000" stop-color="#089f10" />
+      <stop offset="0.51500" stop-color="#068f15" />
+      <stop offset="1.00000" stop-color="#087b21" />
+    </linearGradient>
+    <linearGradient id="socket" gradientUnits="userSpaceOnUse" x1="0.00000" y1="126.00000" x2="0.00000" y2="641.00000">
+      <stop offset="0.00000" stop-color="#047d0d" />
+      <stop offset="1.00000" stop-color="#056616" />
+    </linearGradient>
+    <linearGradient id="metal" gradientUnits="userSpaceOnUse" x1="0.00000" y1="138.00000" x2="0.00000" y2="630.00000">
+      <stop offset="0.00000" stop-color="#e4e8eb" />
+      <stop offset="0.26829" stop-color="#dde5ed" />
+      <stop offset="0.55285" stop-color="#d3e2f0" />
+      <stop offset="1.00000" stop-color="#c2daf0" />
+    </linearGradient>
+    <linearGradient id="upper-contacts" gradientUnits="userSpaceOnUse" x1="0.00000" y1="108.00000" x2="0.00000" y2="126.00000">
+      <stop offset="0.00000" stop-color="#d9d448" />
+      <stop offset="1.00000" stop-color="#aab018" />
+    </linearGradient>
+    <linearGradient id="board-contacts" gradientUnits="userSpaceOnUse" x1="0.00000" y1="180.00000" x2="0.00000" y2="672.00000">
+      <stop offset="0.00000" stop-color="#d5d02d" />
+      <stop offset="1.00000" stop-color="#b0ad1a" />
+    </linearGradient>
+    <linearGradient id="lettering" x1="0%" x2="0%" y1="100%" y2="0%">
+      <stop offset="0" stop-color="#575757" />
+      <stop offset="1" stop-color="#373737" />
+    </linearGradient>
+    <radialGradient id="badge-contact" gradientUnits="userSpaceOnUse" cx="601.50000" cy="588.00000" r="147.00000">
+      <stop offset="0.00000" stop-color="#304460" stop-opacity="0.24000" />
+      <stop offset="0.90000" stop-color="#304460" stop-opacity="0.22000" />
+      <stop offset="0.98000" stop-color="#304460" stop-opacity="0.17000" />
+      <stop offset="1.00000" stop-color="#304460" stop-opacity="0.08000" />
+    </radialGradient>
+    <linearGradient id="badge" gradientUnits="userSpaceOnUse" x1="0.00000" y1="452.50000" x2="0.00000" y2="723.50000">
+      <stop offset="0.00000" stop-color="#f6fbff" />
+      <stop offset="0.37823" stop-color="#e0f2fc" />
+      <stop offset="1.00000" stop-color="#bbdef3" />
+    </linearGradient>
+    <linearGradient id="gear-metal" x1="0%" x2="0%" y1="100%" y2="0%">
+      <stop offset="0" stop-color="#545c53" />
+      <stop offset="1" stop-color="#313e35" />
+    </linearGradient>
+  </defs>
+  <path d="M168 78H576C640.8 78 684 121.2 684 186V582C684 646.8 640.8 690 576 690H168C103.2 690 60 646.8 60 582V186C60 121.2 103.2 78 168 78Z" fill="url(#board-edge)" />
+  <path d="M168 84H576C637.2 84 678 124.80000000000001 678 186V582C678 643.2 637.2 684 576 684H168C106.80000000000001 684 66 643.2 66 582V186C66 124.80000000000001 106.80000000000001 84 168 84Z" fill="url(#board)" />
+  <path d="M174 126H570C609.6 126 636 152.4 636 192V576C636 615.6 609.6 642 570 642H174C134.4 642 108 615.6 108 576V192C108 152.4 134.4 126 174 126Z" fill="url(#socket)" />
+  <path d="M174 138H570C602.4 138 624 159.6 624 192V576C624 608.4 602.4 630 570 630H174C141.6 630 120 608.4 120 576V192C120 159.6 141.6 138 174 138Z" fill="url(#metal)" />
+  <rect x="168" y="108" width="12" height="18" rx="0" fill="url(#upper-contacts)" />
+  <rect x="186" y="108" width="12" height="18" rx="0" fill="url(#upper-contacts)" />
+  <rect x="204" y="108" width="12" height="18" rx="0" fill="url(#upper-contacts)" />
+  <rect x="222" y="108" width="12" height="18" rx="0" fill="url(#upper-contacts)" />
+  <rect x="240" y="108" width="12" height="18" rx="0" fill="url(#upper-contacts)" />
+  <rect x="336" y="108" width="12" height="18" rx="0" fill="url(#upper-contacts)" />
+  <rect x="354" y="108" width="12" height="18" rx="0" fill="url(#upper-contacts)" />
+  <rect x="372" y="108" width="12" height="18" rx="0" fill="url(#upper-contacts)" />
+  <rect x="390" y="108" width="12" height="18" rx="0" fill="url(#upper-contacts)" />
+  <rect x="408" y="108" width="12" height="18" rx="0" fill="url(#upper-contacts)" />
+  <rect x="72" y="180" width="12" height="12" rx="0" fill="url(#board-contacts)" />
+  <rect x="72" y="198" width="12" height="12" rx="0" fill="url(#board-contacts)" />
+  <rect x="90" y="198" width="12" height="12" rx="0" fill="url(#board-contacts)" />
+  <rect x="90" y="216" width="12" height="12" rx="0" fill="url(#board-contacts)" />
+  <rect x="174" y="642" width="12" height="12" rx="0" fill="url(#board-contacts)" />
+  <rect x="192" y="642" width="12" height="12" rx="0" fill="url(#board-contacts)" />
+  <rect x="174" y="660" width="12" height="12" rx="0" fill="url(#board-contacts)" />
+  <rect x="192" y="660" width="12" height="12" rx="0" fill="url(#board-contacts)" />
+  <rect x="210" y="660" width="12" height="12" rx="0" fill="url(#board-contacts)" />
+  <rect x="270" y="642" width="12" height="12" rx="0" fill="url(#board-contacts)" />
+  <rect x="288" y="642" width="12" height="12" rx="0" fill="url(#board-contacts)" />
+  <rect x="270" y="660" width="12" height="12" rx="0" fill="url(#board-contacts)" />
+  <rect x="288" y="660" width="12" height="12" rx="0" fill="url(#board-contacts)" />
+  <rect x="306" y="660" width="12" height="12" rx="0" fill="url(#board-contacts)" />
+  <circle cx="636" cy="132" r="12" fill="#c7cf1f" />
+  <g id="gpu-lettering" transform="translate(0.000000,768.000000) scale(0.100000,-0.100000)" fill="url(#lettering)" fill-rule="evenodd">
+    <path d="M2208 4725 c-282 -53 -484 -235 -560 -500 -31 -111 -31 -314 0 -428 72 -263 265 -433 548 -482 108 -19 191 -19 319 0 131 19 245 49 325 86 109 51 100 18 100 371 l0 308 -270 0 -270 0 0 -120 0 -120 120 0 120 0 0 -125 c0 -108 -2 -125 -17 -133 -61 -32 -290 -52 -374 -32 -161 38 -265 144 -309 314 -50 197 -7 381 119 507 114 114 247 150 420 115 99 -20 177 -48 225 -81 l36 -24 66 85 c40 51 64 90 60 99 -15 40 -195 122 -329 151 -107 22 -239 26 -329 9z" fill="url(#lettering)" />
+    <path d="M3180 4020 l0 -720 150 0 150 0 0 239 0 239 228 5 c254 5 298 13 417 75 171 90 267 269 251 469 -19 238 -162 368 -441 402 -50 6 -240 11 -422 11 l-333 0 0 -720z m744 465 c76 -20 109 -45 136 -101 41 -83 16 -239 -47 -296 -10 -10 -41 -27 -68 -40 -46 -21 -67 -23 -257 -26 l-208 -4 0 241 0 241 193 0 c140 0 209 -4 251 -15z" fill="url(#lettering)" />
+    <path d="M4620 4318 c0 -534 12 -626 102 -776 97 -161 302 -252 538 -238 266 15 432 130 511 352 42 116 49 213 49 662 l0 422 -150 0 -150 0 0 -447 c0 -541 -6 -579 -98 -676 -99 -103 -311 -102 -406 3 -91 101 -96 133 -96 673 l0 447 -150 0 -150 0 0 -422z" fill="url(#lettering)" />
+  </g>
+  <path d="M684 466.37A147 147 0 0 0 495.65 690H587L684 600Z" fill="url(#badge-contact)" />
+  <circle cx="601.5" cy="588" r="135.5" fill="url(#badge)" />
+  <g id="gear" transform="translate(0.000000,768.000000) scale(0.100000,-0.100000)" fill="url(#gear-metal)" fill-rule="evenodd">
+    <path d="M5775 2915 c-5 -2 -43 -13 -82 -24 l-73 -22 0 -37 c0 -93 -48 -168 -125 -198 -54 -20 -100 -15 -165 19 l-46 24 -38 -34 c-21 -19 -53 -52 -72 -73 l-35 -39 21 -42 c55 -107 28 -211 -69 -261 -36 -19 -68 -28 -101 -28 l-47 0 -28 -102 c-19 -72 -24 -103 -15 -106 6 -2 30 -18 52 -36 114 -87 110 -234 -8 -315 -57 -38 -58 -47 -20 -166 17 -55 26 -69 40 -67 9 2 42 -2 72 -8 133 -28 191 -153 128 -278 l-26 -52 47 -55 c26 -30 59 -63 72 -73 24 -18 26 -18 71 5 53 27 138 31 180 9 61 -32 102 -102 102 -175 l0 -50 66 -21 c37 -11 83 -23 103 -26 34 -5 38 -2 71 43 91 124 229 124 320 0 33 -45 37 -48 71 -43 20 3 65 15 101 26 62 19 64 21 64 52 1 69 15 110 56 154 65 70 142 80 236 28 l42 -23 69 60 c38 33 71 64 73 70 2 6 -7 33 -20 59 -28 57 -32 143 -8 189 30 57 111 101 187 101 l38 0 21 66 c11 37 22 83 25 103 5 34 2 38 -43 72 -118 89 -116 236 4 318 56 38 56 41 23 157 l-21 72 -55 6 c-163 19 -235 141 -168 285 l25 53 -34 38 c-19 21 -51 54 -72 73 l-37 34 -41 -23 c-144 -82 -296 10 -296 178 0 37 0 37 -66 58 -37 11 -83 22 -103 25 -34 5 -38 3 -66 -42 -79 -124 -241 -125 -320 -1 -28 44 -47 54 -80 43z m105 -719 l0 -343 -290 -167 c-160 -92 -294 -165 -299 -162 -20 13 -44 197 -38 295 8 125 26 195 84 311 40 81 62 109 143 190 77 77 111 104 181 139 71 35 109 50 217 80 1 1 2 -154 2 -343z m478 283 c275 -124 454 -408 451 -712 -1 -89 -28 -239 -44 -243 -5 -2 -138 70 -295 160 l-285 163 -3 346 -2 345 57 -15 c32 -8 86 -28 121 -44z m-39 -1024 l282 -168 -43 -45 c-303 -313 -783 -313 -1086 1 l-43 44 288 172 c158 94 295 170 304 167 9 -2 143 -79 298 -171z" fill="url(#gear-metal)" />
+  </g>
+</svg>

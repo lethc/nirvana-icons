@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Deepin Feedback</title>
+  <defs>
+    <linearGradient id="enamel-rim" gradientUnits="userSpaceOnUse" x1="135.00000" y1="690.00000" x2="584.00000" y2="78.00000">
+      <stop offset="0.00000" stop-color="#182da3" />
+      <stop offset="0.39000" stop-color="#2355b0" />
+      <stop offset="0.68000" stop-color="#43a4d7" />
+      <stop offset="1.00000" stop-color="#6decd5" />
+    </linearGradient>
+    <linearGradient id="enamel" gradientUnits="userSpaceOnUse" x1="-266.06848" y1="425.70957" x2="160.45008" y2="-256.72013">
+      <stop offset="0.00000" stop-color="#1d16d0" />
+      <stop offset="0.12500" stop-color="#1533c9" />
+      <stop offset="0.25000" stop-color="#0d56c2" />
+      <stop offset="0.37500" stop-color="#0381ba" />
+      <stop offset="0.50000" stop-color="#01a0b9" />
+      <stop offset="0.62500" stop-color="#02beba" />
+      <stop offset="0.75000" stop-color="#05d8b8" />
+      <stop offset="0.87500" stop-color="#21e79f" />
+      <stop offset="1.00000" stop-color="#4aea97" />
+    </linearGradient>
+    <linearGradient id="lower-blue-light" gradientUnits="userSpaceOnUse" x1="0.00000" y1="530.00000" x2="0.00000" y2="688.00000">
+      <stop offset="0.00000" stop-color="#244adc" stop-opacity="0.00000" />
+      <stop offset="0.27000" stop-color="#244adc" stop-opacity="0.07000" />
+      <stop offset="0.48000" stop-color="#2655ee" stop-opacity="0.28000" />
+      <stop offset="0.67000" stop-color="#2252ec" stop-opacity="0.60000" />
+      <stop offset="1.00000" stop-color="#2348d8" stop-opacity="0.87000" />
+    </linearGradient>
+    <linearGradient id="side-light" gradientUnits="userSpaceOnUse" x1="72.00000" y1="0.00000" x2="696.00000" y2="0.00000">
+      <stop offset="0.00000" stop-color="#628fe6" stop-opacity="0.17000" />
+      <stop offset="0.03571" stop-color="#628fe6" stop-opacity="0.11046" />
+      <stop offset="0.07143" stop-color="#628fe6" stop-opacity="0.03030" />
+      <stop offset="0.10714" stop-color="#628fe6" stop-opacity="0.00351" />
+      <stop offset="0.14286" stop-color="#628fe6" stop-opacity="0.00017" />
+      <stop offset="0.17857" stop-color="#628fe6" stop-opacity="0.00000" />
+      <stop offset="0.21429" stop-color="#628fe6" stop-opacity="0.00000" />
+      <stop offset="0.25000" stop-color="#628fe6" stop-opacity="0.00000" />
+      <stop offset="0.28571" stop-color="#628fe6" stop-opacity="0.00000" />
+      <stop offset="0.32143" stop-color="#628fe6" stop-opacity="0.00000" />
+      <stop offset="0.35714" stop-color="#628fe6" stop-opacity="0.00000" />
+      <stop offset="0.39286" stop-color="#628fe6" stop-opacity="0.00000" />
+      <stop offset="0.42857" stop-color="#628fe6" stop-opacity="0.00000" />
+      <stop offset="0.46429" stop-color="#628fe6" stop-opacity="0.00000" />
+      <stop offset="0.50000" stop-color="#628fe6" stop-opacity="0.00000" />
+      <stop offset="0.53571" stop-color="#628fe6" stop-opacity="0.00000" />
+      <stop offset="0.57143" stop-color="#628fe6" stop-opacity="0.00000" />
+      <stop offset="0.60714" stop-color="#628fe6" stop-opacity="0.00000" />
+      <stop offset="0.64286" stop-color="#628fe6" stop-opacity="0.00000" />
+      <stop offset="0.67857" stop-color="#628fe6" stop-opacity="0.00000" />
+      <stop offset="0.71429" stop-color="#628fe6" stop-opacity="0.00000" />
+      <stop offset="0.75000" stop-color="#628fe6" stop-opacity="0.00000" />
+      <stop offset="0.78571" stop-color="#628fe6" stop-opacity="0.00000" />
+      <stop offset="0.82143" stop-color="#628fe6" stop-opacity="0.00000" />
+      <stop offset="0.85714" stop-color="#628fe6" stop-opacity="0.00017" />
+      <stop offset="0.89286" stop-color="#628fe6" stop-opacity="0.00351" />
+      <stop offset="0.92857" stop-color="#628fe6" stop-opacity="0.03030" />
+      <stop offset="0.96429" stop-color="#628fe6" stop-opacity="0.11046" />
+      <stop offset="1.00000" stop-color="#628fe6" stop-opacity="0.17000" />
+    </linearGradient>
+    <linearGradient id="line-246" gradientUnits="userSpaceOnUse" x1="180.00000" y1="0.00000" x2="588.00000" y2="0.00000">
+      <stop offset="0.00000" stop-color="#fffefe" />
+      <stop offset="1.00000" stop-color="#9beadf" />
+    </linearGradient>
+    <linearGradient id="line-306" gradientUnits="userSpaceOnUse" x1="180.00000" y1="0.00000" x2="588.00000" y2="0.00000">
+      <stop offset="0.00000" stop-color="#f0fbfc" />
+      <stop offset="1.00000" stop-color="#99e4dd" />
+    </linearGradient>
+    <linearGradient id="line-366" gradientUnits="userSpaceOnUse" x1="180.00000" y1="0.00000" x2="588.00000" y2="0.00000">
+      <stop offset="0.00000" stop-color="#dfedf7" />
+      <stop offset="1.00000" stop-color="#99dedf" />
+    </linearGradient>
+    <linearGradient id="line-426" gradientUnits="userSpaceOnUse" x1="180.00000" y1="0.00000" x2="588.00000" y2="0.00000">
+      <stop offset="0.00000" stop-color="#c9dfef" />
+      <stop offset="1.00000" stop-color="#96d6de" />
+    </linearGradient>
+    <radialGradient id="pencil-contact" gradientUnits="userSpaceOnUse" cx="0.00000" cy="0.00000" r="1.00000">
+      <stop offset="0.00000" stop-color="#092a52" stop-opacity="0.26000" />
+      <stop offset="0.50000" stop-color="#092a52" stop-opacity="0.18000" />
+      <stop offset="0.79000" stop-color="#092a52" stop-opacity="0.04000" />
+      <stop offset="1.00000" stop-color="#092a52" stop-opacity="0.00000" />
+    </radialGradient>
+    <linearGradient id="eraser" gradientUnits="userSpaceOnUse" x1="504.00000" y1="143.00000" x2="573.00000" y2="176.00000">
+      <stop offset="0.00000" stop-color="#e8ce45" />
+      <stop offset="1.00000" stop-color="#ecaf20" />
+    </linearGradient>
+    <linearGradient id="ferrule" gradientUnits="userSpaceOnUse" x1="480.00000" y1="187.00000" x2="550.00000" y2="224.00000">
+      <stop offset="0.00000" stop-color="#fbfbfb" />
+      <stop offset="1.00000" stop-color="#747474" />
+    </linearGradient>
+    <linearGradient id="barrel" gradientUnits="userSpaceOnUse" x1="412.00000" y1="323.00000" x2="478.00000" y2="357.00000">
+      <stop offset="0.00000" stop-color="#616161" />
+      <stop offset="1.00000" stop-color="#303030" />
+    </linearGradient>
+    <linearGradient id="wood" gradientUnits="userSpaceOnUse" x1="340.00000" y1="477.00000" x2="402.00000" y2="506.00000">
+      <stop offset="0.00000" stop-color="#fff1cc" />
+      <stop offset="1.00000" stop-color="#df732d" />
+    </linearGradient>
+    <linearGradient id="graphite" gradientUnits="userSpaceOnUse" x1="333.00000" y1="540.00000" x2="361.00000" y2="557.00000">
+      <stop offset="0.00000" stop-color="#424242" />
+      <stop offset="1.00000" stop-color="#282828" />
+    </linearGradient>
+  </defs>
+  <path d="M174 72H594C660 72 702 112 702 180V540C702 608 663 643 594 643H286L174 705C159 713 144 706 144 687V643C101 643 66 608 66 564V180C66 112 108 72 174 72Z" fill="url(#enamel-rim)" />
+  <path d="M174 78H594C657 78 696 116 696 180V540C696 604 660 637 594 637H284L172 699C160 706 150 700 150 686V637H144C105 637 72 604 72 564V180C72 116 111 78 174 78Z" fill="url(#enamel)" />
+  <path d="M174 78H594C657 78 696 116 696 180V540C696 604 660 637 594 637H284L172 699C160 706 150 700 150 686V637H144C105 637 72 604 72 564V180C72 116 111 78 174 78Z" fill="url(#lower-blue-light)" />
+  <path d="M174 78H594C657 78 696 116 696 180V540C696 604 660 637 594 637H284L172 699C160 706 150 700 150 686V637H144C105 637 72 604 72 564V180C72 116 111 78 174 78Z" fill="url(#side-light)" />
+  <rect x="180" y="246" width="408" height="24" rx="12" fill="url(#line-246)" />
+  <rect x="180" y="306" width="408" height="24" rx="12" fill="url(#line-306)" />
+  <rect x="180" y="366" width="408" height="24" rx="12" fill="url(#line-366)" />
+  <rect x="180" y="426" width="408" height="24" rx="12" fill="url(#line-426)" />
+  <g transform="translate(456 356) rotate(27) scale(65 198)">
+    <circle cx="0" cy="0" r="1" fill="url(#pencil-contact)" />
+  </g>
+  <path d="M493 165L513 127Q521 112 537 120L571 137Q589 146 581 164L563 200Z" fill="url(#eraser)" />
+  <path d="M487 175L557 211L544 237L474 202Z" fill="url(#ferrule)" />
+  <path d="M469 213L538 248L424 473L354 438Z" fill="url(#barrel)" />
+  <path d="M348 449L418 483L376 530L335 509Z" fill="url(#wood)" />
+  <path d="M332 520L369 539L335 564Q331 566 331 560Z" fill="url(#graphite)" />
+</svg>
