@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>XYLink</title>
+  <defs>
+    <linearGradient id="tile-rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="72.00000" x2="0.00000" y2="696.00000">
+      <stop offset="0.00000" stop-color="#4eafe4" />
+      <stop offset="0.33333" stop-color="#438bbd" />
+      <stop offset="0.80609" stop-color="#205c9b" />
+      <stop offset="1.00000" stop-color="#003876" />
+    </linearGradient>
+    <linearGradient id="tile-face" gradientUnits="userSpaceOnUse" x1="0.00000" y1="78.00000" x2="0.00000" y2="690.00000">
+      <stop offset="0.00000" stop-color="#0398e0" />
+      <stop offset="0.15033" stop-color="#0095e2" />
+      <stop offset="0.52614" stop-color="#0088e1" />
+      <stop offset="0.82026" stop-color="#007fdf" />
+      <stop offset="0.95098" stop-color="#0170da" />
+      <stop offset="1.00000" stop-color="#005fc8" />
+    </linearGradient>
+    <linearGradient id="tile-side-light" gradientUnits="userSpaceOnUse" x1="78.00000" y1="0.00000" x2="690.00000" y2="0.00000">
+      <stop offset="0.00000" stop-color="#003ca0" stop-opacity="0.30000" />
+      <stop offset="0.03571" stop-color="#003ca0" stop-opacity="0.22121" />
+      <stop offset="0.07143" stop-color="#003ca0" stop-opacity="0.08868" />
+      <stop offset="0.10714" stop-color="#003ca0" stop-opacity="0.01933" />
+      <stop offset="0.14286" stop-color="#003ca0" stop-opacity="0.00229" />
+      <stop offset="0.17857" stop-color="#003ca0" stop-opacity="0.00015" />
+      <stop offset="0.21429" stop-color="#003ca0" stop-opacity="0.00001" />
+      <stop offset="0.25000" stop-color="#003ca0" stop-opacity="0.00000" />
+      <stop offset="0.28571" stop-color="#003ca0" stop-opacity="0.00000" />
+      <stop offset="0.32143" stop-color="#003ca0" stop-opacity="0.00000" />
+      <stop offset="0.35714" stop-color="#003ca0" stop-opacity="0.00000" />
+      <stop offset="0.39286" stop-color="#003ca0" stop-opacity="0.00000" />
+      <stop offset="0.42857" stop-color="#003ca0" stop-opacity="0.00000" />
+      <stop offset="0.46429" stop-color="#003ca0" stop-opacity="0.00000" />
+      <stop offset="0.50000" stop-color="#003ca0" stop-opacity="0.00000" />
+      <stop offset="0.53571" stop-color="#003ca0" stop-opacity="0.00000" />
+      <stop offset="0.57143" stop-color="#003ca0" stop-opacity="0.00000" />
+      <stop offset="0.60714" stop-color="#003ca0" stop-opacity="0.00000" />
+      <stop offset="0.64286" stop-color="#003ca0" stop-opacity="0.00000" />
+      <stop offset="0.67857" stop-color="#003ca0" stop-opacity="0.00000" />
+      <stop offset="0.71429" stop-color="#003ca0" stop-opacity="0.00000" />
+      <stop offset="0.75000" stop-color="#003ca0" stop-opacity="0.00000" />
+      <stop offset="0.78571" stop-color="#003ca0" stop-opacity="0.00001" />
+      <stop offset="0.82143" stop-color="#003ca0" stop-opacity="0.00015" />
+      <stop offset="0.85714" stop-color="#003ca0" stop-opacity="0.00229" />
+      <stop offset="0.89286" stop-color="#003ca0" stop-opacity="0.01933" />
+      <stop offset="0.92857" stop-color="#003ca0" stop-opacity="0.08868" />
+      <stop offset="0.96429" stop-color="#003ca0" stop-opacity="0.22121" />
+      <stop offset="1.00000" stop-color="#003ca0" stop-opacity="0.30000" />
+    </linearGradient>
+  </defs>
+  <path d="M180 72H588C652.8 72 696 115.2 696 180V588C696 652.8 652.8 696 588 696H180C115.2 696 72 652.8 72 588V180C72 115.2 115.2 72 180 72Z" fill="url(#tile-rim)" />
+  <path d="M180 78H588C649.2 78 690 118.80000000000001 690 180V588C690 649.2 649.2 690 588 690H180C118.80000000000001 690 78 649.2 78 588V180C78 118.80000000000001 118.80000000000001 78 180 78Z" fill="url(#tile-face)" />
+  <path d="M180 78H588C649.2 78 690 118.80000000000001 690 180V588C690 649.2 649.2 690 588 690H180C118.80000000000001 690 78 649.2 78 588V180C78 118.80000000000001 118.80000000000001 78 180 78Z" fill="url(#tile-side-light)" />
+  <path d="M250 544C191 544 144 497 144 438C144 393 170 354 208 338C209 261 271 200 348 200C398 200 440 225 466 264C506 268 535 294 546 332C591 345 624 387 624 436C624 496 576 544 516 544Z" fill="#fdfdfd" />
+  <path d="M272 344L352 416L272 488" fill="none" stroke="#0084cb" stroke-width="24" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M340 416a84 84 0 1 0 168 0a84 84 0 1 0 -168 0Z M364 416a60 60 0 1 0 120 0a60 60 0 1 0 -120 0Z" fill="#0084cb" fill-rule="evenodd" />
+</svg>

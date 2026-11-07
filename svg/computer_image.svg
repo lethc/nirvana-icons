@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Computer</title>
+  <defs>
+    <linearGradient id="stand-rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="607.00000" x2="0.00000" y2="684.00000">
+      <stop offset="0.00000" stop-color="#4c4c4c" />
+      <stop offset="0.85714" stop-color="#5b5b5b" />
+      <stop offset="1.00000" stop-color="#656565" />
+    </linearGradient>
+    <linearGradient id="stand" gradientUnits="userSpaceOnUse" x1="0.00000" y1="607.00000" x2="0.00000" y2="684.00000">
+      <stop offset="0.00000" stop-color="#2c2c2c" />
+      <stop offset="1.00000" stop-color="#282828" />
+    </linearGradient>
+    <linearGradient id="foot-rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="678.00000" x2="0.00000" y2="708.00000">
+      <stop offset="0.00000" stop-color="#7a7a7a" />
+      <stop offset="0.50000" stop-color="#636363" />
+      <stop offset="1.00000" stop-color="#1a1a1a" />
+    </linearGradient>
+    <linearGradient id="foot" gradientUnits="userSpaceOnUse" x1="0.00000" y1="684.00000" x2="0.00000" y2="704.00000">
+      <stop offset="0.00000" stop-color="#414141" />
+      <stop offset="0.65000" stop-color="#373737" />
+      <stop offset="1.00000" stop-color="#2c2c2c" />
+    </linearGradient>
+    <linearGradient id="case-rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="66.00000" x2="0.00000" y2="618.00000">
+      <stop offset="0.00000" stop-color="#767676" />
+      <stop offset="0.24457" stop-color="#5e5e5e" />
+      <stop offset="0.55072" stop-color="#424242" />
+      <stop offset="1.00000" stop-color="#202020" />
+    </linearGradient>
+    <linearGradient id="case" gradientUnits="userSpaceOnUse" x1="0.00000" y1="72.00000" x2="0.00000" y2="612.00000">
+      <stop offset="0.00000" stop-color="#373737" />
+      <stop offset="0.65370" stop-color="#383838" />
+      <stop offset="1.00000" stop-color="#353535" />
+    </linearGradient>
+    <linearGradient id="upper-wave" gradientUnits="userSpaceOnUse" x1="0.00000" y1="102.00000" x2="0.00000" y2="570.00000">
+      <stop offset="0.00000" stop-color="#035af5" />
+      <stop offset="0.19231" stop-color="#0258f7" />
+      <stop offset="0.31624" stop-color="#0049e5" />
+      <stop offset="0.43376" stop-color="#003bd5" />
+      <stop offset="0.55342" stop-color="#002bc1" />
+      <stop offset="1.00000" stop-color="#0619ae" />
+    </linearGradient>
+    <linearGradient id="middle-wave" gradientUnits="userSpaceOnUse" x1="0.00000" y1="103.00000" x2="0.00000" y2="570.00000">
+      <stop offset="0.00000" stop-color="#263dd5" />
+      <stop offset="0.25054" stop-color="#192fc7" />
+      <stop offset="0.47537" stop-color="#101fb5" />
+      <stop offset="0.63812" stop-color="#0915a8" />
+      <stop offset="0.75375" stop-color="#07119d" />
+      <stop offset="1.00000" stop-color="#090b95" />
+    </linearGradient>
+    <linearGradient id="indigo-wave" gradientUnits="userSpaceOnUse" x1="0.00000" y1="246.00000" x2="0.00000" y2="570.00000">
+      <stop offset="0.00000" stop-color="#02049a" />
+      <stop offset="0.46605" stop-color="#030093" />
+      <stop offset="0.75309" stop-color="#02007d" />
+      <stop offset="1.00000" stop-color="#05016b" />
+    </linearGradient>
+    <linearGradient id="lower-wave" gradientUnits="userSpaceOnUse" x1="0.00000" y1="388.00000" x2="0.00000" y2="570.00000">
+      <stop offset="0.00000" stop-color="#0401a7" />
+      <stop offset="0.40110" stop-color="#0602aa" />
+      <stop offset="0.70330" stop-color="#040192" />
+      <stop offset="1.00000" stop-color="#03027c" />
+    </linearGradient>
+    <linearGradient id="violet-wave" gradientUnits="userSpaceOnUse" x1="0.00000" y1="450.00000" x2="0.00000" y2="570.00000">
+      <stop offset="0.00000" stop-color="#4511b9" />
+      <stop offset="0.38333" stop-color="#3b0ba8" />
+      <stop offset="0.66667" stop-color="#30078f" />
+      <stop offset="1.00000" stop-color="#1b006b" />
+    </linearGradient>
+    <linearGradient id="screen-recess" gradientUnits="userSpaceOnUse" x1="0.00000" y1="84.00000" x2="0.00000" y2="570.00000">
+      <stop offset="0.00000" stop-color="#070a29" stop-opacity="0.43000" />
+      <stop offset="0.26000" stop-color="#070a29" stop-opacity="0.32000" />
+      <stop offset="0.70000" stop-color="#080023" stop-opacity="0.34000" />
+      <stop offset="1.00000" stop-color="#060025" stop-opacity="0.26000" />
+    </linearGradient>
+  </defs>
+  <path d="M276 607H492V684H276Z" fill="url(#stand-rim)" />
+  <path d="M282 607H486V684H282Z" fill="url(#stand)" />
+  <rect x="240" y="678" width="288" height="30" rx="12" fill="url(#foot-rim)" />
+  <rect x="246" y="684" width="276" height="20" rx="6" fill="url(#foot)" />
+  <path d="M90 66H678C706.8 66 726 85.2 726 114V570C726 598.8 706.8 618 678 618H90C61.2 618 42 598.8 42 570V114C42 85.2 61.2 66 90 66Z" fill="url(#case-rim)" />
+  <path d="M90 72H678C703.2 72 720 88.8 720 114V570C720 595.2 703.2 612 678 612H90C64.8 612 48 595.2 48 570V114C48 88.8 64.8 72 90 72Z" fill="url(#case)" />
+  <path d="M90 84H678C696 84 708 96 708 114V540C708 558 696 570 678 570H90C72 570 60 558 60 540V114C60 96 72 84 90 84Z" fill="#0018ac" />
+  <path d="M60 124C117 115 190 146 255 178C334 218 396 217 468 184C548 146 604 102 705.84375 101.71875C707.25 105.375 708 109.5 708 114V540C708 558 696 570 678 570H90C72 570 60 558 60 540Z" fill="url(#upper-wave)" />
+  <path d="M60 164C116 164 195 233 259 297C318 354 371 374 427 352C515 322 571 276 614 191C640 143 651 104 705.84375 101.71875C707.25 105.375 708 109.5 708 114V540C708 558 696 570 678 570H90C72 570 60 558 60 540Z" fill="url(#middle-wave)" />
+  <path d="M60 246C120 256 113 343 187 365C246 384 306 380 377 399C458 421 515 443 586 436C640 433 680 416 708 404V540C708 558 696 570 678 570H90C72 570 60 558 60 540Z" fill="url(#indigo-wave)" />
+  <path d="M60 388C159 388 231 409 309 439C398 472 490 520 580 506C632 498 670 478 708 456V540C708 558 696 570 678 570H90C72 570 60 558 60 540Z" fill="url(#lower-wave)" />
+  <path d="M60 450L367 570H90C72 570 60 558 60 540Z" fill="url(#violet-wave)" />
+  <path d="M168 510H600C612 510 618 516 618 528V570H150V528C150 516 156 510 168 510Z" fill="#0644d8" />
+  <rect x="168" y="522" width="78" height="30" rx="9" fill="#00ca94" />
+  <rect x="306" y="522" width="30" height="30" rx="9" fill="#70ffa9" />
+  <rect x="354" y="522" width="30" height="30" rx="9" fill="#ffb656" />
+  <rect x="402" y="522" width="30" height="30" rx="9" fill="#ffb656" />
+  <rect x="444" y="522" width="30" height="30" rx="9" fill="#ff796b" />
+  <circle cx="532" cy="539.5" r="7.8" fill="#00319d" />
+  <circle cx="563" cy="539.5" r="7.8" fill="#00319d" />
+  <circle cx="594" cy="539.5" r="7.8" fill="#00319d" />
+  <path d="M90 84H678C696 84 708 96 708 114V540C708 558 696 570 678 570H90C72 570 60 558 60 540V114C60 96 72 84 90 84ZM90 90H678C693 90 702 99 702 114V540C702 555 693 564 678 564H90C75 564 66 555 66 540V114C66 99 75 90 90 90Z" fill="url(#screen-recess)" fill-rule="evenodd" />
+</svg>
