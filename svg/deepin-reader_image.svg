@@ -1,31 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
   <title>Deepin Reader</title>
   <defs>
-    <linearGradient id="bottom-sheets" gradientUnits="userSpaceOnUse" x1="0.00000" y1="84.00000" x2="0.00000" y2="696.00000">
-      <stop offset="0.00000" stop-color="#fdfbfc" />
-      <stop offset="0.90000" stop-color="#d7d7d7" />
-      <stop offset="0.97600" stop-color="#d5d5d5" />
-      <stop offset="1.00000" stop-color="#e3e3e3" />
-    </linearGradient>
-    <linearGradient id="middle-sheets" gradientUnits="userSpaceOnUse" x1="0.00000" y1="84.00000" x2="0.00000" y2="678.00000">
-      <stop offset="0.00000" stop-color="#fdfbfc" />
-      <stop offset="0.92000" stop-color="#efeded" />
-      <stop offset="1.00000" stop-color="#e3e3e3" />
-    </linearGradient>
     <linearGradient id="top-sheet" gradientUnits="userSpaceOnUse" x1="0.00000" y1="84.00000" x2="0.00000" y2="666.00000">
       <stop offset="0.00000" stop-color="#fffdfd" />
       <stop offset="0.60000" stop-color="#f5f1f1" />
       <stop offset="1.00000" stop-color="#f1eeee" />
-    </linearGradient>
-    <linearGradient id="bookmark-edge" gradientUnits="userSpaceOnUse" x1="0.00000" y1="648.00000" x2="0.00000" y2="720.00000">
-      <stop offset="0.00000" stop-color="#db7339" />
-      <stop offset="0.57000" stop-color="#f0a03b" />
-      <stop offset="1.00000" stop-color="#bd8c2d" />
-    </linearGradient>
-    <linearGradient id="bookmark-face" gradientUnits="userSpaceOnUse" x1="0.00000" y1="648.00000" x2="0.00000" y2="703.00000">
-      <stop offset="0.00000" stop-color="#dc773d" />
-      <stop offset="0.40000" stop-color="#f7943f" />
-      <stop offset="1.00000" stop-color="#ffac43" />
     </linearGradient>
     <linearGradient id="print" gradientUnits="userSpaceOnUse" x1="0.00000" y1="216.00000" x2="0.00000" y2="528.00000">
       <stop offset="0.00000" stop-color="#efedee" />
@@ -69,12 +48,49 @@
       <stop offset="0.68000" stop-color="#efefef" />
       <stop offset="1.00000" stop-color="#e5e5e5" />
     </linearGradient>
+    <linearGradient id="bottom-sheets" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="638" y2="696">
+      <stop offset="0" stop-color="#cdcdcd" />
+      <stop offset="0.7" stop-color="#cecece" />
+      <stop offset="0.78" stop-color="#d2d2d2" />
+      <stop offset="0.94" stop-color="#dcdcdc" />
+      <stop offset="1" stop-color="#dedede" />
+    </linearGradient>
+    <linearGradient id="middle-sheets" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="625" y2="678">
+      <stop offset="0" stop-color="#f2f2f2" />
+      <stop offset="0.77" stop-color="#f4f4f4" />
+      <stop offset="1" stop-color="#fafafa" />
+    </linearGradient>
+    <linearGradient id="upper-sheets" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="615" y2="666">
+      <stop offset="0" stop-color="#f8f8f8" />
+      <stop offset="0.62" stop-color="#f6f6f6" />
+      <stop offset="1" stop-color="#f9f9f9" />
+    </linearGradient>
+    <linearGradient id="cover-page-shadow" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="560" y2="666">
+      <stop offset="0" stop-color="#55444e" stop-opacity="0.1" />
+      <stop offset="0.5" stop-color="#55444e" stop-opacity="0.16" />
+      <stop offset="0.78" stop-color="#50484d" stop-opacity="0.17" />
+      <stop offset="1" stop-color="#4c4a4b" stop-opacity="0.15" />
+    </linearGradient>
+    <linearGradient id="bookmark-edge" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="648" y2="720">
+      <stop offset="0" stop-color="#da743d" />
+      <stop offset="0.6" stop-color="#cd862d" />
+      <stop offset="1" stop-color="#c18d30" />
+    </linearGradient>
+    <linearGradient id="bookmark-face" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="648" y2="704">
+      <stop offset="0" stop-color="#d8753d" />
+      <stop offset="0.27" stop-color="#dd803a" />
+      <stop offset="0.4" stop-color="#f49140" />
+      <stop offset="0.75" stop-color="#fa9f3e" />
+      <stop offset="1" stop-color="#fba73f" />
+    </linearGradient>
   </defs>
-  <path d="M172 84H594C662 84 696 124 696 184V594C696 662 662 696 594 696H172C105 696 72 662 72 594V184C72 118 111 84 172 84Z" fill="url(#bottom-sheets)" />
-  <path d="M172 84H594C662 84 696 124 696 184V576C696 644 662 678 594 678H172C105 678 72 644 72 576V184C72 118 111 84 172 84Z" fill="url(#middle-sheets)" />
-  <path d="M172 84H594C662 84 696 124 696 184V564C696 632 662 666 594 666H172C105 666 72 632 72 564V184C72 118 111 84 172 84Z" fill="url(#top-sheet)" />
-  <path d="M204 638H294V715Q294 722 287 720L249 710 211 720Q204 722 204 715Z" fill="url(#bookmark-edge)" />
-  <path d="M204 643H294V703L249 692 204 704Z" fill="url(#bookmark-face)" />
+  <path d="M72 530H696V590C696 631 679 696 587 696H181C92 696 72 634 72 590V530Z" fill="url(#bottom-sheets)" fill-opacity="0.463" />
+  <path d="M72 530H696V572C696 613 679 678 587 678H181C92 678 72 616 72 572V530Z" fill="url(#middle-sheets)" fill-opacity="0.355" />
+  <path d="M72 530H696V560C696 601 679 666 587 666H181C92 666 72 604 72 560V530Z" fill="url(#upper-sheets)" fill-opacity="0.423" />
+  <path d="M172 84H594C662 84 696 124 696 184V542C696 583 679 648 587 648H181C92 648 72 586 72 542V184C72 118 111 84 172 84Z" fill="url(#top-sheet)" />
+  <path d="M72 551H418C436 551 445 567 445 584C445 632 390 666 325 666H181C92 666 72 604 72 560Z" fill="url(#cover-page-shadow)" />
+  <path d="M204 638H294V716Q294 721 289 720L249 710L209 720Q204 721 204 716Z" fill="url(#bookmark-edge)" />
+  <path d="M204 643H294V700Q294 705 289 704L249 692L209 704Q204 705 204 700Z" fill="url(#bookmark-face)" />
   <rect x="430" y="216" width="194" height="132" rx="6" fill="url(#print)" />
   <rect x="430" y="378" width="188" height="30" rx="6" fill="url(#print)" />
   <rect x="444" y="438" width="72" height="30" rx="6" fill="url(#print)" />
