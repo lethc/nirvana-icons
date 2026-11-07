@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Deepin Introduction</title>
+  <defs>
+    <linearGradient id="badge-edge" gradientUnits="userSpaceOnUse" x1="0.00000" y1="36.00000" x2="0.00000" y2="732.00000">
+      <stop offset="0.00000" stop-color="#f29787" />
+      <stop offset="0.20690" stop-color="#dd7a73" />
+      <stop offset="0.50000" stop-color="#c35d76" />
+      <stop offset="0.78879" stop-color="#a24b70" />
+      <stop offset="1.00000" stop-color="#651640" />
+    </linearGradient>
+    <linearGradient id="badge" gradientUnits="userSpaceOnUse" x1="0.00000" y1="42.00000" x2="0.00000" y2="726.00000">
+      <stop offset="0.00000" stop-color="#f1614e" />
+      <stop offset="0.14035" stop-color="#ec5a52" />
+      <stop offset="0.32602" stop-color="#df4959" />
+      <stop offset="0.56140" stop-color="#d13965" />
+      <stop offset="0.76754" stop-color="#c32e6e" />
+      <stop offset="1.00000" stop-color="#b72a72" />
+    </linearGradient>
+    <linearGradient id="heart" gradientUnits="userSpaceOnUse" x1="0.00000" y1="181.00000" x2="0.00000" y2="654.00000">
+      <stop offset="0.00000" stop-color="#f1aaaa" />
+      <stop offset="0.40381" stop-color="#eda1ae" />
+      <stop offset="1.00000" stop-color="#e298b7" />
+    </linearGradient>
+  </defs>
+  <circle cx="384" cy="384" r="348" fill="url(#badge-edge)" />
+  <circle cx="384" cy="384" r="342" fill="url(#badge)" />
+  <path d="M268 181C184 181 116 248 116 332C116 378 135 419 171.8 453.5L361 643C375 657 394 657 408 643L597 454C633 420 652 380 652 332C652 248 585 181 501 181C458 181 418 199 385.2 232.3C353 199 312 181 268 181Z" fill="url(#heart)" />
+  <path d="M268 181C184 181 116 248 116 332C116 378 135 419 171.8 453.5L223 402C253 372 304 393 304 438C331 438 353 459 353 486C380 486 400 508 400 535C435 535 457 566 447 599L486.5 560L359 432.5L375.5 416L503 543.5L534.5 512L406.6 384.1L422.7 369L550.6 495L574 471C591 454 590 437 574 421L441.1 288.5L387 342.5C353 376 303 377 271.6 345.9L385.2 232.3C353 199 312 181 268 181Z" fill="#fff" />
+</svg>

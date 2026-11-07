@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Deepin Printer</title>
+  <defs>
+    <linearGradient id="rear-edge" gradientUnits="userSpaceOnUse" x1="0.00000" y1="138.00000" x2="0.00000" y2="255.00000">
+      <stop offset="0.00000" stop-color="#7a8993" />
+      <stop offset="0.37607" stop-color="#4a606a" />
+      <stop offset="1.00000" stop-color="#283c47" />
+    </linearGradient>
+    <linearGradient id="rear-tray" gradientUnits="userSpaceOnUse" x1="0.00000" y1="144.00000" x2="0.00000" y2="249.00000">
+      <stop offset="0.00000" stop-color="#536b77" />
+      <stop offset="0.21905" stop-color="#3c5765" />
+      <stop offset="1.00000" stop-color="#2f4852" />
+    </linearGradient>
+    <linearGradient id="input-paper" gradientUnits="userSpaceOnUse" x1="0.00000" y1="60.00000" x2="0.00000" y2="264.00000">
+      <stop offset="0.00000" stop-color="#fff" />
+      <stop offset="0.28431" stop-color="#eef7fe" />
+      <stop offset="0.58824" stop-color="#d8ebf8" />
+      <stop offset="1.00000" stop-color="#c8e2f2" />
+    </linearGradient>
+    <linearGradient id="body-edge" gradientUnits="userSpaceOnUse" x1="0.00000" y1="180.00000" x2="0.00000" y2="648.00000">
+      <stop offset="0.00000" stop-color="#708792" />
+      <stop offset="0.15385" stop-color="#69797f" />
+      <stop offset="0.44231" stop-color="#535e66" />
+      <stop offset="0.71795" stop-color="#384148" />
+      <stop offset="1.00000" stop-color="#141e23" />
+    </linearGradient>
+    <linearGradient id="body" gradientUnits="userSpaceOnUse" x1="0.00000" y1="186.00000" x2="0.00000" y2="642.00000">
+      <stop offset="0.00000" stop-color="#4d6674" />
+      <stop offset="0.09430" stop-color="#496370" />
+      <stop offset="0.35746" stop-color="#3e5461" />
+      <stop offset="0.65132" stop-color="#304652" />
+      <stop offset="0.87939" stop-color="#263842" />
+      <stop offset="1.00000" stop-color="#22333d" />
+    </linearGradient>
+    <linearGradient id="output-recess" gradientUnits="userSpaceOnUse" x1="0.00000" y1="504.00000" x2="0.00000" y2="646.00000">
+      <stop offset="0.00000" stop-color="#1d2e38" stop-opacity="0.58000" />
+      <stop offset="0.48000" stop-color="#172a35" stop-opacity="0.65000" />
+      <stop offset="1.00000" stop-color="#101d24" stop-opacity="0.77000" />
+    </linearGradient>
+    <linearGradient id="output-paper" gradientUnits="userSpaceOnUse" x1="0.00000" y1="510.00000" x2="0.00000" y2="714.00000">
+      <stop offset="0.00000" stop-color="#cbe6f5" />
+      <stop offset="0.22059" stop-color="#d6eaf9" />
+      <stop offset="0.63235" stop-color="#edf6fc" />
+      <stop offset="1.00000" stop-color="#fff" />
+    </linearGradient>
+  </defs>
+  <path d="M126 138H642C663.6 138 678 152.4 678 174V219C678 240.6 663.6 255 642 255H126C104.4 255 90 240.6 90 219V174C90 152.4 104.4 138 126 138Z" fill="url(#rear-edge)" />
+  <path d="M126 144H642C660.0 144 672 156.0 672 174V219C672 237.0 660.0 249 642 249H126C108.0 249 96 237.0 96 219V174C96 156.0 108.0 144 126 144Z" fill="url(#rear-tray)" />
+  <path d="M168 60H606C624.0 60 636 72.0 636 90V234C636 252.0 624.0 264 606 264H168C150.0 264 138 252.0 138 234V90C138 72.0 150.0 60 168 60Z" fill="url(#input-paper)" />
+  <path d="M108 180H660C699.6 180 726 206.4 726 246V582C726 621.6 699.6 648 660 648H108C68.4 648 42 621.6 42 582V246C42 206.4 68.4 180 108 180Z" fill="url(#body-edge)" />
+  <path d="M108 186H660C696.0 186 720 210.0 720 246V582C720 618.0 696.0 642 660 642H108C72.0 642 48 618.0 48 582V246C48 210.0 72.0 186 108 186Z" fill="url(#body)" />
+  <g id="printer-lettering" transform="translate(0.000000,768.000000) scale(0.100000,-0.100000)" fill="#fff" fill-rule="evenodd">
+    <path d="M1294 5371 c-49 -22 -84 -64 -84 -101 0 -32 32 -65 56 -56 15 6 15 8 -1 26 -27 30 -6 66 51 92 56 24 101 18 135 -18 44 -47 22 -145 -37 -160 -49 -13 -53 12 -18 134 5 19 3 22 -19 22 -29 0 -42 -32 -73 -170 -21 -94 -39 -130 -64 -130 -21 0 -24 -8 -14 -34 19 -49 95 10 115 89 11 43 11 43 55 43 56 0 96 29 118 82 22 55 20 91 -7 131 -44 66 -132 87 -213 50z" />
+    <path d="M1896 5328 c-23 -32 -20 -48 9 -48 32 0 58 46 34 61 -21 13 -26 11 -43 -13z" />
+    <path d="M2360 5274 c-12 -36 -29 -68 -37 -71 -9 -4 -13 -13 -9 -27 3 -11 1 -45 -6 -73 -15 -69 1 -130 36 -139 26 -6 77 16 112 48 21 19 21 19 43 -18 22 -37 22 -37 76 -31 93 10 224 97 273 182 10 19 12 19 29 2 17 -16 17 -20 0 -66 -41 -116 0 -154 96 -90 34 23 47 37 47 55 0 13 -2 24 -4 24 -2 0 -20 -13 -41 -30 -40 -32 -71 -40 -62 -16 35 91 32 137 -10 160 -20 10 -27 22 -28 42 0 24 -4 29 -25 29 -23 0 -26 -5 -31 -49 -5 -46 -11 -55 -73 -112 -99 -92 -197 -123 -204 -63 -3 21 4 28 37 44 101 45 121 145 29 145 -38 0 -105 -64 -114 -108 -5 -23 -20 -41 -59 -68 -30 -20 -58 -33 -64 -30 -12 8 -13 86 -2 126 5 19 15 26 41 30 47 7 56 40 11 40 l-30 0 20 57 c24 71 24 73 -5 73 -21 0 -27 -9 -46 -66z m260 -113 c0 -11 -14 -28 -34 -40 -43 -27 -49 -26 -35 2 28 54 69 76 69 38z" />
+    <path d="M1617 5254 c-4 -4 -7 -24 -7 -45 0 -30 -9 -46 -45 -87 -41 -45 -59 -92 -36 -92 9 0 77 71 104 110 16 22 18 23 33 8 15 -15 15 -20 0 -64 -40 -118 -1 -155 96 -93 40 26 48 36 48 61 l0 30 -40 -36 c-22 -20 -47 -36 -55 -36 -18 0 -18 -5 1 59 19 66 13 96 -26 116 -22 11 -28 21 -27 42 2 21 -3 29 -18 31 -12 2 -24 0 -28 -4z" />
+    <path d="M1841 5173 c-20 -62 -26 -180 -10 -199 17 -21 59 -12 110 23 29 21 39 35 39 56 l0 29 -42 -36 c-23 -20 -48 -36 -55 -36 -19 0 -16 58 7 132 11 34 20 64 20 66 0 1 -13 2 -28 2 -24 0 -31 -6 -41 -37z" />
+    <path d="M2006 5156 c-9 -30 -16 -86 -16 -125 0 -69 1 -71 25 -71 24 0 25 3 25 58 0 56 1 58 51 100 76 63 79 59 49 -49 -30 -106 22 -140 113 -72 27 21 36 36 37 57 l0 28 -40 -36 c-41 -37 -70 -46 -70 -23 0 8 7 36 15 63 19 62 19 98 0 114 -21 17 -58 5 -100 -31 -27 -24 -35 -27 -35 -14 0 9 5 25 10 36 10 17 7 19 -19 19 -27 0 -31 -4 -45 -54z" />
+  </g>
+  <rect x="618" y="228" width="60" height="30" rx="15" fill="#d77368" />
+  <path d="M622 252Q628 246 637 246H659Q668 246 674 252Q670 258 663 258H633Q626 258 622 252Z" fill="#ca574e" />
+  <rect x="618" y="276" width="60" height="30" rx="15" fill="#4abaff" />
+  <path d="M622 300Q628 294 637 294H659Q668 294 674 300Q670 306 663 306H633Q626 306 622 300Z" fill="#1aabfa" />
+  <rect x="618" y="324" width="60" height="30" rx="15" fill="#fbd990" />
+  <path d="M622 348Q628 342 637 342H659Q668 342 674 348Q670 354 663 354H633Q626 354 622 348Z" fill="#f8c75d" />
+  <path d="M132 646V528C132 513 141 504 156 504H618C633 504 642 513 642 528V646Z" fill="url(#output-recess)" />
+  <path d="M156 510H618C630 510 636 516 636 528V684C636 702 624 714 606 714H168C150 714 138 702 138 684V528C138 516 144 510 156 510Z" fill="url(#output-paper)" />
+  <rect x="204" y="540" width="366" height="18" rx="0" fill="#8294d3" opacity=".32" />
+  <rect x="204" y="576" width="366" height="18" rx="0" fill="#8294d3" opacity=".32" />
+  <rect x="204" y="612" width="366" height="18" rx="0" fill="#8294d3" opacity=".32" />
+  <rect x="204" y="648" width="366" height="18" rx="0" fill="#8294d3" opacity=".32" />
+</svg>

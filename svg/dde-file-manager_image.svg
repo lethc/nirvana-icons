@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Deepin File Manager</title>
+  <defs>
+    <linearGradient id="back-edge" gradientUnits="userSpaceOnUse" x1="0.00000" y1="39.00000" x2="0.00000" y2="339.00000">
+      <stop offset="0.00000" stop-color="#0961ff" />
+      <stop offset="0.77000" stop-color="#005dfd" />
+      <stop offset="1.00000" stop-color="#075afa" />
+    </linearGradient>
+    <linearGradient id="pocket" gradientUnits="userSpaceOnUse" x1="0.00000" y1="336.00000" x2="0.00000" y2="720.00000">
+      <stop offset="0.00000" stop-color="#1977ed" />
+      <stop offset="0.13802" stop-color="#1675fb" />
+      <stop offset="0.45312" stop-color="#0966fb" />
+      <stop offset="0.67969" stop-color="#075cfc" />
+      <stop offset="0.81250" stop-color="#0454f4" />
+      <stop offset="0.89844" stop-color="#0043e7" />
+      <stop offset="1.00000" stop-color="#0333dc" />
+    </linearGradient>
+    <radialGradient id="pocket-highlight" gradientUnits="userSpaceOnUse" cx="0.00000" cy="0.00000" r="1.00000" gradientTransform="translate(384 365) scale(333 380)">
+      <stop offset="0.00000" stop-color="#46aafa" stop-opacity="0.90000" />
+      <stop offset="0.24000" stop-color="#43a8fa" stop-opacity="0.71000" />
+      <stop offset="0.52000" stop-color="#36a1f8" stop-opacity="0.38000" />
+      <stop offset="0.78000" stop-color="#38a6f8" stop-opacity="0.13000" />
+      <stop offset="1.00000" stop-color="#38a6f8" stop-opacity="0.00000" />
+    </radialGradient>
+    <linearGradient id="pocket-sides" gradientUnits="userSpaceOnUse" x1="60.00000" y1="0.00000" x2="708.00000" y2="0.00000">
+      <stop offset="0.00000" stop-color="#001ebe" stop-opacity="0.36000" />
+      <stop offset="0.03000" stop-color="#002ed2" stop-opacity="0.24000" />
+      <stop offset="0.10000" stop-color="#0036dc" stop-opacity="0.07000" />
+      <stop offset="0.20000" stop-color="#0036dc" stop-opacity="0.00000" />
+      <stop offset="0.80000" stop-color="#0036dc" stop-opacity="0.00000" />
+      <stop offset="0.90000" stop-color="#0036dc" stop-opacity="0.07000" />
+      <stop offset="0.97000" stop-color="#002ed2" stop-opacity="0.24000" />
+      <stop offset="1.00000" stop-color="#001ebe" stop-opacity="0.36000" />
+    </linearGradient>
+  </defs>
+  <path d="M60 339V216C60 186 75 167 103 155L365 43Q384 34 403 43L665 155C693 167 708 186 708 216V339Z" fill="url(#back-edge)" />
+  <path d="M66 339V216C66 188 79 171 105 161L367 49Q384 41 401 49L663 161C689 171 702 188 702 216V339Z" fill="#1b43dc" />
+  <path d="M98 339L90 257C89 241 97 232 113 231L581 189C597 188 606 195 608 211L622 339Z" fill="#163bca" />
+  <path d="M104 339L96 255C95 244 101 237 113 236L582 195C594 194 600 199 602 211L615 339Z" fill="#aadcfa" />
+  <path d="M116 339L108 255Q108 248 115 248L583 207Q590 206 590 214L603 339Z" fill="#98d1f7" />
+  <path d="M132 339V288Q132 264 156 264H660Q684 264 684 288V339Z" fill="#09296c" opacity=".15" />
+  <path d="M138 339V288Q138 270 156 270H660Q678 270 678 288V339Z" fill="#fff" />
+  <path d="M60 336H708V660C708 693 682 720 648 720H120C86 720 60 693 60 660Z" fill="url(#pocket)" />
+  <path d="M60 336H708V660C708 693 682 720 648 720H120C86 720 60 693 60 660Z" fill="url(#pocket-highlight)" />
+  <path d="M60 336H708V660C708 693 682 720 648 720H120C86 720 60 693 60 660Z" fill="url(#pocket-sides)" />
+</svg>

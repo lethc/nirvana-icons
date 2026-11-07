@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Deepin Grand Search</title>
+  <defs>
+    <linearGradient id="tile-rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="72.00000" x2="0.00000" y2="696.00000">
+      <stop offset="0.00000" stop-color="#f8fafc" />
+      <stop offset="0.25321" stop-color="#d9e4f0" />
+      <stop offset="0.76603" stop-color="#9fb4d1" />
+      <stop offset="1.00000" stop-color="#7796bf" />
+    </linearGradient>
+    <linearGradient id="tile-face" gradientUnits="userSpaceOnUse" x1="0.00000" y1="78.00000" x2="0.00000" y2="690.00000">
+      <stop offset="0.00000" stop-color="#eff6fc" />
+      <stop offset="0.05392" stop-color="#f1f8ff" />
+      <stop offset="0.38072" stop-color="#eaf4fe" />
+      <stop offset="0.79575" stop-color="#e5f1ff" />
+      <stop offset="0.87745" stop-color="#e1efff" />
+      <stop offset="0.94444" stop-color="#cee1f4" />
+      <stop offset="1.00000" stop-color="#adc9e5" />
+    </linearGradient>
+    <linearGradient id="tile-side-light" gradientUnits="userSpaceOnUse" x1="78.00000" y1="0.00000" x2="690.00000" y2="0.00000">
+      <stop offset="0.00000" stop-color="#a5bfdc" stop-opacity="0.38000" />
+      <stop offset="0.03571" stop-color="#a5bfdc" stop-opacity="0.26688" />
+      <stop offset="0.07143" stop-color="#a5bfdc" stop-opacity="0.09246" />
+      <stop offset="0.10714" stop-color="#a5bfdc" stop-opacity="0.01580" />
+      <stop offset="0.14286" stop-color="#a5bfdc" stop-opacity="0.00133" />
+      <stop offset="0.17857" stop-color="#a5bfdc" stop-opacity="0.00006" />
+      <stop offset="0.21429" stop-color="#a5bfdc" stop-opacity="0.00000" />
+      <stop offset="0.25000" stop-color="#a5bfdc" stop-opacity="0.00000" />
+      <stop offset="0.28571" stop-color="#a5bfdc" stop-opacity="0.00000" />
+      <stop offset="0.32143" stop-color="#a5bfdc" stop-opacity="0.00000" />
+      <stop offset="0.35714" stop-color="#a5bfdc" stop-opacity="0.00000" />
+      <stop offset="0.39286" stop-color="#a5bfdc" stop-opacity="0.00000" />
+      <stop offset="0.42857" stop-color="#a5bfdc" stop-opacity="0.00000" />
+      <stop offset="0.46429" stop-color="#a5bfdc" stop-opacity="0.00000" />
+      <stop offset="0.50000" stop-color="#a5bfdc" stop-opacity="0.00000" />
+      <stop offset="0.53571" stop-color="#a5bfdc" stop-opacity="0.00000" />
+      <stop offset="0.57143" stop-color="#a5bfdc" stop-opacity="0.00000" />
+      <stop offset="0.60714" stop-color="#a5bfdc" stop-opacity="0.00000" />
+      <stop offset="0.64286" stop-color="#a5bfdc" stop-opacity="0.00000" />
+      <stop offset="0.67857" stop-color="#a5bfdc" stop-opacity="0.00000" />
+      <stop offset="0.71429" stop-color="#a5bfdc" stop-opacity="0.00000" />
+      <stop offset="0.75000" stop-color="#a5bfdc" stop-opacity="0.00000" />
+      <stop offset="0.78571" stop-color="#a5bfdc" stop-opacity="0.00000" />
+      <stop offset="0.82143" stop-color="#a5bfdc" stop-opacity="0.00006" />
+      <stop offset="0.85714" stop-color="#a5bfdc" stop-opacity="0.00133" />
+      <stop offset="0.89286" stop-color="#a5bfdc" stop-opacity="0.01580" />
+      <stop offset="0.92857" stop-color="#a5bfdc" stop-opacity="0.09246" />
+      <stop offset="0.96429" stop-color="#a5bfdc" stop-opacity="0.26688" />
+      <stop offset="1.00000" stop-color="#a5bfdc" stop-opacity="0.38000" />
+    </linearGradient>
+    <linearGradient id="magnifier-edge" gradientUnits="userSpaceOnUse" x1="258.00000" y1="217.00000" x2="502.00000" y2="547.00000">
+      <stop offset="0.00000" stop-color="#48c7ed" />
+      <stop offset="0.34000" stop-color="#3daeed" />
+      <stop offset="0.73000" stop-color="#268fec" />
+      <stop offset="1.00000" stop-color="#0e6de7" />
+    </linearGradient>
+    <linearGradient id="magnifier-face" gradientUnits="userSpaceOnUse" x1="257.00000" y1="224.00000" x2="511.00000" y2="550.00000">
+      <stop offset="0.00000" stop-color="#50ccf9" />
+      <stop offset="0.26000" stop-color="#43c1ff" />
+      <stop offset="0.64000" stop-color="#2b9bfa" />
+      <stop offset="1.00000" stop-color="#167bff" />
+    </linearGradient>
+  </defs>
+  <path d="M180 72H588C652.8 72 696 115.2 696 180V588C696 652.8 652.8 696 588 696H180C115.2 696 72 652.8 72 588V180C72 115.2 115.2 72 180 72Z" fill="url(#tile-rim)" />
+  <path d="M180 78H588C649.2 78 690 118.80000000000001 690 180V588C690 649.2 649.2 690 588 690H180C118.80000000000001 690 78 649.2 78 588V180C78 118.80000000000001 118.80000000000001 78 180 78Z" fill="url(#tile-face)" />
+  <path d="M180 78H588C649.2 78 690 118.80000000000001 690 180V588C690 649.2 649.2 690 588 690H180C118.80000000000001 690 78 649.2 78 588V180C78 118.80000000000001 118.80000000000001 78 180 78Z" fill="url(#tile-side-light)" />
+  <path d="M475.493 448.978L489 465C495 465 501 468 506 473L551 519C561 529 561 542 551 552C542 562 528 562 518 553L473 509C468 504 465 498 465 490L451.882 474.146A151.5 153.25 0 1 1 475.493 448.978ZM243.5 356.75a111 112.25 0 1 0 222 0a111 112.25 0 1 0 -222 0Z" fill="url(#magnifier-edge)" fill-rule="evenodd" />
+  <path d="M464.428 443.712L483 474Q486 478 489 478C493 478 496 481 498 483L543 527C548 533 548 540 543 544C538 549 532 549 527 544L482 500C479 496 478 492 478 487L446.020 463.353A139.5 141.25 0 1 1 464.428 443.712Z M231.5 356.75a123 124.25 0 1 0 246 0a123 124.25 0 1 0 -246 0Z" fill="url(#magnifier-face)" fill-rule="evenodd" />
+</svg>
