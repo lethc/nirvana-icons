@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Deepin Defender</title>
+  <defs>
+    <linearGradient id="case-rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="36.00000" x2="0.00000" y2="732.00000">
+      <stop offset="0.00000" stop-color="#77b7e8" />
+      <stop offset="0.17816" stop-color="#51a2e7" />
+      <stop offset="0.56609" stop-color="#4161a4" />
+      <stop offset="0.85057" stop-color="#233688" />
+      <stop offset="1.00000" stop-color="#111e63" />
+    </linearGradient>
+    <linearGradient id="case" gradientUnits="userSpaceOnUse" x1="0.00000" y1="42.00000" x2="0.00000" y2="726.00000">
+      <stop offset="0.00000" stop-color="#2da3fa" />
+      <stop offset="0.10526" stop-color="#2c9fff" />
+      <stop offset="0.27485" stop-color="#2b8df8" />
+      <stop offset="0.50731" stop-color="#287cf1" />
+      <stop offset="0.73099" stop-color="#205eed" />
+      <stop offset="0.88158" stop-color="#2159eb" />
+      <stop offset="1.00000" stop-color="#1831b9" />
+    </linearGradient>
+    <radialGradient id="case-light" gradientUnits="userSpaceOnUse" cx="384.00000" cy="366.00000" r="348.00000">
+      <stop offset="0.00000" stop-color="#133994" stop-opacity="0.00000" />
+      <stop offset="0.68000" stop-color="#133994" stop-opacity="0.00000" />
+      <stop offset="0.88000" stop-color="#163bac" stop-opacity="0.08000" />
+      <stop offset="1.00000" stop-color="#0c1b73" stop-opacity="0.29000" />
+    </radialGradient>
+    <linearGradient id="radar-sweep" gradientUnits="userSpaceOnUse" x1="384.00000" y1="0.00000" x2="490.00000" y2="0.00000">
+      <stop offset="0.00000" stop-color="#62e5ff" stop-opacity="1.00000" />
+      <stop offset="0.12000" stop-color="#55dcff" stop-opacity="0.88000" />
+      <stop offset="0.57000" stop-color="#50cfff" stop-opacity="0.44000" />
+      <stop offset="1.00000" stop-color="#43bdfb" stop-opacity="0.00000" />
+    </linearGradient>
+    <linearGradient id="shield-edge" gradientUnits="userSpaceOnUse" x1="0.00000" y1="188.00000" x2="0.00000" y2="611.00000">
+      <stop offset="0.00000" stop-color="#f4faff" />
+      <stop offset="0.10402" stop-color="#ffffff" />
+      <stop offset="1.00000" stop-color="#fcfeff" />
+    </linearGradient>
+    <linearGradient id="shield" gradientUnits="userSpaceOnUse" x1="0.00000" y1="206.00000" x2="0.00000" y2="593.00000">
+      <stop offset="0.00000" stop-color="#fcfefe" />
+      <stop offset="0.16537" stop-color="#f2f9fb" />
+      <stop offset="0.57881" stop-color="#e1f5ff" />
+      <stop offset="1.00000" stop-color="#bce9fd" />
+    </linearGradient>
+    <radialGradient id="shield-reflection" gradientUnits="userSpaceOnUse" cx="384.00000" cy="453.00000" r="165.00000">
+      <stop offset="0.00000" stop-color="#7ac5f5" stop-opacity="0.58000" />
+      <stop offset="0.52000" stop-color="#9ed7fa" stop-opacity="0.36000" />
+      <stop offset="1.00000" stop-color="#aee3ff" stop-opacity="0.00000" />
+    </radialGradient>
+    <linearGradient id="lightning" gradientUnits="userSpaceOnUse" x1="0.00000" y1="270.00000" x2="0.00000" y2="505.00000">
+      <stop offset="0.00000" stop-color="#0083f8" />
+      <stop offset="1.00000" stop-color="#007ff5" />
+    </linearGradient>
+  </defs>
+  <circle cx="384" cy="384" r="348" fill="url(#case-rim)" />
+  <circle cx="384" cy="384" r="342" fill="url(#case)" />
+  <circle cx="384" cy="384" r="342" fill="url(#case-light)" />
+  <path d="M384 115A269 269 0 0 1 538 163L384 384Z" fill="url(#radar-sweep)" />
+  <circle cx="384" cy="384" r="265" fill="none" stroke="#5cc9ff" stroke-width="8" opacity="0.34" />
+  <circle cx="384" cy="384" r="202" fill="none" stroke="#5cc9ff" stroke-width="8" opacity="0.27" />
+  <path d="M84 384H684V402H84Z M384 84H402V684H384Z M161 184L174 171L597 594L584 607Z M171 594L594 171L607 184L184 607Z" fill="#5bc6ff" opacity=".12" />
+  <path d="M384 188Q391 188 403 192L564 239Q577 243 578 255C593 430 528 566 393 609Q384 612 375 609C240 566 175 430 190 255Q191 243 204 239L365 192Q377 188 384 188Z" fill="url(#shield-edge)" />
+  <path d="M384 206Q389 206 400 209L560 255C575 417 516 549 384 593C252 549 193 417 208 255L368 209Q379 206 384 206Z" fill="url(#shield)" />
+  <path d="M384 206Q389 206 400 209L560 255C575 417 516 549 384 593C252 549 193 417 208 255L368 209Q379 206 384 206Z" fill="url(#shield-reflection)" />
+  <path d="M371 270H398C411 270 417 276 413 288L394 348H443C460 348 468 360 457 375L350 501C344 508 341 504 344 495L368 396H331C317 396 313 389 317 376L341 293C346 277 355 270 371 270Z" fill="url(#lightning)" />
+</svg>

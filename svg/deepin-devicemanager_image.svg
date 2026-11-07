@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Deepin Device Manager</title>
+  <defs>
+    <linearGradient id="casing-rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="78.00000" x2="0.00000" y2="690.00000">
+      <stop offset="0.00000" stop-color="#6b6b6d" />
+      <stop offset="0.41993" stop-color="#4b4e55" />
+      <stop offset="0.73856" stop-color="#343741" />
+      <stop offset="1.00000" stop-color="#20212a" />
+    </linearGradient>
+    <linearGradient id="casing-face" gradientUnits="userSpaceOnUse" x1="0.00000" y1="84.00000" x2="0.00000" y2="684.00000">
+      <stop offset="0.00000" stop-color="#484848" />
+      <stop offset="0.19333" stop-color="#404143" />
+      <stop offset="0.53500" stop-color="#373a3e" />
+      <stop offset="0.84333" stop-color="#303234" />
+      <stop offset="1.00000" stop-color="#252a34" />
+    </linearGradient>
+    <linearGradient id="side-light" gradientUnits="userSpaceOnUse" x1="72.00000" y1="0.00000" x2="696.00000" y2="0.00000">
+      <stop offset="0.00000" stop-color="#23252c" stop-opacity="0.29000" />
+      <stop offset="0.03571" stop-color="#23252c" stop-opacity="0.13475" />
+      <stop offset="0.07143" stop-color="#23252c" stop-opacity="0.01352" />
+      <stop offset="0.10714" stop-color="#23252c" stop-opacity="0.00029" />
+      <stop offset="0.14286" stop-color="#23252c" stop-opacity="0.00000" />
+      <stop offset="0.17857" stop-color="#23252c" stop-opacity="0.00000" />
+      <stop offset="0.21429" stop-color="#23252c" stop-opacity="0.00000" />
+      <stop offset="0.25000" stop-color="#23252c" stop-opacity="0.00000" />
+      <stop offset="0.28571" stop-color="#23252c" stop-opacity="0.00000" />
+      <stop offset="0.32143" stop-color="#23252c" stop-opacity="0.00000" />
+      <stop offset="0.35714" stop-color="#23252c" stop-opacity="0.00000" />
+      <stop offset="0.39286" stop-color="#23252c" stop-opacity="0.00000" />
+      <stop offset="0.42857" stop-color="#23252c" stop-opacity="0.00000" />
+      <stop offset="0.46429" stop-color="#23252c" stop-opacity="0.00000" />
+      <stop offset="0.50000" stop-color="#23252c" stop-opacity="0.00000" />
+      <stop offset="0.53571" stop-color="#23252c" stop-opacity="0.00000" />
+      <stop offset="0.57143" stop-color="#23252c" stop-opacity="0.00000" />
+      <stop offset="0.60714" stop-color="#23252c" stop-opacity="0.00000" />
+      <stop offset="0.64286" stop-color="#23252c" stop-opacity="0.00000" />
+      <stop offset="0.67857" stop-color="#23252c" stop-opacity="0.00000" />
+      <stop offset="0.71429" stop-color="#23252c" stop-opacity="0.00000" />
+      <stop offset="0.75000" stop-color="#23252c" stop-opacity="0.00000" />
+      <stop offset="0.78571" stop-color="#23252c" stop-opacity="0.00000" />
+      <stop offset="0.82143" stop-color="#23252c" stop-opacity="0.00000" />
+      <stop offset="0.85714" stop-color="#23252c" stop-opacity="0.00000" />
+      <stop offset="0.89286" stop-color="#23252c" stop-opacity="0.00029" />
+      <stop offset="0.92857" stop-color="#23252c" stop-opacity="0.01352" />
+      <stop offset="0.96429" stop-color="#23252c" stop-opacity="0.13475" />
+      <stop offset="1.00000" stop-color="#23252c" stop-opacity="0.29000" />
+    </linearGradient>
+    <linearGradient id="socket" gradientUnits="userSpaceOnUse" x1="0.00000" y1="138.00000" x2="0.00000" y2="630.00000">
+      <stop offset="0.00000" stop-color="#383939" />
+      <stop offset="0.35366" stop-color="#313334" />
+      <stop offset="1.00000" stop-color="#252525" />
+    </linearGradient>
+    <linearGradient id="top-pins" gradientUnits="userSpaceOnUse" x1="0.00000" y1="120.00000" x2="0.00000" y2="152.00000">
+      <stop offset="0.00000" stop-color="#efb23a" />
+      <stop offset="0.47000" stop-color="#e7a615" />
+      <stop offset="0.58000" stop-color="#b19723" />
+      <stop offset="1.00000" stop-color="#bf9a23" />
+    </linearGradient>
+    <linearGradient id="bottom-pins" gradientUnits="userSpaceOnUse" x1="0.00000" y1="616.00000" x2="0.00000" y2="648.00000">
+      <stop offset="0.00000" stop-color="#8b6d04" />
+      <stop offset="0.48000" stop-color="#b49507" />
+      <stop offset="0.52000" stop-color="#d0ad20" />
+      <stop offset="1.00000" stop-color="#d6b52d" />
+    </linearGradient>
+    <linearGradient id="left-pins" gradientUnits="userSpaceOnUse" x1="108.00000" y1="0.00000" x2="134.00000" y2="0.00000">
+      <stop offset="0.00000" stop-color="#edb031" />
+      <stop offset="0.44000" stop-color="#e9a826" />
+      <stop offset="0.49000" stop-color="#ba941d" />
+      <stop offset="1.00000" stop-color="#a98d19" />
+    </linearGradient>
+    <linearGradient id="right-pins" gradientUnits="userSpaceOnUse" x1="634.00000" y1="0.00000" x2="660.00000" y2="0.00000">
+      <stop offset="0.00000" stop-color="#9b780b" />
+      <stop offset="0.51000" stop-color="#bc9c19" />
+      <stop offset="0.57000" stop-color="#dab529" />
+      <stop offset="1.00000" stop-color="#c7a722" />
+    </linearGradient>
+    <linearGradient id="chip-edge" gradientUnits="userSpaceOnUse" x1="134.00000" y1="587.00000" x2="637.00000" y2="639.00000">
+      <stop offset="0.00000" stop-color="#147dbe" />
+      <stop offset="0.49000" stop-color="#0968c6" />
+      <stop offset="1.00000" stop-color="#0052c5" />
+    </linearGradient>
+    <linearGradient id="chip" gradientUnits="userSpaceOnUse" x1="270.00000" y1="140.00000" x2="490.00000" y2="609.00000">
+      <stop offset="0.00000" stop-color="#3bffcd" />
+      <stop offset="0.18000" stop-color="#2bdfd7" />
+      <stop offset="0.49000" stop-color="#21bde5" />
+      <stop offset="0.76000" stop-color="#109cef" />
+      <stop offset="1.00000" stop-color="#0075f8" />
+    </linearGradient>
+    <linearGradient id="chip-highlight" gradientUnits="userSpaceOnUse" x1="0.00000" y1="150.00000" x2="0.00000" y2="204.00000">
+      <stop offset="0.00000" stop-color="#e4fff8" stop-opacity="0.62000" />
+      <stop offset="0.32000" stop-color="#bcfff4" stop-opacity="0.31000" />
+      <stop offset="0.70000" stop-color="#95fff1" stop-opacity="0.09000" />
+      <stop offset="1.00000" stop-color="#75ffef" stop-opacity="0.00000" />
+    </linearGradient>
+    <linearGradient id="chip-side-light" gradientUnits="userSpaceOnUse" x1="132.00000" y1="0.00000" x2="636.00000" y2="0.00000">
+      <stop offset="0.00000" stop-color="#edfff4" stop-opacity="0.30000" />
+      <stop offset="0.02000" stop-color="#c2fdec" stop-opacity="0.11000" />
+      <stop offset="0.06000" stop-color="#93ffea" stop-opacity="0.00000" />
+      <stop offset="0.94000" stop-color="#a4ddff" stop-opacity="0.00000" />
+      <stop offset="0.98000" stop-color="#c3e5ff" stop-opacity="0.10000" />
+      <stop offset="1.00000" stop-color="#e8f3ff" stop-opacity="0.27000" />
+    </linearGradient>
+    <linearGradient id="info-fill" gradientUnits="userSpaceOnUse" x1="253.00000" y1="265.00000" x2="514.00000" y2="344.00000" gradientTransform="translate(0 7680) scale(10 -10)">
+      <stop offset="0.00000" stop-color="#176c6d" />
+      <stop offset="1.00000" stop-color="#115c72" />
+    </linearGradient>
+  </defs>
+  <path d="M174 78H594C658.8 78 702 121.2 702 186V582C702 646.8 658.8 690 594 690H174C109.2 690 66 646.8 66 582V186C66 121.2 109.2 78 174 78Z" fill="url(#casing-rim)" />
+  <path d="M174 84H594C655.2 84 696 124.80000000000001 696 186V582C696 643.2 655.2 684 594 684H174C112.80000000000001 684 72 643.2 72 582V186C72 124.80000000000001 112.80000000000001 84 174 84Z" fill="url(#casing-face)" />
+  <path d="M174 84H594C655.2 84 696 124.80000000000001 696 186V582C696 643.2 655.2 684 594 684H174C112.80000000000001 684 72 643.2 72 582V186C72 124.80000000000001 112.80000000000001 84 174 84Z" fill="url(#side-light)" />
+  <path d="M168 138H600C628.8 138 648 157.2 648 186V582C648 610.8 628.8 630 600 630H168C139.2 630 120 610.8 120 582V186C120 157.2 139.2 138 168 138Z" fill="url(#socket)" />
+  <rect x="216" y="120" width="12" height="32" rx="3" fill="url(#top-pins)" />
+  <rect x="246" y="120" width="12" height="32" rx="3" fill="url(#top-pins)" />
+  <rect x="276" y="120" width="12" height="32" rx="3" fill="url(#top-pins)" />
+  <rect x="306" y="120" width="12" height="32" rx="3" fill="url(#top-pins)" />
+  <rect x="336" y="120" width="12" height="32" rx="3" fill="url(#top-pins)" />
+  <rect x="366" y="120" width="12" height="32" rx="3" fill="url(#top-pins)" />
+  <rect x="396" y="120" width="12" height="32" rx="3" fill="url(#top-pins)" />
+  <rect x="426" y="120" width="12" height="32" rx="3" fill="url(#top-pins)" />
+  <rect x="456" y="120" width="12" height="32" rx="3" fill="url(#top-pins)" />
+  <rect x="486" y="120" width="12" height="32" rx="3" fill="url(#top-pins)" />
+  <rect x="516" y="120" width="12" height="32" rx="3" fill="url(#top-pins)" />
+  <rect x="546" y="120" width="12" height="32" rx="3" fill="url(#top-pins)" />
+  <rect x="216" y="616" width="12" height="32" rx="3" fill="url(#bottom-pins)" />
+  <rect x="246" y="616" width="12" height="32" rx="3" fill="url(#bottom-pins)" />
+  <rect x="276" y="616" width="12" height="32" rx="3" fill="url(#bottom-pins)" />
+  <rect x="306" y="616" width="12" height="32" rx="3" fill="url(#bottom-pins)" />
+  <rect x="336" y="616" width="12" height="32" rx="3" fill="url(#bottom-pins)" />
+  <rect x="366" y="616" width="12" height="32" rx="3" fill="url(#bottom-pins)" />
+  <rect x="396" y="616" width="12" height="32" rx="3" fill="url(#bottom-pins)" />
+  <rect x="426" y="616" width="12" height="32" rx="3" fill="url(#bottom-pins)" />
+  <rect x="456" y="616" width="12" height="32" rx="3" fill="url(#bottom-pins)" />
+  <rect x="486" y="616" width="12" height="32" rx="3" fill="url(#bottom-pins)" />
+  <rect x="516" y="616" width="12" height="32" rx="3" fill="url(#bottom-pins)" />
+  <rect x="546" y="616" width="12" height="32" rx="3" fill="url(#bottom-pins)" />
+  <rect x="108" y="210" width="26" height="12" rx="3" fill="url(#left-pins)" />
+  <rect x="108" y="240" width="26" height="12" rx="3" fill="url(#left-pins)" />
+  <rect x="108" y="270" width="26" height="12" rx="3" fill="url(#left-pins)" />
+  <rect x="108" y="300" width="26" height="12" rx="3" fill="url(#left-pins)" />
+  <rect x="108" y="330" width="26" height="12" rx="3" fill="url(#left-pins)" />
+  <rect x="108" y="360" width="26" height="12" rx="3" fill="url(#left-pins)" />
+  <rect x="108" y="390" width="26" height="12" rx="3" fill="url(#left-pins)" />
+  <rect x="108" y="420" width="26" height="12" rx="3" fill="url(#left-pins)" />
+  <rect x="108" y="450" width="26" height="12" rx="3" fill="url(#left-pins)" />
+  <rect x="108" y="480" width="26" height="12" rx="3" fill="url(#left-pins)" />
+  <rect x="108" y="510" width="26" height="12" rx="3" fill="url(#left-pins)" />
+  <rect x="108" y="540" width="26" height="12" rx="3" fill="url(#left-pins)" />
+  <rect x="634" y="210" width="26" height="12" rx="3" fill="url(#right-pins)" />
+  <rect x="634" y="240" width="26" height="12" rx="3" fill="url(#right-pins)" />
+  <rect x="634" y="270" width="26" height="12" rx="3" fill="url(#right-pins)" />
+  <rect x="634" y="300" width="26" height="12" rx="3" fill="url(#right-pins)" />
+  <rect x="634" y="330" width="26" height="12" rx="3" fill="url(#right-pins)" />
+  <rect x="634" y="360" width="26" height="12" rx="3" fill="url(#right-pins)" />
+  <rect x="634" y="390" width="26" height="12" rx="3" fill="url(#right-pins)" />
+  <rect x="634" y="420" width="26" height="12" rx="3" fill="url(#right-pins)" />
+  <rect x="634" y="450" width="26" height="12" rx="3" fill="url(#right-pins)" />
+  <rect x="634" y="480" width="26" height="12" rx="3" fill="url(#right-pins)" />
+  <rect x="634" y="510" width="26" height="12" rx="3" fill="url(#right-pins)" />
+  <rect x="634" y="540" width="26" height="12" rx="3" fill="url(#right-pins)" />
+  <path d="M168 168H600C621.6 168 636 182.4 636 204V582C636 603.6 621.6 618 600 618H168C146.4 618 132 603.6 132 582V204C132 182.4 146.4 168 168 168Z" fill="url(#chip-edge)" />
+  <path d="M168 150H600C621.6 150 636 164.4 636 186V564C636 585.6 621.6 600 600 600H168C146.4 600 132 585.6 132 564V186C132 164.4 146.4 150 168 150Z" fill="url(#chip)" />
+  <path d="M168 150H600C621.6 150 636 164.4 636 186V564C636 585.6 621.6 600 600 600H168C146.4 600 132 585.6 132 564V186C132 164.4 146.4 150 168 150Z" fill="url(#chip-highlight)" />
+  <path d="M168 150H600C621.6 150 636 164.4 636 186V564C636 585.6 621.6 600 600 600H168C146.4 600 132 585.6 132 564V186C132 164.4 146.4 150 168 150Z" fill="url(#chip-side-light)" />
+  <g id="info" transform="translate(0.000000,768.000000) scale(0.100000,-0.100000)" fill="url(#info-fill)" fill-rule="evenodd">
+    <path d="M2540 5260 c-15 -15 -20 -33 -20 -70 0 -68 22 -90 90 -90 68 0 90 22 90 90 0 68 -22 90 -90 90 -37 0 -55 -5 -70 -20z" />
+    <path d="M4030 5267 c-19 -6 -51 -28 -71 -48 -30 -30 -38 -48 -48 -101 -6 -36 -11 -81 -11 -101 0 -36 -1 -37 -40 -37 -56 0 -80 -26 -80 -88 0 -68 20 -92 76 -92 l44 0 0 -313 c0 -363 -4 -347 92 -347 91 0 88 -13 88 348 l0 312 73 0 c59 0 77 4 90 18 22 24 23 110 1 140 -13 19 -24 22 -90 22 l-74 0 0 50 c0 77 21 92 121 88 87 -3 82 -7 94 67 3 22 8 47 11 56 3 13 -6 19 -40 28 -56 14 -189 13 -236 -2z" />
+    <path d="M4675 4981 c-64 -17 -126 -51 -170 -96 -183 -183 -153 -558 55 -683 76 -45 122 -57 221 -57 76 0 93 4 151 33 163 80 250 261 220 462 -21 145 -103 264 -219 317 -46 21 -76 27 -143 30 -47 1 -98 -1 -115 -6z m207 -187 c25 -17 52 -49 67 -79 23 -43 26 -62 26 -150 0 -88 -3 -105 -25 -144 -86 -152 -284 -150 -362 2 -26 52 -35 165 -18 236 26 110 108 175 213 168 43 -2 67 -10 99 -33z" />
+    <path d="M2540 4960 c-19 -19 -20 -33 -20 -398 0 -441 -4 -422 89 -422 96 0 91 -24 91 418 0 369 -1 383 -20 402 -15 15 -33 20 -70 20 -37 0 -55 -5 -70 -20z" />
+    <path d="M3269 4961 c-43 -14 -71 -32 -121 -79 l-48 -45 0 45 c0 24 -5 49 -12 56 -7 7 -38 12 -70 12 -46 0 -59 -4 -68 -19 -6 -13 -10 -153 -10 -389 0 -425 -5 -402 92 -402 88 0 86 -6 90 290 3 236 5 258 24 295 42 81 160 112 223 59 17 -14 35 -42 41 -62 5 -21 10 -149 10 -293 0 -297 -3 -289 92 -289 90 0 88 -7 88 301 0 145 -5 291 -10 324 -21 127 -100 197 -229 202 -36 1 -78 -1 -92 -6z" />
+  </g>
+  <rect x="240" y="396" width="60" height="12" rx="6" fill="#076387" opacity=".42" />
+  <rect x="324" y="396" width="90" height="12" rx="6" fill="#076387" opacity=".42" />
+  <rect x="426" y="396" width="72" height="12" rx="6" fill="#076387" opacity=".42" />
+  <rect x="240" y="426" width="42" height="12" rx="6" fill="#076387" opacity=".42" />
+  <rect x="324" y="426" width="42" height="12" rx="6" fill="#076387" opacity=".42" />
+  <rect x="384" y="426" width="102" height="12" rx="6" fill="#076387" opacity=".42" />
+  <rect x="498" y="426" width="42" height="12" rx="6" fill="#076387" opacity=".42" />
+  <rect x="240" y="456" width="60" height="12" rx="6" fill="#076387" opacity=".42" />
+  <rect x="324" y="456" width="156" height="12" rx="6" fill="#076387" opacity=".42" />
+  <rect x="240" y="486" width="72" height="12" rx="6" fill="#076387" opacity=".42" />
+  <rect x="324" y="486" width="90" height="12" rx="6" fill="#076387" opacity=".42" />
+  <rect x="426" y="486" width="84" height="12" rx="6" fill="#076387" opacity=".42" />
+  <rect x="240" y="516" width="42" height="12" rx="6" fill="#076387" opacity=".42" />
+  <rect x="324" y="516" width="30" height="12" rx="6" fill="#076387" opacity=".42" />
+  <rect x="372" y="516" width="114" height="12" rx="6" fill="#076387" opacity=".42" />
+</svg>

@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Deepin Draw</title>
+  <defs>
+    <linearGradient id="palette-rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="34.00000" x2="0.00000" y2="730.00000">
+      <stop offset="0.00000" stop-color="#e7eaed" />
+      <stop offset="0.13506" stop-color="#d7dae2" />
+      <stop offset="0.49713" stop-color="#b5bdce" />
+      <stop offset="0.82759" stop-color="#96a8c5" />
+      <stop offset="1.00000" stop-color="#8498b6" />
+    </linearGradient>
+    <linearGradient id="palette" gradientUnits="userSpaceOnUse" x1="0.00000" y1="40.00000" x2="0.00000" y2="724.00000">
+      <stop offset="0.00000" stop-color="#e0e3e7" />
+      <stop offset="0.19006" stop-color="#e1e7ec" />
+      <stop offset="0.39474" stop-color="#dde7f4" />
+      <stop offset="0.74561" stop-color="#d1e3fa" />
+      <stop offset="0.88450" stop-color="#c7dffc" />
+      <stop offset="0.94444" stop-color="#bbd3f7" />
+      <stop offset="1.00000" stop-color="#a9c1e7" />
+    </linearGradient>
+    <radialGradient id="palette-light" gradientUnits="userSpaceOnUse" cx="387.00000" cy="348.00000" r="356.00000">
+      <stop offset="0.00000" stop-color="#8ea8cb" stop-opacity="0.00000" />
+      <stop offset="0.66000" stop-color="#8ea8cb" stop-opacity="0.00000" />
+      <stop offset="0.87000" stop-color="#8ea8cb" stop-opacity="0.07000" />
+      <stop offset="1.00000" stop-color="#7693ba" stop-opacity="0.26000" />
+    </radialGradient>
+    <radialGradient id="thumb-hole-shading" gradientUnits="userSpaceOnUse" cx="0.00000" cy="0.00000" r="1.00000" gradientTransform="translate(334 175) rotate(33) scale(76 96)">
+      <stop offset="0.00000" stop-color="#838c9c" stop-opacity="0.38000" />
+      <stop offset="0.51000" stop-color="#838c9c" stop-opacity="0.32000" />
+      <stop offset="0.72000" stop-color="#838c9c" stop-opacity="0.15000" />
+      <stop offset="1.00000" stop-color="#838c9c" stop-opacity="0.00000" />
+    </radialGradient>
+    <radialGradient id="bristles-shadow" gradientUnits="userSpaceOnUse" cx="0.00000" cy="0.00000" r="1.00000">
+      <stop offset="0.00000" stop-color="#607b9a" stop-opacity="0.45000" />
+      <stop offset="0.35000" stop-color="#607b9a" stop-opacity="0.35100" />
+      <stop offset="0.65000" stop-color="#607b9a" stop-opacity="0.17100" />
+      <stop offset="0.83000" stop-color="#607b9a" stop-opacity="0.04950" />
+      <stop offset="1.00000" stop-color="#607b9a" stop-opacity="0.00000" />
+    </radialGradient>
+    <radialGradient id="ferrule-shadow" gradientUnits="userSpaceOnUse" cx="0.00000" cy="0.00000" r="1.00000">
+      <stop offset="0.00000" stop-color="#62778c" stop-opacity="0.35000" />
+      <stop offset="0.35000" stop-color="#62778c" stop-opacity="0.27300" />
+      <stop offset="0.65000" stop-color="#62778c" stop-opacity="0.13300" />
+      <stop offset="0.83000" stop-color="#62778c" stop-opacity="0.03850" />
+      <stop offset="1.00000" stop-color="#62778c" stop-opacity="0.00000" />
+    </radialGradient>
+    <linearGradient id="handle" gradientUnits="userSpaceOnUse" x1="474.00000" y1="131.00000" x2="535.00000" y2="161.00000">
+      <stop offset="0.00000" stop-color="#606060" />
+      <stop offset="0.57000" stop-color="#494949" />
+      <stop offset="1.00000" stop-color="#3b3b3b" />
+    </linearGradient>
+    <linearGradient id="ferrule" gradientUnits="userSpaceOnUse" x1="375.00000" y1="284.00000" x2="462.00000" y2="338.00000">
+      <stop offset="0.00000" stop-color="#686868" />
+      <stop offset="1.00000" stop-color="#383838" />
+    </linearGradient>
+    <linearGradient id="bristles-blue" gradientUnits="userSpaceOnUse" x1="0.00000" y1="340.00000" x2="0.00000" y2="592.00000">
+      <stop offset="0.00000" stop-color="#61f8c0" />
+      <stop offset="0.26984" stop-color="#59cddd" />
+      <stop offset="0.59921" stop-color="#4c9dfe" />
+      <stop offset="0.94444" stop-color="#218fff" />
+      <stop offset="1.00000" stop-color="#2c8cff" />
+    </linearGradient>
+    <linearGradient id="bristles-mint" gradientUnits="userSpaceOnUse" x1="0.00000" y1="340.00000" x2="0.00000" y2="592.00000">
+      <stop offset="0.00000" stop-color="#26f6a0" />
+      <stop offset="0.29762" stop-color="#5ed6ab" />
+      <stop offset="0.54365" stop-color="#71c1bf" />
+      <stop offset="0.77381" stop-color="#81b1cc" />
+      <stop offset="0.91270" stop-color="#938ddc" />
+      <stop offset="1.00000" stop-color="#ad83f0" />
+    </linearGradient>
+    <linearGradient id="bristles-pink" gradientUnits="userSpaceOnUse" x1="0.00000" y1="340.00000" x2="0.00000" y2="592.00000">
+      <stop offset="0.00000" stop-color="#ffdd26" />
+      <stop offset="0.23810" stop-color="#f5b167" />
+      <stop offset="0.50794" stop-color="#e978a4" />
+      <stop offset="0.71429" stop-color="#da45c9" />
+      <stop offset="0.90476" stop-color="#d818ee" />
+      <stop offset="1.00000" stop-color="#a000ee" />
+    </linearGradient>
+    <linearGradient id="bristles-red" gradientUnits="userSpaceOnUse" x1="0.00000" y1="340.00000" x2="0.00000" y2="538.00000">
+      <stop offset="0.00000" stop-color="#ffbe00" />
+      <stop offset="0.30303" stop-color="#ff8818" />
+      <stop offset="0.54545" stop-color="#ff5029" />
+      <stop offset="0.74747" stop-color="#ff234d" />
+      <stop offset="1.00000" stop-color="#fd1156" />
+    </linearGradient>
+    <linearGradient id="bristles-gold" gradientUnits="userSpaceOnUse" x1="396.00000" y1="352.00000" x2="444.00000" y2="438.00000">
+      <stop offset="0.00000" stop-color="#ffe841" />
+      <stop offset="0.50000" stop-color="#f3bb16" />
+      <stop offset="1.00000" stop-color="#e78103" />
+    </linearGradient>
+  </defs>
+  <path d="M384 34C416 34 414 82 435 112C442 122 451 127 466 126C554 122 621 151 665 201C710 251 732 318 732 380C732 572 576 730 384 730C192 730 36 574 36 382C36 189 200 34 384 34ZM338 116C365 116 385 135 386 164C388 198 358 237 324 238C295 239 272 218 272 189C272 155 301 116 338 116Z" fill="url(#palette-rim)" fill-rule="evenodd" />
+  <path d="M383 40C410 40 410 85 430 116C439 130 452 133 466 132C552 128 616 156 661 205C704 253 726 320 726 382C726 571 573 724 384 724C195 724 42 571 42 382C42 193 202 40 383 40ZM338 110C368 110 391 132 392 164C394 201 362 243 324 244C292 245 266 221 266 189C266 152 298 110 338 110Z" fill="url(#palette)" fill-rule="evenodd" />
+  <path d="M383 40C410 40 410 85 430 116C439 130 452 133 466 132C552 128 616 156 661 205C704 253 726 320 726 382C726 571 573 724 384 724C195 724 42 571 42 382C42 193 202 40 383 40ZM338 110C368 110 391 132 392 164C394 201 362 243 324 244C292 245 266 221 266 189C266 152 298 110 338 110Z" fill="url(#palette-light)" fill-rule="evenodd" />
+  <path d="M383 40C410 40 410 85 430 116C439 130 452 133 466 132C552 128 616 156 661 205C704 253 726 320 726 382C726 571 573 724 384 724C195 724 42 571 42 382C42 193 202 40 383 40ZM338 110C368 110 391 132 392 164C394 201 362 243 324 244C292 245 266 221 266 189C266 152 298 110 338 110Z" fill="url(#thumb-hole-shading)" fill-rule="evenodd" />
+  <circle cx="0" cy="0" r="1" fill="url(#bristles-shadow)" transform="translate(342 482) rotate(35) scale(115 164)" />
+  <circle cx="0" cy="0" r="1" fill="url(#ferrule-shadow)" transform="translate(422 330) rotate(-26) scale(84 67)" />
+  <path d="M512 89L534 46Q542 31 555 38L569 45Q583 52 576 65L553 109Z M426 256L506 101L548 123L469 278Z" fill="url(#handle)" />
+  <path d="M365 297L387 272Q396 261 408 266L463 292Q475 298 472 312L465 348Q461 365 443 362L373 325Q356 316 365 297Z" fill="url(#ferrule)" />
+  <path d="M363 340L434 374C447 396 453 420 447 449C432 512 366 576 302 589C270 596 240 591 216 578C251 577 266 556 268 514L270 466C273 411 303 350 363 340Z" fill="url(#bristles-blue)" />
+  <path d="M363 340L434 374C447 396 453 420 447 449C432 512 366 576 302 589C270 596 240 591 216 578C250 590 282 584 294 551C310 509 302 431 330 381C340 362 351 349 363 340Z" fill="url(#bristles-mint)" />
+  <path d="M363 340L434 374C447 396 453 420 447 449C432 512 366 576 302 589C287 592 274 593 260 591C311 592 342 578 335 508C328 442 334 381 363 340Z" fill="url(#bristles-pink)" />
+  <path d="M363 340L434 374C447 396 453 420 447 449C440 479 419 511 391 538C393 505 373 470 363 424C355 388 357 360 363 340Z" fill="url(#bristles-red)" />
+  <path d="M363 340L434 374C447 396 453 420 447 449C424 419 402 403 382 377C372 364 367 351 363 340Z" fill="url(#bristles-gold)" />
+</svg>
