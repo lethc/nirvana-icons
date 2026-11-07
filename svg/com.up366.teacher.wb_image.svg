@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>UP366 Teacher Whiteboard</title>
+  <defs>
+    <linearGradient id="face" gradientUnits="userSpaceOnUse" x1="0.00000" y1="80.00000" x2="0.00000" y2="688.00000">
+      <stop offset="0.00000" stop-color="#0c64e8" />
+      <stop offset="0.19737" stop-color="#0c61e9" />
+      <stop offset="0.52632" stop-color="#0c5ae6" />
+      <stop offset="0.81414" stop-color="#0e55e6" />
+      <stop offset="0.88816" stop-color="#0e52e3" />
+      <stop offset="0.92434" stop-color="#104edf" />
+      <stop offset="0.96217" stop-color="#0f48d6" />
+      <stop offset="0.98684" stop-color="#1044d4" />
+      <stop offset="1.00000" stop-color="#1542c3" />
+    </linearGradient>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="72.00000" x2="0.00000" y2="696.00000">
+      <stop offset="0.00000" stop-color="#66a2fd" />
+      <stop offset="0.12500" stop-color="#6190dd" />
+      <stop offset="0.39744" stop-color="#466fc1" />
+      <stop offset="0.65385" stop-color="#2c53a5" />
+      <stop offset="0.86218" stop-color="#19398e" />
+      <stop offset="0.99038" stop-color="#0a287d" />
+      <stop offset="1.00000" stop-color="#112668" />
+    </linearGradient>
+    <linearGradient id="side-light" gradientUnits="userSpaceOnUse" x1="80.00000" y1="0.00000" x2="688.00000" y2="0.00000">
+      <stop offset="0.00000" stop-color="#0c3299" stop-opacity="0.26000" />
+      <stop offset="0.03571" stop-color="#0c3299" stop-opacity="0.15234" />
+      <stop offset="0.07143" stop-color="#0c3299" stop-opacity="0.03064" />
+      <stop offset="0.10714" stop-color="#0c3299" stop-opacity="0.00212" />
+      <stop offset="0.14286" stop-color="#0c3299" stop-opacity="0.00005" />
+      <stop offset="0.17857" stop-color="#0c3299" stop-opacity="0.00000" />
+      <stop offset="0.21429" stop-color="#0c3299" stop-opacity="0.00000" />
+      <stop offset="0.25000" stop-color="#0c3299" stop-opacity="0.00000" />
+      <stop offset="0.28571" stop-color="#0c3299" stop-opacity="0.00000" />
+      <stop offset="0.32143" stop-color="#0c3299" stop-opacity="0.00000" />
+      <stop offset="0.35714" stop-color="#0c3299" stop-opacity="0.00000" />
+      <stop offset="0.39286" stop-color="#0c3299" stop-opacity="0.00000" />
+      <stop offset="0.42857" stop-color="#0c3299" stop-opacity="0.00000" />
+      <stop offset="0.46429" stop-color="#0c3299" stop-opacity="0.00000" />
+      <stop offset="0.50000" stop-color="#0c3299" stop-opacity="0.00000" />
+      <stop offset="0.53571" stop-color="#0c3299" stop-opacity="0.00000" />
+      <stop offset="0.57143" stop-color="#0c3299" stop-opacity="0.00000" />
+      <stop offset="0.60714" stop-color="#0c3299" stop-opacity="0.00000" />
+      <stop offset="0.64286" stop-color="#0c3299" stop-opacity="0.00000" />
+      <stop offset="0.67857" stop-color="#0c3299" stop-opacity="0.00000" />
+      <stop offset="0.71429" stop-color="#0c3299" stop-opacity="0.00000" />
+      <stop offset="0.75000" stop-color="#0c3299" stop-opacity="0.00000" />
+      <stop offset="0.78571" stop-color="#0c3299" stop-opacity="0.00000" />
+      <stop offset="0.82143" stop-color="#0c3299" stop-opacity="0.00000" />
+      <stop offset="0.85714" stop-color="#0c3299" stop-opacity="0.00005" />
+      <stop offset="0.89286" stop-color="#0c3299" stop-opacity="0.00212" />
+      <stop offset="0.92857" stop-color="#0c3299" stop-opacity="0.03064" />
+      <stop offset="0.96429" stop-color="#0c3299" stop-opacity="0.15234" />
+      <stop offset="1.00000" stop-color="#0c3299" stop-opacity="0.26000" />
+    </linearGradient>
+  </defs>
+  <path d="M180 72H588C652.8 72 696 115.2 696 180V588C696 652.8 652.8 696 588 696H180C115.2 696 72 652.8 72 588V180C72 115.2 115.2 72 180 72Z" fill="url(#rim)" />
+  <path d="M180 80H588C648.0 80 688 120.0 688 180V588C688 648.0 648.0 688 588 688H180C120.0 688 80 648.0 80 588V180C80 120.0 120.0 80 180 80Z" fill="url(#face)" />
+  <path d="M180 80H588C648.0 80 688 120.0 688 180V588C688 648.0 648.0 688 588 688H180C120.0 688 80 648.0 80 588V180C80 120.0 120.0 80 180 80Z" fill="url(#side-light)" />
+  <path d="M206 256H292L568 576H482.5L380.2 457.1L277.6 576H192L337.5 407.9Z" fill="#fdfdfd" />
+  <circle cx="408" cy="248" r="56" fill="#fdfdfd" />
+  <circle cx="481.2" cy="356.2" r="45.4" fill="#fdfdfd" />
+</svg>

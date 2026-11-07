@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Peek</title>
+  <defs>
+    <linearGradient id="disc" gradientUnits="userSpaceOnUse" x1="0.00000" y1="40.00000" x2="0.00000" y2="728.00000">
+      <stop offset="0.00000" stop-color="#f59800" />
+      <stop offset="0.20349" stop-color="#f59800" />
+      <stop offset="0.48692" stop-color="#f18d00" />
+      <stop offset="0.74128" stop-color="#ed8201" />
+      <stop offset="0.84302" stop-color="#ea7900" />
+      <stop offset="1.00000" stop-color="#d26201" />
+    </linearGradient>
+    <radialGradient id="sunlight" gradientUnits="userSpaceOnUse" cx="0.00000" cy="0.00000" r="1.00000" gradientTransform="translate(397 150) scale(282 480)">
+      <stop offset="0.00000" stop-color="#ffba00" stop-opacity="0.97000" />
+      <stop offset="0.36000" stop-color="#ffb500" stop-opacity="0.86000" />
+      <stop offset="0.67000" stop-color="#ffae00" stop-opacity="0.46000" />
+      <stop offset="0.86000" stop-color="#ffac00" stop-opacity="0.17000" />
+      <stop offset="1.00000" stop-color="#ffab00" stop-opacity="0.00000" />
+    </radialGradient>
+    <radialGradient id="round-shading" gradientUnits="userSpaceOnUse" cx="384.00000" cy="350.00000" r="374.00000">
+      <stop offset="0.00000" stop-color="#b04900" stop-opacity="0.00000" />
+      <stop offset="0.72000" stop-color="#b04900" stop-opacity="0.00000" />
+      <stop offset="0.87000" stop-color="#b04900" stop-opacity="0.05000" />
+      <stop offset="1.00000" stop-color="#b04900" stop-opacity="0.27000" />
+    </radialGradient>
+    <linearGradient id="paper" gradientUnits="userSpaceOnUse" x1="0.00000" y1="40.00000" x2="0.00000" y2="700.00000">
+      <stop offset="0.00000" stop-color="#fefefe" />
+      <stop offset="0.22727" stop-color="#fefdfb" />
+      <stop offset="0.54545" stop-color="#fffbf5" />
+      <stop offset="0.80303" stop-color="#fdf7f0" />
+      <stop offset="1.00000" stop-color="#fcf4ee" />
+    </linearGradient>
+    <linearGradient id="bevel" gradientUnits="userSpaceOnUse" x1="0.00000" y1="40.00000" x2="0.00000" y2="728.00000">
+      <stop offset="0.00000" stop-color="#ffffff" stop-opacity="0.50000" />
+      <stop offset="0.18000" stop-color="#fff8f4" stop-opacity="0.46000" />
+      <stop offset="0.32000" stop-color="#f1d0c4" stop-opacity="0.39000" />
+      <stop offset="0.50000" stop-color="#8d3528" stop-opacity="0.28000" />
+      <stop offset="0.72000" stop-color="#7b292c" stop-opacity="0.34000" />
+      <stop offset="0.91000" stop-color="#692324" stop-opacity="0.37000" />
+      <stop offset="1.00000" stop-color="#712400" stop-opacity="0.40000" />
+    </linearGradient>
+  </defs>
+  <circle cx="384" cy="384" r="344" fill="url(#disc)" />
+  <circle cx="384" cy="384" r="344" fill="url(#sunlight)" />
+  <circle cx="384" cy="384" r="344" fill="url(#round-shading)" />
+  <path d="M231.8036 75.5A344 344 0 0 1 652.3747 168.8L642 227C624 350 515 448 385 448H286L241.2870 697A344 344 0 0 1 122.4971 607.5Z M352 144H456C489 144 515 175 511.8 208C510.5 225 505.6 246 503 261C493 323 443 368 384 368H304Z" fill="url(#paper)" fill-rule="evenodd" />
+  <path d="M40 384a344 344 0 1 0 688 0a344 344 0 1 0 -688 0Z M48 384a336 336 0 1 0 672 0a336 336 0 1 0 -672 0Z" fill="url(#bevel)" fill-rule="evenodd" />
+</svg>
