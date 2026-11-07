@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Sublime Text 2</title>
+  <defs>
+    <linearGradient id="bevel" gradientUnits="userSpaceOnUse" x1="0.00000" y1="40.00000" x2="0.00000" y2="728.00000">
+      <stop offset="0.00000" stop-color="#c8bfd3" />
+      <stop offset="0.12355" stop-color="#b9b2c5" />
+      <stop offset="0.40698" stop-color="#9c9aaf" />
+      <stop offset="0.63953" stop-color="#778699" />
+      <stop offset="0.84302" stop-color="#647483" />
+      <stop offset="1.00000" stop-color="#576a7b" />
+    </linearGradient>
+    <linearGradient id="ring" gradientUnits="userSpaceOnUse" x1="0.00000" y1="48.00000" x2="0.00000" y2="720.00000">
+      <stop offset="0.00000" stop-color="#aca1bc" />
+      <stop offset="0.34524" stop-color="#9f9db7" />
+      <stop offset="0.59821" stop-color="#929bb7" />
+      <stop offset="0.82143" stop-color="#8598b1" />
+      <stop offset="1.00000" stop-color="#7e98af" />
+    </linearGradient>
+    <linearGradient id="face" gradientUnits="userSpaceOnUse" x1="0.00000" y1="80.00000" x2="0.00000" y2="688.00000">
+      <stop offset="0.00000" stop-color="#64518a" />
+      <stop offset="0.12171" stop-color="#5a4f87" />
+      <stop offset="0.27961" stop-color="#4f4d82" />
+      <stop offset="0.52632" stop-color="#3b497b" />
+      <stop offset="0.78947" stop-color="#244676" />
+      <stop offset="0.93750" stop-color="#184372" />
+      <stop offset="1.00000" stop-color="#164271" />
+    </linearGradient>
+  </defs>
+  <circle cx="384" cy="384" r="344" fill="url(#bevel)" />
+  <circle cx="384" cy="384" r="336" fill="url(#ring)" />
+  <circle cx="384" cy="384" r="304" fill="url(#face)" />
+  <path d="M236.5 450.6L282.8 446.2C285 465 290 480 299 492C316 515 349 532.4 390 532.4C447 532.4 484.5 508 484.5 468.8C484.5 430 451 417 408 405L353 391C289 375 250.5 350 250.5 295C250.5 232 306 191.5 380 191.5C467 191.5 516 232 520.4 302.5L473 306.4C468 258 439 234.8 383 234.8C328 234.8 298 255 298 290.7C298 323 326 335 377 348C424 360 461 367 489 386C515 404 531.5 432 531.5 467C531.5 536 474 576.5 392 576.5C301 576.5 241 536 236.5 450.6Z" fill="#e67e22" />
+</svg>

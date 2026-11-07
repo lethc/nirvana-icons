@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Tencent Game Reva</title>
+  <defs>
+    <linearGradient id="face" gradientUnits="userSpaceOnUse" x1="141.00000" y1="115.00000" x2="645.00000" y2="605.00000">
+      <stop offset="0.00000" stop-color="#00f4cd" />
+      <stop offset="0.20000" stop-color="#00d3da" />
+      <stop offset="0.47000" stop-color="#00b5e4" />
+      <stop offset="0.68000" stop-color="#0095ed" />
+      <stop offset="0.86000" stop-color="#007bf5" />
+      <stop offset="1.00000" stop-color="#0069f7" />
+    </linearGradient>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="72.00000" x2="0.00000" y2="696.00000">
+      <stop offset="0.00000" stop-color="#6fe7e6" />
+      <stop offset="0.16000" stop-color="#55b9cc" />
+      <stop offset="0.40000" stop-color="#3990bb" />
+      <stop offset="0.67000" stop-color="#1d63a1" />
+      <stop offset="0.90000" stop-color="#0a427c" />
+      <stop offset="0.98700" stop-color="#024583" />
+      <stop offset="1.00000" stop-color="#0e406f" />
+    </linearGradient>
+    <linearGradient id="bottom-light" gradientUnits="userSpaceOnUse" x1="0.00000" y1="563.00000" x2="0.00000" y2="688.00000">
+      <stop offset="0.00000" stop-color="#00375f" stop-opacity="0.00000" />
+      <stop offset="0.31000" stop-color="#00375f" stop-opacity="0.04000" />
+      <stop offset="0.53000" stop-color="#00375f" stop-opacity="0.16000" />
+      <stop offset="0.77000" stop-color="#00375f" stop-opacity="0.31000" />
+      <stop offset="1.00000" stop-color="#00375f" stop-opacity="0.52000" />
+    </linearGradient>
+    <linearGradient id="side-light" gradientUnits="userSpaceOnUse" x1="80.00000" y1="0.00000" x2="688.00000" y2="0.00000">
+      <stop offset="0.00000" stop-color="#004a74" stop-opacity="0.36000" />
+      <stop offset="0.03571" stop-color="#004a74" stop-opacity="0.23908" />
+      <stop offset="0.07143" stop-color="#004a74" stop-opacity="0.07003" />
+      <stop offset="0.10714" stop-color="#004a74" stop-opacity="0.00905" />
+      <stop offset="0.14286" stop-color="#004a74" stop-opacity="0.00052" />
+      <stop offset="0.17857" stop-color="#004a74" stop-opacity="0.00001" />
+      <stop offset="0.21429" stop-color="#004a74" stop-opacity="0.00000" />
+      <stop offset="0.25000" stop-color="#004a74" stop-opacity="0.00000" />
+      <stop offset="0.28571" stop-color="#004a74" stop-opacity="0.00000" />
+      <stop offset="0.32143" stop-color="#004a74" stop-opacity="0.00000" />
+      <stop offset="0.35714" stop-color="#004a74" stop-opacity="0.00000" />
+      <stop offset="0.39286" stop-color="#004a74" stop-opacity="0.00000" />
+      <stop offset="0.42857" stop-color="#004a74" stop-opacity="0.00000" />
+      <stop offset="0.46429" stop-color="#004a74" stop-opacity="0.00000" />
+      <stop offset="0.50000" stop-color="#004a74" stop-opacity="0.00000" />
+      <stop offset="0.53571" stop-color="#004a74" stop-opacity="0.00000" />
+      <stop offset="0.57143" stop-color="#004a74" stop-opacity="0.00000" />
+      <stop offset="0.60714" stop-color="#004a74" stop-opacity="0.00000" />
+      <stop offset="0.64286" stop-color="#004a74" stop-opacity="0.00000" />
+      <stop offset="0.67857" stop-color="#004a74" stop-opacity="0.00000" />
+      <stop offset="0.71429" stop-color="#004a74" stop-opacity="0.00000" />
+      <stop offset="0.75000" stop-color="#004a74" stop-opacity="0.00000" />
+      <stop offset="0.78571" stop-color="#004a74" stop-opacity="0.00000" />
+      <stop offset="0.82143" stop-color="#004a74" stop-opacity="0.00001" />
+      <stop offset="0.85714" stop-color="#004a74" stop-opacity="0.00052" />
+      <stop offset="0.89286" stop-color="#004a74" stop-opacity="0.00905" />
+      <stop offset="0.92857" stop-color="#004a74" stop-opacity="0.07003" />
+      <stop offset="0.96429" stop-color="#004a74" stop-opacity="0.23908" />
+      <stop offset="1.00000" stop-color="#004a74" stop-opacity="0.36000" />
+    </linearGradient>
+    <linearGradient id="beam" gradientUnits="userSpaceOnUse" x1="351.00000" y1="0.00000" x2="597.00000" y2="0.00000">
+      <stop offset="0.00000" stop-color="#ffffff" stop-opacity="0.84000" />
+      <stop offset="1.00000" stop-color="#ffffff" stop-opacity="0.22000" />
+    </linearGradient>
+  </defs>
+  <path d="M180 72H588C652.8 72 696 115.2 696 180V588C696 652.8 652.8 696 588 696H180C115.2 696 72 652.8 72 588V180C72 115.2 115.2 72 180 72Z" fill="url(#rim)" />
+  <path d="M180 80H588C648.0 80 688 120.0 688 180V588C688 648.0 648.0 688 588 688H180C120.0 688 80 648.0 80 588V180C80 120.0 120.0 80 180 80Z" fill="url(#face)" />
+  <path d="M180 80H588C648.0 80 688 120.0 688 180V588C688 648.0 648.0 688 588 688H180C120.0 688 80 648.0 80 588V180C80 120.0 120.0 80 180 80Z" fill="url(#bottom-light)" />
+  <path d="M180 80H588C648.0 80 688 120.0 688 180V588C688 648.0 648.0 688 588 688H180C120.0 688 80 648.0 80 588V180C80 120.0 120.0 80 180 80Z" fill="url(#side-light)" />
+  <path d="M356 282.7L516 197Q526 193 529 204L615.5 542.7C619.4 558 603.4 567.7 592 562.5L339 456.2L377 371Z" fill="#ffffff" opacity=".50" />
+  <path d="M388 311.7L547.5 276.45L594.3 459.76L386 423.6Z" fill="url(#beam)" />
+  <path d="M235 202C237.3 193.5 247.3 190.5 254 196.3L456.5 362.5C463.7 368.5 464.6 379.7 456.7 385.2L164.6 564.9C153.2 571.9 140.6 562.6 144.3 549.4Z M290.5 317.1Q292.5 311 297.7 314.2L355.9 365.7Q360.2 369.5 355.6 372.2L267.6 422.4Q260.6 425.9 262.2 418.5Z" fill="#fdfdfd" fill-rule="evenodd" />
+</svg>
