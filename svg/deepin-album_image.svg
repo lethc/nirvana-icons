@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Deepin Album</title>
+  <defs>
+    <linearGradient id="sky" gradientUnits="userSpaceOnUse" x1="0.00000" y1="102.00000" x2="0.00000" y2="498.00000">
+      <stop offset="0.00000" stop-color="#ff9000" />
+      <stop offset="0.15909" stop-color="#f77b04" />
+      <stop offset="0.39899" stop-color="#ea5e0c" />
+      <stop offset="0.65152" stop-color="#dd4014" />
+      <stop offset="0.84848" stop-color="#d32718" />
+      <stop offset="1.00000" stop-color="#c51a17" />
+    </linearGradient>
+    <linearGradient id="left-mountain" gradientUnits="userSpaceOnUse" x1="0.00000" y1="251.00000" x2="0.00000" y2="498.00000">
+      <stop offset="0.00000" stop-color="#ed4b16" />
+      <stop offset="0.11741" stop-color="#e83e22" />
+      <stop offset="0.27935" stop-color="#bd2f64" />
+      <stop offset="0.49798" stop-color="#8115ba" />
+      <stop offset="0.67206" stop-color="#7b15b5" />
+      <stop offset="1.00000" stop-color="#7215a7" />
+    </linearGradient>
+    <linearGradient id="right-mountain" gradientUnits="userSpaceOnUse" x1="0.00000" y1="310.00000" x2="0.00000" y2="498.00000">
+      <stop offset="0.00000" stop-color="#df7815" />
+      <stop offset="0.22340" stop-color="#d0641d" />
+      <stop offset="0.51064" stop-color="#bc4927" />
+      <stop offset="0.80851" stop-color="#ad2930" />
+      <stop offset="1.00000" stop-color="#a21c30" />
+    </linearGradient>
+    <linearGradient id="mountain-overlap" gradientUnits="userSpaceOnUse" x1="0.00000" y1="319.00000" x2="0.00000" y2="498.00000">
+      <stop offset="0.00000" stop-color="#9751d4" />
+      <stop offset="0.26257" stop-color="#601fe1" />
+      <stop offset="0.50838" stop-color="#501ce6" />
+      <stop offset="1.00000" stop-color="#3117df" />
+    </linearGradient>
+  </defs>
+  <path d="M72 576H696V612C696 658 658 696 612 696H156C110 696 72 658 72 612Z" fill="#d6d6d6" fill-opacity="0.49" />
+  <path d="M72 576H696V600C696 646 658 684 612 684H156C110 684 72 646 72 600Z" fill="#fff" fill-opacity="0.35" />
+  <path d="M72 576H696V588C696 634 658 672 612 672H156C110 672 72 634 72 588Z" fill="#fff" fill-opacity="0.43" />
+  <path d="M156 72H612C658 72 696 110 696 156V576C696 622 658 660 612 660H156C110 660 72 622 72 576V156C72 110 110 72 156 72Z" fill="#fff" />
+  <path d="M156 102H612C646 102 666 120 666 156V444C666 479 648 498 612 498H156C120 498 102 479 102 444V156C102 120 122 102 156 102Z" fill="url(#sky)" />
+  <path d="M114 480L266 289C300 240 357 239 394 280L565 498H156C136 498 122 490 114 480Z" fill="url(#left-mountain)" />
+  <path d="M278 498L395 343C411 323 434 310 458 310C484 310 507 323 524 344L638 493Q626 498 612 498Z" fill="url(#right-mountain)" />
+  <path d="M278 498L395 343Q409 326 425 319L565 498Z" fill="url(#mountain-overlap)" />
+  <circle cx="538.5" cy="202" r="28.5" fill="#fff5a0" />
+</svg>

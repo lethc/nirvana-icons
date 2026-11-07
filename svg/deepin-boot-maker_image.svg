@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Deepin Boot Maker</title>
+  <defs>
+    <linearGradient id="card-rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="42.00000" x2="0.00000" y2="726.00000">
+      <stop offset="0.00000" stop-color="#f0f0f0" />
+      <stop offset="0.11404" stop-color="#cfcfcf" />
+      <stop offset="0.67544" stop-color="#777" />
+      <stop offset="0.67544" stop-color="#343434" />
+      <stop offset="1.00000" stop-color="#131313" />
+    </linearGradient>
+    <linearGradient id="aluminum" gradientUnits="userSpaceOnUse" x1="0.00000" y1="48.00000" x2="0.00000" y2="504.00000">
+      <stop offset="0.00000" stop-color="#d1d1d1" />
+      <stop offset="0.07895" stop-color="#b9b9b9" />
+      <stop offset="0.28070" stop-color="#b1b1b1" />
+      <stop offset="0.61404" stop-color="#a0a0a0" />
+      <stop offset="1.00000" stop-color="#929292" />
+    </linearGradient>
+    <radialGradient id="hole-glow" gradientUnits="userSpaceOnUse" cx="594.00000" cy="114.00000" r="64.00000">
+      <stop offset="0.00000" stop-color="#fff" stop-opacity="0.54000" />
+      <stop offset="0.55000" stop-color="#fff" stop-opacity="0.33000" />
+      <stop offset="0.72000" stop-color="#fff" stop-opacity="0.17000" />
+      <stop offset="1.00000" stop-color="#fff" stop-opacity="0.00000" />
+    </radialGradient>
+    <linearGradient id="hole-edge" gradientUnits="userSpaceOnUse" x1="0.00000" y1="78.00000" x2="0.00000" y2="150.00000">
+      <stop offset="0.00000" stop-color="#dbdbdb" />
+      <stop offset="0.50000" stop-color="#d6d6d6" />
+      <stop offset="1.00000" stop-color="#cfcfcf" />
+    </linearGradient>
+    <linearGradient id="contacts-face" gradientUnits="userSpaceOnUse" x1="0.00000" y1="504.00000" x2="0.00000" y2="708.00000">
+      <stop offset="0.00000" stop-color="#343434" />
+      <stop offset="0.47059" stop-color="#282828" />
+      <stop offset="1.00000" stop-color="#1a1a1a" />
+    </linearGradient>
+    <linearGradient id="contact-210" gradientUnits="userSpaceOnUse" x1="0.00000" y1="546.00000" x2="0.00000" y2="672.00000">
+      <stop offset="0.00000" stop-color="#e9af28" />
+      <stop offset="1.00000" stop-color="#d8b91d" />
+    </linearGradient>
+    <linearGradient id="gold-210" gradientUnits="userSpaceOnUse" x1="210.00000" y1="583.00000" x2="262.00000" y2="599.00000">
+      <stop offset="0.00000" stop-color="#f2db63" />
+      <stop offset="1.00000" stop-color="#ccb11c" />
+    </linearGradient>
+    <linearGradient id="contact-306" gradientUnits="userSpaceOnUse" x1="0.00000" y1="546.00000" x2="0.00000" y2="642.00000">
+      <stop offset="0.00000" stop-color="#eaaa00" />
+      <stop offset="1.00000" stop-color="#e8c700" />
+    </linearGradient>
+    <linearGradient id="gold-306" gradientUnits="userSpaceOnUse" x1="306.00000" y1="583.00000" x2="358.00000" y2="599.00000">
+      <stop offset="0.00000" stop-color="#e1b900" />
+      <stop offset="1.00000" stop-color="#ffdc00" />
+    </linearGradient>
+    <linearGradient id="contact-414" gradientUnits="userSpaceOnUse" x1="0.00000" y1="546.00000" x2="0.00000" y2="642.00000">
+      <stop offset="0.00000" stop-color="#f3ac05" />
+      <stop offset="1.00000" stop-color="#e8b714" />
+    </linearGradient>
+    <linearGradient id="gold-414" gradientUnits="userSpaceOnUse" x1="414.00000" y1="583.00000" x2="466.00000" y2="599.00000">
+      <stop offset="0.00000" stop-color="#ecc015" />
+      <stop offset="1.00000" stop-color="#ffdd50" />
+    </linearGradient>
+    <linearGradient id="contact-510" gradientUnits="userSpaceOnUse" x1="0.00000" y1="546.00000" x2="0.00000" y2="672.00000">
+      <stop offset="0.00000" stop-color="#efa500" />
+      <stop offset="1.00000" stop-color="#e7b600" />
+    </linearGradient>
+    <linearGradient id="gold-510" gradientUnits="userSpaceOnUse" x1="510.00000" y1="583.00000" x2="562.00000" y2="599.00000">
+      <stop offset="0.00000" stop-color="#e9af00" />
+      <stop offset="1.00000" stop-color="#ffd000" />
+    </linearGradient>
+  </defs>
+  <path d="M294 42H588C630 42 654 68 654 110V660C654 702 628 726 588 726H180C140 726 114 702 114 660V227C114 208 123 192 135 178L236 65C253 46 268 42 294 42ZM564 114a30 30 0 1 0 60 0a30 30 0 1 0 -60 0Z" fill="url(#card-rim)" fill-rule="evenodd" />
+  <path d="M294 48H588C626 48 648 72 648 110V504H120V227C120 210 128 197 140 183L240 70C256 52 272 48 294 48ZM558 114a36 36 0 1 0 72 0a36 36 0 1 0 -72 0Z" fill="url(#aluminum)" fill-rule="evenodd" />
+  <path d="M294 48H588C626 48 648 72 648 110V504H120V227C120 210 128 197 140 183L240 70C256 52 272 48 294 48ZM558 114a36 36 0 1 0 72 0a36 36 0 1 0 -72 0Z" fill="url(#hole-glow)" fill-rule="evenodd" />
+  <path d="M558 114a36 36 0 1 0 72 0a36 36 0 1 0 -72 0ZM564 114a30 30 0 1 0 60 0a30 30 0 1 0 -60 0Z" fill="url(#hole-edge)" fill-rule="evenodd" />
+  <path d="M120 504H648V643C648 684 626 708 585 708H183C142 708 120 684 120 643Z" fill="url(#contacts-face)" />
+  <path d="M292 246H338Q342 246 342 250V344Q342 348 346 348H392Q396 348 396 344V250Q396 246 400 246H446Q450 246 450 250V398Q450 402 446 402H292Q288 402 288 398V250Q288 246 292 246Z" fill="#fff" />
+  <path d="M453 192H483Q486 192 486 195V237Q486 240 483 240H453Q450 240 450 237V195Q450 192 453 192Z M462 204V228H474V204Z M495 192H525Q528 192 528 195V204H504V210H525Q528 210 528 213V237Q528 240 525 240H492V228H516V222H495Q492 222 492 219V195Q492 192 495 192Z" fill="#fff" fill-rule="evenodd" />
+  <rect x="210" y="546" width="48" height="126" rx="12" fill="url(#contact-210)" />
+  <path d="M210 578Q210 564 224 564H244Q258 564 258 578V660Q258 672 246 672H222Q210 672 210 660Z" fill="url(#gold-210)" />
+  <rect x="306" y="546" width="48" height="96" rx="12" fill="url(#contact-306)" />
+  <path d="M306 578Q306 564 320 564H340Q354 564 354 578V630Q354 642 342 642H318Q306 642 306 630Z" fill="url(#gold-306)" />
+  <rect x="414" y="546" width="48" height="96" rx="12" fill="url(#contact-414)" />
+  <path d="M414 578Q414 564 428 564H448Q462 564 462 578V630Q462 642 450 642H426Q414 642 414 630Z" fill="url(#gold-414)" />
+  <rect x="510" y="546" width="48" height="126" rx="12" fill="url(#contact-510)" />
+  <path d="M510 578Q510 564 524 564H544Q558 564 558 578V660Q558 672 546 672H522Q510 672 510 660Z" fill="url(#gold-510)" />
+</svg>
