@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Deepin Contacts</title>
+  <defs>
+    <linearGradient id="tabs" gradientUnits="userSpaceOnUse" x1="0.00000" y1="144.00000" x2="0.00000" y2="624.00000">
+      <stop offset="0.00000" stop-color="#2b97d4" />
+      <stop offset="0.25000" stop-color="#2b97d4" />
+      <stop offset="0.25000" stop-color="#c38ce2" />
+      <stop offset="0.50000" stop-color="#c38ce2" />
+      <stop offset="0.50000" stop-color="#ec46a7" />
+      <stop offset="0.75000" stop-color="#ec46a7" />
+      <stop offset="0.75000" stop-color="#870fff" />
+      <stop offset="1.00000" stop-color="#870fff" />
+    </linearGradient>
+    <linearGradient id="cover" gradientUnits="userSpaceOnUse" x1="0.00000" y1="60.00000" x2="0.00000" y2="708.00000">
+      <stop offset="0.00000" stop-color="#f6f6f6" />
+      <stop offset="0.27469" stop-color="#edf3f9" />
+      <stop offset="0.55556" stop-color="#e7f0fb" />
+      <stop offset="1.00000" stop-color="#d8ebff" />
+    </linearGradient>
+    <linearGradient id="spine" gradientUnits="userSpaceOnUse" x1="0.00000" y1="61.00000" x2="0.00000" y2="707.00000">
+      <stop offset="0.00000" stop-color="#dfe3ea" />
+      <stop offset="0.53251" stop-color="#cfdced" />
+      <stop offset="1.00000" stop-color="#c0d7ef" />
+    </linearGradient>
+  </defs>
+  <path d="M650 144H673C686 144 696 154 696 168V600C696 614 686 624 673 624H650Z" fill="url(#tabs)" />
+  <path d="M192 60H552C616.8 60 660 103.2 660 168V600C660 664.8 616.8 708 552 708H192C127.2 708 84 664.8 84 600V168C84 103.2 127.2 60 192 60Z" fill="url(#cover)" />
+  <path d="M174 61.5V706.5C114 701 84 663 84 600V168C84 105 114 67 174 61.5Z" fill="url(#spine)" />
+  <g id="contacts" transform="translate(0.000000,768.000000) scale(0.100000,-0.100000)" fill="#008dd7" fill-rule="evenodd">
+    <path d="M3235 6106 c-185 -36 -282 -113 -337 -267 -20 -56 -23 -83 -23 -219 0 -85 -3 -159 -7 -165 -3 -5 -11 -29 -17 -52 -14 -53 -1 -112 36 -161 13 -18 32 -61 40 -95 27 -109 72 -182 185 -304 47 -51 48 -53 48 -115 0 -35 -4 -68 -8 -74 -13 -21 -47 -32 -192 -64 -435 -96 -493 -125 -558 -282 -48 -115 -103 -316 -104 -376 -1 -58 15 -89 66 -126 27 -21 36 -21 979 -24 1050 -3 1012 -5 1057 59 31 42 35 88 15 176 -48 218 -125 389 -197 438 -54 37 -164 70 -344 104 -242 47 -262 54 -285 104 -32 72 -26 104 34 172 115 133 167 222 188 325 6 33 21 66 36 81 48 51 62 147 29 204 -7 12 -11 80 -11 180 -1 140 -4 168 -24 225 -46 131 -132 207 -278 245 -84 22 -244 27 -328 11z" />
+    <path d="M4350 6083 c-183 -18 -293 -114 -331 -288 -8 -38 -12 -120 -11 -224 2 -198 -9 -261 -72 -398 -25 -55 -46 -110 -46 -122 0 -31 46 -56 180 -97 193 -59 208 -72 176 -147 -17 -42 -27 -46 -268 -98 -87 -18 -158 -37 -158 -40 0 -3 35 -12 78 -18 228 -36 360 -88 434 -170 60 -66 94 -137 155 -318 l47 -143 363 0 c391 0 404 2 451 53 42 45 45 93 13 204 -49 170 -91 261 -148 324 -64 71 -137 96 -371 129 -209 29 -222 37 -222 135 0 43 0 43 43 50 106 18 287 89 331 130 38 35 33 67 -25 153 -98 143 -103 160 -110 382 -7 195 -14 242 -51 313 -72 143 -240 212 -458 190z" />
+  </g>
+  <rect x="234" y="462" width="300" height="18" rx="6" fill="#008edb" />
+  <rect x="234" y="516" width="300" height="18" rx="6" fill="#008edb" />
+  <rect x="234" y="570" width="300" height="18" rx="6" fill="#008edb" />
+</svg>

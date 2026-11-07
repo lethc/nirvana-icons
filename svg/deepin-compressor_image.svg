@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Deepin Compressor</title>
+  <defs>
+    <linearGradient id="stack-rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="78.00000" x2="0.00000" y2="690.00000">
+      <stop offset="0.00000" stop-color="#db68ab" />
+      <stop offset="0.10458" stop-color="#cc4b95" />
+      <stop offset="0.31373" stop-color="#b64079" />
+      <stop offset="0.33333" stop-color="#a83b71" />
+      <stop offset="0.33333" stop-color="#2282c3" />
+      <stop offset="0.64706" stop-color="#0a5cba" />
+      <stop offset="0.66667" stop-color="#0a55b5" />
+      <stop offset="0.66667" stop-color="#33a98f" />
+      <stop offset="0.89216" stop-color="#107769" />
+      <stop offset="1.00000" stop-color="#075c57" />
+    </linearGradient>
+    <linearGradient id="stack-faces" gradientUnits="userSpaceOnUse" x1="0.00000" y1="84.00000" x2="0.00000" y2="684.00000">
+      <stop offset="0.00000" stop-color="#e33e96" />
+      <stop offset="0.16000" stop-color="#df3b86" />
+      <stop offset="0.31000" stop-color="#d53773" />
+      <stop offset="0.31000" stop-color="#c73069" />
+      <stop offset="0.33000" stop-color="#bf3164" />
+      <stop offset="0.33000" stop-color="#1d87ce" />
+      <stop offset="0.42000" stop-color="#1274e9" />
+      <stop offset="0.48500" stop-color="#0963ff" />
+      <stop offset="0.65000" stop-color="#0762ff" />
+      <stop offset="0.65000" stop-color="#045aea" />
+      <stop offset="0.67000" stop-color="#0457de" />
+      <stop offset="0.67000" stop-color="#39ba8c" />
+      <stop offset="0.73167" stop-color="#2ab089" />
+      <stop offset="0.84333" stop-color="#0a9579" />
+      <stop offset="0.89833" stop-color="#008a77" />
+      <stop offset="1.00000" stop-color="#007b72" />
+    </linearGradient>
+    <linearGradient id="side-light" gradientUnits="userSpaceOnUse" x1="72.00000" y1="0.00000" x2="696.00000" y2="0.00000">
+      <stop offset="0.00000" stop-color="#09233a" stop-opacity="0.26000" />
+      <stop offset="0.03571" stop-color="#09233a" stop-opacity="0.16894" />
+      <stop offset="0.07143" stop-color="#09233a" stop-opacity="0.04635" />
+      <stop offset="0.10714" stop-color="#09233a" stop-opacity="0.00537" />
+      <stop offset="0.14286" stop-color="#09233a" stop-opacity="0.00026" />
+      <stop offset="0.17857" stop-color="#09233a" stop-opacity="0.00001" />
+      <stop offset="0.21429" stop-color="#09233a" stop-opacity="0.00000" />
+      <stop offset="0.25000" stop-color="#09233a" stop-opacity="0.00000" />
+      <stop offset="0.28571" stop-color="#09233a" stop-opacity="0.00000" />
+      <stop offset="0.32143" stop-color="#09233a" stop-opacity="0.00000" />
+      <stop offset="0.35714" stop-color="#09233a" stop-opacity="0.00000" />
+      <stop offset="0.39286" stop-color="#09233a" stop-opacity="0.00000" />
+      <stop offset="0.42857" stop-color="#09233a" stop-opacity="0.00000" />
+      <stop offset="0.46429" stop-color="#09233a" stop-opacity="0.00000" />
+      <stop offset="0.50000" stop-color="#09233a" stop-opacity="0.00000" />
+      <stop offset="0.53571" stop-color="#09233a" stop-opacity="0.00000" />
+      <stop offset="0.57143" stop-color="#09233a" stop-opacity="0.00000" />
+      <stop offset="0.60714" stop-color="#09233a" stop-opacity="0.00000" />
+      <stop offset="0.64286" stop-color="#09233a" stop-opacity="0.00000" />
+      <stop offset="0.67857" stop-color="#09233a" stop-opacity="0.00000" />
+      <stop offset="0.71429" stop-color="#09233a" stop-opacity="0.00000" />
+      <stop offset="0.75000" stop-color="#09233a" stop-opacity="0.00000" />
+      <stop offset="0.78571" stop-color="#09233a" stop-opacity="0.00000" />
+      <stop offset="0.82143" stop-color="#09233a" stop-opacity="0.00001" />
+      <stop offset="0.85714" stop-color="#09233a" stop-opacity="0.00026" />
+      <stop offset="0.89286" stop-color="#09233a" stop-opacity="0.00537" />
+      <stop offset="0.92857" stop-color="#09233a" stop-opacity="0.04635" />
+      <stop offset="0.96429" stop-color="#09233a" stop-opacity="0.16894" />
+      <stop offset="1.00000" stop-color="#09233a" stop-opacity="0.26000" />
+    </linearGradient>
+    <linearGradient id="strap" gradientUnits="userSpaceOnUse" x1="0.00000" y1="78.00000" x2="0.00000" y2="690.00000">
+      <stop offset="0.00000" stop-color="#606266" />
+      <stop offset="0.00980" stop-color="#606266" />
+      <stop offset="0.00980" stop-color="#373940" />
+      <stop offset="0.44444" stop-color="#303236" />
+      <stop offset="0.85294" stop-color="#2e3034" />
+      <stop offset="0.95915" stop-color="#242936" />
+      <stop offset="0.99019" stop-color="#252a36" />
+      <stop offset="0.99020" stop-color="#1b202c" />
+      <stop offset="1.00000" stop-color="#171c27" />
+    </linearGradient>
+    <linearGradient id="eyelet-384" gradientUnits="userSpaceOnUse" x1="0.00000" y1="352.00000" x2="0.00000" y2="400.00000">
+      <stop offset="0.00000" stop-color="#14191f" stop-opacity="0.20000" />
+      <stop offset="0.56000" stop-color="#171c22" stop-opacity="0.23000" />
+      <stop offset="1.00000" stop-color="#16191f" stop-opacity="0.00000" />
+    </linearGradient>
+    <linearGradient id="eyelet-587" gradientUnits="userSpaceOnUse" x1="0.00000" y1="555.00000" x2="0.00000" y2="603.00000">
+      <stop offset="0.00000" stop-color="#14191f" stop-opacity="0.20000" />
+      <stop offset="0.56000" stop-color="#171c22" stop-opacity="0.23000" />
+      <stop offset="1.00000" stop-color="#16191f" stop-opacity="0.00000" />
+    </linearGradient>
+    <radialGradient id="buckle-shadow" gradientUnits="userSpaceOnUse" cx="0.00000" cy="0.00000" r="1.00000">
+      <stop offset="0.00000" stop-color="#24354a" stop-opacity="0.27000" />
+      <stop offset="0.47000" stop-color="#24354a" stop-opacity="0.21600" />
+      <stop offset="0.72000" stop-color="#24354a" stop-opacity="0.10260" />
+      <stop offset="0.88000" stop-color="#24354a" stop-opacity="0.03240" />
+      <stop offset="1.00000" stop-color="#24354a" stop-opacity="0.00000" />
+    </radialGradient>
+    <linearGradient id="buckle" gradientUnits="userSpaceOnUse" x1="0.00000" y1="180.00000" x2="0.00000" y2="318.00000">
+      <stop offset="0.00000" stop-color="#f5f4f4" />
+      <stop offset="0.31884" stop-color="#ddd" />
+      <stop offset="0.66667" stop-color="#c5c5c5" />
+      <stop offset="1.00000" stop-color="#aeaeaf" />
+    </linearGradient>
+  </defs>
+  <path d="M138 78H630C673.2 78 702 106.80000000000001 702 150V618C702 661.2 673.2 690 630 690H138C94.80000000000001 690 66 661.2 66 618V150C66 106.80000000000001 94.80000000000001 78 138 78Z" fill="url(#stack-rim)" />
+  <path d="M138 84H630C669.6 84 696 110.4 696 150V618C696 657.6 669.6 684 630 684H138C98.4 684 72 657.6 72 618V150C72 110.4 98.4 84 138 84Z" fill="url(#stack-faces)" />
+  <path d="M138 84H630C669.6 84 696 110.4 696 150V618C696 657.6 669.6 684 630 684H138C98.4 684 72 657.6 72 618V150C72 110.4 98.4 84 138 84Z" fill="url(#side-light)" />
+  <g fill="#8f184d" opacity=".25">
+    <rect x="120" y="138" width="90" height="90" rx="8" fill="#8f184d" />
+    <rect x="222" y="168" width="72" height="12" rx="0" fill="#8f184d" />
+    <rect x="222" y="198" width="90" height="12" rx="0" fill="#8f184d" />
+  </g>
+  <g fill="#003e9e" opacity=".25">
+    <rect x="120" y="342" width="90" height="90" rx="8" fill="#003e9e" />
+    <rect x="222" y="372" width="72" height="12" rx="0" fill="#003e9e" />
+    <rect x="222" y="402" width="90" height="12" rx="0" fill="#003e9e" />
+  </g>
+  <g fill="#005c45" opacity=".25">
+    <rect x="120" y="546" width="90" height="90" rx="8" fill="#005c45" />
+    <rect x="222" y="576" width="72" height="12" rx="0" fill="#005c45" />
+    <rect x="222" y="606" width="102" height="12" rx="0" fill="#005c45" />
+  </g>
+  <path d="M456 78H570V690H456ZM499.5 384A15 15 0 1 0 529.5 384A15 15 0 1 0 499.5 384Z M499.5 587A15 15 0 1 0 529.5 587A15 15 0 1 0 499.5 587Z" fill="url(#strap)" fill-rule="evenodd" />
+  <path d="M497.5 376A17 24 0 1 0 531.5 376A17 24 0 1 0 497.5 376Z M499.5 384A15 15 0 1 0 529.5 384A15 15 0 1 0 499.5 384Z" fill="url(#eyelet-384)" fill-rule="evenodd" />
+  <path d="M497.5 579A17 24 0 1 0 531.5 579A17 24 0 1 0 497.5 579Z M499.5 587A15 15 0 1 0 529.5 587A15 15 0 1 0 499.5 587Z" fill="url(#eyelet-587)" fill-rule="evenodd" />
+  <circle cx="0" cy="0" r="1" fill="url(#buckle-shadow)" transform="translate(513 279) scale(103 89)" />
+  <path d="M450 180H576Q588 180 588 192V306Q588 318 576 318H450Q438 318 438 306V192Q438 180 450 180ZM462 198H498V252H528V198H564Q570 198 570 204V294Q570 300 564 300H462Q456 300 456 294V204Q456 198 462 198Z" fill="url(#buckle)" fill-rule="evenodd" />
+</svg>

@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Deepin Debian Package Installer</title>
+  <defs>
+    <linearGradient id="package-rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="72.00000" x2="0.00000" y2="696.00000">
+      <stop offset="0.00000" stop-color="#fbfbfd" />
+      <stop offset="0.16667" stop-color="#d5dae5" />
+      <stop offset="0.58494" stop-color="#aeb9cc" />
+      <stop offset="1.00000" stop-color="#8490a5" />
+    </linearGradient>
+    <linearGradient id="package-face" gradientUnits="userSpaceOnUse" x1="0.00000" y1="78.00000" x2="0.00000" y2="690.00000">
+      <stop offset="0.00000" stop-color="#f1f3fe" />
+      <stop offset="0.09967" stop-color="#eff2fc" />
+      <stop offset="0.37908" stop-color="#e2e9f6" />
+      <stop offset="0.72222" stop-color="#d4dfed" />
+      <stop offset="0.86601" stop-color="#d1def0" />
+      <stop offset="0.93301" stop-color="#c1cfe5" />
+      <stop offset="1.00000" stop-color="#a9b9d5" />
+    </linearGradient>
+    <linearGradient id="package-side-light" gradientUnits="userSpaceOnUse" x1="78.00000" y1="0.00000" x2="690.00000" y2="0.00000">
+      <stop offset="0.00000" stop-color="#8596b3" stop-opacity="0.30000" />
+      <stop offset="0.03571" stop-color="#8596b3" stop-opacity="0.20471" />
+      <stop offset="0.07143" stop-color="#8596b3" stop-opacity="0.06504" />
+      <stop offset="0.10714" stop-color="#8596b3" stop-opacity="0.00962" />
+      <stop offset="0.14286" stop-color="#8596b3" stop-opacity="0.00066" />
+      <stop offset="0.17857" stop-color="#8596b3" stop-opacity="0.00002" />
+      <stop offset="0.21429" stop-color="#8596b3" stop-opacity="0.00000" />
+      <stop offset="0.25000" stop-color="#8596b3" stop-opacity="0.00000" />
+      <stop offset="0.28571" stop-color="#8596b3" stop-opacity="0.00000" />
+      <stop offset="0.32143" stop-color="#8596b3" stop-opacity="0.00000" />
+      <stop offset="0.35714" stop-color="#8596b3" stop-opacity="0.00000" />
+      <stop offset="0.39286" stop-color="#8596b3" stop-opacity="0.00000" />
+      <stop offset="0.42857" stop-color="#8596b3" stop-opacity="0.00000" />
+      <stop offset="0.46429" stop-color="#8596b3" stop-opacity="0.00000" />
+      <stop offset="0.50000" stop-color="#8596b3" stop-opacity="0.00000" />
+      <stop offset="0.53571" stop-color="#8596b3" stop-opacity="0.00000" />
+      <stop offset="0.57143" stop-color="#8596b3" stop-opacity="0.00000" />
+      <stop offset="0.60714" stop-color="#8596b3" stop-opacity="0.00000" />
+      <stop offset="0.64286" stop-color="#8596b3" stop-opacity="0.00000" />
+      <stop offset="0.67857" stop-color="#8596b3" stop-opacity="0.00000" />
+      <stop offset="0.71429" stop-color="#8596b3" stop-opacity="0.00000" />
+      <stop offset="0.75000" stop-color="#8596b3" stop-opacity="0.00000" />
+      <stop offset="0.78571" stop-color="#8596b3" stop-opacity="0.00000" />
+      <stop offset="0.82143" stop-color="#8596b3" stop-opacity="0.00002" />
+      <stop offset="0.85714" stop-color="#8596b3" stop-opacity="0.00066" />
+      <stop offset="0.89286" stop-color="#8596b3" stop-opacity="0.00962" />
+      <stop offset="0.92857" stop-color="#8596b3" stop-opacity="0.06504" />
+      <stop offset="0.96429" stop-color="#8596b3" stop-opacity="0.20471" />
+      <stop offset="1.00000" stop-color="#8596b3" stop-opacity="0.30000" />
+    </linearGradient>
+    <linearGradient id="tape" gradientUnits="userSpaceOnUse" x1="0.00000" y1="72.00000" x2="0.00000" y2="225.00000">
+      <stop offset="0.00000" stop-color="#e4e9ee" />
+      <stop offset="0.10458" stop-color="#c2d0dd" />
+      <stop offset="1.00000" stop-color="#cbdbea" />
+    </linearGradient>
+    <linearGradient id="label" gradientUnits="userSpaceOnUse" x1="0.00000" y1="564.00000" x2="0.00000" y2="648.00000">
+      <stop offset="0.00000" stop-color="#b8cbdb" />
+      <stop offset="1.00000" stop-color="#a0b5c5" />
+    </linearGradient>
+    <radialGradient id="arrow-shadow" gradientUnits="userSpaceOnUse" cx="0.00000" cy="0.00000" r="1.00000">
+      <stop offset="0.00000" stop-color="#64758f" stop-opacity="0.26000" />
+      <stop offset="0.47000" stop-color="#64758f" stop-opacity="0.20800" />
+      <stop offset="0.72000" stop-color="#64758f" stop-opacity="0.09880" />
+      <stop offset="0.88000" stop-color="#64758f" stop-opacity="0.03120" />
+      <stop offset="1.00000" stop-color="#64758f" stop-opacity="0.00000" />
+    </radialGradient>
+    <radialGradient id="arrow-stem-shadow" gradientUnits="userSpaceOnUse" cx="0.00000" cy="0.00000" r="1.00000">
+      <stop offset="0.00000" stop-color="#64758f" stop-opacity="0.24000" />
+      <stop offset="0.47000" stop-color="#64758f" stop-opacity="0.19200" />
+      <stop offset="0.72000" stop-color="#64758f" stop-opacity="0.09120" />
+      <stop offset="0.88000" stop-color="#64758f" stop-opacity="0.02880" />
+      <stop offset="1.00000" stop-color="#64758f" stop-opacity="0.00000" />
+    </radialGradient>
+    <linearGradient id="arrow-rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="288.00000" x2="0.00000" y2="593.00000">
+      <stop offset="0.00000" stop-color="#707072" />
+      <stop offset="0.42623" stop-color="#565656" />
+      <stop offset="0.76393" stop-color="#303033" />
+      <stop offset="1.00000" stop-color="#090b0c" />
+    </linearGradient>
+    <linearGradient id="arrow" gradientUnits="userSpaceOnUse" x1="331.00000" y1="306.00000" x2="435.00000" y2="567.00000">
+      <stop offset="0.00000" stop-color="#484848" />
+      <stop offset="0.58000" stop-color="#333333" />
+      <stop offset="1.00000" stop-color="#222222" />
+    </linearGradient>
+  </defs>
+  <path d="M180 72H588C652.8 72 696 115.2 696 180V588C696 652.8 652.8 696 588 696H180C115.2 696 72 652.8 72 588V180C72 115.2 115.2 72 180 72Z" fill="url(#package-rim)" />
+  <path d="M180 78H588C649.2 78 690 118.80000000000001 690 180V588C690 649.2 649.2 690 588 690H180C118.80000000000001 690 78 649.2 78 588V180C78 118.80000000000001 118.80000000000001 78 180 78Z" fill="url(#package-face)" />
+  <path d="M180 78H588C649.2 78 690 118.80000000000001 690 180V588C690 649.2 649.2 690 588 690H180C118.80000000000001 690 78 649.2 78 588V180C78 118.80000000000001 118.80000000000001 78 180 78Z" fill="url(#package-side-light)" />
+  <path d="M300 72H468V224Q468 227 465 224L447 202Q441 195 434 202L414 225Q412 228 409 225L391 202Q384 195 377 202L359 225Q356 228 353 225L335 202Q328 195 321 202L302 225Q300 227 300 223Z" fill="url(#tape)" />
+  <path d="M140 564H232Q252 564 252 584V628Q252 648 232 648H140Q120 648 120 628V584Q120 564 140 564Z" fill="url(#label)" />
+  <rect x="138" y="576" width="24" height="12" rx="6" fill="#6d8195" opacity=".25" />
+  <rect x="174" y="576" width="60" height="12" rx="6" fill="#6d8195" opacity=".25" />
+  <rect x="138" y="600" width="54" height="12" rx="6" fill="#6d8195" opacity=".25" />
+  <rect x="138" y="624" width="96" height="12" rx="6" fill="#6d8195" opacity=".25" />
+  <circle cx="0" cy="0" r="1" fill="url(#arrow-shadow)" transform="translate(381 432) scale(149 176)" />
+  <circle cx="0" cy="0" r="1" fill="url(#arrow-stem-shadow)" transform="translate(384 340) scale(78 77)" />
+  <path d="M336 288H432C439 288 444 293 444 301V420H507C519 420 524 430 517 439L394 588C389 595 379 595 374 588L251 440C244 432 249 420 261 420H324V301C324 293 329 288 336 288Z" fill="url(#arrow-rim)" />
+  <path d="M336 294H432Q438 294 438 301V426H507Q517 426 512 435L389 584Q384 590 379 584L256 436Q250 426 261 426H330V301Q330 294 336 294Z" fill="url(#arrow)" />
+  <g id="debian-spiral" transform="translate(0.000000,768.000000) scale(0.100000,-0.100000)" fill="#fff" fill-rule="evenodd" opacity=".147">
+    <path d="M3301 4713 c0 -16 3 -21 6 -13 3 8 12 21 21 28 14 10 13 12 -6 12 -18 0 -22 -6 -21 -27z" />
+    <path d="M3530 4716 c-83 -35 -180 -85 -230 -120 -25 -17 -48 -30 -52 -28 -5 1 -8 -61 -8 -138 l0 -139 33 19 c18 11 44 21 57 23 13 2 26 10 28 17 3 8 0 10 -9 5 -8 -5 -5 2 6 14 27 31 87 61 122 61 15 0 35 5 43 11 13 9 12 10 -2 5 -10 -3 -18 -1 -18 4 0 6 5 10 12 10 6 0 45 16 85 36 71 36 77 37 211 41 164 6 252 -10 357 -61 80 -40 182 -133 236 -215 l34 -54 3 173 c3 186 2 189 -52 217 -30 15 -30 15 -16 -2 14 -17 14 -17 -7 -7 -12 7 -30 22 -40 35 -21 27 -57 38 -93 27 -17 -5 -39 0 -70 15 -58 29 -210 76 -210 65 0 -5 -27 -9 -60 -9 -33 0 -65 -3 -70 -6 -5 -3 -20 1 -32 9 -39 25 -191 20 -258 -8z" />
+    <path d="M4349 4731 c7 -5 17 -15 22 -22 6 -10 9 -8 9 9 0 16 -6 22 -22 22 -17 0 -19 -3 -9 -9z" />
+    <path d="M3858 4109 c-26 -4 -68 -18 -94 -31 -60 -29 -149 -127 -181 -198 -13 -30 -30 -66 -36 -79 -7 -13 -11 -64 -11 -115 2 -151 50 -241 196 -363 69 -58 90 -69 152 -85 81 -20 190 -23 268 -7 84 17 209 84 281 150 42 38 67 55 70 47 3 -7 6 2 6 20 1 31 0 32 -44 32 -41 0 -52 -6 -117 -60 -68 -57 -97 -74 -82 -47 4 6 -4 2 -17 -9 -55 -49 -168 -79 -268 -72 -84 6 -195 62 -257 131 -89 98 -140 262 -115 371 48 214 299 334 494 238 l58 -29 -27 28 c-56 59 -177 93 -276 78z" />
+    <path d="M2817 3438 c8 -76 34 -191 63 -273 143 -418 545 -768 908 -792 50 -3 92 -4 92 -1 0 3 -30 11 -67 18 -91 15 -149 42 -202 93 -24 23 -41 36 -37 30 11 -20 -4 -15 -67 21 -35 20 -54 37 -48 41 7 4 -3 17 -28 35 -22 16 -43 36 -48 44 -4 8 -19 16 -33 18 -17 2 -31 17 -51 55 -15 28 -29 49 -32 47 -3 -3 -23 18 -44 48 -44 59 -67 98 -58 98 4 0 -3 12 -14 26 -11 14 -18 31 -15 39 3 8 -6 31 -20 52 -27 39 -37 78 -14 55 27 -27 28 -9 2 38 -20 37 -35 52 -61 61 -20 6 -39 22 -49 40 -15 30 -18 45 -33 144 -5 28 -13 62 -19 78 -11 25 -16 27 -71 27 l-59 0 5 -42z" />
+    <path d="M3589 3384 c20 -42 124 -125 205 -164 93 -45 200 -68 261 -55 36 8 32 9 -53 16 -65 5 -105 14 -135 29 -23 12 -60 31 -82 42 -22 11 -60 36 -85 56 -25 20 -36 26 -26 14 40 -47 -1 -20 -47 30 -27 29 -44 43 -38 32z" />
+  </g>
+</svg>
