@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>MoonPlayer</title>
+  <defs>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="40.00000" x2="0.00000" y2="728.00000">
+      <stop offset="0.00000" stop-color="#7b7b7f" />
+      <stop offset="0.18605" stop-color="#6d6d75" />
+      <stop offset="0.50000" stop-color="#525260" />
+      <stop offset="0.76308" stop-color="#3a3b51" />
+      <stop offset="1.00000" stop-color="#1d1e37" />
+    </linearGradient>
+    <linearGradient id="face" gradientUnits="userSpaceOnUse" x1="0.00000" y1="48.00000" x2="0.00000" y2="720.00000">
+      <stop offset="0.00000" stop-color="#454449" />
+      <stop offset="0.13690" stop-color="#42424b" />
+      <stop offset="0.28571" stop-color="#3f3f4d" />
+      <stop offset="0.50000" stop-color="#3b3b52" />
+      <stop offset="0.68006" stop-color="#383751" />
+      <stop offset="0.86607" stop-color="#343657" />
+      <stop offset="1.00000" stop-color="#33345a" />
+    </linearGradient>
+  </defs>
+  <circle cx="384" cy="384" r="344" fill="url(#rim)" />
+  <circle cx="384" cy="384" r="336" fill="url(#face)" />
+  <path d="M272 227C272 214.9 284.8 207.2 295.5 213L574.7 366C585.6 372 585.6 388 574.7 394L295.5 547C284.8 552.8 272 545.1 272 533Z" fill="#fdfdfd" />
+</svg>
