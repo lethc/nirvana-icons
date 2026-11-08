@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Kingdom Rush Frontiers</title>
+  <defs>
+    <linearGradient id="jungle" gradientUnits="userSpaceOnUse" x1="0.00000" y1="72.00000" x2="0.00000" y2="696.00000">
+      <stop offset="0.00000" stop-color="#66ac1b" />
+      <stop offset="0.36538" stop-color="#218f2a" />
+      <stop offset="0.74679" stop-color="#108b37" />
+      <stop offset="1.00000" stop-color="#0b782f" />
+    </linearGradient>
+    <linearGradient id="rays" gradientUnits="userSpaceOnUse" x1="211.00000" y1="95.00000" x2="470.00000" y2="640.00000">
+      <stop offset="0.00000" stop-color="#91cf21" stop-opacity="0.28000" />
+      <stop offset="0.80000" stop-color="#91cf21" stop-opacity="0.06000" />
+      <stop offset="1.00000" stop-color="#91cf21" stop-opacity="0.00000" />
+    </linearGradient>
+    <linearGradient id="left-leaves" gradientUnits="userSpaceOnUse" x1="0.00000" y1="510.00000" x2="0.00000" y2="696.00000">
+      <stop offset="0.00000" stop-color="#b5e400" />
+      <stop offset="0.48387" stop-color="#80ad00" />
+      <stop offset="0.61290" stop-color="#b6e600" />
+      <stop offset="1.00000" stop-color="#496800" />
+    </linearGradient>
+    <linearGradient id="body" gradientUnits="userSpaceOnUse" x1="205.00000" y1="650.00000" x2="679.00000" y2="461.00000">
+      <stop offset="0.00000" stop-color="#937149" />
+      <stop offset="0.20000" stop-color="#c8b58e" />
+      <stop offset="0.48000" stop-color="#715028" />
+      <stop offset="0.70000" stop-color="#8d683d" />
+      <stop offset="0.88000" stop-color="#e6c479" />
+      <stop offset="1.00000" stop-color="#bd9860" />
+    </linearGradient>
+    <linearGradient id="collar" gradientUnits="userSpaceOnUse" x1="270.00000" y1="540.00000" x2="487.00000" y2="648.00000">
+      <stop offset="0.00000" stop-color="#58431e" />
+      <stop offset="0.63000" stop-color="#765533" />
+      <stop offset="1.00000" stop-color="#94704a" />
+    </linearGradient>
+    <linearGradient id="cuff" gradientUnits="userSpaceOnUse" x1="108.00000" y1="503.00000" x2="241.00000" y2="452.00000">
+      <stop offset="0.00000" stop-color="#a47610" />
+      <stop offset="0.48000" stop-color="#be8d36" />
+      <stop offset="0.76000" stop-color="#d1a953" />
+      <stop offset="1.00000" stop-color="#c79e52" />
+    </linearGradient>
+    <radialGradient id="glove" gradientUnits="userSpaceOnUse" cx="0.00000" cy="0.00000" r="1.00000" gradientTransform="translate(218 354) scale(122 141)">
+      <stop offset="0.00000" stop-color="#d6b68a" />
+      <stop offset="0.44000" stop-color="#bc9664" />
+      <stop offset="0.84000" stop-color="#96652c" />
+      <stop offset="1.00000" stop-color="#8d5d25" />
+    </radialGradient>
+    <linearGradient id="blade" gradientUnits="userSpaceOnUse" x1="151.00000" y1="250.00000" x2="167.00000" y2="430.00000">
+      <stop offset="0.00000" stop-color="#fcf5dc" />
+      <stop offset="1.00000" stop-color="#ded5b4" />
+    </linearGradient>
+    <linearGradient id="glint" gradientUnits="userSpaceOnUse" x1="186.00000" y1="166.00000" x2="251.00000" y2="265.00000">
+      <stop offset="0.00000" stop-color="#fff" />
+      <stop offset="0.55000" stop-color="#ecebff" />
+      <stop offset="1.00000" stop-color="#fff" />
+    </linearGradient>
+    <linearGradient id="hood" gradientUnits="userSpaceOnUse" x1="362.00000" y1="497.00000" x2="617.00000" y2="330.00000">
+      <stop offset="0.00000" stop-color="#cbb58a" />
+      <stop offset="0.40000" stop-color="#e9d9b1" />
+      <stop offset="0.72000" stop-color="#fdf3d1" />
+      <stop offset="1.00000" stop-color="#fff6d5" />
+    </linearGradient>
+    <radialGradient id="face-shadow" gradientUnits="userSpaceOnUse" cx="0.00000" cy="0.00000" r="1.00000" gradientTransform="translate(497 333) scale(160 144)">
+      <stop offset="0.00000" stop-color="#7c705c" />
+      <stop offset="0.51000" stop-color="#625747" />
+      <stop offset="1.00000" stop-color="#453a2c" />
+    </radialGradient>
+    <radialGradient id="left-eye" gradientUnits="userSpaceOnUse" cx="0.00000" cy="0.00000" r="1.00000" gradientTransform="translate(450 318) rotate(24) scale(42 15)">
+      <stop offset="0.00000" stop-color="#fff8ab" />
+      <stop offset="0.55000" stop-color="#ffe94a" />
+      <stop offset="1.00000" stop-color="#f0c500" />
+    </radialGradient>
+    <radialGradient id="right-eye" gradientUnits="userSpaceOnUse" cx="0.00000" cy="0.00000" r="1.00000" gradientTransform="translate(565 340) rotate(-17) scale(42 15)">
+      <stop offset="0.00000" stop-color="#fff8ab" />
+      <stop offset="0.55000" stop-color="#ffe94a" />
+      <stop offset="1.00000" stop-color="#f0c500" />
+    </radialGradient>
+    <linearGradient id="right-foliage" gradientUnits="userSpaceOnUse" x1="0.00000" y1="523.00000" x2="0.00000" y2="696.00000">
+      <stop offset="0.00000" stop-color="#b3e600" />
+      <stop offset="0.41618" stop-color="#8ab900" />
+      <stop offset="0.83237" stop-color="#567500" />
+      <stop offset="1.00000" stop-color="#324700" />
+    </linearGradient>
+    <linearGradient id="front-foliage" gradientUnits="userSpaceOnUse" x1="0.00000" y1="590.00000" x2="0.00000" y2="696.00000">
+      <stop offset="0.00000" stop-color="#b9e50a" />
+      <stop offset="0.47170" stop-color="#84a906" />
+      <stop offset="1.00000" stop-color="#485c00" />
+    </linearGradient>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="72.00000" x2="0.00000" y2="696.00000">
+      <stop offset="0.00000" stop-color="#edffd0" stop-opacity="0.30000" />
+      <stop offset="0.38462" stop-color="#a9d782" stop-opacity="0.18000" />
+      <stop offset="0.74199" stop-color="#184925" stop-opacity="0.26000" />
+      <stop offset="1.00000" stop-color="#102a08" stop-opacity="0.56000" />
+    </linearGradient>
+  </defs>
+  <g>
+    <path d="M180 72H588C652.8 72 696 115.2 696 180V588C696 652.8 652.8 696 588 696H180C115.2 696 72 652.8 72 588V180C72 115.2 115.2 72 180 72Z" fill="url(#jungle)" />
+    <path d="M 491 72 L 136.97656 688.6875 C 138.48617 689.24754 140.01774 689.77537 141.57031 690.27344 L 609.69531 73.71875 C 602.77827 72.584434 595.53514 72 588 72 L 491 72 z M 306 73 L 121.6543 681.53125 C 123.3857 682.52444 125.15498 683.4706 126.96289 684.36719 L 418 73 L 306 73 z M 143.92188 77 C 141.50756 77.715826 139.14384 78.504965 136.83008 79.367188 L 95.105469 658.9707 C 96.933443 661.23006 98.862203 663.39918 100.88477 665.47266 L 216 77 L 143.92188 77 z M 660.01758 95.964844 L 147.95312 692.11328 C 149.55816 692.5254 151.18265 692.90579 152.82812 693.25391 L 152.83008 693.25391 L 696 189.33789 L 696 180 C 696 144.16453 682.7879 114.93542 660.01758 95.964844 z M 696 270 L 179.12305 695.99805 C 179.41487 695.99981 179.70729 696 180 696 L 189.11719 696 L 696 385 L 696 270 z " fill="url(#rays)" />
+    <path d="M 119.5 513.25 C 103.16667 513.08333 87.333333 514.66667 72 518 L 72 588 C 72 604.47967 74.794573 619.56222 80.027344 632.89258 C 96.599009 627.61545 112.92286 616.65132 129 600 C 132.33333 568.66667 146 541.66667 170 519 C 152.66667 515.33333 135.83333 513.41667 119.5 513.25 z M 126.0332 619.86914 C 113.07282 620.16589 98.309095 625.87586 81.740234 636.99805 C 91.737299 659.58625 109.02761 676.74005 131.73242 686.58008 C 138.86727 660.58064 154.95657 646.05408 180 643 C 170.66667 636.33333 161.66667 631.66667 153 629 C 145.10261 622.68209 136.1135 619.63833 126.0332 619.86914 z " fill="url(#left-leaves)" />
+    <path d="M 641 414 L 603 551 C 639.43409 578.17118 670.43409 586.46619 696 575.88477 L 696 483.31055 C 681.77079 460.02843 663.43746 436.92523 641 414 z M 218 535 C 206 572 162 617 183 696 L 568 696 C 555 669 514 638 472 627 L 218 535 z " fill="url(#body)" />
+    <path d="M 314.61523 521.58398 C 274.20312 521.34375 240.875 526.5 215 537 C 225 588 268 625 338 650 C 388.66667 677.33333 433.66667 685.66667 473 675 C 527 657 559 622 574 568 C 469 537.375 381.96875 521.98438 314.61523 521.58398 z " fill="url(#collar)" />
+    <path d="M 112 371 C 86 391 70 428 81 467 C 93 520 136 549 184 552 C 219 555 254 544 282 520 L 290 452 L 112 371 z " fill="url(#cuff)" />
+    <path d="M 185 284 C 143 286 100 330 98 374 C 92 411 90 447 107 473 C 145 503 203 499 242 464 C 254 446 269 412 271 386 L 287 370 L 279 302 C 269.66667 293.33333 258.66667 293.33333 246 302 C 233 294 211 284 185 284 z " fill="url(#glove)" />
+    <path d="M 201.25 235.5 C 196.08333 235.16667 190 236.33333 183 239 C 156 248 122 286 108 322 C 100 363 116 408 144 431 C 148.66667 436.33333 152 435.66667 154 429 L 168 357 C 181 309 200 275 214 241 C 210.66667 237.66667 206.41667 235.83333 201.25 235.5 z " fill="url(#blade)" />
+    <path d="M 182 162 C 204 216 203 225 177 244 C 211 238 223 242 251 271 C 230 228 225 222 270 196 C 209 211 207 205 182 162 z " fill="url(#glint)" />
+    <path d="M 469 91 C 438 91 382 117 337 148 C 297 176 247 243 273 307 L 258 309 C 263.33333 315.66667 267 324 269 334 L 261 336 C 270.33333 346 274 358 272 372 L 262 373 C 270 374.33333 273.33333 379 272 387 C 269 410 250 446 243 464 C 252.33333 468.66667 258.33333 474 261 480 C 264 490 263 505 270 522 C 281 552 303 582 336 594 C 369 607 405 607 442 601 C 516 592 609 554 644 487 C 666 445 672 410 643 382 C 650 368 665 337 666 312 C 670 272 619 187 573 139 C 543 108 505 91 469 91 z " fill="url(#hood)" />
+    <path d="M 545.59766 170.83984 C 519.22287 170.42642 445.71875 207.875 406 235 C 371 259 357 282 357 317 C 357 362 366 414 384 437 C 392 446 409 457 423 458 C 450 460 465 449 472 457 C 476 463.66667 481.33333 464.33333 488 459 C 493.33333 454.33333 500 453.33333 508 456 C 523 460 539 457 549 449 C 574 429 595 399 611 371 C 632 338 641 320 631 289 C 615 237 571 173 548 171 C 547.25 170.90625 546.44846 170.85318 545.59766 170.83984 z " fill="url(#face-shadow)" />
+    <path d="M 420.00391 293.72656 C 417.39679 293.72885 415.625 294.4375 415 296 C 419 311 430 328 445 333 C 461 338 489 337 486 332 C 472.5 314.28125 434.08234 293.7142 420.00391 293.72656 z " fill="url(#left-eye)" />
+    <path d="M 595 323 C 563 328 534 337 531 345 C 531 347 548 351 560 352 C 574 353 588 342 595 323 z " fill="url(#right-eye)" />
+    <path d="M 594 525.75 C 580.33333 525.91667 566 528.33333 551 533 C 577 559.66667 588.66667 586.66667 586 614 L 604 615 L 592 642 C 573.33333 622 552 606.33333 528 595 C 530.66667 611 540.66667 627.33333 558 644 C 536.66667 638 516 643.33333 496 660 C 521.33333 653.33333 546 665.33333 570 696 L 588 696 C 652.8 696 696 652.8 696 588 L 696 574.35742 C 681.72047 568.7173 669.0538 559.26456 658 546 L 648 564 C 642.66667 552.66667 637.66667 542 633 532 C 620.66667 527.66667 607.66667 525.58333 594 525.75 z " fill="url(#right-foliage)" />
+    <path d="M 393 589 C 395 604.33333 390 620.33333 378 637 L 336 624 L 327 637 L 316 610 L 257 608 C 273 627.33333 282 646.66667 284 666 C 266 652 247.33333 643.66667 228 641 L 271 682 C 256.33333 674.66667 240 672 222 674 L 245 696 L 470 696 L 478 668 L 452 674 C 454 669.33333 457.33333 666.66667 462 666 C 445.33333 629.33333 422.33333 603.66667 393 589 z " fill="url(#front-foliage)" />
+  </g>
+  <path d="M180 72H588C652.8 72 696 115.2 696 180V588C696 652.8 652.8 696 588 696H180C115.2 696 72 652.8 72 588V180C72 115.2 115.2 72 180 72ZM180 80H588C648.0 80 688 120.0 688 180V588C688 648.0 648.0 688 588 688H180C120.0 688 80 648.0 80 588V180C80 120.0 120.0 80 180 80Z" fill="url(#rim)" fill-rule="evenodd" />
+</svg>

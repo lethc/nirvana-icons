@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Google Maps</title>
+  <defs>
+    <linearGradient id="park" gradientUnits="userSpaceOnUse" x1="0.00000" y1="72.00000" x2="0.00000" y2="696.00000">
+      <stop offset="0.00000" stop-color="#76c097" />
+      <stop offset="0.42949" stop-color="#61ac80" />
+      <stop offset="1.00000" stop-color="#3c8960" />
+    </linearGradient>
+    <linearGradient id="land" gradientUnits="userSpaceOnUse" x1="0.00000" y1="197.00000" x2="0.00000" y2="696.00000">
+      <stop offset="0.00000" stop-color="#c0c0c0" />
+      <stop offset="0.90782" stop-color="#a5a5a5" />
+      <stop offset="1.00000" stop-color="#9faaa9" />
+    </linearGradient>
+    <linearGradient id="water" gradientUnits="userSpaceOnUse" x1="0.00000" y1="505.00000" x2="0.00000" y2="690.00000">
+      <stop offset="0.00000" stop-color="#6d94ce" />
+      <stop offset="1.00000" stop-color="#3666a2" />
+    </linearGradient>
+    <linearGradient id="local-road" gradientUnits="userSpaceOnUse" x1="0.00000" y1="443.00000" x2="0.00000" y2="696.00000">
+      <stop offset="0.00000" stop-color="#efefef" />
+      <stop offset="0.60474" stop-color="#eee" />
+      <stop offset="1.00000" stop-color="#a8c4d5" />
+    </linearGradient>
+    <linearGradient id="main-road" gradientUnits="userSpaceOnUse" x1="0.00000" y1="72.00000" x2="0.00000" y2="696.00000">
+      <stop offset="0.00000" stop-color="#f9eaa2" />
+      <stop offset="0.58974" stop-color="#f2d977" />
+      <stop offset="0.84936" stop-color="#efd46c" />
+      <stop offset="1.00000" stop-color="#b3b96c" />
+    </linearGradient>
+    <linearGradient id="sides" gradientUnits="userSpaceOnUse" x1="72.00000" y1="0.00000" x2="696.00000" y2="0.00000">
+      <stop offset="0.00000" stop-color="#225b6f" stop-opacity="0.32000" />
+      <stop offset="0.06000" stop-color="#225b6f" stop-opacity="0.13000" />
+      <stop offset="0.14000" stop-color="#225b6f" stop-opacity="0.00000" />
+      <stop offset="0.86000" stop-color="#225b6f" stop-opacity="0.00000" />
+      <stop offset="0.94000" stop-color="#225b6f" stop-opacity="0.13000" />
+      <stop offset="1.00000" stop-color="#225b6f" stop-opacity="0.32000" />
+    </linearGradient>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="72.00000" x2="0.00000" y2="696.00000">
+      <stop offset="0.00000" stop-color="#fff" stop-opacity="0.60000" />
+      <stop offset="0.33333" stop-color="#f2f6eb" stop-opacity="0.32000" />
+      <stop offset="0.71795" stop-color="#c1d2d9" stop-opacity="0.19000" />
+      <stop offset="1.00000" stop-color="#486873" stop-opacity="0.38000" />
+    </linearGradient>
+    <linearGradient id="marker" gradientUnits="userSpaceOnUse" x1="0.00000" y1="86.00000" x2="0.00000" y2="542.00000">
+      <stop offset="0.00000" stop-color="#f03232" />
+      <stop offset="0.37061" stop-color="#e9322e" />
+      <stop offset="1.00000" stop-color="#cc201e" />
+    </linearGradient>
+  </defs>
+  <g>
+    <path d="M180 72H588C652.8 72 696 115.2 696 180V588C696 652.8 652.8 696 588 696H180C115.2 696 72 652.8 72 588V180C72 115.2 115.2 72 180 72Z" fill="url(#park)" />
+    <path d="M 696 195 L 380 506 L 183 696 L 588 696 C 652.8 696 696 652.8 696 588 L 696 195 z " fill="url(#land)" />
+    <path d="M 386 509 L 188 696 L 582.49219 696 L 386 509 z " fill="url(#water)" />
+    <path d="M 450 443 L 384 507 L 584.75195 696 L 588 696 C 624.32452 696 653.86169 682.42492 672.80664 659.08008 L 450 443 z " fill="url(#local-road)" />
+    <path d="M 666.30078 101.69922 L 101.69922 666.30078 C 120.59922 685.20078 147.6 696 180 696 L 198 696 L 696 204 L 696 180 C 696 147.6 685.20078 120.59922 666.30078 101.69922 z " fill="url(#main-road)" />
+    <path d="M180 72H588C652.8 72 696 115.2 696 180V588C696 652.8 652.8 696 588 696H180C115.2 696 72 652.8 72 588V180C72 115.2 115.2 72 180 72Z" fill="url(#sides)" />
+  </g>
+  <path d="M180 72H588C652.8 72 696 115.2 696 180V588C696 652.8 652.8 696 588 696H180C115.2 696 72 652.8 72 588V180C72 115.2 115.2 72 180 72ZM180 80H588C648.0 80 688 120.0 688 180V588C688 648.0 648.0 688 588 688H180C120.0 688 80 648.0 80 588V180C80 120.0 120.0 80 180 80Z" fill="url(#rim)" fill-rule="evenodd" />
+  <path d="M540 86C618 86 682 148 682 226C682 266 671 296 650 325C594 404 557 472 547 534Q543 550 539 534C527 473 487 402 434 326C410 293 399 264 399 228C399 150 462 86 540 86Z" fill="url(#marker)" />
+  <circle cx="540" cy="228" r="53" fill="#7a0c00" />
+  <g id="map-letter" transform="translate(0.000000,768.000000) scale(0.100000,-0.100000)" fill="#fdfdfd" fill-rule="evenodd">
+    <path d="M2849 6203 c-21 -25 -141 -77 -257 -112 l-104 -30 -57 28 c-120 61 -238 80 -382 61 -160 -21 -260 -68 -361 -171 -161 -165 -208 -395 -118 -588 35 -73 126 -169 208 -216 28 -16 52 -32 52 -35 0 -3 -19 -30 -41 -60 -23 -30 -46 -66 -51 -80 -17 -44 0 -125 38 -182 40 -59 45 -50 -58 -108 -77 -43 -177 -140 -208 -200 -113 -221 -29 -489 187 -603 246 -129 641 -122 908 16 192 99 296 253 298 443 1 83 -1 96 -31 157 -66 134 -139 171 -545 278 -286 75 -347 109 -347 194 0 33 7 49 33 78 32 35 32 35 87 27 72 -11 228 4 310 29 188 58 316 199 356 391 24 114 3 226 -61 320 -19 29 -35 55 -35 59 0 3 36 14 81 23 44 9 92 24 105 33 67 44 84 144 39 222 -14 23 -27 43 -29 43 -2 0 -10 -8 -17 -17z m-467 -310 c138 -64 193 -146 192 -283 0 -119 -50 -209 -146 -267 -127 -77 -317 -84 -448 -18 -49 25 -118 94 -143 142 -39 74 -40 210 -3 281 19 36 84 94 145 128 78 43 128 54 236 51 87 -3 109 -7 167 -34z m-294 -1289 c311 -83 487 -175 534 -282 18 -40 18 -46 4 -95 -27 -93 -82 -148 -197 -194 -163 -66 -401 -68 -542 -6 -73 33 -158 122 -181 189 -36 105 -12 223 61 304 51 57 166 121 203 114 14 -3 67 -17 118 -30z" />
+  </g>
+</svg>
