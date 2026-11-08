@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Deepin Desktop Clock</title>
+  <defs>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="40.00000" x2="0.00000" y2="728.00000">
+      <stop offset="0.00000" stop-color="#4dc0c9" />
+      <stop offset="0.12355" stop-color="#4da8b8" />
+      <stop offset="0.50000" stop-color="#2b6d83" />
+      <stop offset="0.82849" stop-color="#19485e" />
+      <stop offset="1.00000" stop-color="#002239" />
+    </linearGradient>
+    <linearGradient id="face" gradientUnits="userSpaceOnUse" x1="0.00000" y1="48.00000" x2="0.00000" y2="720.00000">
+      <stop offset="0.00000" stop-color="#03b9c3" />
+      <stop offset="0.04464" stop-color="#00afbd" />
+      <stop offset="0.08036" stop-color="#00a9b8" />
+      <stop offset="0.26190" stop-color="#0095ae" />
+      <stop offset="0.41964" stop-color="#0086a6" />
+      <stop offset="0.50000" stop-color="#017da3" />
+      <stop offset="0.65774" stop-color="#006d9a" />
+      <stop offset="0.81696" stop-color="#005d91" />
+      <stop offset="0.90179" stop-color="#02568e" />
+      <stop offset="1.00000" stop-color="#004172" />
+    </linearGradient>
+    <radialGradient id="edge-light" gradientUnits="userSpaceOnUse" cx="384.00000" cy="366.00000" r="354.00000">
+      <stop offset="0.00000" stop-color="#002436" stop-opacity="0.00000" />
+      <stop offset="0.72000" stop-color="#002436" stop-opacity="0.00000" />
+      <stop offset="0.82000" stop-color="#002436" stop-opacity="0.04500" />
+      <stop offset="0.90000" stop-color="#002436" stop-opacity="0.12000" />
+      <stop offset="0.96000" stop-color="#002436" stop-opacity="0.22000" />
+      <stop offset="1.00000" stop-color="#002436" stop-opacity="0.30000" />
+    </radialGradient>
+  </defs>
+  <circle cx="384" cy="384" r="344" fill="url(#rim)" />
+  <circle cx="384" cy="384" r="336" fill="url(#face)" />
+  <circle cx="384" cy="384" r="336" fill="url(#edge-light)" />
+  <path d="M384 138.4A245.6 245.6 0 1 1 174.03 256.62" fill="none" stroke="#fdfdfd" stroke-width="32" stroke-linecap="round" />
+  <path d="M384 204A180 180 0 1 1 232.22 480.78" fill="none" stroke="#fdfdfd" stroke-width="24" stroke-linecap="round" />
+</svg>
