@@ -89,7 +89,7 @@
   <circle cx="0" cy="0" r="1" fill="url(#upper-shadow)" transform="translate(293 253) scale(143 99)" />
   <circle cx="0" cy="0" r="1" fill="url(#join-shadow)" transform="translate(526 421) scale(119 87)" />
   <circle cx="0" cy="0" r="1" fill="url(#lower-shadow)" transform="translate(272 546) scale(122 93)" />
-  <rect x="200" y="201" width="96" height="358" rx="45" fill="url(#upright)" />
+  <rect x="199.5" y="208.5" width="96.5" height="347.5" fill="url(#upright)" />
   <path d="M248 556L554 384" fill="none" stroke="url(#return-ribbon)" stroke-width="97" stroke-linecap="round" />
   <path d="M248 208.5L554.5 383.5" fill="none" stroke="#fdfdfd" stroke-width="97" stroke-linecap="round" />
 </svg>
