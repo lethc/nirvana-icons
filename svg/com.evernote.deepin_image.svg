@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Evernote</title>
+  <defs>
+    <linearGradient id="face" gradientUnits="userSpaceOnUse" x1="0.00000" y1="80.00000" x2="0.00000" y2="688.00000">
+      <stop offset="0.00000" stop-color="#eff3f6" />
+      <stop offset="0.09868" stop-color="#eff3f6" />
+      <stop offset="0.32895" stop-color="#edf0f6" />
+      <stop offset="0.56743" stop-color="#e9edf3" />
+      <stop offset="0.78947" stop-color="#e7edf4" />
+      <stop offset="0.87007" stop-color="#e3ebf3" />
+      <stop offset="0.90789" stop-color="#dee6ee" />
+      <stop offset="0.95395" stop-color="#d4dfeb" />
+      <stop offset="1.00000" stop-color="#c5d8e5" />
+    </linearGradient>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="72.00000" x2="0.00000" y2="696.00000">
+      <stop offset="0.00000" stop-color="#fbfcfd" />
+      <stop offset="0.20513" stop-color="#e1e5e8" />
+      <stop offset="0.50000" stop-color="#bfc5ca" />
+      <stop offset="0.81410" stop-color="#abb3b9" />
+      <stop offset="1.00000" stop-color="#9ca8b1" />
+    </linearGradient>
+    <linearGradient id="side-light" gradientUnits="userSpaceOnUse" x1="80.00000" y1="0.00000" x2="688.00000" y2="0.00000">
+      <stop offset="0.00000" stop-color="#a2b9cb" stop-opacity="0.26000" />
+      <stop offset="0.03571" stop-color="#a2b9cb" stop-opacity="0.19248" />
+      <stop offset="0.07143" stop-color="#a2b9cb" stop-opacity="0.07809" />
+      <stop offset="0.10714" stop-color="#a2b9cb" stop-opacity="0.01736" />
+      <stop offset="0.14286" stop-color="#a2b9cb" stop-opacity="0.00212" />
+      <stop offset="0.17857" stop-color="#a2b9cb" stop-opacity="0.00014" />
+      <stop offset="0.21429" stop-color="#a2b9cb" stop-opacity="0.00001" />
+      <stop offset="0.25000" stop-color="#a2b9cb" stop-opacity="0.00000" />
+      <stop offset="0.28571" stop-color="#a2b9cb" stop-opacity="0.00000" />
+      <stop offset="0.32143" stop-color="#a2b9cb" stop-opacity="0.00000" />
+      <stop offset="0.35714" stop-color="#a2b9cb" stop-opacity="0.00000" />
+      <stop offset="0.39286" stop-color="#a2b9cb" stop-opacity="0.00000" />
+      <stop offset="0.42857" stop-color="#a2b9cb" stop-opacity="0.00000" />
+      <stop offset="0.46429" stop-color="#a2b9cb" stop-opacity="0.00000" />
+      <stop offset="0.50000" stop-color="#a2b9cb" stop-opacity="0.00000" />
+      <stop offset="0.53571" stop-color="#a2b9cb" stop-opacity="0.00000" />
+      <stop offset="0.57143" stop-color="#a2b9cb" stop-opacity="0.00000" />
+      <stop offset="0.60714" stop-color="#a2b9cb" stop-opacity="0.00000" />
+      <stop offset="0.64286" stop-color="#a2b9cb" stop-opacity="0.00000" />
+      <stop offset="0.67857" stop-color="#a2b9cb" stop-opacity="0.00000" />
+      <stop offset="0.71429" stop-color="#a2b9cb" stop-opacity="0.00000" />
+      <stop offset="0.75000" stop-color="#a2b9cb" stop-opacity="0.00000" />
+      <stop offset="0.78571" stop-color="#a2b9cb" stop-opacity="0.00001" />
+      <stop offset="0.82143" stop-color="#a2b9cb" stop-opacity="0.00014" />
+      <stop offset="0.85714" stop-color="#a2b9cb" stop-opacity="0.00212" />
+      <stop offset="0.89286" stop-color="#a2b9cb" stop-opacity="0.01736" />
+      <stop offset="0.92857" stop-color="#a2b9cb" stop-opacity="0.07809" />
+      <stop offset="0.96429" stop-color="#a2b9cb" stop-opacity="0.19248" />
+      <stop offset="1.00000" stop-color="#a2b9cb" stop-opacity="0.26000" />
+    </linearGradient>
+    <linearGradient id="elephant" gradientUnits="userSpaceOnUse" x1="0.00000" y1="144.00000" x2="0.00000" y2="640.00000">
+      <stop offset="0.00000" stop-color="#6bb618" />
+      <stop offset="0.11694" stop-color="#62b317" />
+      <stop offset="0.27419" stop-color="#50ab1e" />
+      <stop offset="0.44556" stop-color="#41a427" />
+      <stop offset="0.63710" stop-color="#269531" />
+      <stop offset="0.79839" stop-color="#0f8c37" />
+      <stop offset="1.00000" stop-color="#00803c" />
+    </linearGradient>
+    <radialGradient id="green-light" gradientUnits="userSpaceOnUse" cx="376.00000" cy="225.00000" r="233.00000">
+      <stop offset="0.00000" stop-color="#70bd0a" stop-opacity="0.27000" />
+      <stop offset="0.63000" stop-color="#70bd0a" stop-opacity="0.10000" />
+      <stop offset="1.00000" stop-color="#70bd0a" stop-opacity="0.00000" />
+    </radialGradient>
+  </defs>
+  <path d="M180 72H588C652.8 72 696 115.2 696 180V588C696 652.8 652.8 696 588 696H180C115.2 696 72 652.8 72 588V180C72 115.2 115.2 72 180 72Z" fill="url(#rim)" />
+  <path d="M180 80H588C648.0 80 688 120.0 688 180V588C688 648.0 648.0 688 588 688H180C120.0 688 80 648.0 80 588V180C80 120.0 120.0 80 180 80Z" fill="url(#face)" />
+  <path d="M180 80H588C648.0 80 688 120.0 688 180V588C688 648.0 648.0 688 588 688H180C120.0 688 80 648.0 80 588V180C80 120.0 120.0 80 180 80Z" fill="url(#side-light)" />
+  <path d="M190 241L270 161L267 236C236 236 210 239 190 241Z M284 246C288 230 285 194 289 174C295 151 315 144 346 144C384 143 414 154 422 183C462 182 496 183 524 188C560 194 580 209 581 239C584 306 590 354 589 407C588 497 572 583 548 613C525 642 429 647 402 628C385 616 379 583 386 552C391 523 415 508 460 513L458 546C433 544 423 546 423 566C423 579 429 587 438 588C457 591 495 592 503 581C515 566 512 538 506 511C502 494 491 484 476 483C450 480 417 478 401 463C392 454 388 435 386 408C384 448 376 491 364 496C346 505 234 481 217 466C202 450 179 339 179 297C177 265 189 256 218 254C246 252 279 256 284 246Z M462 377C464 360 474 349 489 349C506 349 521 364 518 384C502 377 481 375 462 377Z" fill="url(#elephant)" fill-rule="evenodd" />
+  <path d="M190 241L270 161L267 236C236 236 210 239 190 241Z M284 246C288 230 285 194 289 174C295 151 315 144 346 144C384 143 414 154 422 183C462 182 496 183 524 188C560 194 580 209 581 239C584 306 590 354 589 407C588 497 572 583 548 613C525 642 429 647 402 628C385 616 379 583 386 552C391 523 415 508 460 513L458 546C433 544 423 546 423 566C423 579 429 587 438 588C457 591 495 592 503 581C515 566 512 538 506 511C502 494 491 484 476 483C450 480 417 478 401 463C392 454 388 435 386 408C384 448 376 491 364 496C346 505 234 481 217 466C202 450 179 339 179 297C177 265 189 256 218 254C246 252 279 256 284 246Z M462 377C464 360 474 349 489 349C506 349 521 364 518 384C502 377 481 375 462 377Z" fill="url(#green-light)" fill-rule="evenodd" />
+</svg>
