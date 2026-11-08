@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Bandizip</title>
+  <defs>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="40.00000" x2="0.00000" y2="728.00000">
+      <stop offset="0.00000" stop-color="#53a6e1" />
+      <stop offset="0.14826" stop-color="#4a91d8" />
+      <stop offset="0.35901" stop-color="#3574c5" />
+      <stop offset="0.50000" stop-color="#2153af" />
+      <stop offset="0.76453" stop-color="#12388e" />
+      <stop offset="1.00000" stop-color="#001575" />
+    </linearGradient>
+    <linearGradient id="face" gradientUnits="userSpaceOnUse" x1="0.00000" y1="48.00000" x2="0.00000" y2="720.00000">
+      <stop offset="0.00000" stop-color="#027fd7" />
+      <stop offset="0.02827" stop-color="#0082dc" />
+      <stop offset="0.16667" stop-color="#0275db" />
+      <stop offset="0.34524" stop-color="#0062d8" />
+      <stop offset="0.50000" stop-color="#0150d2" />
+      <stop offset="0.73214" stop-color="#0238c7" />
+      <stop offset="0.82143" stop-color="#012dcd" />
+      <stop offset="0.89583" stop-color="#0025c8" />
+      <stop offset="0.97024" stop-color="#021eb4" />
+      <stop offset="1.00000" stop-color="#0219a3" />
+    </linearGradient>
+    <radialGradient id="edge" gradientUnits="userSpaceOnUse" cx="384.00000" cy="380.00000" r="348.00000">
+      <stop offset="0.00000" stop-color="#00167e" stop-opacity="0.00000" />
+      <stop offset="0.76000" stop-color="#00167e" stop-opacity="0.00000" />
+      <stop offset="0.89000" stop-color="#00167e" stop-opacity="0.07000" />
+      <stop offset="0.96000" stop-color="#00167e" stop-opacity="0.13500" />
+      <stop offset="1.00000" stop-color="#00167e" stop-opacity="0.18000" />
+    </radialGradient>
+  </defs>
+  <circle cx="384" cy="384" r="344" fill="url(#rim)" />
+  <circle cx="384" cy="384" r="336" fill="url(#face)" />
+  <circle cx="384" cy="384" r="336" fill="url(#edge)" />
+  <path d="M316.4 179.1C314.3 171 324.1 165.8 330.2 172.4L537 418.6C542.2 424.2 538 432 530.2 432H427C421.4 432 417.2 436.6 418.1 442L445.5 583.1C447.3 591.6 437.6 597 432.2 590.6L229.8 366.2C224.7 360.5 228.3 352 236 352H341.7C347.6 352 351.1 347.5 349.8 341.8Z" fill="#fdfdfd" />
+</svg>
