@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Camera</title>
+  <defs>
+    <linearGradient id="face" gradientUnits="userSpaceOnUse" x1="103.00000" y1="175.00000" x2="678.00000" y2="433.00000">
+      <stop offset="0.00000" stop-color="#929ca5" />
+      <stop offset="1.00000" stop-color="#788592" />
+    </linearGradient>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="72.00000" x2="0.00000" y2="696.00000">
+      <stop offset="0.00000" stop-color="#d2d5da" />
+      <stop offset="0.27724" stop-color="#acb1b8" />
+      <stop offset="0.69391" stop-color="#6e7580" />
+      <stop offset="1.00000" stop-color="#4e5560" />
+    </linearGradient>
+    <linearGradient id="bottom-light" gradientUnits="userSpaceOnUse" x1="0.00000" y1="520.00000" x2="0.00000" y2="688.00000">
+      <stop offset="0.00000" stop-color="#303a51" stop-opacity="0.00000" />
+      <stop offset="0.45000" stop-color="#303a51" stop-opacity="0.02000" />
+      <stop offset="0.63000" stop-color="#303a51" stop-opacity="0.07000" />
+      <stop offset="0.77000" stop-color="#303a51" stop-opacity="0.12600" />
+      <stop offset="0.90000" stop-color="#303a51" stop-opacity="0.21280" />
+      <stop offset="1.00000" stop-color="#303a51" stop-opacity="0.28000" />
+    </linearGradient>
+    <linearGradient id="side-light" gradientUnits="userSpaceOnUse" x1="80.00000" y1="0.00000" x2="688.00000" y2="0.00000">
+      <stop offset="0.00000" stop-color="#303c50" stop-opacity="0.18000" />
+      <stop offset="0.03571" stop-color="#303c50" stop-opacity="0.13600" />
+      <stop offset="0.07143" stop-color="#303c50" stop-opacity="0.05865" />
+      <stop offset="0.10714" stop-color="#303c50" stop-opacity="0.01444" />
+      <stop offset="0.14286" stop-color="#303c50" stop-opacity="0.00203" />
+      <stop offset="0.17857" stop-color="#303c50" stop-opacity="0.00016" />
+      <stop offset="0.21429" stop-color="#303c50" stop-opacity="0.00001" />
+      <stop offset="0.25000" stop-color="#303c50" stop-opacity="0.00000" />
+      <stop offset="0.28571" stop-color="#303c50" stop-opacity="0.00000" />
+      <stop offset="0.32143" stop-color="#303c50" stop-opacity="0.00000" />
+      <stop offset="0.35714" stop-color="#303c50" stop-opacity="0.00000" />
+      <stop offset="0.39286" stop-color="#303c50" stop-opacity="0.00000" />
+      <stop offset="0.42857" stop-color="#303c50" stop-opacity="0.00000" />
+      <stop offset="0.46429" stop-color="#303c50" stop-opacity="0.00000" />
+      <stop offset="0.50000" stop-color="#303c50" stop-opacity="0.00000" />
+      <stop offset="0.53571" stop-color="#303c50" stop-opacity="0.00000" />
+      <stop offset="0.57143" stop-color="#303c50" stop-opacity="0.00000" />
+      <stop offset="0.60714" stop-color="#303c50" stop-opacity="0.00000" />
+      <stop offset="0.64286" stop-color="#303c50" stop-opacity="0.00000" />
+      <stop offset="0.67857" stop-color="#303c50" stop-opacity="0.00000" />
+      <stop offset="0.71429" stop-color="#303c50" stop-opacity="0.00000" />
+      <stop offset="0.75000" stop-color="#303c50" stop-opacity="0.00000" />
+      <stop offset="0.78571" stop-color="#303c50" stop-opacity="0.00001" />
+      <stop offset="0.82143" stop-color="#303c50" stop-opacity="0.00016" />
+      <stop offset="0.85714" stop-color="#303c50" stop-opacity="0.00203" />
+      <stop offset="0.89286" stop-color="#303c50" stop-opacity="0.01444" />
+      <stop offset="0.92857" stop-color="#303c50" stop-opacity="0.05865" />
+      <stop offset="0.96429" stop-color="#303c50" stop-opacity="0.13600" />
+      <stop offset="1.00000" stop-color="#303c50" stop-opacity="0.18000" />
+    </linearGradient>
+    <linearGradient id="led-highlight" gradientUnits="userSpaceOnUse" x1="0.00000" y1="146.00000" x2="0.00000" y2="176.00000">
+      <stop offset="0.00000" stop-color="#efffe7" />
+      <stop offset="0.45000" stop-color="#b4fa92" />
+      <stop offset="1.00000" stop-color="#5ae938" stop-opacity="0.00000" />
+    </linearGradient>
+    <radialGradient id="lens-shadow" gradientUnits="userSpaceOnUse" cx="0.00000" cy="0.00000" r="1.00000">
+      <stop offset="0.00000" stop-color="#19232b" stop-opacity="0.61000" />
+      <stop offset="0.47000" stop-color="#19232b" stop-opacity="0.48800" />
+      <stop offset="0.72000" stop-color="#19232b" stop-opacity="0.23180" />
+      <stop offset="0.88000" stop-color="#19232b" stop-opacity="0.07320" />
+      <stop offset="1.00000" stop-color="#19232b" stop-opacity="0.00000" />
+    </radialGradient>
+    <linearGradient id="lens-rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="198.00000" x2="0.00000" y2="618.00000">
+      <stop offset="0.00000" stop-color="#eff0f1" />
+      <stop offset="0.52000" stop-color="#babfc4" />
+      <stop offset="1.00000" stop-color="#929ca9" />
+    </linearGradient>
+    <linearGradient id="inner-rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="240.00000" x2="0.00000" y2="576.00000">
+      <stop offset="0.00000" stop-color="#f4f4f4" />
+      <stop offset="0.50000" stop-color="#b5b7b7" />
+      <stop offset="1.00000" stop-color="#a6a8a8" />
+    </linearGradient>
+  </defs>
+  <path d="M180 72H588C652.8 72 696 115.2 696 180V588C696 652.8 652.8 696 588 696H180C115.2 696 72 652.8 72 588V180C72 115.2 115.2 72 180 72Z" fill="url(#rim)" />
+  <path d="M180 80H588C648.0 80 688 120.0 688 180V588C688 648.0 648.0 688 588 688H180C120.0 688 80 648.0 80 588V180C80 120.0 120.0 80 180 80Z" fill="url(#face)" />
+  <path d="M180 80H588C648.0 80 688 120.0 688 180V588C688 648.0 648.0 688 588 688H180C120.0 688 80 648.0 80 588V180C80 120.0 120.0 80 180 80Z" fill="url(#bottom-light)" />
+  <path d="M180 80H588C648.0 80 688 120.0 688 180V588C688 648.0 648.0 688 588 688H180C120.0 688 80 648.0 80 588V180C80 120.0 120.0 80 180 80Z" fill="url(#side-light)" />
+  <rect x="144" y="138" width="90" height="30" rx="13" fill="#c1c9d6" />
+  <circle cx="600" cy="168" r="36" fill="#2ca909" />
+  <circle cx="600" cy="168" r="27" fill="#43df18" />
+  <ellipse cx="600" cy="161" rx="18" ry="15" fill="url(#led-highlight)" />
+  <circle cx="0" cy="0" r="1" fill="url(#lens-shadow)" transform="translate(385 422) scale(252 254)" />
+  <circle cx="384" cy="408" r="210" fill="url(#lens-rim)" />
+  <circle cx="384" cy="408" r="204" fill="#cbd0d2" />
+  <circle cx="384" cy="408" r="168" fill="url(#inner-rim)" />
+  <circle cx="384" cy="408" r="162" fill="#878989" />
+  <circle cx="384" cy="408" r="150" fill="#e9eef0" />
+  <circle cx="384" cy="408" r="114" fill="#b0b3b4" />
+  <circle cx="384" cy="408" r="60" fill="#444444" />
+</svg>

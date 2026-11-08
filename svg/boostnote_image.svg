@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Boostnote</title>
+  <defs>
+    <linearGradient id="face" gradientUnits="userSpaceOnUse" x1="565.00000" y1="93.00000" x2="205.00000" y2="671.00000">
+      <stop offset="0.00000" stop-color="#04d582" />
+      <stop offset="0.51000" stop-color="#02bf92" />
+      <stop offset="1.00000" stop-color="#019ca6" />
+    </linearGradient>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="40.00000" x2="0.00000" y2="728.00000">
+      <stop offset="0.00000" stop-color="#58e5ad" />
+      <stop offset="0.50000" stop-color="#299b87" />
+      <stop offset="1.00000" stop-color="#00534c" />
+    </linearGradient>
+    <radialGradient id="edge-shading" gradientUnits="userSpaceOnUse" cx="384.00000" cy="361.00000" r="385.00000">
+      <stop offset="0.00000" stop-color="#003b43" stop-opacity="0.00000" />
+      <stop offset="0.69000" stop-color="#003b43" stop-opacity="0.00000" />
+      <stop offset="0.84000" stop-color="#003b43" stop-opacity="0.07000" />
+      <stop offset="1.00000" stop-color="#003b43" stop-opacity="0.43000" />
+    </radialGradient>
+  </defs>
+  <circle cx="384" cy="384" r="344" fill="url(#rim)" />
+  <circle cx="384" cy="384" r="336" fill="url(#face)" />
+  <circle cx="384" cy="384" r="336" fill="url(#edge-shading)" />
+  <path d="M209 314L552 204Q565 202 562 215L454 562Q451 572 443 568Q440 567 438 562L386 448V382H326L208 331Q197 325 209 314Z" fill="#fdfdfd" />
+  <path d="M208 331Q197 325 209 314L552 204Q558 203 560 206L326 382Z M386 382L560 206L386 448Z" fill="#cdf3e9" />
+  <path d="M235 535C238 478 267 436 315 419C302 435 291 463 288 481C311 477 336 466 353 453C333 511 296 532 235 535Z" fill="#fdfdfd" />
+</svg>
