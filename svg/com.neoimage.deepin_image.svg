@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>NeoImage</title>
+  <defs>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="40.00000" x2="0.00000" y2="728.00000">
+      <stop offset="0.00000" stop-color="#7e7d82" />
+      <stop offset="0.21221" stop-color="#6d6b74" />
+      <stop offset="0.51599" stop-color="#535361" />
+      <stop offset="0.77616" stop-color="#3b3a4f" />
+      <stop offset="1.00000" stop-color="#1f1f35" />
+    </linearGradient>
+    <linearGradient id="face" gradientUnits="userSpaceOnUse" x1="0.00000" y1="48.00000" x2="0.00000" y2="720.00000">
+      <stop offset="0.00000" stop-color="#44434a" />
+      <stop offset="0.24256" stop-color="#40404b" />
+      <stop offset="0.49851" stop-color="#3b3c50" />
+      <stop offset="0.71875" stop-color="#383854" />
+      <stop offset="1.00000" stop-color="#333459" />
+    </linearGradient>
+  </defs>
+  <circle cx="384" cy="384" r="344" fill="url(#rim)" />
+  <circle cx="384" cy="384" r="336" fill="url(#face)" />
+  <path d="M286.1 139.0A264 264 0 0 1 468.9 134V321.9Z" fill="#ffff00" />
+  <path d="M487.5 141.1A264 264 0 0 1 620.2 266L487.5 398.5Z" fill="#fed600" />
+  <path d="M629 286A264 264 0 0 1 634 468.9H446.1Z" fill="#ff8801" />
+  <path d="M626.7 488A264 264 0 0 1 500.5 621L367.7 488Z" fill="#d90ca7" />
+  <path d="M481.9 629.2A264 264 0 0 1 298.9 633.9V447.3Z" fill="#6f01af" />
+  <path d="M280.3 626.8A264 264 0 0 1 147.7 501.6L280.1 369.2Z" fill="#0079c4" />
+  <path d="M139.1 482A264 264 0 0 1 133.9 299.4H322Z" fill="#0079c4" />
+  <path d="M140.9 280.6A264 264 0 0 1 266.3 147.7L399.2 280.6Z" fill="#13c300" />
+</svg>
