@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Yozo Calc</title>
+  <defs>
+    <linearGradient id="face" gradientUnits="userSpaceOnUse" x1="0.00000" y1="80.00000" x2="0.00000" y2="688.00000">
+      <stop offset="0.00000" stop-color="#0bab2d" />
+      <stop offset="0.05757" stop-color="#0caf33" />
+      <stop offset="0.22039" stop-color="#08a342" />
+      <stop offset="0.39474" stop-color="#089754" />
+      <stop offset="0.55592" stop-color="#07916a" />
+      <stop offset="0.73191" stop-color="#03827a" />
+      <stop offset="0.88816" stop-color="#007880" />
+      <stop offset="0.97039" stop-color="#006d80" />
+      <stop offset="1.00000" stop-color="#00637a" />
+    </linearGradient>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="72.00000" x2="0.00000" y2="696.00000">
+      <stop offset="0.00000" stop-color="#53c96e" />
+      <stop offset="0.24519" stop-color="#459b6d" />
+      <stop offset="0.50000" stop-color="#2d856a" />
+      <stop offset="0.78365" stop-color="#136274" />
+      <stop offset="1.00000" stop-color="#003e4c" />
+    </linearGradient>
+    <linearGradient id="side-light" gradientUnits="userSpaceOnUse" x1="80.00000" y1="0.00000" x2="688.00000" y2="0.00000">
+      <stop offset="0.00000" stop-color="#004e52" stop-opacity="0.17000" />
+      <stop offset="0.03571" stop-color="#004e52" stop-opacity="0.11658" />
+      <stop offset="0.07143" stop-color="#004e52" stop-opacity="0.03760" />
+      <stop offset="0.10714" stop-color="#004e52" stop-opacity="0.00570" />
+      <stop offset="0.14286" stop-color="#004e52" stop-opacity="0.00041" />
+      <stop offset="0.17857" stop-color="#004e52" stop-opacity="0.00001" />
+      <stop offset="0.21429" stop-color="#004e52" stop-opacity="0.00000" />
+      <stop offset="0.25000" stop-color="#004e52" stop-opacity="0.00000" />
+      <stop offset="0.28571" stop-color="#004e52" stop-opacity="0.00000" />
+      <stop offset="0.32143" stop-color="#004e52" stop-opacity="0.00000" />
+      <stop offset="0.35714" stop-color="#004e52" stop-opacity="0.00000" />
+      <stop offset="0.39286" stop-color="#004e52" stop-opacity="0.00000" />
+      <stop offset="0.42857" stop-color="#004e52" stop-opacity="0.00000" />
+      <stop offset="0.46429" stop-color="#004e52" stop-opacity="0.00000" />
+      <stop offset="0.50000" stop-color="#004e52" stop-opacity="0.00000" />
+      <stop offset="0.53571" stop-color="#004e52" stop-opacity="0.00000" />
+      <stop offset="0.57143" stop-color="#004e52" stop-opacity="0.00000" />
+      <stop offset="0.60714" stop-color="#004e52" stop-opacity="0.00000" />
+      <stop offset="0.64286" stop-color="#004e52" stop-opacity="0.00000" />
+      <stop offset="0.67857" stop-color="#004e52" stop-opacity="0.00000" />
+      <stop offset="0.71429" stop-color="#004e52" stop-opacity="0.00000" />
+      <stop offset="0.75000" stop-color="#004e52" stop-opacity="0.00000" />
+      <stop offset="0.78571" stop-color="#004e52" stop-opacity="0.00000" />
+      <stop offset="0.82143" stop-color="#004e52" stop-opacity="0.00001" />
+      <stop offset="0.85714" stop-color="#004e52" stop-opacity="0.00041" />
+      <stop offset="0.89286" stop-color="#004e52" stop-opacity="0.00570" />
+      <stop offset="0.92857" stop-color="#004e52" stop-opacity="0.03760" />
+      <stop offset="0.96429" stop-color="#004e52" stop-opacity="0.11658" />
+      <stop offset="1.00000" stop-color="#004e52" stop-opacity="0.17000" />
+    </linearGradient>
+  </defs>
+  <path d="M180 72H588C652.8 72 696 115.2 696 180V588C696 652.8 652.8 696 588 696H180C115.2 696 72 652.8 72 588V180C72 115.2 115.2 72 180 72Z" fill="url(#rim)" />
+  <path d="M180 80H588C648.0 80 688 120.0 688 180V588C688 648.0 648.0 688 588 688H180C120.0 688 80 648.0 80 588V180C80 120.0 120.0 80 180 80Z" fill="url(#face)" />
+  <path d="M180 80H588C648.0 80 688 120.0 688 180V588C688 648.0 648.0 688 588 688H180C120.0 688 80 648.0 80 588V180C80 120.0 120.0 80 180 80Z" fill="url(#side-light)" />
+  <path d="M192 160C235 160 271 194.6 271 236.7C271 298.9 321.7 349.2 384 349.2C447 349.2 498 299.3 498 236.7C498 194.6 533 160 576 160V237C576 297.2 548 351.8 500 388C548 424.2 576 478.8 576 539V616C533 616 498 581.4 498 539.3C498 476.7 447 426.8 384 426.8C321.7 426.8 271 477.1 271 539.3C271 581.4 235 616 192 616V539C192 479 222 424 269.5 388C222 352 192 297 192 237Z" fill="#fdfdfd" />
+</svg>
