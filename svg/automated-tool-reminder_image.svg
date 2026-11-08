@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144" role="img" aria-labelledby="title description">
+  <title id="title">Automated Tool Reminder</title>
+  <desc id="description">Three stacked sheets between two white arcs on a blue disc.</desc>
+  <defs>
+    <linearGradient id="updated-rim" x1="72" y1="6" x2="72" y2="138" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#61b0e5" />
+      <stop offset="0.5" stop-color="#294998" />
+      <stop offset="1" stop-color="#1c1873" />
+    </linearGradient>
+    <linearGradient id="updated-face" x1="72" y1="9" x2="72" y2="135" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2698e7" />
+      <stop offset="0.023809523809523808" stop-color="#1d8dde" />
+      <stop offset="0.11904761904761904" stop-color="#1d83dd" />
+      <stop offset="0.30952380952380953" stop-color="#1770da" />
+      <stop offset="0.5" stop-color="#135cd7" />
+      <stop offset="0.6904761904761905" stop-color="#0e49d5" />
+      <stop offset="0.8492063492063492" stop-color="#0a39d3" />
+      <stop offset="0.9603174603174603" stop-color="#072cc6" />
+      <stop offset="1" stop-color="#0b20ad" />
+    </linearGradient>
+  </defs>
+  <circle id="updated-outline" cx="72" cy="72" r="66" fill="url(#updated-rim)" />
+  <circle id="updated-disc" cx="72" cy="72" r="63" fill="url(#updated-face)" />
+  <path d="M69 72Q72 70 75 72L96 83Q100 85 96 87L75 98Q72 100 69 98L48 87Q44 85 48 83Z" fill="#7198e8" />
+  <path d="M69 60Q72 58 75 60L96 71Q100 73 96 75L75 86Q72 88 69 86L48 75Q44 73 48 71Z" fill="#bfd5f6" />
+  <path d="M69 47Q72 45 75 47L96 58Q100 60 96 62L75 73Q72 75 69 73L48 62Q44 60 48 58Z" fill="#fff" />
+  <path d="M27 70A45 45 0 0 1 113.3 56.5 M30 89A45 45 0 0 0 117 74" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" />
+  <circle cx="27" cy="70" r="5" fill="#fff" />
+  <circle cx="117" cy="74" r="5" fill="#fff" />
+</svg>
