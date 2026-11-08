@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>JSPDF</title>
+  <defs>
+    <linearGradient id="face" gradientUnits="userSpaceOnUse" x1="0.00000" y1="80.00000" x2="0.00000" y2="688.00000">
+      <stop offset="0.00000" stop-color="#f0405e" />
+      <stop offset="0.04605" stop-color="#f24061" />
+      <stop offset="0.27961" stop-color="#ed385c" />
+      <stop offset="0.49342" stop-color="#e92f57" />
+      <stop offset="0.67434" stop-color="#e62954" />
+      <stop offset="0.85526" stop-color="#e32252" />
+      <stop offset="1.00000" stop-color="#dd1e4e" />
+    </linearGradient>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="72.00000" x2="0.00000" y2="696.00000">
+      <stop offset="0.00000" stop-color="#f47a8d" />
+      <stop offset="0.25321" stop-color="#d96179" />
+      <stop offset="0.65385" stop-color="#b52d4c" />
+      <stop offset="1.00000" stop-color="#820b2a" />
+    </linearGradient>
+    <linearGradient id="bottom-light" gradientUnits="userSpaceOnUse" x1="0.00000" y1="520.00000" x2="0.00000" y2="688.00000">
+      <stop offset="0.00000" stop-color="#820020" stop-opacity="0.00000" />
+      <stop offset="0.45000" stop-color="#820020" stop-opacity="0.02000" />
+      <stop offset="0.63000" stop-color="#820020" stop-opacity="0.07000" />
+      <stop offset="0.77000" stop-color="#820020" stop-opacity="0.15300" />
+      <stop offset="0.90000" stop-color="#820020" stop-opacity="0.25840" />
+      <stop offset="1.00000" stop-color="#820020" stop-opacity="0.34000" />
+    </linearGradient>
+    <linearGradient id="side-light" gradientUnits="userSpaceOnUse" x1="80.00000" y1="0.00000" x2="688.00000" y2="0.00000">
+      <stop offset="0.00000" stop-color="#800d39" stop-opacity="0.23000" />
+      <stop offset="0.03571" stop-color="#800d39" stop-opacity="0.18270" />
+      <stop offset="0.07143" stop-color="#800d39" stop-opacity="0.09158" />
+      <stop offset="0.10714" stop-color="#800d39" stop-opacity="0.02896" />
+      <stop offset="0.14286" stop-color="#800d39" stop-opacity="0.00578" />
+      <stop offset="0.17857" stop-color="#800d39" stop-opacity="0.00073" />
+      <stop offset="0.21429" stop-color="#800d39" stop-opacity="0.00006" />
+      <stop offset="0.25000" stop-color="#800d39" stop-opacity="0.00000" />
+      <stop offset="0.28571" stop-color="#800d39" stop-opacity="0.00000" />
+      <stop offset="0.32143" stop-color="#800d39" stop-opacity="0.00000" />
+      <stop offset="0.35714" stop-color="#800d39" stop-opacity="0.00000" />
+      <stop offset="0.39286" stop-color="#800d39" stop-opacity="0.00000" />
+      <stop offset="0.42857" stop-color="#800d39" stop-opacity="0.00000" />
+      <stop offset="0.46429" stop-color="#800d39" stop-opacity="0.00000" />
+      <stop offset="0.50000" stop-color="#800d39" stop-opacity="0.00000" />
+      <stop offset="0.53571" stop-color="#800d39" stop-opacity="0.00000" />
+      <stop offset="0.57143" stop-color="#800d39" stop-opacity="0.00000" />
+      <stop offset="0.60714" stop-color="#800d39" stop-opacity="0.00000" />
+      <stop offset="0.64286" stop-color="#800d39" stop-opacity="0.00000" />
+      <stop offset="0.67857" stop-color="#800d39" stop-opacity="0.00000" />
+      <stop offset="0.71429" stop-color="#800d39" stop-opacity="0.00000" />
+      <stop offset="0.75000" stop-color="#800d39" stop-opacity="0.00000" />
+      <stop offset="0.78571" stop-color="#800d39" stop-opacity="0.00006" />
+      <stop offset="0.82143" stop-color="#800d39" stop-opacity="0.00073" />
+      <stop offset="0.85714" stop-color="#800d39" stop-opacity="0.00578" />
+      <stop offset="0.89286" stop-color="#800d39" stop-opacity="0.02896" />
+      <stop offset="0.92857" stop-color="#800d39" stop-opacity="0.09158" />
+      <stop offset="0.96429" stop-color="#800d39" stop-opacity="0.18270" />
+      <stop offset="1.00000" stop-color="#800d39" stop-opacity="0.23000" />
+    </linearGradient>
+  </defs>
+  <path d="M180 72H588C652.8 72 696 115.2 696 180V588C696 652.8 652.8 696 588 696H180C115.2 696 72 652.8 72 588V180C72 115.2 115.2 72 180 72Z" fill="url(#rim)" />
+  <path d="M180 80H588C648.0 80 688 120.0 688 180V588C688 648.0 648.0 688 588 688H180C120.0 688 80 648.0 80 588V180C80 120.0 120.0 80 180 80Z" fill="url(#face)" />
+  <path d="M180 80H588C648.0 80 688 120.0 688 180V588C688 648.0 648.0 688 588 688H180C120.0 688 80 648.0 80 588V180C80 120.0 120.0 80 180 80Z" fill="url(#bottom-light)" />
+  <path d="M180 80H588C648.0 80 688 120.0 688 180V588C688 648.0 648.0 688 588 688H180C120.0 688 80 648.0 80 588V180C80 120.0 120.0 80 180 80Z" fill="url(#side-light)" />
+  <path d="M304 160H412C484.9 160 544 219.1 544 292S484.9 424 412 424H280C253.5 424 232 445.5 232 472S253.5 520 280 520H304V464H344V560H280C231.4 560 192 520.6 192 472S231.4 384 280 384H412C462.8 384 504 342.8 504 292S462.8 200 412 200H344V344H304Z" fill="#fdfdfd" />
+  <g id="pdf" transform="translate(0.000000,768.000000) scale(0.100000,-0.100000)" fill="#fdfdfd" fill-rule="evenodd">
+    <path d="M4270 2292 l-30 -30 0 -411 0 -411 40 0 40 0 0 159 0 159 173 4 c150 3 178 6 218 24 25 12 63 38 84 59 54 55 79 116 79 195 0 79 -25 140 -79 195 -21 21 -59 47 -84 59 -41 18 -68 21 -228 24 l-183 4 -30 -30z m415 -71 c22 -10 50 -29 62 -42 31 -34 53 -91 53 -139 0 -48 -22 -105 -53 -139 -12 -13 -40 -32 -62 -42 -34 -16 -66 -19 -202 -19 l-163 0 0 200 0 200 163 0 c136 0 168 -3 202 -19z" />
+    <path d="M5084 2309 c-12 -6 -27 -22 -33 -35 -15 -35 -15 -754 0 -788 19 -42 55 -49 217 -44 189 7 236 21 313 98 42 42 60 69 75 115 16 50 19 89 19 225 0 136 -3 175 -19 225 -15 46 -33 73 -75 115 -79 78 -123 92 -321 96 -100 3 -163 0 -176 -7z m379 -93 c21 -10 51 -31 66 -47 16 -15 37 -45 47 -66 17 -33 19 -61 19 -223 0 -162 -2 -190 -19 -223 -10 -21 -31 -51 -47 -66 -15 -16 -45 -37 -66 -47 -31 -15 -66 -19 -190 -22 l-153 -4 0 362 0 362 153 -4 c124 -3 159 -7 190 -22z" />
+    <path d="M5884 2308 c-12 -5 -27 -21 -33 -34 -7 -17 -11 -153 -11 -429 l0 -405 40 0 40 0 0 240 0 240 200 0 200 0 0 40 0 40 -200 0 -200 0 0 120 0 120 240 0 240 0 0 40 0 40 -247 -1 c-149 0 -257 -4 -269 -11z" />
+  </g>
+</svg>

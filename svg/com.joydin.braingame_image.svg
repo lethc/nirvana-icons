@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Brain Game</title>
+  <defs>
+    <linearGradient id="face" gradientUnits="userSpaceOnUse" x1="0.00000" y1="80.00000" x2="0.00000" y2="688.00000">
+      <stop offset="0.00000" stop-color="#00abc3" />
+      <stop offset="0.13980" stop-color="#00a3c3" />
+      <stop offset="0.37829" stop-color="#008abc" />
+      <stop offset="0.63322" stop-color="#0074bd" />
+      <stop offset="0.83882" stop-color="#0067ba" />
+      <stop offset="1.00000" stop-color="#0155b4" />
+    </linearGradient>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="72.00000" x2="0.00000" y2="696.00000">
+      <stop offset="0.00000" stop-color="#69cdd8" />
+      <stop offset="0.22115" stop-color="#4da3bd" />
+      <stop offset="0.53365" stop-color="#225d84" />
+      <stop offset="0.81410" stop-color="#123a62" />
+      <stop offset="1.00000" stop-color="#001d40" />
+    </linearGradient>
+    <linearGradient id="bottom-light" gradientUnits="userSpaceOnUse" x1="0.00000" y1="520.00000" x2="0.00000" y2="688.00000">
+      <stop offset="0.00000" stop-color="#003572" stop-opacity="0.00000" />
+      <stop offset="0.45000" stop-color="#003572" stop-opacity="0.02000" />
+      <stop offset="0.63000" stop-color="#003572" stop-opacity="0.07000" />
+      <stop offset="0.77000" stop-color="#003572" stop-opacity="0.08100" />
+      <stop offset="0.90000" stop-color="#003572" stop-opacity="0.13680" />
+      <stop offset="1.00000" stop-color="#003572" stop-opacity="0.18000" />
+    </linearGradient>
+    <linearGradient id="side-light" gradientUnits="userSpaceOnUse" x1="80.00000" y1="0.00000" x2="688.00000" y2="0.00000">
+      <stop offset="0.00000" stop-color="#003f68" stop-opacity="0.25000" />
+      <stop offset="0.03571" stop-color="#003f68" stop-opacity="0.18507" />
+      <stop offset="0.07143" stop-color="#003f68" stop-opacity="0.07509" />
+      <stop offset="0.10714" stop-color="#003f68" stop-opacity="0.01669" />
+      <stop offset="0.14286" stop-color="#003f68" stop-opacity="0.00203" />
+      <stop offset="0.17857" stop-color="#003f68" stop-opacity="0.00014" />
+      <stop offset="0.21429" stop-color="#003f68" stop-opacity="0.00000" />
+      <stop offset="0.25000" stop-color="#003f68" stop-opacity="0.00000" />
+      <stop offset="0.28571" stop-color="#003f68" stop-opacity="0.00000" />
+      <stop offset="0.32143" stop-color="#003f68" stop-opacity="0.00000" />
+      <stop offset="0.35714" stop-color="#003f68" stop-opacity="0.00000" />
+      <stop offset="0.39286" stop-color="#003f68" stop-opacity="0.00000" />
+      <stop offset="0.42857" stop-color="#003f68" stop-opacity="0.00000" />
+      <stop offset="0.46429" stop-color="#003f68" stop-opacity="0.00000" />
+      <stop offset="0.50000" stop-color="#003f68" stop-opacity="0.00000" />
+      <stop offset="0.53571" stop-color="#003f68" stop-opacity="0.00000" />
+      <stop offset="0.57143" stop-color="#003f68" stop-opacity="0.00000" />
+      <stop offset="0.60714" stop-color="#003f68" stop-opacity="0.00000" />
+      <stop offset="0.64286" stop-color="#003f68" stop-opacity="0.00000" />
+      <stop offset="0.67857" stop-color="#003f68" stop-opacity="0.00000" />
+      <stop offset="0.71429" stop-color="#003f68" stop-opacity="0.00000" />
+      <stop offset="0.75000" stop-color="#003f68" stop-opacity="0.00000" />
+      <stop offset="0.78571" stop-color="#003f68" stop-opacity="0.00000" />
+      <stop offset="0.82143" stop-color="#003f68" stop-opacity="0.00014" />
+      <stop offset="0.85714" stop-color="#003f68" stop-opacity="0.00203" />
+      <stop offset="0.89286" stop-color="#003f68" stop-opacity="0.01669" />
+      <stop offset="0.92857" stop-color="#003f68" stop-opacity="0.07509" />
+      <stop offset="0.96429" stop-color="#003f68" stop-opacity="0.18507" />
+      <stop offset="1.00000" stop-color="#003f68" stop-opacity="0.25000" />
+    </linearGradient>
+    <linearGradient id="circuit" gradientUnits="userSpaceOnUse" x1="0.00000" y1="104.00000" x2="0.00000" y2="450.00000">
+      <stop offset="0.00000" stop-color="#6bd1bd" />
+      <stop offset="0.33526" stop-color="#6ac6b9" />
+      <stop offset="1.00000" stop-color="#60b6b0" />
+    </linearGradient>
+    <linearGradient id="mark-color" gradientUnits="userSpaceOnUse" x1="0.00000" y1="203.00000" x2="0.00000" y2="678.00000" gradientTransform="translate(0 7680) scale(10 -10)">
+      <stop offset="0.00000" stop-color="#fdfdfd" />
+      <stop offset="0.50316" stop-color="#f5f5f5" />
+      <stop offset="1.00000" stop-color="#e7e7e7" />
+    </linearGradient>
+    <linearGradient id="controller-face" gradientUnits="userSpaceOnUse" x1="150.00000" y1="260.00000" x2="493.00000" y2="662.00000" gradientTransform="translate(0 7680) scale(10 -10)">
+      <stop offset="0.00000" stop-color="#f0f0f0" />
+      <stop offset="0.55000" stop-color="#e5e5e5" />
+      <stop offset="1.00000" stop-color="#dadada" />
+    </linearGradient>
+    <linearGradient id="socket" gradientUnits="userSpaceOnUse" x1="0.00000" y1="226.00000" x2="0.00000" y2="515.00000">
+      <stop offset="0.00000" stop-color="#dedede" />
+      <stop offset="1.00000" stop-color="#dadada" />
+    </linearGradient>
+    <linearGradient id="socket-border" gradientUnits="userSpaceOnUse" x1="0.00000" y1="226.00000" x2="0.00000" y2="515.00000">
+      <stop offset="0.00000" stop-color="#bdbdbd" />
+      <stop offset="1.00000" stop-color="#b6b6b6" />
+    </linearGradient>
+    <linearGradient id="stick-0-rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="239.50000" x2="0.00000" y2="295.50000">
+      <stop offset="0.00000" stop-color="#555555" />
+      <stop offset="1.00000" stop-color="#4b4b4b" />
+    </linearGradient>
+    <linearGradient id="stick-0-face" gradientUnits="userSpaceOnUse" x1="0.00000" y1="246.50000" x2="0.00000" y2="288.50000">
+      <stop offset="0.00000" stop-color="#686868" />
+      <stop offset="1.00000" stop-color="#5a5a5a" />
+    </linearGradient>
+    <linearGradient id="stick-1-rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="327.50000" x2="0.00000" y2="423.50000">
+      <stop offset="0.00000" stop-color="#555555" />
+      <stop offset="1.00000" stop-color="#4b4b4b" />
+    </linearGradient>
+    <linearGradient id="stick-1-face" gradientUnits="userSpaceOnUse" x1="0.00000" y1="335.50000" x2="0.00000" y2="415.50000">
+      <stop offset="0.00000" stop-color="#686868" />
+      <stop offset="1.00000" stop-color="#5a5a5a" />
+    </linearGradient>
+    <linearGradient id="stick-2-rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="423.50000" x2="0.00000" y2="503.50000">
+      <stop offset="0.00000" stop-color="#696969" />
+      <stop offset="1.00000" stop-color="#717171" />
+    </linearGradient>
+    <linearGradient id="stick-2-face" gradientUnits="userSpaceOnUse" x1="0.00000" y1="431.50000" x2="0.00000" y2="495.50000">
+      <stop offset="0.00000" stop-color="#808080" />
+      <stop offset="1.00000" stop-color="#737373" />
+    </linearGradient>
+    <linearGradient id="button-0" gradientUnits="userSpaceOnUse" x1="0.00000" y1="315.00000" x2="0.00000" y2="355.00000">
+      <stop offset="0.00000" stop-color="#82e477" />
+      <stop offset="1.00000" stop-color="#39dac4" />
+    </linearGradient>
+    <linearGradient id="button-1" gradientUnits="userSpaceOnUse" x1="0.00000" y1="359.20000" x2="0.00000" y2="391.20000">
+      <stop offset="0.00000" stop-color="#8194dc" />
+      <stop offset="1.00000" stop-color="#6d81db" />
+    </linearGradient>
+    <linearGradient id="button-2" gradientUnits="userSpaceOnUse" x1="0.00000" y1="347.60000" x2="0.00000" y2="379.60000">
+      <stop offset="0.00000" stop-color="#ffdb80" />
+      <stop offset="1.00000" stop-color="#ffad53" />
+    </linearGradient>
+    <linearGradient id="button-3" gradientUnits="userSpaceOnUse" x1="0.00000" y1="403.40000" x2="0.00000" y2="435.40000">
+      <stop offset="0.00000" stop-color="#80e475" />
+      <stop offset="1.00000" stop-color="#37dbc0" />
+    </linearGradient>
+    <linearGradient id="button-4" gradientUnits="userSpaceOnUse" x1="0.00000" y1="395.50000" x2="0.00000" y2="427.50000">
+      <stop offset="0.00000" stop-color="#ff7b65" />
+      <stop offset="1.00000" stop-color="#f74640" />
+    </linearGradient>
+  </defs>
+  <path d="M180 72H588C652.8 72 696 115.2 696 180V588C696 652.8 652.8 696 588 696H180C115.2 696 72 652.8 72 588V180C72 115.2 115.2 72 180 72Z" fill="url(#rim)" />
+  <path d="M180 80H588C648.0 80 688 120.0 688 180V588C688 648.0 648.0 688 588 688H180C120.0 688 80 648.0 80 588V180C80 120.0 120.0 80 180 80Z" fill="url(#face)" />
+  <path d="M180 80H588C648.0 80 688 120.0 688 180V588C688 648.0 648.0 688 588 688H180C120.0 688 80 648.0 80 588V180C80 120.0 120.0 80 180 80Z" fill="url(#bottom-light)" />
+  <path d="M180 80H588C648.0 80 688 120.0 688 180V588C688 648.0 648.0 688 588 688H180C120.0 688 80 648.0 80 588V180C80 120.0 120.0 80 180 80Z" fill="url(#side-light)" />
+  <g id="circuit-board">
+    <path d="M236 132L398 105L428 140 M196 156L147 209L218 284 M188 212L235 162L332 148 M212 236L253 196L340 180 M364 140L389 186L487 148L468 108 M452 196L537 166L516 124 M404 204L440 236L532 204 M556 140L612 195L596 276 M564 196L537 282L628 324 M628 236L678 328L652 364 M132 236V288L168 331 M452 272H406 M500 252L483 292L588 340 M620 380L571 357 M636 412L576 462" fill="none" stroke="url(#circuit)" stroke-width="8" />
+    <circle cx="236" cy="132" r="12" fill="url(#circuit)" />
+    <circle cx="428" cy="140" r="12" fill="url(#circuit)" />
+    <circle cx="196" cy="156" r="12" fill="url(#circuit)" />
+    <circle cx="188" cy="212" r="12" fill="url(#circuit)" />
+    <circle cx="332" cy="148" r="12" fill="url(#circuit)" />
+    <circle cx="212" cy="236" r="12" fill="url(#circuit)" />
+    <circle cx="340" cy="180" r="12" fill="url(#circuit)" />
+    <circle cx="364" cy="140" r="12" fill="url(#circuit)" />
+    <circle cx="468" cy="108" r="12" fill="url(#circuit)" />
+    <circle cx="452" cy="196" r="12" fill="url(#circuit)" />
+    <circle cx="516" cy="124" r="12" fill="url(#circuit)" />
+    <circle cx="404" cy="204" r="12" fill="url(#circuit)" />
+    <circle cx="532" cy="204" r="12" fill="url(#circuit)" />
+    <circle cx="556" cy="140" r="12" fill="url(#circuit)" />
+    <circle cx="596" cy="276" r="12" fill="url(#circuit)" />
+    <circle cx="564" cy="196" r="12" fill="url(#circuit)" />
+    <circle cx="628" cy="324" r="12" fill="url(#circuit)" />
+    <circle cx="628" cy="236" r="12" fill="url(#circuit)" />
+    <circle cx="652" cy="364" r="12" fill="url(#circuit)" />
+    <circle cx="132" cy="236" r="12" fill="url(#circuit)" />
+    <circle cx="360" cy="212" r="12" fill="url(#circuit)" />
+    <circle cx="452" cy="272" r="12" fill="url(#circuit)" />
+    <circle cx="500" cy="252" r="12" fill="url(#circuit)" />
+    <circle cx="588" cy="340" r="12" fill="url(#circuit)" />
+    <circle cx="620" cy="380" r="12" fill="url(#circuit)" />
+    <circle cx="636" cy="412" r="12" fill="url(#circuit)" />
+  </g>
+  <g id="controller-rim" transform="translate(0.000000,768.000000) scale(0.100000,-0.100000)" fill="url(#mark-color)" fill-rule="evenodd">
+    <path d="M3039 5625 c-36 -6 -90 -19 -120 -29 -95 -30 -290 -131 -419 -217 -109 -73 -215 -154 -415 -319 -65 -54 -331 -317 -449 -445 -105 -114 -247 -291 -358 -446 -133 -186 -248 -390 -304 -536 -38 -102 -64 -225 -64 -306 0 -72 15 -140 43 -193 16 -31 70 -85 127 -126 50 -36 126 -73 206 -100 60 -20 89 -23 224 -23 118 0 172 5 225 19 90 23 146 42 215 73 106 47 166 77 248 125 46 26 85 48 87 48 2 0 47 26 102 58 54 32 125 71 158 86 33 16 81 31 106 34 25 2 79 -3 119 -12 41 -10 116 -33 168 -52 104 -39 338 -155 477 -237 118 -69 314 -201 423 -285 105 -81 214 -188 237 -233 15 -28 17 -52 11 -163 -3 -72 -10 -176 -16 -231 -5 -55 -13 -178 -16 -273 -7 -186 3 -303 38 -427 11 -38 37 -107 59 -153 69 -143 195 -256 344 -307 76 -26 174 -45 232 -45 104 0 219 45 323 125 147 115 280 300 415 579 54 112 125 283 151 366 8 25 19 54 24 65 10 22 56 168 72 225 5 19 13 49 18 65 18 62 77 302 89 360 7 33 16 78 21 100 15 73 29 149 40 225 6 41 16 93 21 115 18 67 29 235 34 535 l5 285 -30 120 c-23 88 -41 134 -67 172 -37 55 -137 141 -213 185 -98 57 -315 117 -495 137 -148 17 -331 49 -410 72 -38 11 -95 30 -125 42 -70 27 -178 87 -255 142 -75 53 -227 207 -340 345 -48 58 -130 149 -183 203 -98 100 -183 168 -258 205 -23 12 -76 30 -118 42 -60 16 -103 20 -208 19 -73 -1 -163 -7 -199 -14z" />
+  </g>
+  <g id="controller-face-shape" transform="translate(0.000000,768.000000) scale(0.100000,-0.100000)" fill="url(#controller-face)" fill-rule="evenodd">
+    <path d="M3035 5555 c-38 -7 -100 -25 -138 -39 -213 -80 -462 -246 -802 -534 -38 -32 -156 -146 -260 -253 -187 -191 -347 -381 -497 -590 -131 -183 -249 -391 -302 -531 -39 -105 -58 -212 -54 -302 2 -61 9 -93 28 -131 16 -32 43 -64 75 -88 59 -45 139 -87 215 -113 45 -15 85 -19 210 -19 116 0 172 5 223 18 77 21 131 39 185 63 119 54 172 81 248 125 47 27 87 49 90 49 2 0 32 17 66 38 165 101 284 152 350 152 56 0 172 -30 293 -75 107 -40 339 -155 480 -238 116 -68 313 -200 423 -285 48 -36 126 -105 173 -153 60 -60 92 -100 104 -132 15 -40 17 -66 11 -174 -3 -71 -10 -173 -16 -228 -5 -55 -13 -178 -16 -273 -7 -185 3 -304 37 -423 11 -37 35 -99 55 -138 50 -100 124 -177 215 -223 41 -21 110 -47 154 -58 44 -11 107 -20 140 -20 100 0 193 37 298 118 56 42 146 143 200 224 85 124 203 351 267 513 53 134 117 319 155 452 41 143 86 319 104 408 7 33 16 78 21 100 15 73 29 149 40 225 6 41 15 93 21 115 18 70 29 242 34 536 l5 285 -29 112 c-19 74 -39 126 -58 151 -30 41 -113 112 -174 149 -88 53 -295 111 -474 131 -238 28 -441 72 -568 124 -84 35 -219 114 -289 170 -79 63 -230 222 -359 377 -53 63 -132 149 -175 191 -120 115 -200 164 -312 193 -45 11 -103 16 -195 15 -73 -1 -163 -7 -202 -14z" />
+  </g>
+  <circle cx="313.5" cy="267.5" r="39.7" fill="url(#socket)" stroke="url(#socket-border)" stroke-width=".6" />
+  <circle cx="313.5" cy="267.5" r="28" fill="url(#stick-0-rim)" />
+  <circle cx="313.5" cy="267.0" r="21" fill="url(#stick-0-face)" />
+  <circle cx="309.5" cy="375.5" r="59.7" fill="url(#socket)" stroke="url(#socket-border)" stroke-width=".6" />
+  <circle cx="309.5" cy="375.5" r="48" fill="url(#stick-1-rim)" />
+  <circle cx="309.5" cy="375.0" r="40" fill="url(#stick-1-face)" />
+  <circle cx="445.5" cy="463.5" r="51.7" fill="url(#socket)" stroke="url(#socket-border)" stroke-width=".6" />
+  <circle cx="445.5" cy="463.5" r="40" fill="url(#stick-2-rim)" />
+  <circle cx="445.5" cy="463.0" r="32" fill="url(#stick-2-face)" />
+  <circle cx="405.6" cy="335" r="28" fill="#d4d4d4" />
+  <circle cx="405.6" cy="335" r="20" fill="url(#button-0)" />
+  <circle cx="505.7" cy="375.2" r="24" fill="#d4d4d4" />
+  <circle cx="505.7" cy="375.2" r="16" fill="url(#button-1)" />
+  <circle cx="553.8" cy="363.6" r="24" fill="#d4d4d4" />
+  <circle cx="553.8" cy="363.6" r="16" fill="url(#button-2)" />
+  <circle cx="521.5" cy="419.4" r="24" fill="#d4d4d4" />
+  <circle cx="521.5" cy="419.4" r="16" fill="url(#button-3)" />
+  <circle cx="569.5" cy="411.5" r="24" fill="#d4d4d4" />
+  <circle cx="569.5" cy="411.5" r="16" fill="url(#button-4)" />
+</svg>
