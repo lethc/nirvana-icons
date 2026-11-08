@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Macromedia Flash 8</title>
+  <defs>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="40.00000" x2="0.00000" y2="728.00000">
+      <stop offset="0.00000" stop-color="#e0587a" />
+      <stop offset="0.21802" stop-color="#cd4564" />
+      <stop offset="0.46512" stop-color="#aa2843" />
+      <stop offset="0.69767" stop-color="#89152a" />
+      <stop offset="1.00000" stop-color="#650415" />
+    </linearGradient>
+    <linearGradient id="face" gradientUnits="userSpaceOnUse" x1="0.00000" y1="48.00000" x2="0.00000" y2="720.00000">
+      <stop offset="0.00000" stop-color="#d90c3e" />
+      <stop offset="0.23363" stop-color="#d30c34" />
+      <stop offset="0.52381" stop-color="#c70e24" />
+      <stop offset="0.78423" stop-color="#be0e19" />
+      <stop offset="0.90327" stop-color="#b90f16" />
+      <stop offset="1.00000" stop-color="#ac0c1e" />
+    </linearGradient>
+    <radialGradient id="edge-shade" gradientUnits="userSpaceOnUse" cx="0.00000" cy="0.00000" r="1.00000" gradientTransform="translate(384 364) scale(337 358)">
+      <stop offset="0.00000" stop-color="#71051c" stop-opacity="0.00000" />
+      <stop offset="0.68000" stop-color="#71051c" stop-opacity="0.00000" />
+      <stop offset="0.78000" stop-color="#71051c" stop-opacity="0.06500" />
+      <stop offset="0.90000" stop-color="#71051c" stop-opacity="0.21000" />
+      <stop offset="1.00000" stop-color="#71051c" stop-opacity="0.38000" />
+    </radialGradient>
+  </defs>
+  <circle cx="384" cy="384" r="344" fill="url(#rim)" />
+  <circle cx="384" cy="384" r="336" fill="url(#face)" />
+  <circle cx="384" cy="384" r="336" fill="url(#edge-shade)" />
+  <path d="M208 496C246.2 494.7 292.6 495.4 342.76 357.62C392.69 220.42 483.15 187.51 544 192.6V264.8C476 263 444.6 324.7 436.8 344H504V416H406.4C397.75 435.35 345.98 573.73 208 568Z" fill="#fff" />
+</svg>
