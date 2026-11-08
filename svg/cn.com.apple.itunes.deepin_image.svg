@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>iTunes</title>
+  <defs>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="234.00000" y1="68.00000" x2="559.00000" y2="711.00000">
+      <stop offset="0.00000" stop-color="#ff2350" />
+      <stop offset="0.25000" stop-color="#cb376e" />
+      <stop offset="0.52000" stop-color="#8e4f96" />
+      <stop offset="0.75000" stop-color="#4b68c3" />
+      <stop offset="1.00000" stop-color="#139be5" />
+    </linearGradient>
+    <linearGradient id="face" gradientUnits="userSpaceOnUse" x1="0.00000" y1="64.00000" x2="0.00000" y2="704.00000">
+      <stop offset="0.00000" stop-color="#fcfdff" />
+      <stop offset="0.13437" stop-color="#f9fcfd" />
+      <stop offset="0.39219" stop-color="#f0f7ff" />
+      <stop offset="0.71406" stop-color="#e8f2ff" />
+      <stop offset="0.87656" stop-color="#e0edfe" />
+      <stop offset="1.00000" stop-color="#bdd4ea" />
+    </linearGradient>
+    <radialGradient id="disc-depth" gradientUnits="userSpaceOnUse" cx="384.00000" cy="352.00000" r="352.00000">
+      <stop offset="0.00000" stop-color="#a1bbd4" stop-opacity="0.00000" />
+      <stop offset="0.75000" stop-color="#a1bbd4" stop-opacity="0.00000" />
+      <stop offset="0.86000" stop-color="#a1bbd4" stop-opacity="0.15000" />
+      <stop offset="1.00000" stop-color="#91adc7" stop-opacity="0.43000" />
+    </radialGradient>
+    <linearGradient id="note" gradientUnits="userSpaceOnUse" x1="319.00000" y1="188.00000" x2="458.00000" y2="550.00000" gradientTransform="translate(0 7680) scale(10 -10)">
+      <stop offset="0.00000" stop-color="#f62954" />
+      <stop offset="0.25000" stop-color="#b8447a" />
+      <stop offset="0.50000" stop-color="#785ca0" />
+      <stop offset="0.72000" stop-color="#486bc7" />
+      <stop offset="0.85000" stop-color="#277edb" />
+      <stop offset="1.00000" stop-color="#03c5dc" />
+    </linearGradient>
+  </defs>
+  <circle cx="384" cy="384" r="344" fill="url(#rim)" />
+  <circle cx="384" cy="384" r="320" fill="url(#face)" />
+  <circle cx="384" cy="384" r="320" fill="url(#disc-depth)" />
+  <g id="music-note" transform="translate(0.000000,768.000000) scale(0.100000,-0.100000)" fill="url(#note)" fill-rule="evenodd">
+    <path d="M5230 6163 c-54 -9 -570 -107 -840 -159 -157 -30 -352 -68 -435 -84 -841 -162 -927 -180 -973 -207 -23 -13 -55 -43 -70 -65 l-27 -42 -5 -1322 c-5 -1322 -5 -1323 -26 -1351 -36 -49 -79 -69 -191 -92 -241 -50 -426 -101 -510 -142 -185 -89 -292 -254 -293 -451 -1 -231 121 -402 334 -467 166 -51 491 -5 654 92 72 43 179 157 220 234 25 47 35 83 42 145 6 48 10 574 10 1246 0 1261 -3 1198 53 1235 14 9 174 45 358 81 837 163 1496 286 1537 286 55 0 107 -32 122 -74 14 -40 13 -1535 -1 -1596 -19 -82 -59 -106 -239 -145 -366 -79 -488 -120 -592 -198 -147 -111 -222 -290 -197 -472 20 -148 129 -295 267 -362 73 -35 83 -37 198 -41 196 -7 352 20 484 85 57 27 95 56 155 117 82 83 117 140 156 255 18 54 19 118 19 1729 0 1804 3 1718 -51 1756 -23 15 -96 20 -159 9z" />
+  </g>
+</svg>
