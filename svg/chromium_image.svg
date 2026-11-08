@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Chromium</title>
+  <defs>
+    <linearGradient id="top-blue" gradientUnits="userSpaceOnUse" x1="0.00000" y1="40.00000" x2="0.00000" y2="404.00000">
+      <stop offset="0.00000" stop-color="#5b93ff" />
+      <stop offset="0.27473" stop-color="#4d80e9" />
+      <stop offset="0.54945" stop-color="#3d6bcb" />
+      <stop offset="1.00000" stop-color="#254da7" />
+    </linearGradient>
+    <linearGradient id="left-blue" gradientUnits="userSpaceOnUse" x1="126.00000" y1="193.00000" x2="333.00000" y2="714.00000">
+      <stop offset="0.00000" stop-color="#84b0fd" />
+      <stop offset="0.62000" stop-color="#6a98e8" />
+      <stop offset="1.00000" stop-color="#4f7bc8" />
+    </linearGradient>
+    <linearGradient id="right-blue" gradientUnits="userSpaceOnUse" x1="0.00000" y1="231.00000" x2="0.00000" y2="728.00000">
+      <stop offset="0.00000" stop-color="#98b2f3" />
+      <stop offset="0.49095" stop-color="#a6c1fa" />
+      <stop offset="0.70423" stop-color="#abc5fb" />
+      <stop offset="1.00000" stop-color="#92abdf" />
+    </linearGradient>
+    <linearGradient id="edge" gradientUnits="userSpaceOnUse" x1="0.00000" y1="40.00000" x2="0.00000" y2="728.00000">
+      <stop offset="0.00000" stop-color="#fff" stop-opacity="0.37000" />
+      <stop offset="0.33000" stop-color="#fff" stop-opacity="0.20000" />
+      <stop offset="0.57000" stop-color="#142c60" stop-opacity="0.08000" />
+      <stop offset="1.00000" stop-color="#112646" stop-opacity="0.35000" />
+    </linearGradient>
+    <radialGradient id="edge-shading" gradientUnits="userSpaceOnUse" cx="384.00000" cy="384.00000" r="344.00000">
+      <stop offset="0.00000" stop-color="#18243e" stop-opacity="0.00000" />
+      <stop offset="0.69000" stop-color="#18243e" stop-opacity="0.00000" />
+      <stop offset="0.89000" stop-color="#18243e" stop-opacity="0.04500" />
+      <stop offset="1.00000" stop-color="#18243e" stop-opacity="0.17000" />
+    </radialGradient>
+    <linearGradient id="hub-rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="220.00000" x2="0.00000" y2="556.00000">
+      <stop offset="0.00000" stop-color="#fdfdfd" />
+      <stop offset="1.00000" stop-color="#d1f1ff" />
+    </linearGradient>
+    <linearGradient id="hub" gradientUnits="userSpaceOnUse" x1="0.00000" y1="261.00000" x2="0.00000" y2="515.00000">
+      <stop offset="0.00000" stop-color="#609bff" />
+      <stop offset="1.00000" stop-color="#2d6ed7" />
+    </linearGradient>
+  </defs>
+  <circle cx="384" cy="384" r="344" fill="url(#top-blue)" />
+  <path d="M96.0473 195.8L221 402L389 388L477 531L361.5 727.2634A344 344 0 0 1 96.0473 195.8Z" fill="url(#left-blue)" />
+  <path d="M692.3500 231.5A344 344 0 0 1 361.5 727.2634L477 531L388 388L449 231.5Z" fill="url(#right-blue)" />
+  <circle cx="384" cy="384" r="344" fill="url(#edge-shading)" />
+  <circle cx="384" cy="384" r="340" fill="none" stroke="url(#edge)" stroke-width="8" />
+  <circle cx="388" cy="388" r="168" fill="url(#hub-rim)" />
+  <circle cx="388" cy="388" r="127" fill="url(#hub)" />
+</svg>
