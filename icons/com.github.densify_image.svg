@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="96"
+   height="96"
+   viewBox="0 0 96 96"
+   version="1.1"
+   id="svg11"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs9">
+    <filter
+       id="com.github.densify-a"
+       width="1.1230769"
+       height="1.1487179"
+       x="-0.061538462"
+       y="-0.061538462"
+       filterUnits="objectBoundingBox">
+      <feOffset
+         dy="2"
+         in="SourceAlpha"
+         result="shadowOffsetOuter1"
+         id="feOffset1" />
+      <feGaussianBlur
+         in="shadowOffsetOuter1"
+         result="shadowBlurOuter1"
+         stdDeviation="2"
+         id="feGaussianBlur1" />
+      <feColorMatrix
+         in="shadowBlurOuter1"
+         result="shadowMatrixOuter1"
+         values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.2 0"
+         id="feColorMatrix1" />
+      <feMerge
+         id="feMerge2">
+        <feMergeNode
+           in="shadowMatrixOuter1"
+           id="feMergeNode1" />
+        <feMergeNode
+           in="SourceGraphic"
+           id="feMergeNode2" />
+      </feMerge>
+    </filter>
+    <linearGradient
+       id="com.github.densify-b"
+       x1="50%"
+       x2="50%"
+       y1="-6.217%"
+       y2="100%">
+      <stop
+         offset="0%"
+         stop-color="#E6E6E6"
+         id="stop2" />
+      <stop
+         offset="100%"
+         stop-color="silver"
+         id="stop3" />
+    </linearGradient>
+    <linearGradient
+       id="com.github.densify-c"
+       x1="50%"
+       x2="50%"
+       y1="0%"
+       y2="100%">
+      <stop
+         offset="0%"
+         stop-color="#494949"
+         id="stop4" />
+      <stop
+         offset="100%"
+         stop-color="#232323"
+         id="stop5" />
+    </linearGradient>
+    <radialGradient
+       id="com.github.densify-d"
+       cx="50%"
+       cy="0%"
+       r="127.273%"
+       fx="50%"
+       fy="0%"
+       gradientTransform="matrix(0 .78571 -1 0 .5 -.393)">
+      <stop
+         offset="0%"
+         stop-color="#4C4C4C"
+         id="stop6" />
+      <stop
+         offset="100%"
+         stop-color="#232323"
+         id="stop7" />
+    </radialGradient>
+    <linearGradient
+       id="com.github.densify-e"
+       x1="50%"
+       x2="50%"
+       y1="0%"
+       y2="100%">
+      <stop
+         offset="0%"
+         stop-color="#D03737"
+         id="stop8" />
+      <stop
+         offset="100%"
+         stop-color="#9E0000"
+         id="stop9" />
+    </linearGradient>
+  </defs>
+  <g
+     fill="none"
+     fill-rule="evenodd"
+     filter="url(#com.github.densify-a)"
+     transform="translate(9 9)"
+     id="g11">
+    <rect
+       width="78"
+       height="78"
+       fill="url(#com.github.densify-b)"
+       rx="18"
+       id="rect9" />
+    <path
+       fill="url(#com.github.densify-c)"
+       d="M64,11 C65.1045695,11 66,11.8954305 66,13 L66,18 C66,19.1045695 65.1045695,20 64,20 L60,20 L60,22 L26,22 C24.9456382,22 24.0818349,22.8158778 24.0054857,23.8507377 L24,24 L24,26 L27,26 L27,29 L24,29 L24,32 L27,32 L27,35 L24,35 L24,38 L27,38 L27,41 L24,41 L24,44 L27,44 L27,47 L24,47 L24,51 C24,52.0543618 24.8158778,52.9181651 25.8507377,52.9945143 L26,53 L60,53 L60,58 L64,58 C65.1045695,58 66,58.8954305 66,60 L66,65 C66,66.1045695 65.1045695,67 64,67 L31,67 C29.8954305,67 29,66.1045695 29,65 L29,62 L18,62 C15.790861,62 14,60.209139 14,58 L14,47 L12,47 L12,44 L14,44 L14,41 L12,41 L12,38 L14,38 L14,35 L12,35 L12,32 L14,32 L14,29 L12,29 L12,26 L14,26 L14,18 C14,15.790861 15.790861,14 18,14 L29,14 L29,13 C29,11.8954305 29.8954305,11 31,11 L64,11 Z"
+       id="path9" />
+    <path
+       fill="url(#com.github.densify-d)"
+       d="M40,24 L50.4230882,24 C50.920466,24 51.3999982,24.1853288 51.7681028,24.519819 L59.3450146,31.4048262 C59.7621634,31.7838821 60,32.3213615 60,32.8850072 L60,50 C60,51.1045695 59.1045695,52 58,52 L40,52 C38.8954305,52 38,51.1045695 38,50 L38,26 C38,24.8954305 38.8954305,24 40,24 Z"
+       id="path10" />
+    <path
+       fill="url(#com.github.densify-e)"
+       d="M32,25 L51,25 C51.5522847,25 52,25.4477153 52,26 L52,32 C52,32.5522847 51.5522847,33 51,33 L32,33 C31.4477153,33 31,32.5522847 31,32 L31,26 C31,25.4477153 31.4477153,25 32,25 Z"
+       id="path11" />
+    <path
+       d="m 36.586001,31.5 h 0.888 v -1.578 h 0.594 c 0.954,0 1.716,-0.456 1.716,-1.47 0,-1.05 -0.756,-1.398 -1.74,-1.398 h -1.458 z m 0.888,-2.28 v -1.458 h 0.504 c 0.612,0 0.936,0.174 0.936,0.69 0,0.51 -0.294,0.768 -0.906,0.768 z M 40.188,31.5 h 1.266 c 1.314,0 2.148,-0.744 2.148,-2.244 0,-1.494 -0.834,-2.202 -2.196,-2.202 h -1.218 z m 0.888,-0.72 v -3.012 h 0.27 c 0.834,0 1.35,0.408 1.35,1.488 0,1.08 -0.516,1.524 -1.35,1.524 z m 2.996004,0.72 h 0.888 v -1.8 h 1.578 v -0.744 h -1.578 v -1.158 h 1.848 v -0.744 h -2.736 z"
+       id="text11"
+       style="font-weight:600;font-size:6px;font-family:SourceHanSansSC-Heavy, 'Source Han Sans SC';letter-spacing:-0.4;fill:#181818"
+       aria-label="PDF" />
+  </g>
+</svg>

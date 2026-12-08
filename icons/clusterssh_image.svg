@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="96"
+   height="96"
+   viewBox="0 0 96 96"
+   version="1.1"
+   id="svg9"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs7">
+    <filter
+       id="clusterssh_clusterssh-a"
+       width="1.1263158"
+       height="1.1837838"
+       x="-0.063157895"
+       y="-0.064864865"
+       filterUnits="objectBoundingBox">
+      <feOffset
+         dy="2"
+         in="SourceAlpha"
+         result="shadowOffsetOuter1"
+         id="feOffset1" />
+      <feGaussianBlur
+         in="shadowOffsetOuter1"
+         result="shadowBlurOuter1"
+         stdDeviation="2"
+         id="feGaussianBlur1" />
+      <feColorMatrix
+         in="shadowBlurOuter1"
+         result="shadowMatrixOuter1"
+         values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.2 0"
+         id="feColorMatrix1" />
+      <feMerge
+         id="feMerge2">
+        <feMergeNode
+           in="shadowMatrixOuter1"
+           id="feMergeNode1" />
+        <feMergeNode
+           in="SourceGraphic"
+           id="feMergeNode2" />
+      </feMerge>
+    </filter>
+    <linearGradient
+       id="clusterssh_clusterssh-d"
+       x1="50%"
+       x2="50%"
+       y1="0%"
+       y2="100%">
+      <stop
+         offset="0%"
+         stop-color="#ECECFA"
+         id="stop2" />
+      <stop
+         offset="100%"
+         stop-color="#C4C4D2"
+         id="stop3" />
+    </linearGradient>
+    <rect
+       id="clusterssh_clusterssh-c"
+       width="76"
+       height="74"
+       x="0"
+       y="0"
+       rx="12" />
+    <filter
+       id="clusterssh_clusterssh-b"
+       width="1"
+       height="1.027027"
+       x="0"
+       y="0"
+       filterUnits="objectBoundingBox">
+      <feOffset
+         dy="2"
+         in="SourceAlpha"
+         result="shadowOffsetOuter1"
+         id="feOffset3" />
+      <feColorMatrix
+         in="shadowOffsetOuter1"
+         values="0 0 0 0 0   0 0 0 0 0   0 0 0 0 0  0 0 0 0.31 0"
+         id="feColorMatrix3" />
+    </filter>
+    <radialGradient
+       id="clusterssh_clusterssh-e"
+       cx="53.774%"
+       cy="100%"
+       r="68.13%"
+       fx="53.774%"
+       fy="100%"
+       gradientTransform="matrix(0 1 -.96 0 1.498 .462)">
+      <stop
+         offset="0%"
+         stop-color="#4F4E4E"
+         id="stop4" />
+      <stop
+         offset="100%"
+         stop-color="#2A2A2A"
+         id="stop5" />
+    </radialGradient>
+    <linearGradient
+       id="clusterssh_clusterssh-f"
+       x1="50%"
+       x2="50%"
+       y1="0%"
+       y2="100%">
+      <stop
+         offset="0%"
+         stop-color="#FFF"
+         stop-opacity=".324"
+         id="stop6" />
+      <stop
+         offset="100%"
+         stop-color="#FFF"
+         stop-opacity="0"
+         id="stop7" />
+    </linearGradient>
+  </defs>
+  <g
+     fill="none"
+     fill-rule="evenodd"
+     filter="url(#clusterssh_clusterssh-a)"
+     transform="translate(10 11)"
+     id="g9">
+    <use
+       fill="#000"
+       filter="url(#clusterssh_clusterssh-b)"
+       xlink:href="#clusterssh_clusterssh-c"
+       id="use7" />
+    <use
+       fill="url(#clusterssh_clusterssh-d)"
+       xlink:href="#clusterssh_clusterssh-c"
+       id="use8" />
+    <rect
+       width="56"
+       height="54"
+       x="10"
+       y="10"
+       fill="#141414"
+       rx="2"
+       id="rect8" />
+    <rect
+       width="50"
+       height="48"
+       x="13"
+       y="13"
+       fill="url(#clusterssh_clusterssh-e)"
+       rx="1"
+       id="rect9" />
+    <path
+       fill="url(#clusterssh_clusterssh-f)"
+       d="M62,13 C62.5522847,13 63,13.4477153 63,14 L62.999451,26.219 L43.7995362,26.2194063 C31.2645703,26.2194063 20.9975415,29.5049937 12.9984498,36.0761684 L13,14 C13,13.4477153 13.4477153,13 14,13 L62,13 Z"
+       id="path9" />
+    <path
+       d="m 19.27,44.318 c -1.694,0 -3.036,0.594 -4.004,1.804 -0.902,1.1 -1.342,2.508 -1.342,4.246 0,1.738 0.44,3.146 1.342,4.224 0.946,1.144 2.266,1.716 3.982,1.716 1.408,0 2.53,-0.374 3.388,-1.1 0.88,-0.748 1.43,-1.87 1.694,-3.322 h -1.76 c -0.264,1.958 -1.386,2.948 -3.322,2.948 -1.144,0 -2.024,-0.418 -2.618,-1.21 -0.616,-0.792 -0.902,-1.892 -0.902,-3.278 0,-1.386 0.308,-2.486 0.924,-3.3 0.638,-0.836 1.518,-1.254 2.618,-1.254 0.902,0 1.628,0.198 2.2,0.638 0.55,0.44 0.902,1.1 1.056,1.98 h 1.738 c -0.198,-1.386 -0.726,-2.42 -1.606,-3.102 -0.858,-0.66 -1.98,-0.99 -3.388,-0.99 z m 10.95402,0 c -1.276,0 -2.332,0.286 -3.124,0.858 -0.858,0.572 -1.276,1.32 -1.276,2.288 0,0.968 0.418,1.694 1.298,2.222 0.528,0.352 1.474,0.682 2.816,1.012 1.232,0.308 2.046,0.55 2.42,0.726 0.704,0.352 1.078,0.836 1.078,1.474 0,1.276 -1.034,1.936 -3.058,1.936 -0.968,0 -1.694,-0.176 -2.178,-0.528 -0.484,-0.396 -0.814,-1.034 -0.946,-1.936 h -1.716 c 0.264,2.618 1.892,3.938 4.884,3.938 3.212,0 4.818,-1.188 4.818,-3.52 0,-0.99 -0.462,-1.76 -1.364,-2.332 -0.594,-0.374 -1.562,-0.726 -2.926,-1.056 -1.144,-0.308 -1.936,-0.55 -2.354,-0.748 -0.66,-0.33 -0.968,-0.748 -0.968,-1.232 0,-0.506 0.242,-0.902 0.726,-1.188 0.44,-0.308 1.056,-0.44 1.848,-0.44 0.902,0 1.606,0.176 2.09,0.528 0.44,0.308 0.726,0.836 0.88,1.54 h 1.716 c -0.308,-2.376 -1.848,-3.542 -4.664,-3.542 z m 10.909981,0 c -1.276,0 -2.332,0.286 -3.124,0.858 -0.858,0.572 -1.276,1.32 -1.276,2.288 0,0.968 0.418,1.694 1.298,2.222 0.528,0.352 1.474,0.682 2.816,1.012 1.232,0.308 2.046,0.55 2.42,0.726 0.704,0.352 1.078,0.836 1.078,1.474 0,1.276 -1.034,1.936 -3.058,1.936 -0.968,0 -1.694,-0.176 -2.178,-0.528 -0.484,-0.396 -0.814,-1.034 -0.946,-1.936 h -1.716 c 0.264,2.618 1.892,3.938 4.884,3.938 3.212,0 4.818,-1.188 4.818,-3.52 0,-0.99 -0.462,-1.76 -1.364,-2.332 -0.594,-0.374 -1.562,-0.726 -2.926,-1.056 -1.144,-0.308 -1.936,-0.55 -2.354,-0.748 -0.66,-0.33 -0.968,-0.748 -0.968,-1.232 0,-0.506 0.242,-0.902 0.726,-1.188 0.44,-0.308 1.056,-0.44 1.848,-0.44 0.902,0 1.606,0.176 2.09,0.528 0.44,0.308 0.726,0.836 0.88,1.54 h 1.716 c -0.308,-2.376 -1.848,-3.542 -4.664,-3.542 z m 6.883983,-4.334 V 56 h 1.76 v -6.49 c 0,-1.056 0.286,-1.958 0.88,-2.662 0.572,-0.704 1.298,-1.056 2.178,-1.056 0.946,0 1.672,0.286 2.2,0.858 0.484,0.572 0.748,1.386 0.748,2.442 V 56 h 1.76 v -7.172 c 0,-1.452 -0.352,-2.574 -1.056,-3.344 -0.704,-0.792 -1.738,-1.166 -3.058,-1.166 -0.77,0 -1.452,0.176 -2.068,0.528 -0.66,0.374 -1.188,0.924 -1.584,1.65 v -6.512 z"
+       id="text9"
+       style="font-size:22px;font-family:AppleGothic;letter-spacing:-0.2;fill:#00fd00"
+       aria-label="cssh" />
+  </g>
+</svg>

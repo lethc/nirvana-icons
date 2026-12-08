@@ -21,6 +21,14 @@ class ArtworkTests(unittest.TestCase):
                 self.assertNotIn('image', tags)
                 self.assertIsNotNone(root.get('viewBox'))
 
+    def test_every_icon_is_plain_vector_art(self):
+        # No embedded bitmaps, and no live text that would depend on installed fonts.
+        forbidden = {'image', 'text', 'script', 'foreignObject'}
+        for path in sorted(ICONS.glob('*_image.svg')):
+            tags = {element.tag.rsplit('}', 1)[-1] for element in ET.parse(path).getroot().iter()}
+            with self.subTest(icon=path.name):
+                self.assertFalse(tags & forbidden, tags & forbidden)
+
 
 if __name__ == '__main__':
     unittest.main()
