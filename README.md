@@ -4,8 +4,7 @@ Iconos originales de Deepin/Nirvana, imágenes extraídas de DCI y recreaciones 
 
 | Directorio | Contenido |
 |---|---|
-| `icons/` | 1.439 nombres Nirvana en WebP: 666 imágenes físicas y 773 alias relativos. Las 665 imágenes iniciales se conservan sin cambios. |
-| `svg/` | Recreaciones vectoriales realizadas a partir de las imágenes de referencia. |
+| `icons/` | Iconos SVG de Nirvana, recreaciones vectoriales y alias relativos. Guarda aquí los nuevos SVG. |
 | `dci-extracted/nirvana/` | Contenido original de los DCI Nirvana, incluidos tamaños, estados, escalas y capas. |
 | `dci-extracted/bloom/` | Contenido DCI de Bloom, el tema que hereda Nirvana. |
 | `interface-icons/` | Acciones y estados originales de Bloom en SVG, con sus alias y atribución. |
@@ -42,8 +41,8 @@ Los recursos originales pertenecen a Deepin/UnionTech y a sus respectivos autore
 
 ## Tema instalable
 
-El [tema Nirvana claro/oscuro](THEME.md) combina las imágenes originales y
+El [tema Nirvana claro/oscuro](THEME.md) combina los SVG de `icons/` y
 los recursos de interfaz en un paquete XDG compatible con GTK, Qt y Quickshell.
 Incluye constructor, instalador de usuario y PKGBUILD. Los resultados locales
-se guardan en `dist/`; las recreaciones `svg/` quedan excluidas y sin cambios.
+se guardan en `dist/`.
 Las comprobaciones están en [VALIDATION.md](VALIDATION.md).

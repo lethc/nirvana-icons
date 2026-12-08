@@ -1,10 +1,10 @@
 # Tema Nirvana para GTK, Qt y Quickshell
 
-`Nirvana-Light` y `Nirvana-Dark` combinan las imágenes WebP Nirvana originales,
+`Nirvana-Light` y `Nirvana-Dark` combinan los SVG de `icons/`,
 los recursos normales extraídos de DCI y los SVG originales de Bloom.
-Las recreaciones de `svg/` no se leen ni se modifican.
+El constructor toma los iconos de `icons/`.
 
-Los WebP se decodifican a PNG RGBA sin pérdida adicional, en tamaños
+Los iconos de `icons/` se rasterizan como PNG RGBA en tamaños
 16, 24, 32, 48, 64, 96, 128, 256 y 512. Se conservan los nombres y alias.
 Dolphin y sus identificadores de escritorio usan el original `dde-file-manager`
 (carpeta azul con documentos) en todos los tamaños.
@@ -31,7 +31,7 @@ solo se usarán cuando la aplicación solicite ese nombre.
 ## Construir
 
 Dependencias: Python 3.12 o posterior, Pillow (`python-pillow` en Arch),
-`librsvg` (`rsvg-convert`) para los PNG pequeños de la barra lateral,
+`librsvg` (`rsvg-convert`) para rasterizar SVG,
 `gtk-update-icon-cache` para actualizar la caché durante la instalación.
 
 ```bash
@@ -62,8 +62,8 @@ junto al PKGBUILD. Actualizar su `sha256sums` cuando se reconstruya el tar.
 ## Bundle del instalador del escritorio
 
 `tools/package_sources.py` reúne solo los inputs necesarios en un tar autónomo
-(sin `svg/`, ISO ni rutas externas). El instalador de Hyprland incluye este
-bundle con su SHA-256 y genera los PNG localmente con Pillow, sin descargar
+(sin ISO ni rutas externas). El instalador de Hyprland incluye este
+bundle con su SHA-256 y genera los PNG localmente con Pillow y librsvg, sin descargar
 este repositorio. El bundle compacto no contiene todos los estados/animaciones
 DCI; las extracciones completas permanecen en este repositorio.
 
@@ -112,5 +112,4 @@ binarios anteriores; no necesitan modificar los archivos `.desktop`.
 
 `png/` contiene las exportaciones solicitadas de UOS ID, TickTick, Unknown,
 UM y Ulauncher: PNG RGBA de 768 × 768 con los mismos píxeles decodificados
-que los WebP originales. El constructor continúa utilizando los originales
-de `icons/` para generar los tamaños del tema.
+que los WebP originales. El constructor utiliza los SVG de `icons/` para generar los tamaños del tema.

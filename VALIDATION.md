@@ -15,8 +15,8 @@
   de temas ajenos. Parseo de los dos QML modificados y recarga de Quickshell.
 - Escritorio principal activo; GSettings, KDE y Quickshell: Nirvana-Dark.
 - Estado del dock y del buscador idéntico antes/después de activar el estilo.
-- Las imágenes originales y el directorio svg/ del repositorio de assets
-  permanecen sin modificaciones.
+- Esta validación histórica usó los recursos tal como estaban en esa versión.
+  La colección SVG actual se mantiene en `icons/`.
 
 Los DCI se usan en estado normal estático. Los cursores se conservan en la
 colección original, sin cambiar el cursor seleccionado del escritorio.
