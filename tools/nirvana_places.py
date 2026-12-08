@@ -133,7 +133,7 @@ def apply_places(themes, modes=('Light', 'Dark')):
             index['Icon Theme']['Directories'] = ','.join(directories)
             index['places/scalable'] = {'Size': '16', 'Type': 'Scalable', 'MinSize': '12',
                                         'MaxSize': '512', 'Context': 'Places'}
-            for directory in added:
+            for directory in sorted(added):
                 if not index.has_section(directory):
                     context, size = directory.split('/')
                     index[directory] = {'Size': size, 'Type': 'Fixed',

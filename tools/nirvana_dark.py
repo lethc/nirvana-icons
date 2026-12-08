@@ -135,7 +135,7 @@ def apply_dark_interface(themes):
         index.read(index_path)
         listed = set(filter(None, index.get('Icon Theme', 'Directories', fallback='').split(',')))
         index['Icon Theme']['Directories'] = ','.join(sorted(listed | directories))
-        for directory in directories:
+        for directory in sorted(directories):
             context, size = directory.split('/')
             if not index.has_section(directory):
                 index[directory] = {'Size': size, 'Type': 'Fixed', 'Context': CONTEXTS[context]}
