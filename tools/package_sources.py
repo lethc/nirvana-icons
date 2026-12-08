@@ -14,7 +14,7 @@ def main():
     args = parser.parse_args()
     source, stage = args.source.resolve(), args.stage.resolve()
     stage.mkdir(parents=True, exist_ok=False)
-    for directory in ('icons', 'interface-icons/bloom', 'theme-icons/bloom', 'licenses'):
+    for directory in ('icons', 'raster', 'interface-icons/bloom', 'theme-icons/bloom', 'licenses'):
         shutil.copytree(source/directory, stage/directory, symlinks=True)
     shutil.copyfile(source/'interface-icons/COPYRIGHT', stage/'interface-icons/COPYRIGHT')
     for name in ('sevidde-dark.tar.xz', 'sevidde-dark.tar.xz.sha256', 'sevidde-light.tar.xz', 'sevidde-light.tar.xz.sha256'):

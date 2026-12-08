@@ -1,11 +1,11 @@
 # Tema Nirvana para GTK, Qt y Quickshell
 
 `Nirvana-Light` y `Nirvana-Dark` combinan los SVG de `icons/`,
-los PNG de `icons/` para los nombres sin vector y los SVG originales de Bloom.
+los PNG de `raster/` para los nombres sin vector y los SVG originales de Bloom.
 El constructor toma los iconos de `icons/`.
 
-Los SVG de `icons/` se copian como vectores en `scalable/`; los PNG de `icons/`
-(512 px) se reducen a PNG RGBA de 16, 24, 32, 48, 64, 96, 128, 256 y 512. Se conservan los nombres y alias.
+Los SVG de `icons/` se copian como vectores en `scalable/`; los PNG de `raster/`
+(ya hechos en 16, 24, 32, 48, 64, 96, 128, 256 y 512 px) se copian sin cambios. Se conservan los nombres y alias.
 Dolphin y sus identificadores de escritorio usan el original `dde-file-manager`
 (carpeta azul con documentos) en todos los tamaños.
 Los SVG originales permanecen vectoriales. Ambas variantes utilizan los SVG originales de Sevi, con trazos oscuros en
@@ -29,13 +29,13 @@ solo se usarán cuando la aplicación solicite ese nombre.
 
 ## Construir
 
-Dependencias: Python 3.12 o posterior, Pillow (`python-pillow` en Arch),
-`librsvg` (`rsvg-convert`) para rasterizar SVG,
-`gtk-update-icon-cache` para actualizar la caché durante la instalación.
+Dependencias: solo Python 3.12 o posterior (la biblioteca estándar) y, si quieres
+actualizar las cachés al instalar, `gtk-update-icon-cache`. No hacen falta Pillow
+ni `librsvg`: las imágenes PNG vienen hechas en `raster/`.
 
 ```bash
 python3 tools/build_theme.py --output build/1.0.0 \
-  --archive dist/nirvana-icons-1.0.0.tar.xz
+  --archive dist/nirvana-icons-1.0.0.tar.xz   # --archive es opcional
 ```
 
 El destino de construcción debe ser nuevo. El informe `build-report.json`
@@ -45,7 +45,7 @@ registra nombres, tamaños y enlaces verificados. Se incluyen los avisos de
 ## Instalar sin permisos de administrador
 
 ```bash
-python3 tools/install_theme.py --archive dist/nirvana-icons-1.0.0.tar.xz
+python3 tools/install_theme.py --source .   # o --archive FICHERO.tar.xz
 ```
 
 Se instala en `$XDG_DATA_HOME/icons`, normalmente `~/.local/share/icons`.
@@ -57,6 +57,22 @@ El tar contiene directamente los cinco directorios XDG y puede descomprimirse
 en el directorio de iconos de otro equipo Linux. También se proporciona un
 `PKGBUILD` para producir un paquete Arch; requiere `base-devel` y el tar binario
 junto al PKGBUILD. Actualizar su `sha256sums` cuando se reconstruya el tar.
+
+## PNG ya hechos (`raster/`)
+
+Los nombres que todavía no tienen SVG y los glifos monocromos de la barra
+lateral de Dolphin se guardan como PNG ya hechos, para que construir e instalar
+no necesite Pillow ni `librsvg`:
+
+- `raster/<contexto>/<tamaño>/<nombre>.png`: el de 512 px es el original y los
+  otros ocho tamaños salen de él.
+- `raster/glyphs/<Light|Dark>/<símbolo>-<tamaño>.png`: papelera, disco y equipo
+  en 16, 22 y 24 px, dibujados desde los SVG simbólicos de Bloom.
+
+Si cambias uno de esos archivos, regenera el resto con
+`python3 tools/make_raster.py` (necesita Pillow y `rsvg-convert`; `--sizes` o
+`--glyphs` limitan el trabajo). Cuando conviertas un icono a SVG, bórralo de
+`raster/`: el vector tiene prioridad.
 
 ## Instalar desde un checkout
 

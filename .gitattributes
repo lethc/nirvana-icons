@@ -1,5 +1,6 @@
 # Preserve imported icon payloads and their source checksums across Git checkouts.
 icons/** -text
+raster/** -text
 component-icons/** -text
 theme-icons/** -text
 cursor-icons/bloom/cursors/** -text

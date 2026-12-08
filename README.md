@@ -4,7 +4,8 @@ Iconos de Deepin/Nirvana como SVG (y PNG donde todavía no hay vector), junto co
 
 | Directorio | Contenido |
 |---|---|
-| `icons/` | Arte de Nirvana: `*_image.svg` (vectores y alias relativos) y `*_image.png` de 512 px para los nombres que aún no tienen SVG. Guarda aquí los iconos nuevos. |
+| `icons/` | Arte de Nirvana: `*_image.svg` (vectores y alias relativos). Guarda aquí los iconos nuevos. |
+| `raster/` | PNG ya hechos para los nombres que aún no tienen SVG, en los nueve tamaños (`<contexto>/<tamaño>/<nombre>.png`), y los glifos de la barra lateral de Dolphin (`glyphs/`). El constructor solo los copia. |
 | `interface-icons/` | Acciones y estados originales de Bloom en SVG, con sus alias y atribución. |
 | `theme-icons/bloom/` | Iconos originales de aplicaciones, dispositivos, emblemas, tipos de archivo y carpetas/lugares, con todos sus tamaños. |
 | `cursor-icons/bloom/` | Cursores Xcursor originales, incluidas sus animaciones y alias. |
@@ -23,7 +24,7 @@ Se añadieron una imagen original y 773 enlaces relativos. Las 665 imágenes ini
 
 Recursos obtenidos de `deepin-desktop-community-25.2.0-amd64.iso`, imágenes `live/filesystem.squashfs` y `live/filesystem-extra.squashfs`. Se recopilan Nirvana, el fallback Bloom y los recursos independientes de componentes Deepin; no se exportan las otras familias visuales (Flow, Vintage, etc.) ni recursos incrustados únicamente en binarios.
 
-Los iconos de Deepin venían en contenedores DCI, un formato que solo entiende Deepin. Se extrajeron una vez a imágenes sueltas; este repositorio ya no guarda esa extracción ni el extractor. Los nombres que ya tienen SVG usan ese vector sin cambios; los que no, conservan su imagen en `icons/<nombre>_image.png` (512 px) y el constructor la reduce a los demás tamaños. Los datos no se convierten a SVG de forma automática. Los informes de `reports/` documentan las rutas, sumas SHA-256 y recuperaciones de la extracción original. La última versión que incluía `dci-extracted/` y `tools/extract_dci.py` es el commit `d204d9f9`.
+Los iconos de Deepin venían en contenedores DCI, un formato que solo entiende Deepin. Se extrajeron una vez a imágenes sueltas; este repositorio ya no guarda esa extracción ni el extractor. Los nombres que ya tienen SVG usan ese vector sin cambios; los que no, tienen sus PNG ya hechos en `raster/` (el de 512 px es el original; `tools/make_raster.py` regenera los demás tamaños). Los datos no se convierten a SVG de forma automática. Los informes de `reports/` documentan las rutas, sumas SHA-256 y recuperaciones de la extracción original. La última versión que incluía `dci-extracted/` y `tools/extract_dci.py` es el commit `d204d9f9`.
 
 Para instalar el tema, véase `THEME.md`. La adaptación automática de color y las animaciones DCI de DTK no existen en este tema XDG estático.
 

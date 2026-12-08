@@ -4,7 +4,6 @@ import io
 import os
 from pathlib import Path
 import re
-import subprocess
 import xml.etree.ElementTree as ET
 from nirvana_dark import write_override
 
@@ -29,13 +28,41 @@ SYMBOLS = {
 }
 
 
+INK = {'Light': '#232629', 'Dark': '#e8edf5'}
+# Small sizes the sidebar asks for with plain device and trash names.
+GLYPH_SIZES = (16, 22, 24)
+GLYPH_SYMBOLS = ('user-trash-symbolic', 'drive-harddisk-symbolic', 'computer-symbolic')
+RASTER = Path(__file__).resolve().parents[1]/'raster'
+
+
+def recolor(path, ink):
+    """The symbolic SVG at `path` painted with `ink`, as bytes."""
+    root = ET.fromstring(Path(path).read_bytes())
+    root.set('color', ink)
+    for element in root.iter():
+        for attr in ('fill', 'stroke'):
+            if element.get(attr, '').lower() in ('#000000', '#000', 'black'):
+                element.set(attr, ink)
+        if element.tag.rsplit('}', 1)[-1] == 'style' and element.text:
+            element.text = re.sub(r'(\.ColorScheme-Text\s*\{[^}]*\bcolor\s*:)\s*[^;}]+',
+                                  lambda m: m[1]+ink, element.text)
+    return ET.tostring(root, encoding='utf-8', xml_declaration=True)
+
+
+def glyph_png(mode, symbol, size):
+    """The pre-rendered sidebar glyph (see tools/make_raster.py)."""
+    path = RASTER/'glyphs'/mode/f'{symbol}-{size}.png'
+    if not path.is_file():
+        raise FileNotFoundError(f'{path} is missing; run tools/make_raster.py')
+    return path.read_bytes()
+
+
 def apply_places(themes, modes=('Light', 'Dark')):
     """Install original symbolic shapes under distinct names in both variants."""
     themes = Path(themes)
     source = themes/'Nirvana-Fallback'
     count = 0
-    rasters = {}
-    for mode, ink in [('Light', '#232629'), ('Dark', '#e8edf5')]:
+    for mode, ink in INK.items():
         if mode not in modes:
             continue
         theme = themes/('Nirvana-'+mode)
@@ -46,16 +73,7 @@ def apply_places(themes, modes=('Light', 'Dark')):
             path = source/context/'16'/(original+'.svg')
             if not path.is_file():
                 continue
-            root = ET.fromstring(path.read_bytes())
-            root.set('color', ink)
-            for element in root.iter():
-                for attr in ('fill', 'stroke'):
-                    if element.get(attr, '').lower() in ('#000000', '#000', 'black'):
-                        element.set(attr, ink)
-                if element.tag.rsplit('}', 1)[-1] == 'style' and element.text:
-                    element.text = re.sub(r'(\.ColorScheme-Text\s*\{[^}]*\bcolor\s*:)\s*[^;}]+',
-                                          lambda m: m[1]+ink, element.text)
-            data = ET.tostring(root, encoding='utf-8', xml_declaration=True)
+            data = recolor(path, ink)
             glyphs[name] = data
             write_override(theme/'places/scalable'/(name+'.svg'), data)
             # Exact-size legacy entries take priority over scalable entries.
@@ -88,13 +106,8 @@ def apply_places(themes, modes=('Light', 'Dark')):
                 write_override(path, glyphs[symbol])
                 # KDE searches PNG across sizes before trying SVG. Matching
                 # PNG glyphs stop a larger colored PNG winning in the sidebar.
-                key = (glyphs[symbol], size)
-                if key not in rasters:
-                    rasters[key] = subprocess.run(
-                        ['rsvg-convert', '-w', str(size), '-h', str(size)],
-                        input=glyphs[symbol], stdout=subprocess.PIPE,
-                        stderr=subprocess.PIPE, check=True).stdout
-                write_override(path.with_suffix('.png'), rasters[key])
+                png = glyph_png(mode, symbol, size)
+                write_override(path.with_suffix('.png'), png)
                 added.add(path.parent.relative_to(theme).as_posix())
             for source_image in artwork[name]:
                 if int(source_image.parent.name) < 32:

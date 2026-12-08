@@ -12,8 +12,6 @@ import re
 import shutil
 import tarfile
 import xml.etree.ElementTree as ET
-from concurrent.futures import ThreadPoolExecutor
-from PIL import Image
 
 # Keep the literal <svg> root accepted by GTK MIME sniffers.
 ET.register_namespace("", "http://www.w3.org/2000/svg")
@@ -126,16 +124,7 @@ def build(source,output):
         if name.startswith(('notification-','osd_','osd-')):return 'status'
         if name.startswith(('dcc-','edit-')):return 'actions'
         return next((c for c in ('apps','places','mimetypes','devices','status') if c in options),'apps')
-    # Raster jobs are deduplicated by pixels and context, while preserving all icon names.
-    jobs=[];primary={};raster_cache={};vectors={};vector_cache={}
-    def add_image(name,im,context,theme='Nirvana'):
-        key=(theme,context,digest(im.tobytes()+str(im.size).encode()))
-        if key in raster_cache:
-            canonical=raster_cache[key]
-            for size in SIZES:link(output/theme/context/str(size)/(canonical+'.png'),output/theme/context/str(size)/(name+'.png'))
-        else:
-            raster_cache[key]=name;jobs.append((theme,context,name,im.copy()))
-        if theme=='Nirvana':primary[name]=context
+    primary={};vectors={};vector_cache={}
     def vector_path(name,context):return output/'Nirvana'/context/'scalable'/(name+'.svg')
     def add_vector_alias(origin,name,context):
         link(vector_path(origin,context),vector_path(name,context));vectors[name]=context;primary[name]=context
@@ -145,11 +134,7 @@ def build(source,output):
         if key in vector_cache:add_vector_alias(vector_cache[key],name,context);return
         path=vector_path(name,context);path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(data)
         vector_cache[key]=name;vectors[name]=context;primary[name]=context
-    # Vector artwork wins over raster artwork when a name has both.
-    icon_dir=source/'icons'
-    artwork={f.stem:f for f in icon_dir.glob('*_image.webp')}
-    artwork.update((f.stem,f) for f in icon_dir.glob('*_image.png'))
-    artwork.update((f.stem,f) for f in icon_dir.glob('*_image.svg'))
+    artwork={f.stem:f for f in (source/'icons').glob('*_image.svg')}
     canonical={}
     for stem,f in sorted(artwork.items()):
         name=stem.removesuffix('_image');target=f.resolve()
@@ -158,19 +143,30 @@ def build(source,output):
         source_key=(target, craft_app)
         if source_key in canonical:
             origin,context=canonical[source_key]
-            if origin in vectors:add_vector_alias(origin,name,context)
-            else:
-                for size in SIZES:link(output/'Nirvana'/context/str(size)/(origin+'.png'),output/'Nirvana'/context/str(size)/(name+'.png'))
-            primary[name]=context
+            add_vector_alias(origin,name,context)
         else:
             context='apps' if craft_app else context_for(name)
-            if target.suffix=='.svg':
-                add_vector(name,target.read_bytes(),context)
-            else:
-                with Image.open(target) as image:
-                    im=image.convert('RGBA')
-                add_image(name,im,context)
+            add_vector(name,target.read_bytes(),context)
             canonical[source_key]=(name,context)
+    # Icons with no SVG yet come ready-made in raster/<context>/<size>/ (see tools/make_raster.py):
+    # they are only copied, and identical images are stored once and linked.
+    raster_cache={};raster_icons=0
+    raster=source/'raster'
+    folders=sorted(p for p in raster.iterdir() if p.is_dir() and p.name!='glyphs') if raster.is_dir() else []
+    for folder in folders:
+        context=folder.name
+        for master in sorted((folder/'512').glob('*.png')):
+            name=master.stem
+            if name in primary:continue
+            key=(context,digest(master.read_bytes()))
+            if key in raster_cache:
+                for size in SIZES:link(output/'Nirvana'/context/str(size)/(raster_cache[key]+'.png'),output/'Nirvana'/context/str(size)/(name+'.png'))
+            else:
+                for size in SIZES:
+                    dest=output/'Nirvana'/context/str(size)/(name+'.png');dest.parent.mkdir(parents=True,exist_ok=True)
+                    shutil.copyfile(folder/str(size)/(name+'.png'),dest)
+                raster_cache[key]=name
+            primary[name]=context;raster_icons+=1
     # Desktop IDs differ across distros; use only aliases with genuine original artwork.
     for alias,target in ALIASES.items():
         if alias in primary or target not in primary:continue
@@ -178,14 +174,7 @@ def build(source,output):
         if target in vectors:add_vector_alias(target,alias,context);continue
         for size in SIZES:link(output/'Nirvana'/context/str(size)/(target+'.png'),output/'Nirvana'/context/str(size)/(alias+'.png'))
         primary[alias]=context
-    def render_job(job):
-        theme,context,name,image=job
-        for size in SIZES:
-            p=output/theme/context/str(size)/(name+'.png');p.parent.mkdir(parents=True,exist_ok=True)
-            image.resize((size,size),Image.Resampling.LANCZOS).save(p,optimize=True)
-    with ThreadPoolExecutor(max_workers=4) as pool:list(pool.map(render_job,jobs))
     # Explicit app artwork also replaces an existing Bloom Dolphin raster.
-    # Apply after rendering so writing a job cannot follow an override symlink.
     for alias,target in ALIASES.items():
         if target != 'dde-file-manager' or target not in primary:continue
         context=primary[target]
@@ -221,13 +210,13 @@ def build(source,output):
     interface_report=apply_interface(output, source/'interface-icons/sevidde-dark.tar.xz', source/'interface-icons/sevidde-light.tar.xz')
     shutil.copytree(source/'licenses',output/'Nirvana/licenses')
     shutil.copyfile(source/'interface-icons/COPYRIGHT',output/'Nirvana/licenses/interface-icons.COPYRIGHT')
-    (output/'Nirvana/README.txt').write_text('Built from the Nirvana artwork in icons/ (SVG, and PNG where no vector exists) and the original Bloom SVG resources.\nSelect Nirvana-Light or Nirvana-Dark. This is a static XDG icon theme.\n')
+    (output/'Nirvana/README.txt').write_text('Built from the Nirvana artwork in icons/ (SVG) and raster/ (PNG where no vector exists) and the original Bloom SVG resources.\nSelect Nirvana-Light or Nirvana-Dark. This is a static XDG icon theme.\n')
     links=0
     for p in output.rglob('*'):
         if p.is_symlink():
             if not p.exists() or not p.resolve().is_relative_to(output):raise ValueError('Invalid installed link: '+str(p))
             links+=1
-    report={'themes':list(THEMES),'primary_names':len(primary),'vector_icons':len(vectors),'raster_source_jobs':len(jobs),'sizes':SIZES,'monochrome_vector_variants':mono,'links_verified':links,'dark_interface':interface_report}
+    report={'themes':list(THEMES),'primary_names':len(primary),'vector_icons':len(vectors),'raster_icons':raster_icons,'sizes':SIZES,'monochrome_vector_variants':mono,'links_verified':links,'dark_interface':interface_report}
     (output/'build-report.json').write_text(json.dumps(report,indent=2)+'\n')
     return report
 

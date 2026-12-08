@@ -12,9 +12,8 @@ from nirvana_places import apply_places
 
 
 class PlacesTests(unittest.TestCase):
-    @patch('nirvana_places.subprocess.run')
-    def test_small_device_pngs_keep_large_colored_artwork(self, render):
-        render.return_value.stdout = b'monochrome PNG'
+    @patch('nirvana_places.glyph_png', side_effect=lambda mode, symbol, size: f'{mode} {symbol} {size}'.encode())
+    def test_small_device_pngs_keep_large_colored_artwork(self, glyph):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
             source = root/'Nirvana-Fallback/devices/16/drive-harddisk-symbolic.svg'
@@ -31,7 +30,8 @@ class PlacesTests(unittest.TestCase):
             for mode in ('Light', 'Dark'):
                 theme = root/('Nirvana-'+mode)
                 for size in (16, 22, 24):
-                    self.assertEqual((theme/'devices'/str(size)/'drive-harddisk.png').read_bytes(), b'monochrome PNG')
+                    self.assertEqual((theme/'devices'/str(size)/'drive-harddisk.png').read_bytes(),
+                                     f'{mode} drive-harddisk-symbolic {size}'.encode())
                 self.assertEqual((theme/'devices/48/drive-harddisk.png').resolve(), original)
                 self.assertIn('[devices/22]', (theme/'index.theme').read_text())
             self.assertEqual(original.read_bytes(), b'original colored drive')

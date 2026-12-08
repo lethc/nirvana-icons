@@ -26,10 +26,6 @@ def configure_file_manager(theme):
 
 
 def build_from(sources, output):
-    try:
-        import PIL  # noqa: F401
-    except ImportError as error:
-        raise RuntimeError('Install python-pillow before building Nirvana') from error
     subprocess.run([sys.executable, str(sources/'tools/build_theme.py'),
                     '--source', str(sources), '--output', str(output)], check=True)
 

@@ -51,7 +51,7 @@ class VectorBuildTests(BuildFixture, unittest.TestCase):
             self.assertEqual((apps/'scalable/deepin-terminal.svg').read_bytes(), SVG)
             self.assertEqual((apps/'scalable/dde-file-manager.svg').read_bytes(), OTHER)
             self.assertFalse(list(apps.glob('*/deepin-terminal.png')))
-            self.assertEqual(report['raster_source_jobs'], 0)
+            self.assertEqual(report['raster_icons'], 0)
 
     def test_identical_art_and_aliases_are_links_to_one_vector(self):
         with tempfile.TemporaryDirectory() as temporary:
@@ -68,49 +68,54 @@ class VectorBuildTests(BuildFixture, unittest.TestCase):
 
 
 class RasterArtworkTests(BuildFixture, unittest.TestCase):
-    """Names without an SVG keep a PNG in icons/ that the builder scales to every size."""
+    """Icons with no SVG come ready-made in raster/ and are only copied."""
     def source(self, root):
-        from PIL import Image
         root = super().source(root)
-        for name, colour in (('only-png', (200, 30, 30, 255)), ('same-png', (200, 30, 30, 255)), ('other-png', (30, 30, 200, 255))):
-            Image.new('RGBA', (512, 512), colour).save(root/'icons'/(name+'_image.png'))
+        for name, data in (('only-png', b'red'), ('same-png', b'red'), ('other-png', b'blue')):
+            for size in builder.SIZES:
+                path = root/'raster/apps'/str(size)/(name+'.png')
+                path.parent.mkdir(parents=True, exist_ok=True)
+                path.write_bytes(data+str(size).encode())
+        # An icon that also has an SVG must keep the vector.
+        for size in builder.SIZES:
+            path = root/'raster/apps'/str(size)/'deepin-terminal.png'
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_bytes(b'stale')
         return root
 
-    def test_png_artwork_is_scaled_to_every_size_without_dci(self):
-        from PIL import Image
+    def test_every_size_is_copied_without_touching_the_pixels(self):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
-            self.build(root)
+            report = self.build(root)
             apps = root/'out/Nirvana/apps'
             for size in builder.SIZES:
-                with Image.open(apps/str(size)/'only-png.png') as image:
-                    self.assertEqual(image.size, (size, size))
+                self.assertEqual((apps/str(size)/'only-png.png').read_bytes(), b'red'+str(size).encode())
             self.assertFalse((apps/'scalable/only-png.svg').exists())
-            self.assertFalse((root/'source/dci-extracted').exists())
+            self.assertEqual(report['raster_icons'], 3)
 
-    def test_identical_png_artwork_is_stored_once(self):
+    def test_identical_images_are_stored_once(self):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
             self.build(root)
             apps = root/'out/Nirvana/apps'
-            self.assertTrue((apps/'96/same-png.png').is_symlink() != (apps/'96/only-png.png').is_symlink())
+            pair = (apps/'96/same-png.png', apps/'96/only-png.png')
+            self.assertEqual(sum(path.is_symlink() for path in pair), 1)
+            self.assertEqual(pair[0].read_bytes(), pair[1].read_bytes())
             self.assertFalse((apps/'96/other-png.png').is_symlink())
 
-    def test_vector_wins_over_png_with_the_same_name(self):
+    def test_vector_wins_over_raster_with_the_same_name(self):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
-            source = self.source(root/'source')
-            from PIL import Image
-            Image.new('RGBA', (512, 512), (1, 2, 3, 255)).save(source/'icons/deepin-terminal_image.png')
-            stub = types.ModuleType('nirvana_interface'); stub.apply_interface = lambda *args: {}
-            sys.modules['nirvana_interface'] = stub
-            try:
-                builder.build(source, root/'out')
-            finally:
-                del sys.modules['nirvana_interface']
+            self.build(root)
             apps = root/'out/Nirvana/apps'
             self.assertTrue((apps/'scalable/deepin-terminal.svg').is_file())
             self.assertFalse((apps/'96/deepin-terminal.png').exists())
+
+    def test_building_needs_neither_pillow_nor_librsvg(self):
+        for name in ('build_theme.py', 'install_theme.py', 'nirvana_places.py', 'nirvana_interface.py'):
+            text = (TOOLS/name).read_text()
+            self.assertNotIn('PIL', text, name)
+            self.assertNotIn('rsvg', text, name)
 
 
 if __name__ == '__main__':
