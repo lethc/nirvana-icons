@@ -44,6 +44,27 @@ class NirvanaInstallerTests(unittest.TestCase):
             for name in installer.FILE_MANAGER_ALIASES:
                 self.assertEqual((apps/(name+'.png')).resolve(), apps/'dde-file-manager.png')
 
+    @patch.object(installer.shutil, 'which', return_value=None)
+    def test_install_builds_from_a_checkout(self, _):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            checkout = root/'checkout'
+            checkout.mkdir()
+            seen = []
+
+            def build(sources, output):
+                seen.append(sources)
+                for theme in installer.THEMES:
+                    (output/theme).mkdir(parents=True)
+                    (output/theme/'index.theme').write_text('[Icon Theme]\nName='+theme+'\nDirectories=\n')
+                (output/'Nirvana/apps/48').mkdir(parents=True)
+                (output/'Nirvana/apps/48/dde-file-manager.png').write_bytes(b'art')
+            with patch.object(installer, 'build_from', build):
+                installer.install(None, root/'icons', source=checkout)
+            self.assertEqual(seen, [checkout])
+            for theme in installer.THEMES:
+                self.assertTrue((root/'icons'/theme/'.nirvana-package').is_file())
+
     def test_unmanaged_directory_is_not_replaced(self):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)

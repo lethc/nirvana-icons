@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Install the bundled Nirvana theme, or a previously built binary archive."""
+"""Install Nirvana from a checkout of this repository (--source), a source bundle or a built archive."""
 import argparse
 import hashlib
 import os
@@ -25,8 +25,17 @@ def configure_file_manager(theme):
             alias.symlink_to(target.name)
 
 
-def install(archive, destination, checksum=None):
-    if checksum:
+def build_from(sources, output):
+    try:
+        import PIL  # noqa: F401
+    except ImportError as error:
+        raise RuntimeError('Install python-pillow before building Nirvana') from error
+    subprocess.run([sys.executable, str(sources/'tools/build_theme.py'),
+                    '--source', str(sources), '--output', str(output)], check=True)
+
+
+def install(archive, destination, checksum=None, source=None):
+    if archive and checksum:
         expected = checksum.read_text().split()[0]
         if hashlib.sha256(archive.read_bytes()).hexdigest() != expected:
             raise ValueError('Nirvana archive checksum mismatch')
@@ -34,17 +43,17 @@ def install(archive, destination, checksum=None):
     # Stage on the destination filesystem so theme renames are atomic.
     with tempfile.TemporaryDirectory(prefix='.nirvana-install-', dir=destination) as temporary:
         stage = Path(temporary)
-        with tarfile.open(archive) as package:
-            package.extractall(stage/'input', filter='data')
-        built = sources = stage/'input'
-        if not (built/'Nirvana/index.theme').is_file():
-            try:
-                import PIL  # noqa: F401
-            except ImportError as error:
-                raise RuntimeError('Install python-pillow before building Nirvana') from error
-            subprocess.run([sys.executable, str(built/'tools/build_theme.py'),
-                            '--source', str(built), '--output', str(stage/'built')], check=True)
+        if source:
+            sources = source
+            build_from(sources, stage/'built')
             built = stage/'built'
+        else:
+            with tarfile.open(archive) as package:
+                package.extractall(stage/'input', filter='data')
+            built = sources = stage/'input'
+            if not (built/'Nirvana/index.theme').is_file():
+                build_from(built, stage/'built')
+                built = stage/'built'
         configure_file_manager(built/'Nirvana')
         sys.path.insert(0, str(Path(__file__).resolve().parent))
         from nirvana_interface import apply_interface
@@ -89,9 +98,14 @@ def main():
     bundle = Path(__file__).resolve().parents[1]/'dist/nirvana-icons-1.0.0.tar.xz'
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--archive', type=Path, default=bundle)
+    parser.add_argument('--source', type=Path,
+                        help='build from a checkout of nirvana-icons instead of an archive')
     parser.add_argument('--destination', type=Path,
                         default=Path(os.environ.get('XDG_DATA_HOME', Path.home()/'.local/share'))/'icons')
     args = parser.parse_args()
+    if args.source:
+        install(None, args.destination.resolve(), source=args.source.resolve())
+        return
     checksum = args.archive.with_suffix(args.archive.suffix+'.sha256')
     install(args.archive.resolve(), args.destination.resolve(), checksum if checksum.is_file() else None)
 
