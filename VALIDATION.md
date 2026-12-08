@@ -18,7 +18,7 @@
 - Esta validación histórica usó los recursos tal como estaban en esa versión.
   La colección SVG actual se mantiene en `icons/`.
 
-Los DCI se usan en estado normal estático. Los cursores se conservan en la
+Los iconos de Deepin se usan en su estado normal estático. Los cursores se conservan en la
 colección original, sin cambiar el cursor seleccionado del escritorio.
 
 ## Corrección de contraste exclusiva de oscuro

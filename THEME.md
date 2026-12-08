@@ -1,11 +1,11 @@
 # Tema Nirvana para GTK, Qt y Quickshell
 
 `Nirvana-Light` y `Nirvana-Dark` combinan los SVG de `icons/`,
-los recursos normales extraídos de DCI y los SVG originales de Bloom.
+los PNG de `icons/` para los nombres sin vector y los SVG originales de Bloom.
 El constructor toma los iconos de `icons/`.
 
-Los iconos de `icons/` se rasterizan como PNG RGBA en tamaños
-16, 24, 32, 48, 64, 96, 128, 256 y 512. Se conservan los nombres y alias.
+Los SVG de `icons/` se copian como vectores en `scalable/`; los PNG de `icons/`
+(512 px) se reducen a PNG RGBA de 16, 24, 32, 48, 64, 96, 128, 256 y 512. Se conservan los nombres y alias.
 Dolphin y sus identificadores de escritorio usan el original `dde-file-manager`
 (carpeta azul con documentos) en todos los tamaños.
 Los SVG originales permanecen vectoriales. Ambas variantes utilizan los SVG originales de Sevi, con trazos oscuros en
@@ -20,9 +20,8 @@ La estructura utiliza cinco temas que deben instalarse juntos:
 - `Nirvana-Dark`: artwork Nirvana, símbolos laterales Deepin e interfaz Sevi.
 - `Nirvana-Interface`: snapshot autónomo de SeviDDE-dark, con autores y licencia.
 
-`hicolor` proporciona los iconos de aplicaciones no incluidos. Los DCI se
-exportan como imágenes estáticas del estado normal y primer fotograma;
-las animaciones y estados hover/pressed de DTK no se reproducen en XDG.
+`hicolor` proporciona los iconos de aplicaciones no incluidos. Es un tema XDG
+estático: las animaciones y estados hover/pressed de DTK no se reproducen.
 Los cursores Xcursor y los recursos no correspondientes a un estado normal
 siguen en sus colecciones originales y no se activan como tema de cursor.
 Los recursos propios de aplicaciones con nombres diferentes a los estándares
@@ -59,13 +58,16 @@ en el directorio de iconos de otro equipo Linux. También se proporciona un
 `PKGBUILD` para producir un paquete Arch; requiere `base-devel` y el tar binario
 junto al PKGBUILD. Actualizar su `sha256sums` cuando se reconstruya el tar.
 
-## Bundle del instalador del escritorio
+## Instalar desde un checkout
 
-`tools/package_sources.py` reúne solo los inputs necesarios en un tar autónomo
-(sin ISO ni rutas externas). El instalador de Hyprland incluye este
-bundle con su SHA-256 y genera los PNG localmente con Pillow y librsvg, sin descargar
-este repositorio. El bundle compacto no contiene todos los estados/animaciones
-DCI; las extracciones completas permanecen en este repositorio.
+```bash
+python3 tools/install_theme.py --source .
+```
+
+Construye los cinco temas desde este repositorio y los instala en
+`$XDG_DATA_HOME/icons`. El instalador de Hyprland clona el repositorio y ejecuta
+este mismo comando. `tools/package_sources.py` reúne los inputs en un tar
+autónomo para quien necesite construir sin el repositorio:
 
 ```bash
 python3 tools/package_sources.py --source . --stage build/source-kit \
@@ -77,7 +79,7 @@ python3 tools/package_sources.py --source . --stage build/source-kit \
 `tools/nirvana_interface.py` reconstruye `Nirvana-Light` y `Nirvana-Dark`: conserva los
 PNG de aplicaciones y carpetas mediante alias a `Nirvana`, descarta las capas
 antiguas de interfaz Deepin y hereda `Nirvana-Interface`. Los nombres de
-acciones/estados de Sevi tienen prioridad sobre los antiguos raster de DCI.
+acciones/estados de Sevi tienen prioridad sobre los antiguos raster de Deepin.
 «Modificado hoy» (`go-jump-today`) y «Modificado ayer» (`view-calendar-day`)
 utilizan Sevi. La barra lateral conserva los símbolos originales de Deepin.
 

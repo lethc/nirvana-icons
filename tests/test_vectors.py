@@ -14,15 +14,13 @@ SVG = b'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 8"><rect width="8
 OTHER = b'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 8"><circle cx="4" cy="4" r="3"/></svg>'
 
 
-class VectorBuildTests(unittest.TestCase):
+class BuildFixture:
+    """A minimal source tree and a build that skips the Sevi interface layer."""
     def source(self, root):
         for context in builder.CONTEXTS:
             (root/'theme-icons/bloom'/context).mkdir(parents=True)
             (root/'interface-icons/bloom'/context).mkdir(parents=True)
         (root/'icons').mkdir()
-        (root/'dci-extracted/bloom').mkdir(parents=True)
-        (root/'reports').mkdir()
-        (root/'reports/component-dci-manifest.json').write_text('[]')
         (root/'licenses').mkdir()
         (root/'interface-icons/COPYRIGHT').write_text('test')
         (root/'icons/deepin-terminal_image.svg').write_bytes(SVG)
@@ -43,6 +41,8 @@ class VectorBuildTests(unittest.TestCase):
             else:
                 sys.modules['nirvana_interface'] = previous
 
+
+class VectorBuildTests(BuildFixture, unittest.TestCase):
     def test_svg_is_copied_unchanged_and_never_rasterised(self):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
@@ -65,6 +65,52 @@ class VectorBuildTests(unittest.TestCase):
             self.assertEqual((scalable/'dolphin.svg').resolve(), (scalable/'dde-file-manager.svg').resolve())
             self.assertEqual((scalable/'kitty.svg').resolve(), (scalable/'deepin-terminal.svg').resolve())
             self.assertGreaterEqual(report['vector_icons'], 6)
+
+
+class RasterArtworkTests(BuildFixture, unittest.TestCase):
+    """Names without an SVG keep a PNG in icons/ that the builder scales to every size."""
+    def source(self, root):
+        from PIL import Image
+        root = super().source(root)
+        for name, colour in (('only-png', (200, 30, 30, 255)), ('same-png', (200, 30, 30, 255)), ('other-png', (30, 30, 200, 255))):
+            Image.new('RGBA', (512, 512), colour).save(root/'icons'/(name+'_image.png'))
+        return root
+
+    def test_png_artwork_is_scaled_to_every_size_without_dci(self):
+        from PIL import Image
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            self.build(root)
+            apps = root/'out/Nirvana/apps'
+            for size in builder.SIZES:
+                with Image.open(apps/str(size)/'only-png.png') as image:
+                    self.assertEqual(image.size, (size, size))
+            self.assertFalse((apps/'scalable/only-png.svg').exists())
+            self.assertFalse((root/'source/dci-extracted').exists())
+
+    def test_identical_png_artwork_is_stored_once(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            self.build(root)
+            apps = root/'out/Nirvana/apps'
+            self.assertTrue((apps/'96/same-png.png').is_symlink() != (apps/'96/only-png.png').is_symlink())
+            self.assertFalse((apps/'96/other-png.png').is_symlink())
+
+    def test_vector_wins_over_png_with_the_same_name(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            source = self.source(root/'source')
+            from PIL import Image
+            Image.new('RGBA', (512, 512), (1, 2, 3, 255)).save(source/'icons/deepin-terminal_image.png')
+            stub = types.ModuleType('nirvana_interface'); stub.apply_interface = lambda *args: {}
+            sys.modules['nirvana_interface'] = stub
+            try:
+                builder.build(source, root/'out')
+            finally:
+                del sys.modules['nirvana_interface']
+            apps = root/'out/Nirvana/apps'
+            self.assertTrue((apps/'scalable/deepin-terminal.svg').is_file())
+            self.assertFalse((apps/'96/deepin-terminal.png').exists())
 
 
 if __name__ == '__main__':

@@ -101,39 +101,6 @@ def monochrome_svg(data, ink):
     return ET.tostring(root,encoding='utf-8',xml_declaration=True)
 
 
-def dci_image(folder, mode):
-    sizes=sorted((p for p in folder.iterdir() if p.is_dir() and p.name.isdigit()),key=lambda p:int(p.name),reverse=True)
-    if not sizes:
-        recover=folder/'recovered'
-        files=list(recover.glob('*.webp')) if recover.exists() else []
-        return (Image.open(files[0]).convert('RGBA'),False) if files else (None,False)
-    for size in sizes:
-        state=size/('normal.'+mode)
-        if not state.is_dir():state=size/'normal.light'
-        if not state.is_dir():continue
-        scales=sorted((p for p in state.iterdir() if p.is_dir() and p.name.isdigit()),key=lambda p:int(p.name),reverse=True)
-        for scale in scales:
-            files=sorted((p for p in scale.iterdir() if p.is_file()),key=lambda p:int(p.name.split('.')[0]))
-            layers=[];adaptive=False
-            for f in files:
-                if f.suffix not in ('.webp','.png','.alpha8'):continue
-                im=Image.open(f);im.seek(0)
-                tokens=f.name.split('.')
-                role=tokens[1].split('_')[0] if len(tokens)>2 and tokens[1].split('_')[0] in ('0','1','2','3') else None
-                if f.name.endswith('.alpha8') or role:
-                    adaptive=True
-                    alpha=im.convert('L') if f.name.endswith('.alpha8') else im.convert('RGBA').getchannel('A')
-                    palette={'0':INK[mode],'1':'#fafafa' if mode=='light' else '#202126','2':'#ffffff','3':'#1f6ee7' if mode=='light' else '#024cca'}
-                    tinted=Image.new('RGBA',im.size,palette.get(role,INK[mode]));tinted.putalpha(alpha);im=tinted
-                else:im=im.convert('RGBA')
-                layers.append(im)
-            if layers:
-                canvas=Image.new('RGBA',(max(i.width for i in layers),max(i.height for i in layers)))
-                for im in layers:canvas.alpha_composite(im,((canvas.width-im.width)//2,(canvas.height-im.height)//2))
-                return canvas,adaptive
-    return None,False
-
-
 def build(source,output):
     if output.exists():raise FileExistsError('Use a new empty output path: '+str(output))
     output.mkdir(parents=True)
@@ -178,9 +145,10 @@ def build(source,output):
         if key in vector_cache:add_vector_alias(vector_cache[key],name,context);return
         path=vector_path(name,context);path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(data)
         vector_cache[key]=name;vectors[name]=context;primary[name]=context
-    # Accept older source bundles and prefer SVG for names that have both formats.
+    # Vector artwork wins over raster artwork when a name has both.
     icon_dir=source/'icons'
     artwork={f.stem:f for f in icon_dir.glob('*_image.webp')}
+    artwork.update((f.stem,f) for f in icon_dir.glob('*_image.png'))
     artwork.update((f.stem,f) for f in icon_dir.glob('*_image.svg'))
     canonical={}
     for stem,f in sorted(artwork.items()):
@@ -203,21 +171,6 @@ def build(source,output):
                     im=image.convert('RGBA')
                 add_image(name,im,context)
             canonical[source_key]=(name,context)
-    # DCI fallback and component resources supply additional names and state-aware icons.
-    folders={p.name:p for p in (source/'dci-extracted/bloom').iterdir() if p.is_dir()}
-    manifest=json.loads((source/'reports/component-dci-manifest.json').read_text())
-    for record in manifest:
-        p=Path(record['source_path']);dest=source/record['output']
-        if '/dsg/icons/bloom/' not in str(p):folders.setdefault(p.stem,dest)
-    for name,folder in sorted(folders.items()):
-        if name in primary:continue
-        light,adaptive=dci_image(folder,'light')
-        if light is None:continue
-        context=context_for(name)
-        if adaptive:
-            for mode in ('light','dark'):
-                im,_=dci_image(folder,mode);add_image(name,im,context,'Nirvana-'+mode.title())
-        else:add_image(name,light,context)
     # Desktop IDs differ across distros; use only aliases with genuine original artwork.
     for alias,target in ALIASES.items():
         if alias in primary or target not in primary:continue
@@ -268,7 +221,7 @@ def build(source,output):
     interface_report=apply_interface(output, source/'interface-icons/sevidde-dark.tar.xz', source/'interface-icons/sevidde-light.tar.xz')
     shutil.copytree(source/'licenses',output/'Nirvana/licenses')
     shutil.copyfile(source/'interface-icons/COPYRIGHT',output/'Nirvana/licenses/interface-icons.COPYRIGHT')
-    (output/'Nirvana/README.txt').write_text('Built from Nirvana artwork in icons/, extracted DCI and original Bloom SVG resources.\nSelect Nirvana-Light or Nirvana-Dark. This is a static XDG icon theme, not a DCI animation engine.\n')
+    (output/'Nirvana/README.txt').write_text('Built from the Nirvana artwork in icons/ (SVG, and PNG where no vector exists) and the original Bloom SVG resources.\nSelect Nirvana-Light or Nirvana-Dark. This is a static XDG icon theme.\n')
     links=0
     for p in output.rglob('*'):
         if p.is_symlink():

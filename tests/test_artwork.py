@@ -4,7 +4,7 @@ import unittest
 import xml.etree.ElementTree as ET
 
 ICONS = Path(__file__).resolve().parents[1]/'icons'
-# Applications that used to exist only as raster DCI.
+# Applications that used to exist only as raster images.
 CONVERTED = ('CMakeSetup', 'com.apps.brave', 'com.apps.dconf-editor', 'dbeaver', 'gvim',
              'kate', 'krfb', 'kwrite', 'preferences-desktop-font', 'utilities-terminal')
 

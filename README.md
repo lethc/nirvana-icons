@@ -1,19 +1,17 @@
 # nirvana-icons
 
-Iconos originales de Deepin/Nirvana, imágenes extraídas de DCI y recreaciones SVG.
+Iconos de Deepin/Nirvana como SVG (y PNG donde todavía no hay vector), junto con los recursos Bloom y de interfaz.
 
 | Directorio | Contenido |
 |---|---|
-| `icons/` | Iconos SVG de Nirvana, recreaciones vectoriales y alias relativos. Guarda aquí los nuevos SVG. |
-| `dci-extracted/nirvana/` | Contenido original de los DCI Nirvana, incluidos tamaños, estados, escalas y capas. |
-| `dci-extracted/bloom/` | Contenido DCI de Bloom, el tema que hereda Nirvana. |
+| `icons/` | Arte de Nirvana: `*_image.svg` (vectores y alias relativos) y `*_image.png` de 512 px para los nombres que aún no tienen SVG. Guarda aquí los iconos nuevos. |
 | `interface-icons/` | Acciones y estados originales de Bloom en SVG, con sus alias y atribución. |
 | `theme-icons/bloom/` | Iconos originales de aplicaciones, dispositivos, emblemas, tipos de archivo y carpetas/lugares, con todos sus tamaños. |
 | `cursor-icons/bloom/` | Cursores Xcursor originales, incluidas sus animaciones y alias. |
-| `component-icons/` | Imágenes extraídas de DCI del dock, controles del sistema, OSD, shell y recursos compartidos, separadas por imagen base/extra. |
+| `component-icons/` | Imágenes de componentes Deepin (dock, controles del sistema, OSD, shell y recursos compartidos), separadas por imagen base/extra. Se conservan como referencia: el constructor ya no las lee. |
 | `reports/` | Comparación, inventarios, procedencia, variantes, hashes y recuperaciones documentadas. |
 | `licenses/` | Avisos originales de los paquetes propietarios disponibles en el ISO. |
-| `tools/extract_dci.py` | Extractor DCI v1 reutilizable, sin dependencia de DTK. |
+| `tools/` | Constructor e instaladores del tema (véase `THEME.md`). |
 
 ## Comparación con el ISO
 
@@ -25,15 +23,9 @@ Se añadieron una imagen original y 773 enlaces relativos. Las 665 imágenes ini
 
 Recursos obtenidos de `deepin-desktop-community-25.2.0-amd64.iso`, imágenes `live/filesystem.squashfs` y `live/filesystem-extra.squashfs`. Se recopilan Nirvana, el fallback Bloom y los recursos independientes de componentes Deepin; no se exportan las otras familias visuales (Flow, Vintage, etc.) ni recursos incrustados únicamente en binarios.
 
-Los DCI se desempaquetan preservando los bytes de sus imágenes y su estructura por tamaño/estado/escala/capa. Sus enlaces internos son relativos y locales al repositorio. Los contenedores idénticos comparten una extracción mediante enlaces. Los datos DCI no se convierten a SVG. Las máscaras `.alpha8` conservan sus datos originales y, cuando corresponde, incluyen vistas PNG auxiliares claras/oscuras en `component-icons/_alpha-previews/`.
+Los iconos de Deepin venían en contenedores DCI, un formato que solo entiende Deepin. Se extrajeron una vez a imágenes sueltas; este repositorio ya no guarda esa extracción ni el extractor. Los nombres que ya tienen SVG usan ese vector sin cambios; los que no, conservan su imagen en `icons/<nombre>_image.png` (512 px) y el constructor la reduce a los demás tamaños. Los datos no se convierten a SVG de forma automática. Los informes de `reports/` documentan las rutas, sumas SHA-256 y recuperaciones de la extracción original. La última versión que incluía `dci-extracted/` y `tools/extract_dci.py` es el commit `d204d9f9`.
 
-```bash
-python3 tools/extract_dci.py entrada.dci directorio-de-salida
-```
-
-El extractor no sobrescribe destinos. `--recover` requiere Pillow y permite recuperar bloques WebP íntegros de contenedores con metadatos dañados. Las recuperaciones aplicadas y las correcciones de alias incompletos del ISO se documentan en `reports/`.
-
-El código y los recursos aquí presentes no instalan ni activan un tema. La adaptación automática de color, la composición de capas y las animaciones DCI dependen de la integración con la aplicación o el renderizador.
+Para instalar el tema, véase `THEME.md`. La adaptación automática de color y las animaciones DCI de DTK no existen en este tema XDG estático.
 
 ## Autoría y licencias
 
