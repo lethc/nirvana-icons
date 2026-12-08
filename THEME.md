@@ -12,7 +12,7 @@ Los SVG originales permanecen vectoriales. Ambas variantes utilizan los SVG orig
 claro y claros en oscuro, excepto
 los símbolos Deepin de la barra lateral. No se recolorean los iconos multicolor. Hay alias para Dolphin, Kitty, Code y otras aplicaciones.
 
-La estructura utiliza cinco temas que deben instalarse juntos:
+La estructura utiliza cinco temas de iconos que deben instalarse juntos:
 
 - `Nirvana`: imágenes de aplicaciones, carpetas, archivos y componentes.
 - `Nirvana-Fallback`: vectores y tamaños originales de Bloom.
@@ -22,8 +22,9 @@ La estructura utiliza cinco temas que deben instalarse juntos:
 
 `hicolor` proporciona los iconos de aplicaciones no incluidos. Es un tema XDG
 estático: las animaciones y estados hover/pressed de DTK no se reproducen.
-Los cursores Xcursor y los recursos no correspondientes a un estado normal
-siguen en sus colecciones originales y no se activan como tema de cursor.
+Los cursores Xcursor originales (`cursor-icons/bloom/`) se instalan como un tema de
+cursores aparte, `Bloom`, que no hereda de los demás ni se activa solo. Los recursos no
+correspondientes a un estado normal siguen en sus colecciones originales.
 Los recursos propios de aplicaciones con nombres diferentes a los estándares
 solo se usarán cuando la aplicación solicite ese nombre.
 

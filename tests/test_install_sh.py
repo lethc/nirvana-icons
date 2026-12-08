@@ -9,7 +9,7 @@ import tempfile
 import unittest
 
 SCRIPT = Path(__file__).resolve().parents[1]/'install.sh'
-THEMES = ('Nirvana', 'Nirvana-Fallback', 'Nirvana-Interface', 'Nirvana-Light', 'Nirvana-Dark')
+THEMES = ('Nirvana', 'Nirvana-Fallback', 'Nirvana-Interface', 'Nirvana-Light', 'Nirvana-Dark', 'Bloom')
 
 
 def add_text(package, name, text):
@@ -34,6 +34,9 @@ def make_archive(path, extra=None, themes=THEMES):
             add_text(package, theme+'/.nirvana-package', 'nirvana-icons test\n')
             add_text(package, theme+'/apps/icon.svg', '<svg/>')
         add_link(package, 'Nirvana-Light/apps/link.svg', '../../Nirvana/apps/icon.svg')
+        if 'Bloom' in themes:
+            add_text(package, 'Bloom/cursors/left_ptr', 'xcursor')
+            add_link(package, 'Bloom/cursors/arrow', 'left_ptr')
         if extra:
             extra(package)
     return path
@@ -66,14 +69,25 @@ class InstallScriptTests(unittest.TestCase):
     def installed(self):
         return sorted(p.name for p in self.dest.iterdir()) if self.dest.is_dir() else []
 
-    def test_all_installs_the_five_themes_and_leaves_no_staging_folder(self):
+    def test_all_installs_every_theme_and_leaves_no_staging_folder(self):
         self.run_script('-d', str(self.dest), '-a', str(self.archive()))
         self.assertEqual(self.installed(), sorted(THEMES))
         self.assertTrue((self.dest/'Nirvana-Light/apps/link.svg').is_symlink())
 
+    def test_the_bloom_cursors_keep_their_alias_links(self):
+        self.run_script('-d', str(self.dest), '-a', str(self.archive()))
+        self.assertEqual((self.dest/'Bloom/cursors/left_ptr').read_text(), 'xcursor')
+        self.assertEqual(os.readlink(self.dest/'Bloom/cursors/arrow'), 'left_ptr')
+
+    def test_an_archive_without_the_cursors_is_refused(self):
+        archive = self.archive(themes=[t for t in THEMES if t != 'Bloom'])
+        result = self.run_script('-d', str(self.dest), '-a', str(archive), ok=False)
+        self.assertIn('lacks Bloom', result.stderr)
+        self.assertEqual(self.installed(), [])
+
     def test_light_and_dark_install_only_their_own_variant(self):
         self.run_script('-d', str(self.dest), '-t', 'light', '-a', str(self.archive()))
-        self.assertEqual(self.installed(), ['Nirvana', 'Nirvana-Fallback', 'Nirvana-Interface', 'Nirvana-Light'])
+        self.assertEqual(self.installed(), ['Bloom', 'Nirvana', 'Nirvana-Fallback', 'Nirvana-Interface', 'Nirvana-Light'])
         self.run_script('-d', str(self.root/'dark'), '-t', 'dark', '-a', str(self.archive()))
         self.assertIn('Nirvana-Dark', sorted(p.name for p in (self.root/'dark').iterdir()))
         self.assertNotIn('Nirvana-Light', sorted(p.name for p in (self.root/'dark').iterdir()))

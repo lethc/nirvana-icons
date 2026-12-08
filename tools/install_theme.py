@@ -10,7 +10,8 @@ import sys
 import tarfile
 import tempfile
 
-THEMES = ('Nirvana', 'Nirvana-Fallback', 'Nirvana-Light', 'Nirvana-Dark', 'Nirvana-Interface')
+CURSOR_THEMES = ('Bloom',)
+THEMES = ('Nirvana', 'Nirvana-Fallback', 'Nirvana-Light', 'Nirvana-Dark', 'Nirvana-Interface', *CURSOR_THEMES)
 MARKER = '.nirvana-package'
 VERSION_LINE = 'nirvana-icons 1.0.0\n'
 FILE_MANAGER_ALIASES = ('org.kde.dolphin', 'dolphin', 'file-manager', 'org.gnome.Nautilus')
@@ -33,7 +34,7 @@ def build_from(sources, output):
 
 
 def prepare(stage, archive=None, source=None):
-    """Build the five themes under `stage` and return the directory holding them."""
+    """Build the icon themes and the Bloom cursor theme under `stage` and return the directory holding them."""
     if source:
         sources = source
         build_from(sources, stage/'built')
@@ -66,7 +67,7 @@ def prepare(stage, archive=None, source=None):
 def pack(output, source=None, archive=None):
     """Write a release archive of the finished themes plus its .sha256 file.
 
-    The archive holds the five theme folders at its top level, so extracting it
+    The archive holds the theme folders (icons and the Bloom cursors) at its top level, so extracting it
     into an icons directory installs them; install.sh does exactly that. A name
     ending in .xz is compressed, anything else is a plain tar (faster to make).
     """
@@ -123,6 +124,8 @@ def install(archive, destination, checksum=None, source=None):
             raise
         if shutil.which('gtk-update-icon-cache'):
             for theme in THEMES:
+                if theme in CURSOR_THEMES:
+                    continue
                 subprocess.run(['gtk-update-icon-cache', '-f', '-t', str(destination/theme)], check=True)
     print('Installed Nirvana light/dark in '+str(destination))
 

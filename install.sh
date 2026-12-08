@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Install the Nirvana icon themes, like the installers of other icon themes.
 #
-#   ./install.sh                  install every theme into ~/.local/share/icons
+#   ./install.sh                  install every theme (and the Bloom cursors) into
+#                                 ~/.local/share/icons
 #   ./install.sh -t dark          only the dark variant (and the themes it needs)
 #   ./install.sh -d /usr/share/icons   system-wide (run it with sudo)
 #   ./install.sh -r               uninstall
@@ -36,9 +37,10 @@ Usage: install.sh [options]
   -h, --help           show this help
 
 light and dark each install Nirvana, Nirvana-Fallback and Nirvana-Interface
-too, because they build on them. Only themes this script installed are ever
-replaced or removed; a folder with the same name that it did not create is left
-alone and the script stops.
+too, because they build on them, and Bloom, the original Deepin cursors (a
+cursor theme: pick it in your cursor settings). Only themes this script
+installed are ever replaced or removed; a folder with the same name that it did
+not create is left alone and the script stops.
 USAGE
 }
 
@@ -59,13 +61,13 @@ while (($#)); do
 done
 
 case $VARIANT in
-  light) THEMES=(Nirvana Nirvana-Fallback Nirvana-Interface Nirvana-Light); REMOVABLE=(Nirvana-Light) ;;
-  dark)  THEMES=(Nirvana Nirvana-Fallback Nirvana-Interface Nirvana-Dark);  REMOVABLE=(Nirvana-Dark) ;;
-  all)   THEMES=(Nirvana Nirvana-Fallback Nirvana-Interface Nirvana-Light Nirvana-Dark)
+  light) THEMES=(Nirvana Nirvana-Fallback Nirvana-Interface Nirvana-Light Bloom); REMOVABLE=(Nirvana-Light) ;;
+  dark)  THEMES=(Nirvana Nirvana-Fallback Nirvana-Interface Nirvana-Dark Bloom);  REMOVABLE=(Nirvana-Dark) ;;
+  all)   THEMES=(Nirvana Nirvana-Fallback Nirvana-Interface Nirvana-Light Nirvana-Dark Bloom)
          REMOVABLE=("${THEMES[@]}") ;;
   *)     die "unknown theme '$VARIANT' (use light, dark or all)" ;;
 esac
-ALL_THEMES=(Nirvana Nirvana-Fallback Nirvana-Interface Nirvana-Light Nirvana-Dark)
+ALL_THEMES=(Nirvana Nirvana-Fallback Nirvana-Interface Nirvana-Light Nirvana-Dark Bloom)
 
 cleanup() { [[ -n $STAGE && -d $STAGE ]] && rm -rf -- "$STAGE"; return 0; }
 trap cleanup EXIT
@@ -74,6 +76,7 @@ refresh_cache() {
   command -v gtk-update-icon-cache >/dev/null 2>&1 || return 0
   local theme
   for theme in "$@"; do
+    [[ $theme == Bloom ]] && continue # cursors only: no icon directories to cache
     gtk-update-icon-cache -f -t "$DEST/$theme" >/dev/null 2>&1 \
       || say "warning: gtk-update-icon-cache failed for $theme"
   done
@@ -198,6 +201,7 @@ install_themes() {
   refresh_cache "${THEMES[@]}"
   say "Installed ${THEMES[*]} in $DEST"
   say "Pick it in your desktop's icon settings, e.g. Nirvana-Light or Nirvana-Dark."
+  say "Bloom holds the original Deepin cursors: pick it in your cursor settings."
 }
 
 if ((REMOVE)); then

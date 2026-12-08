@@ -6,7 +6,9 @@ Iconos de Deepin/Nirvana como SVG (y PNG donde todavía no hay vector), junto co
 
 Instala cinco temas XDG para GTK, Qt/KDE y Quickshell: `Nirvana`, `Nirvana-Fallback`,
 `Nirvana-Interface`, `Nirvana-Light` y `Nirvana-Dark`. Los dos últimos son los que se
-eligen en el escritorio; los otros tres son la base de la que heredan.
+eligen en el escritorio; los otros tres son la base de la que heredan. Además instala
+`Bloom`, un tema de cursores (los Xcursor originales de Deepin, con sus animaciones)
+que se elige en los ajustes de cursor, no en los de iconos.
 
 ### Requisitos
 
@@ -23,13 +25,13 @@ cd nirvana-icons
 ./install.sh
 ```
 
-Sin opciones instala los cinco temas para tu usuario en `~/.local/share/icons`
+Sin opciones instala los seis temas para tu usuario en `~/.local/share/icons`
 (o `$XDG_DATA_HOME/icons`), sin permisos de administrador. Construir desde el
 clon tarda alrededor de un minuto.
 
 | Opción | Efecto |
 |---|---|
-| `-t light`, `-t dark`, `-t all` | Variante a instalar (por defecto `all`). `light` y `dark` instalan también `Nirvana`, `Nirvana-Fallback` y `Nirvana-Interface`, porque dependen de ellos. |
+| `-t light`, `-t dark`, `-t all` | Variante a instalar (por defecto `all`). `light` y `dark` instalan también `Nirvana`, `Nirvana-Fallback` y `Nirvana-Interface`, porque dependen de ellos, y `Bloom`. |
 | `-d DIR` | Directorio de iconos de destino. |
 | `-r` | Desinstalar (admite `-t` y `-d`). |
 | `-a FICHERO` | Instalar un tar de release concreto en lugar de construir o descargar; si existe `FICHERO.sha256`, se verifica. |
@@ -62,7 +64,9 @@ gsettings set org.gnome.desktop.interface icon-theme 'Nirvana-Light'   # GNOME, 
 plasma-apply-icontheme Nirvana-Dark                                    # KDE Plasma
 ```
 
-o desde los ajustes de iconos de tu escritorio. Si usas la configuración de
+o desde los ajustes de iconos de tu escritorio. Los cursores se eligen aparte
+(`gsettings set org.gnome.desktop.interface cursor-theme 'Bloom'`, o en Hyprland
+`hyprctl setcursor Bloom 24` junto con `XCURSOR_THEME=Bloom` y `HYPRCURSOR_THEME=Bloom`). Si usas la configuración de
 Hyprland/Quickshell de este mismo autor, el modo claro/oscuro los alterna solo.
 
 ### Actualizar
@@ -74,13 +78,13 @@ restaura los anteriores.
 ### Desinstalar
 
 ```bash
-./install.sh -r                       # los cinco temas
+./install.sh -r                       # todos los temas, Bloom incluido
 ./install.sh -r -t dark               # solo Nirvana-Dark
 ./install.sh -r -d /usr/share/icons   # si los instalaste con -d (con sudo en rutas del sistema)
 ```
 
 Con `-t light` o `-t dark` solo se borra `Nirvana-Light` o `Nirvana-Dark`; los temas
-base permanecen porque la otra variante puede necesitarlos. Usa `-r` sin `-t` para
+base y `Bloom` permanecen porque la otra variante puede necesitarlos. Usa `-r` sin `-t` para
 quitar todo.
 
 ### Qué comprueba el script
@@ -88,7 +92,7 @@ quitar todo.
 - Solo reemplaza o borra carpetas que él mismo instaló (llevan un fichero
   `.nirvana-package`). Si ya existe una carpeta `Nirvana*` ajena, se detiene sin tocarla.
 - Rechaza archivos con rutas absolutas o con `..`, enlaces simbólicos rotos o que salgan
-  del tema, hard links, ficheros especiales y entradas que no sean los cinco temas.
+  del tema, hard links, ficheros especiales y entradas que no sean los seis temas.
 - Verifica el `.sha256` del tar cuando existe (detecta descargas corruptas; no protege
   frente a quien controle el release).
 - Prepara todo junto al destino y mueve los temas con retroceso si algo falla.
@@ -119,7 +123,7 @@ Más detalles de construcción, `raster/` y PKGBUILD en [THEME.md](THEME.md).
 | `raster/` | PNG ya hechos para los nombres que aún no tienen SVG, en los nueve tamaños (`<contexto>/<tamaño>/<nombre>.png`), y los glifos de la barra lateral de Dolphin (`glyphs/`). El constructor solo los copia. |
 | `interface-icons/` | Acciones y estados originales de Bloom en SVG, con sus alias y atribución. |
 | `theme-icons/bloom/` | Iconos originales de aplicaciones, dispositivos, emblemas, tipos de archivo y carpetas/lugares, con todos sus tamaños. |
-| `cursor-icons/bloom/` | Cursores Xcursor originales, incluidas sus animaciones y alias. |
+| `cursor-icons/bloom/` | Cursores Xcursor originales, incluidas sus animaciones y alias. `install.sh` los instala como el tema de cursores `Bloom`. |
 | `component-icons/` | Imágenes de componentes Deepin (dock, controles del sistema, OSD, shell y recursos compartidos), separadas por imagen base/extra. Se conservan como referencia: el constructor ya no las lee. |
 | `reports/` | Comparación, inventarios, procedencia, variantes, hashes y recuperaciones documentadas. |
 | `licenses/` | Avisos originales de los paquetes propietarios disponibles en el ISO. |

@@ -21,6 +21,7 @@ SIZES = (16, 24, 32, 48, 64, 96, 128, 256, 512)
 CONTEXTS = {'apps':'Applications','actions':'Actions','status':'Status','places':'Places',
             'mimetypes':'MimeTypes','devices':'Devices','emblems':'Emblems'}
 THEMES = ('Nirvana', 'Nirvana-Fallback', 'Nirvana-Light', 'Nirvana-Dark', 'Nirvana-Interface')
+CURSOR_THEME = 'Bloom'
 INK = {'light':'#232629','dark':'#eeeeec'}
 ALIASES = {
  'org.kde.dolphin':'dde-file-manager','dolphin':'dde-file-manager',
@@ -97,6 +98,15 @@ def monochrome_svg(data, ink):
             element.set('style',re.sub(r'((?:fill|stroke|color)\s*:\s*)([^;}]+)',
                 lambda m:m[1]+ink if color(m[2]) else m[0],element.get('style')))
     return ET.tostring(root,encoding='utf-8',xml_declaration=True)
+
+
+def add_cursors(source,output):
+    """Ship the original Bloom Xcursor files, with their relative alias links, as a cursor theme."""
+    cursors=source/'cursor-icons/bloom'
+    if not (cursors/'cursors').is_dir():return []
+    shutil.copytree(cursors,output/CURSOR_THEME,symlinks=True)
+    shutil.copyfile(source/'licenses/base/deepin-icon-theme.copyright',output/CURSOR_THEME/'COPYRIGHT')
+    return [CURSOR_THEME]
 
 
 def build(source,output):
@@ -211,12 +221,13 @@ def build(source,output):
     shutil.copytree(source/'licenses',output/'Nirvana/licenses')
     shutil.copyfile(source/'interface-icons/COPYRIGHT',output/'Nirvana/licenses/interface-icons.COPYRIGHT')
     (output/'Nirvana/README.txt').write_text('Built from the Nirvana artwork in icons/ (SVG) and raster/ (PNG where no vector exists) and the original Bloom SVG resources.\nSelect Nirvana-Light or Nirvana-Dark. This is a static XDG icon theme.\n')
+    cursor_themes=add_cursors(source,output)
     links=0
     for p in output.rglob('*'):
         if p.is_symlink():
             if not p.exists() or not p.resolve().is_relative_to(output):raise ValueError('Invalid installed link: '+str(p))
             links+=1
-    report={'themes':list(THEMES),'primary_names':len(primary),'vector_icons':len(vectors),'raster_icons':raster_icons,'sizes':SIZES,'monochrome_vector_variants':mono,'links_verified':links,'dark_interface':interface_report}
+    report={'themes':list(THEMES),'cursor_themes':cursor_themes,'primary_names':len(primary),'vector_icons':len(vectors),'raster_icons':raster_icons,'sizes':SIZES,'monochrome_vector_variants':mono,'links_verified':links,'dark_interface':interface_report}
     (output/'build-report.json').write_text(json.dumps(report,indent=2)+'\n')
     return report
 
@@ -228,6 +239,7 @@ def archive(output,destination):
         return info
     with tarfile.open(destination,'w:xz',preset=6) as tar:
         for theme in THEMES:tar.add(output/theme,arcname=theme,filter=normalise)
+        if (output/CURSOR_THEME).is_dir():tar.add(output/CURSOR_THEME,arcname=CURSOR_THEME,filter=normalise)
         tar.add(output/'build-report.json',arcname='build-report.json',filter=normalise)
 
 
