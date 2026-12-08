@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
-"""Build portable XDG icon themes from collected originals; never reads svg/."""
+"""Build portable XDG icon themes from the artwork in icons/ and collected originals."""
 from __future__ import annotations
 import argparse
 from collections import defaultdict
 import configparser
 import hashlib
-import io
 import json
 import os
 from pathlib import Path
@@ -161,7 +160,7 @@ def build(source,output):
         if name.startswith(('dcc-','edit-')):return 'actions'
         return next((c for c in ('apps','places','mimetypes','devices','status') if c in options),'apps')
     # Raster jobs are deduplicated by pixels and context, while preserving all icon names.
-    jobs=[];primary={};raster_cache={}
+    jobs=[];primary={};raster_cache={};vectors={};vector_cache={}
     def add_image(name,im,context,theme='Nirvana'):
         key=(theme,context,digest(im.tobytes()+str(im.size).encode()))
         if key in raster_cache:
@@ -170,16 +169,40 @@ def build(source,output):
         else:
             raster_cache[key]=name;jobs.append((theme,context,name,im.copy()))
         if theme=='Nirvana':primary[name]=context
-    # The 665 initial rasters and their completed aliases are the primary artwork.
+    def vector_path(name,context):return output/'Nirvana'/context/'scalable'/(name+'.svg')
+    def add_vector_alias(origin,name,context):
+        link(vector_path(origin,context),vector_path(name,context));vectors[name]=context;primary[name]=context
+    def add_vector(name,data,context):
+        # Original SVG artwork is kept as scalable vectors: no resampling and one file per design.
+        key=(context,digest(data))
+        if key in vector_cache:add_vector_alias(vector_cache[key],name,context);return
+        path=vector_path(name,context);path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(data)
+        vector_cache[key]=name;vectors[name]=context;primary[name]=context
+    # Accept older source bundles and prefer SVG for names that have both formats.
+    icon_dir=source/'icons'
+    artwork={f.stem:f for f in icon_dir.glob('*_image.webp')}
+    artwork.update((f.stem,f) for f in icon_dir.glob('*_image.svg'))
     canonical={}
-    for f in sorted((source/'icons').glob('*_image.webp')):
-        name=f.name.removesuffix('_image.webp');target=f.resolve()
-        if target in canonical:
-            origin,context=canonical[target]
-            for size in SIZES:link(output/'Nirvana'/context/str(size)/(origin+'.png'),output/'Nirvana'/context/str(size)/(name+'.png'))
+    for stem,f in sorted(artwork.items()):
+        name=stem.removesuffix('_image');target=f.resolve()
+        # Craft application IDs can share a source with a MIME type.
+        craft_app=name.startswith(('ai.storyteller.','io.tangencylabs.'))
+        source_key=(target, craft_app)
+        if source_key in canonical:
+            origin,context=canonical[source_key]
+            if origin in vectors:add_vector_alias(origin,name,context)
+            else:
+                for size in SIZES:link(output/'Nirvana'/context/str(size)/(origin+'.png'),output/'Nirvana'/context/str(size)/(name+'.png'))
             primary[name]=context
         else:
-            context=context_for(name);im=Image.open(f).convert('RGBA');add_image(name,im,context);canonical[target]=(name,context)
+            context='apps' if craft_app else context_for(name)
+            if target.suffix=='.svg':
+                add_vector(name,target.read_bytes(),context)
+            else:
+                with Image.open(target) as image:
+                    im=image.convert('RGBA')
+                add_image(name,im,context)
+            canonical[source_key]=(name,context)
     # DCI fallback and component resources supply additional names and state-aware icons.
     folders={p.name:p for p in (source/'dci-extracted/bloom').iterdir() if p.is_dir()}
     manifest=json.loads((source/'reports/component-dci-manifest.json').read_text())
@@ -199,6 +222,7 @@ def build(source,output):
     for alias,target in ALIASES.items():
         if alias in primary or target not in primary:continue
         context=primary[target]
+        if target in vectors:add_vector_alias(target,alias,context);continue
         for size in SIZES:link(output/'Nirvana'/context/str(size)/(target+'.png'),output/'Nirvana'/context/str(size)/(alias+'.png'))
         primary[alias]=context
     def render_job(job):
@@ -212,6 +236,9 @@ def build(source,output):
     for alias,target in ALIASES.items():
         if target != 'dde-file-manager' or target not in primary:continue
         context=primary[target]
+        if target in vectors:
+            vector_path(alias,context).unlink(missing_ok=True)
+            add_vector_alias(target,alias,context);continue
         for size in SIZES:
             path=output/'Nirvana'/context/str(size)/(alias+'.png')
             path.unlink(missing_ok=True)
@@ -241,13 +268,13 @@ def build(source,output):
     interface_report=apply_interface(output, source/'interface-icons/sevidde-dark.tar.xz', source/'interface-icons/sevidde-light.tar.xz')
     shutil.copytree(source/'licenses',output/'Nirvana/licenses')
     shutil.copyfile(source/'interface-icons/COPYRIGHT',output/'Nirvana/licenses/interface-icons.COPYRIGHT')
-    (output/'Nirvana/README.txt').write_text('Built from original Nirvana WebP, extracted DCI and original Bloom SVG resources.\nHand-recreated svg/ assets are intentionally excluded.\nSelect Nirvana-Light or Nirvana-Dark. This is a static XDG icon theme, not a DCI animation engine.\n')
+    (output/'Nirvana/README.txt').write_text('Built from Nirvana artwork in icons/, extracted DCI and original Bloom SVG resources.\nSelect Nirvana-Light or Nirvana-Dark. This is a static XDG icon theme, not a DCI animation engine.\n')
     links=0
     for p in output.rglob('*'):
         if p.is_symlink():
             if not p.exists() or not p.resolve().is_relative_to(output):raise ValueError('Invalid installed link: '+str(p))
             links+=1
-    report={'themes':list(THEMES),'primary_names':len(primary),'raster_source_jobs':len(jobs),'sizes':SIZES,'monochrome_vector_variants':mono,'links_verified':links,'excluded_source_directory':'svg/','dark_interface':interface_report}
+    report={'themes':list(THEMES),'primary_names':len(primary),'vector_icons':len(vectors),'raster_source_jobs':len(jobs),'sizes':SIZES,'monochrome_vector_variants':mono,'links_verified':links,'dark_interface':interface_report}
     (output/'build-report.json').write_text(json.dumps(report,indent=2)+'\n')
     return report
 

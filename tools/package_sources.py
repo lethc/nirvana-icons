@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bundle only the original inputs required by build_theme.py, excluding svg/."""
+"""Bundle the inputs required by build_theme.py."""
 import argparse
 import hashlib
 import json
@@ -55,7 +55,7 @@ def main():
     (stage/'reports').mkdir()
     (stage/'reports/component-dci-manifest.json').write_text(json.dumps(records))
     shutil.copytree(Path(__file__).parent, stage/'tools', ignore=shutil.ignore_patterns('__pycache__'))
-    (stage/'SOURCE.txt').write_text('Original assets collected from Deepin 25.2 ISO. See licenses/.\nOnly normal DCI layers at the highest available resolution are bundled.\nHand-recreated svg/ assets are intentionally excluded.\n')
+    (stage/'SOURCE.txt').write_text('Nirvana artwork and assets collected from Deepin 25.2 ISO. See licenses/.\nOnly normal DCI layers at the highest available resolution are bundled.\n')
     args.archive.parent.mkdir(parents=True, exist_ok=True)
     def normalise(info):
         info.uid=info.gid=0;info.uname=info.gname='root';info.mtime=0

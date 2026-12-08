@@ -13,6 +13,11 @@ CONTEXTS = {'apps': 'Applications', 'places': 'Places', 'devices': 'Devices',
             'mimetypes': 'MimeTypes'}
 
 
+def directory_order(directory):
+    """Fixed-size directories before scalable ones: on a tie, the first listed wins."""
+    return (directory.endswith('/scalable'), directory)
+
+
 def read_index(path):
     index = configparser.ConfigParser(interpolation=None, strict=False)
     index.optionxform = str
@@ -80,7 +85,11 @@ def apply_light_overlay(theme, archive=None):
             if path.is_symlink() and (not path.exists() or not path.resolve().is_relative_to(source)):
                 raise ValueError('Invalid light Sevi alias: '+str(path))
             if path.is_file() and path.suffix in ('.svg', '.png', '.xpm'):
-                write_override(theme/path.relative_to(source), path.read_bytes())
+                destination = theme/path.relative_to(source)
+                # Linked Nirvana artwork keeps priority over an application icon of the overlay.
+                if destination.is_symlink() and '/Nirvana/' in '/'+str(destination.readlink()):
+                    continue
+                write_override(destination, path.read_bytes())
         index = read_index(theme/'index.theme')
         original = read_index(source/'index.theme')
         directories = index['Icon Theme']['Directories'].split(',')
@@ -101,6 +110,29 @@ def apply_interface(themes, archive=None, light_archive=None, modes=('Light', 'D
     """
     themes = Path(themes).resolve()
     interface = prepare_interface(themes, archive)
+    applications_dir = interface/'apps/scalable'
+    for name, artwork in {
+        'arduino-ide-v2': 'arduino',
+        'org.gnome.Resources': 'net.nokyan.Resources',
+        'com.github.xournalpp.xournalpp': 'xournal',
+        'yandex-browser': 'yandex-browser-beta',
+        'wps-office2023-kprometheus': 'wps-office',
+        'wps-office2023-pdfmain': 'com.wps.Office.pdfmain',
+        'java27-openjdk': 'openjdk',
+        'java25-jdk': 'applications-java',
+        'io.github.lainsce.Countdown': 'accessories-clock',
+        'nwg-displays': 'preferences-desktop-display',
+        'nwg-look': 'appearance',
+        'hwloc': 'cs-cat-hardware',
+        'org.kde.iconexplorer': 'iconthemes',
+        'nirvana-plasma-theme-tools': 'preferences-desktop-theme-applications',
+        'it.mijorus.smile': '../../actions/24/smiley',
+        'com.vixalien.sticky': 'Gnome-Notes',
+    }.items():
+        source = applications_dir/(artwork+'.svg')
+        alias = applications_dir/(name+'.svg')
+        if source.is_file() and not alias.exists() and not alias.is_symlink():
+            alias.symlink_to(artwork+'.svg')
     interface_names = {p.stem for context in ('actions', 'status', 'emblems', 'categories', 'animations')
                        for p in (interface/context).rglob('*') if p.is_file()}
     interface_names.update(p.stem for p in interface.rglob('*')
@@ -120,8 +152,12 @@ def apply_interface(themes, archive=None, light_archive=None, modes=('Light', 'D
             variant.mkdir()
             directories = set()
             for context in CONTEXTS:
-                for source in (themes/'Nirvana'/context).glob('*/*.png'):
-                    if not source.is_file() or not source.parent.name.isdigit():
+                # Fixed-size PNG from the original DCI images, and scalable
+                # SVG from the vector artwork: both keep their file kind.
+                rasters = [p for p in (themes/'Nirvana'/context).glob('*/*.png') if p.parent.name.isdigit()]
+                vectors = list((themes/'Nirvana'/context/'scalable').glob('*.svg'))
+                for source in rasters+vectors:
+                    if not source.is_file():
                         continue
                     name = source.stem
                     if name.endswith('-symbolic') or (name in interface_names and not (context == 'apps' and name in applications)):
@@ -137,10 +173,14 @@ def apply_interface(themes, archive=None, light_archive=None, modes=('Light', 'D
             index.optionxform = str
             index['Icon Theme'] = {'Name': 'Nirvana-'+mode, 'Comment': 'Nirvana artwork with Sevi interface icons',
                                    'Inherits': INTERFACE+',hicolor', 'FollowsColorScheme': 'true',
-                                   'Directories': ','.join(sorted(directories))}
+                                   'Directories': ','.join(sorted(directories, key=directory_order))}
             for directory in sorted(directories):
                 context, size = directory.split('/')
-                index[directory] = {'Size': size, 'Type': 'Fixed', 'Context': CONTEXTS[context]}
+                if size == 'scalable':
+                    index[directory] = {'Size': '16', 'MinSize': '12', 'MaxSize': '512', 'Type': 'Scalable',
+                                        'Context': CONTEXTS[context]}
+                else:
+                    index[directory] = {'Size': size, 'Type': 'Fixed', 'Context': CONTEXTS[context]}
             write_index(variant/'index.theme', index)
             if mode == 'Light':
                 apply_light_overlay(variant, light_archive)

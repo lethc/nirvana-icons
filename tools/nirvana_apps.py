@@ -5,6 +5,7 @@ from pathlib import Path
 
 # Explicit matches only: never replace an unrelated app with a generic icon.
 APP_ALIASES = {
+    'vscode': 'com.visualstudio.code',
     'ticktick': 'uos-com.tick-tick',
     'TickTick': 'uos-com.tick-tick',
     'brave-origin': 'com.apps.brave',
@@ -35,8 +36,11 @@ def apply_app_aliases(themes):
     native = themes/'Nirvana'
     count = 0
     for alias, artwork in APP_ALIASES.items():
-        for source in sorted((native/'apps').glob('*/'+artwork+'.png')):
-            if not source.parent.name.isdigit() or not source.is_file():
+        # Fixed-size PNG artwork and scalable SVG artwork alias the same way.
+        sources = [p for p in sorted((native/'apps').glob('*/'+artwork+'.png')) if p.parent.name.isdigit()]
+        sources += sorted((native/'apps/scalable').glob(artwork+'.svg'))
+        for source in sources:
+            if not source.is_file():
                 continue
             if not source.resolve().is_relative_to(native):
                 raise ValueError('External application artwork: '+str(source))
@@ -44,7 +48,7 @@ def apply_app_aliases(themes):
                 theme = themes/name
                 if not (theme/'index.theme').is_file():
                     continue
-                destination = theme/'apps'/source.parent.name/(alias+'.png')
+                destination = theme/'apps'/source.parent.name/(alias+source.suffix)
                 destination.parent.mkdir(parents=True, exist_ok=True)
                 target = os.path.relpath(source, destination.parent)
                 if not destination.is_symlink() or os.readlink(destination) != target:

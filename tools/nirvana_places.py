@@ -66,13 +66,18 @@ def apply_places(themes, modes=('Light', 'Dark')):
         # monochrome small sizes and retain the original colored large sizes.
         small = {'user-trash': 'user-trash-symbolic', 'user-trash-full': 'user-trash-symbolic'}
         artwork = {}
-        for path in (themes/'Nirvana').glob('*/*/*.png'):
-            if path.parent.name.isdigit():
-                artwork.setdefault(path.stem, []).append(path)
-                if path.stem.startswith(('drive-harddisk', 'drive-removable-media')):
-                    small[path.stem] = 'drive-harddisk-symbolic'
-                elif path.stem == 'computer':
-                    small[path.stem] = 'computer-symbolic'
+        # Colored artwork is either fixed-size PNG or one scalable SVG; the
+        # scalable kind is already linked into the variants, only PNG needs links.
+        found = [p for p in (themes/'Nirvana').glob('*/*/*.png') if p.parent.name.isdigit()]
+        found += (themes/'Nirvana').glob('*/scalable/*.svg')
+        for path in found:
+            artwork.setdefault(path.stem, [])
+            if path.suffix == '.png':
+                artwork[path.stem].append(path)
+            if path.stem.startswith(('drive-harddisk', 'drive-removable-media')):
+                small[path.stem] = 'drive-harddisk-symbolic'
+            elif path.stem == 'computer':
+                small[path.stem] = 'computer-symbolic'
         added = set()
         for name, symbol in small.items():
             if symbol not in glyphs or name not in artwork:
@@ -110,6 +115,8 @@ def apply_places(themes, modes=('Light', 'Dark')):
             if 'places/scalable' not in directories:
                 directories.append('places/scalable')
             directories.extend(sorted(added-set(directories)))
+            # Exact fixed sizes before scalable ones: the first listed wins a tie.
+            directories.sort(key=lambda directory: directory.endswith('/scalable'))
             index['Icon Theme']['Directories'] = ','.join(directories)
             index['places/scalable'] = {'Size': '16', 'Type': 'Scalable', 'MinSize': '12',
                                         'MaxSize': '512', 'Context': 'Places'}

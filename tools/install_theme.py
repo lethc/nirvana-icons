@@ -16,11 +16,11 @@ FILE_MANAGER_ALIASES = ('org.kde.dolphin', 'dolphin', 'file-manager', 'org.gnome
 
 def configure_file_manager(theme):
     """Use the original Deepin file-manager artwork for desktop app IDs."""
-    for target in (theme/'apps').glob('*/dde-file-manager.png'):
+    for target in [*(theme/'apps').glob('*/dde-file-manager.png'), *(theme/'apps').glob('*/dde-file-manager.svg')]:
         if not target.is_file():
             continue
         for name in FILE_MANAGER_ALIASES:
-            alias = target.with_name(name+'.png')
+            alias = target.with_name(name+target.suffix)
             alias.unlink(missing_ok=True)
             alias.symlink_to(target.name)
 
@@ -36,7 +36,7 @@ def install(archive, destination, checksum=None):
         stage = Path(temporary)
         with tarfile.open(archive) as package:
             package.extractall(stage/'input', filter='data')
-        built = stage/'input'
+        built = sources = stage/'input'
         if not (built/'Nirvana/index.theme').is_file():
             try:
                 import PIL  # noqa: F401
@@ -48,7 +48,10 @@ def install(archive, destination, checksum=None):
         configure_file_manager(built/'Nirvana')
         sys.path.insert(0, str(Path(__file__).resolve().parent))
         from nirvana_interface import apply_interface
-        apply_interface(built)
+        # The SeviDDE interface sources travel inside the archive, so the
+        # installer works from any location and not only from a checkout.
+        sevi = [sources/'interface-icons'/('sevidde-'+mode+'.tar.xz') for mode in ('dark', 'light')]
+        apply_interface(built, *(path if path.is_file() else None for path in sevi))
         for theme in THEMES:
             root = built/theme
             if not (root/'index.theme').is_file():
