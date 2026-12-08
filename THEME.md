@@ -42,16 +42,49 @@ El destino de construcción debe ser nuevo. El informe `build-report.json`
 registra nombres, tamaños y enlaces verificados. Se incluyen los avisos de
 `licenses/`: son assets de distintos paquetes con sus propias licencias.
 
-## Instalar sin permisos de administrador
+## Instalar con `install.sh`
+
+```bash
+./install.sh                 # los cinco temas en ~/.local/share/icons
+./install.sh -t dark         # solo el oscuro (con Nirvana, Fallback e Interface)
+./install.sh -d /usr/share/icons   # para todo el sistema (con sudo)
+./install.sh -r              # desinstalar
+```
+
+Opciones: `-d DIR` destino, `-t light|dark|all` variante, `-r` desinstalar,
+`-a FICHERO` instala un tar de release concreto (se comprueba `FICHERO.sha256`
+si existe), `-u URL` carpeta desde la que descargar el release (variable
+`NIRVANA_ICONS_URL`), `-h` ayuda.
+
+Dentro de un checkout construye los temas con Python (solo biblioteca estándar).
+Si el script está solo, descarga `nirvana-icons.tar.xz` y su `.sha256` de las
+releases de GitHub y necesita únicamente bash, tar y curl o wget. En ambos casos
+instala el mismo tar: rechaza rutas absolutas o con `..`, enlaces simbólicos
+rotos o que salgan del tema, ficheros especiales y entradas ajenas a los cinco
+temas; prepara todo junto al destino y lo mueve con rollback si falla.
+Solo reemplaza o borra temas que lleven la marca `.nirvana-package`; una carpeta
+`Nirvana*` ajena detiene el script. El `.sha256` publicado junto al tar detecta
+descargas corruptas, no protege frente a quien controle la release.
+
+No selecciona el tema automáticamente; el gestor del escritorio lo elige por
+modo claro/oscuro.
+
+### Publicar un release
+
+```bash
+make release        # dist/nirvana-icons.tar.xz y dist/nirvana-icons.tar.xz.sha256 (~50 MB)
+gh release create v1.0 dist/nirvana-icons.tar.xz dist/nirvana-icons.tar.xz.sha256
+```
+
+`install.sh` descarga siempre `releases/latest`. Antes de publicarlo revisa las
+licencias del artwork de Deepin en `licenses/`.
+
+### Sin el script
 
 ```bash
 python3 tools/install_theme.py --source .   # o --archive FICHERO.tar.xz
+python3 tools/install_theme.py --source . --pack FICHERO.tar.xz   # solo crear el tar
 ```
-
-Se instala en `$XDG_DATA_HOME/icons`, normalmente `~/.local/share/icons`.
-La herramienta conserva los demás temas, verifica los enlaces y no reemplaza
-un directorio Nirvana que no haya instalado ella misma. No selecciona el tema
-automáticamente; el gestor del escritorio lo selecciona por modo claro/oscuro.
 
 El tar contiene directamente los cinco directorios XDG y puede descomprimirse
 en el directorio de iconos de otro equipo Linux. También se proporciona un
@@ -77,7 +110,7 @@ Si cambias uno de esos archivos, regenera el resto con
 ## Instalar desde un checkout
 
 ```bash
-python3 tools/install_theme.py --source .
+python3 tools/install_theme.py --source .   # lo mismo que ./install.sh sin opciones
 ```
 
 Construye los cinco temas desde este repositorio y los instala en
@@ -127,7 +160,3 @@ Brave Origin, dconf, FontForge, Evince, Inkscape, Steam, DBeaver, Kdenlive y WPS
 Se usan enlaces relativos al artwork original y se conservan todos sus tamaños.
 Los instaladores actualizados aplican estas equivalencias también a los tar
 binarios anteriores; no necesitan modificar los archivos `.desktop`.
-
-`png/` contiene las exportaciones solicitadas de UOS ID, TickTick, Unknown,
-UM y Ulauncher: PNG RGBA de 768 × 768 con los mismos píxeles decodificados
-que los WebP originales. El constructor utiliza los SVG de `icons/` para generar los tamaños del tema.

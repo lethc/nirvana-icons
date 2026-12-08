@@ -36,6 +36,7 @@ Los recursos originales pertenecen a Deepin/UnionTech y a sus respectivos autore
 
 El [tema Nirvana claro/oscuro](THEME.md) combina los SVG de `icons/` y
 los recursos de interfaz en un paquete XDG compatible con GTK, Qt y Quickshell.
-Incluye constructor, instalador de usuario y PKGBUILD. Los resultados locales
+Se instala con `./install.sh` (opciones `-t light|dark|all`, `-d`, `-r`) y
+`make release` crea el tar prebuilt que ese script descarga. Incluye también PKGBUILD. Los resultados locales
 se guardan en `dist/`.
 Las comprobaciones están en [VALIDATION.md](VALIDATION.md).
