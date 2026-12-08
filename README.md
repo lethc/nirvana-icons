@@ -2,6 +2,111 @@
 
 Iconos de Deepin/Nirvana como SVG (y PNG donde todavía no hay vector), junto con los recursos Bloom y de interfaz.
 
+## Instalación
+
+Instala cinco temas XDG para GTK, Qt/KDE y Quickshell: `Nirvana`, `Nirvana-Fallback`,
+`Nirvana-Interface`, `Nirvana-Light` y `Nirvana-Dark`. Los dos últimos son los que se
+eligen en el escritorio; los otros tres son la base de la que heredan.
+
+### Requisitos
+
+- Desde un clon del repositorio: `bash`, `tar` y Python 3.12 o posterior (solo la
+  biblioteca estándar; no hacen falta Pillow ni librsvg).
+- Con el script suelto (descarga el release ya construido): `bash`, `tar` y `curl` o `wget`.
+- Opcional: `gtk-update-icon-cache`, que el script usa si está disponible.
+
+### Instalar
+
+```bash
+git clone https://github.com/lethc/nirvana-icons.git
+cd nirvana-icons
+./install.sh
+```
+
+Sin opciones instala los cinco temas para tu usuario en `~/.local/share/icons`
+(o `$XDG_DATA_HOME/icons`), sin permisos de administrador. Construir desde el
+clon tarda alrededor de un minuto.
+
+| Opción | Efecto |
+|---|---|
+| `-t light`, `-t dark`, `-t all` | Variante a instalar (por defecto `all`). `light` y `dark` instalan también `Nirvana`, `Nirvana-Fallback` y `Nirvana-Interface`, porque dependen de ellos. |
+| `-d DIR` | Directorio de iconos de destino. |
+| `-r` | Desinstalar (admite `-t` y `-d`). |
+| `-a FICHERO` | Instalar un tar de release concreto en lugar de construir o descargar; si existe `FICHERO.sha256`, se verifica. |
+| `-u URL` | Carpeta de la que descargar `nirvana-icons.tar.xz` (también la variable `NIRVANA_ICONS_URL`). |
+| `-h` | Ayuda. |
+
+Ejemplos:
+
+```bash
+./install.sh -t dark                      # solo el oscuro
+./install.sh -t light -d ~/.icons         # solo el claro, en otro directorio
+sudo ./install.sh -d /usr/share/icons     # para todos los usuarios
+```
+
+Si copias solo `install.sh` fuera del clon, descarga el release más reciente de
+GitHub (`nirvana-icons.tar.xz` y su `.sha256`) y lo instala igual; en ese caso solo
+necesita `bash`, `tar` y `curl` o `wget`. Esa vía requiere que exista un release
+publicado.
+
+El script no cambia el tema activo. Elígelo tú:
+
+```bash
+gsettings set org.gnome.desktop.interface icon-theme 'Nirvana-Light'   # GNOME, GTK
+plasma-apply-icontheme Nirvana-Dark                                    # KDE Plasma
+```
+
+o desde los ajustes de iconos de tu escritorio. Si usas la configuración de
+Hyprland/Quickshell de este mismo autor, el modo claro/oscuro los alterna solo.
+
+### Actualizar
+
+Vuelve a ejecutar `./install.sh` (tras `git pull`): reemplaza los temas ya
+instalados por el script y deja el resto como estaba. Si algo falla a mitad,
+restaura los anteriores.
+
+### Desinstalar
+
+```bash
+./install.sh -r                       # los cinco temas
+./install.sh -r -t dark               # solo Nirvana-Dark
+./install.sh -r -d /usr/share/icons   # si los instalaste con -d (con sudo en rutas del sistema)
+```
+
+Con `-t light` o `-t dark` solo se borra `Nirvana-Light` o `Nirvana-Dark`; los temas
+base permanecen porque la otra variante puede necesitarlos. Usa `-r` sin `-t` para
+quitar todo.
+
+### Qué comprueba el script
+
+- Solo reemplaza o borra carpetas que él mismo instaló (llevan un fichero
+  `.nirvana-package`). Si ya existe una carpeta `Nirvana*` ajena, se detiene sin tocarla.
+- Rechaza archivos con rutas absolutas o con `..`, enlaces simbólicos rotos o que salgan
+  del tema, hard links, ficheros especiales y entradas que no sean los cinco temas.
+- Verifica el `.sha256` del tar cuando existe (detecta descargas corruptas; no protege
+  frente a quien controle el release).
+- Prepara todo junto al destino y mueve los temas con retroceso si algo falla.
+
+### Problemas frecuentes
+
+- **No cambian los iconos tras instalar**: selecciona el tema en los ajustes y reinicia la
+  aplicación o la sesión; algunas aplicaciones guardan los iconos en caché.
+- **`... was not installed by this script`**: ya hay una carpeta con ese nombre que no es de
+  este script. Renómbrala o bórrala tú si quieres sustituirla.
+- **`python3 is needed`/versión antigua de Python**: instala Python 3.12+ o usa un release
+  con `-a FICHERO`, que no necesita Python.
+
+### Para mantenedores
+
+```bash
+make test       # pruebas
+make release    # dist/nirvana-icons.tar.xz y .sha256, lo que descarga install.sh
+```
+
+Más detalles de construcción, `raster/` y PKGBUILD en [THEME.md](THEME.md).
+
+## Contenido del repositorio
+
 | Directorio | Contenido |
 |---|---|
 | `icons/` | Arte de Nirvana: `*_image.svg` (vectores y alias relativos). Guarda aquí los iconos nuevos. |
@@ -26,7 +131,7 @@ Recursos obtenidos de `deepin-desktop-community-25.2.0-amd64.iso`, imágenes `li
 
 Los iconos de Deepin venían en contenedores DCI, un formato que solo entiende Deepin. Se extrajeron una vez a imágenes sueltas; este repositorio ya no guarda esa extracción ni el extractor. Los nombres que ya tienen SVG usan ese vector sin cambios; los que no, tienen sus PNG ya hechos en `raster/` (el de 512 px es el original; `tools/make_raster.py` regenera los demás tamaños). Los datos no se convierten a SVG de forma automática. Los informes de `reports/` documentan las rutas, sumas SHA-256 y recuperaciones de la extracción original. La última versión que incluía `dci-extracted/` y `tools/extract_dci.py` es el commit `d204d9f9`.
 
-Para instalar el tema, véase `THEME.md`. La adaptación automática de color y las animaciones DCI de DTK no existen en este tema XDG estático.
+La adaptación automática de color y las animaciones DCI de DTK no existen en este tema XDG estático.
 
 ## Autoría y licencias
 
@@ -34,9 +139,5 @@ Los recursos originales pertenecen a Deepin/UnionTech y a sus respectivos autore
 
 ## Tema instalable
 
-El [tema Nirvana claro/oscuro](THEME.md) combina los SVG de `icons/` y
-los recursos de interfaz en un paquete XDG compatible con GTK, Qt y Quickshell.
-Se instala con `./install.sh` (opciones `-t light|dark|all`, `-d`, `-r`) y
-`make release` crea el tar prebuilt que ese script descarga. Incluye también PKGBUILD. Los resultados locales
-se guardan en `dist/`.
+Detalles del tema claro/oscuro, el constructor y el PKGBUILD en [THEME.md](THEME.md).
 Las comprobaciones están en [VALIDATION.md](VALIDATION.md).
