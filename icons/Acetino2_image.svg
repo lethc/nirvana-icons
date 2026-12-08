@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Acetino2</title>
+  <defs>
+    <linearGradient id="rim" x1="0" y1="80" x2="0" y2="688" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f1f6fd"/><stop offset="0.34" stop-color="#dae5f2"/><stop offset="0.75" stop-color="#b8c7d8"/><stop offset="1" stop-color="#a3b4c6"/></linearGradient>
+    <linearGradient id="face" x1="0" y1="88" x2="0" y2="680" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ebf2fd"/><stop offset="0.42" stop-color="#e9f2ff"/><stop offset="0.83" stop-color="#e3eeff"/><stop offset="0.94" stop-color="#d6e5f9"/><stop offset="1" stop-color="#c3d7ec"/></linearGradient>
+    <linearGradient id="edges" x1="88" y1="0" x2="680" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#a4bddb" stop-opacity="0.25"/><stop offset="0.065" stop-color="#a4bddb" stop-opacity="0"/><stop offset="0.935" stop-color="#a4bddb" stop-opacity="0"/><stop offset="1" stop-color="#a4bddb" stop-opacity="0.25"/></linearGradient>
+    <linearGradient id="disc" x1="0" y1="160" x2="0" y2="608" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0097fc"/><stop offset="0.22" stop-color="#3598e8"/><stop offset="0.5" stop-color="#7794cf"/><stop offset="0.74" stop-color="#bb8eb3"/><stop offset="1" stop-color="#b46c9e"/></linearGradient>
+    <radialGradient id="disc-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(385 541) scale(213 118)"><stop offset="0" stop-color="#ff94a1" stop-opacity="0.64"/><stop offset="0.58" stop-color="#ff94a1" stop-opacity="0.36"/><stop offset="1" stop-color="#ff94a1" stop-opacity="0"/></radialGradient>
+    <linearGradient id="hub" x1="0" y1="336" x2="0" y2="432" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#418dcf"/><stop offset="0.54" stop-color="#7b88b9"/><stop offset="1" stop-color="#bc86a4"/></linearGradient>
+    <radialGradient id="disc-edge" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(384 359) scale(239 243)"><stop offset="0" stop-color="#293bae" stop-opacity="0"/><stop offset="0.78" stop-color="#293bae" stop-opacity="0"/><stop offset="1" stop-color="#293bae" stop-opacity="0.22"/></radialGradient>
+    <linearGradient id="badge" x1="0" y1="416" x2="0" y2="704" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#eb17f9"/><stop offset="0.55" stop-color="#b512fc"/><stop offset="0.79" stop-color="#8b0ceb"/><stop offset="1" stop-color="#6706dc"/></linearGradient>
+    <radialGradient id="badge-edge" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(577 500) scale(161 210)"><stop offset="0" stop-color="#3c006d" stop-opacity="0"/><stop offset="0.7" stop-color="#3c006d" stop-opacity="0"/><stop offset="1" stop-color="#3c006d" stop-opacity="0.22"/></radialGradient>
+  </defs>
+  <path fill="url(#rim)" d="M188 80H580C650 80 688 118 688 188V580C688 650 650 688 580 688H188C118 688 80 650 80 580V188C80 118 118 80 188 80Z"/>
+  <path fill="url(#face)" d="M188 88H580C645 88 680 123 680 188V580C680 645 645 680 580 680H188C123 680 88 645 88 580V188C88 123 123 88 188 88Z"/>
+  <path fill="url(#edges)" d="M188 88H580C645 88 680 123 680 188V580C680 645 645 680 580 680H188C123 680 88 645 88 580V188C88 123 123 88 188 88Z"/>
+  <path fill="url(#disc)" d="M608 384A224 224 0 1 0 160 384A224 224 0 1 0 608 384Z M480 384A96 96 0 1 0 288 384A96 96 0 1 0 480 384Z" fill-rule="evenodd"/>
+  <path fill="url(#disc-edge)" d="M608 384A224 224 0 1 0 160 384A224 224 0 1 0 608 384Z M480 384A96 96 0 1 0 288 384A96 96 0 1 0 480 384Z" fill-rule="evenodd"/>
+  <path fill="url(#disc-light)" d="M608 384A224 224 0 1 0 160 384A224 224 0 1 0 608 384Z M480 384A96 96 0 1 0 288 384A96 96 0 1 0 480 384Z" fill-rule="evenodd"/>
+  <circle cx="384" cy="384" r="48" fill="url(#hub)"/>
+  <circle cx="576" cy="560" r="144" fill="url(#badge)"/>
+  <circle cx="576" cy="560" r="144" fill="url(#badge-edge)"/>
+  <path fill="#fff" d="M654 550.5A78 78 0 1 1 576 482V458L624 494L576 530V506A54 54 0 1 0 630 554Z"/>
+</svg>

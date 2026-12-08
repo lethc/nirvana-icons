@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title">
+  <title id="title">Icono de archivo DWG</title>
+  <defs>
+    <mask id="shadow-silhouette" x="108" y="42" width="552" height="498" maskUnits="userSpaceOnUse">
+      <path d="M174 42H486L660 216V540H108V108C108 68 134 42 174 42Z" fill="white"/>
+    </mask>
+    <linearGradient id="paper-edge" x1="0" y1="42" x2="0" y2="540" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fdfdff"/><stop offset="0.14" stop-color="#e9eef8"/><stop offset="0.56" stop-color="#d9e0eb"/><stop offset="1" stop-color="#c4cddc"/></linearGradient>
+    <linearGradient id="paper" x1="0" y1="54" x2="0" y2="540" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff"/><stop offset="0.34" stop-color="#fbfdff"/><stop offset="0.65" stop-color="#f6fafe"/><stop offset="1" stop-color="#f1f7ff"/></linearGradient>
+    <linearGradient id="band-edge" x1="0" y1="540" x2="0" y2="726" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#119cc7"/><stop offset="0.66" stop-color="#075da3"/><stop offset="0.86" stop-color="#075da3"/><stop offset="1" stop-color="#075da3"/></linearGradient>
+    <linearGradient id="band" x1="0" y1="540" x2="0" y2="714" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#00c4fb"/><stop offset="0.38" stop-color="#00aff6"/><stop offset="1" stop-color="#0087e3"/></linearGradient>
+    <filter id="paper-edge-softness" x="100" y="34" width="568" height="700" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="3.5"/>
+    </filter>
+    <mask id="paper-face" x="108" y="42" width="552" height="498" maskUnits="userSpaceOnUse">
+      <path d="M174 54H486L648 216V660C648 695 629 714 594 714H174C139 714 120 695 120 660V108C120 74 140 54 174 54Z" fill="white" filter="url(#paper-edge-softness)"/>
+    </mask>
+    <linearGradient id="fold-bevel" x1="486" y1="42" x2="479" y2="49" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e7edf7" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#e7edf7" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="fold-shadow" x="440" y="16" width="260" height="260" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="11"/>
+    </filter>
+    <linearGradient id="symbol" x1="0" y1="66" x2="0" y2="516" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#00c3f4"/><stop offset="0.29" stop-color="#00aff4"/><stop offset="0.47" stop-color="#00a3ed"/><stop offset="0.69" stop-color="#0098e9"/><stop offset="0.95" stop-color="#0085df"/><stop offset="1" stop-color="#0075cc"/></linearGradient><linearGradient id="rail" x1="0" y1="270" x2="0" y2="294" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#00a7ec"/><stop offset="0.45" stop-color="#00a2ee"/><stop offset="1" stop-color="#008bd7"/></linearGradient>
+  </defs>
+  <path d="M174 42H486L660 216V540H108V108C108 68 134 42 174 42Z" fill="url(#paper-edge)"/>
+  <path d="M174 42H486L660 216V540H108V108C108 68 134 42 174 42Z" fill="url(#paper)" mask="url(#paper-face)"/>
+  <path d="M108 540H660V660C660 702 636 726 594 726H174C132 726 108 702 108 660Z" fill="url(#band-edge)"/>
+  <path d="M120 540H648V660C648 695 629 714 594 714H174C139 714 120 695 120 660Z" fill="url(#band)"/>
+  <g mask="url(#shadow-silhouette)">
+    <path d="M486 61L650 225H534A48 48 0 0 1 486 177Z" fill="#7f8491" opacity=".13" filter="url(#fold-shadow)"/>
+  </g>
+  <path d="M486 42L660 216H534A48 48 0 0 1 486 168Z" fill="#fefefe"/>
+  <path d="M486 42L660 216H534A48 48 0 0 1 486 168Z" fill="url(#fold-bevel)"/>
+  <path fill="url(#symbol)" fill-rule="evenodd" d="M288 66H312V192H390V270H636V294H390V378H312V516H288V378H204V294H132V270H204V192H288Z M228 216V354H366V216Z"/>
+  <path fill="url(#rail)" d="M132 270H204V294H132Z M390 270H636V294H390Z M288 270H312V294H288Z"/>
+  <path fill="#fff" transform="translate(240 580) translate(0.000000,120.000000) scale(0.100000,-0.100000)" d="M2385 1086 c-210 -52 -334 -228 -335 -471 0 -140 40 -250 122 -341 141 -153 406 -173 589 -43 l29 21 -2 206 -3 207 -162 3 -163 2 0 -75 0 -75 80 0 80 0 0 -95 c0 -95 0 -96 -27 -106 -134 -53 -297 26 -337 162 -22 71 -21 212 1 280 52 163 247 231 380 133 42 -32 42 -32 92 32 l44 56 -29 24 c-96 80 -234 111 -359 80z M140 620 l0 -460 163 0 c234 0 339 30 429 123 162 166 156 539 -11 690 -94 84 -180 107 -410 107 l-171 0 0 -460z m329 304 c67 -9 125 -54 157 -121 27 -54 29 -66 29 -183 0 -112 -2 -130 -24 -170 -50 -96 -107 -131 -223 -138 l-78 -5 0 311 c0 239 3 312 13 316 12 5 44 2 126 -10z M914 1038 c4 -24 20 -110 36 -193 16 -82 43 -224 60 -315 17 -91 40 -209 51 -264 10 -54 19 -100 19 -102 0 -2 51 -4 113 -4 l113 0 57 263 c31 144 62 292 69 330 14 79 21 76 37 -13 6 -36 37 -181 69 -323 l56 -258 116 3 115 3 41 225 c23 124 60 326 83 450 22 124 41 228 41 233 0 4 -38 7 -84 7 -84 0 -84 0 -90 -27 -10 -51 -74 -456 -91 -578 -9 -66 -19 -122 -21 -124 -6 -6 -12 18 -44 174 -16 83 -39 188 -50 235 -11 47 -30 126 -41 175 -12 50 -24 103 -27 118 l-4 28 -81 -3 -81 -3 -27 -110 c-46 -191 -88 -376 -110 -490 -12 -60 -25 -113 -28 -117 -4 -5 -15 47 -24 115 -19 129 -83 533 -93 580 l-6 27 -90 0 -91 0 7 -42z"/>
+</svg>

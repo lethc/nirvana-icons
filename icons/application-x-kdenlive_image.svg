@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title desc">
+  <title id="title">Icono de archivo de Kdenlive</title>
+  <desc id="desc">Hoja blanco azulado con esquina superior derecha plegada y emblema geométrico de Kdenlive en azul grisáceo.</desc>
+
+  <defs>
+    <!-- Transición luminosa continua desde el papel blanco hasta el canto sombreado. -->
+    <linearGradient id="paper-edge" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fffefe"/>
+      <stop offset="0.10" stop-color="#e7eaf3"/>
+      <stop offset="0.31" stop-color="#d8dfe9"/>
+      <stop offset="0.53" stop-color="#cbd2e1"/>
+      <stop offset="0.88" stop-color="#bbc1d1"/>
+      <stop offset="1" stop-color="#9cabc9"/>
+    </linearGradient>
+    <linearGradient id="paper-face" x1="0" y1="42" x2="0" y2="715" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fffdfd"/>
+      <stop offset="0.29" stop-color="#fafcff"/>
+      <stop offset="0.58" stop-color="#f5f9ff"/>
+      <stop offset="0.87" stop-color="#edf6ff"/>
+      <stop offset="0.93" stop-color="#edf6ff"/>
+      <stop offset="0.965" stop-color="#e5f0ff"/>
+      <stop offset="1" stop-color="#d0dff9"/>
+    </linearGradient>
+    <linearGradient id="face-side-shade" x1="120" y1="0" x2="648" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b6c4e0" stop-opacity="0.15"/>
+      <stop offset="0.025" stop-color="#c4d0e9" stop-opacity="0.10"/>
+      <stop offset="0.075" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.91" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.979" stop-color="#c8d1e3" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#a2aec7" stop-opacity="0.10"/>
+    </linearGradient>
+    <linearGradient id="fold-white" x1="510" y1="102" x2="618" y2="223" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fffefe"/>
+      <stop offset="0.63" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#f9fafc"/>
+    </linearGradient>
+    <linearGradient id="symbol-blue" x1="0" y1="276" x2="0" y2="492" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8e9bb4"/>
+      <stop offset="0.44" stop-color="#7a8daa"/>
+      <stop offset="1" stop-color="#627998"/>
+    </linearGradient>
+    <linearGradient id="symbol-cutouts" x1="0" y1="325" x2="0" y2="456" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f8fbff"/>
+      <stop offset="1" stop-color="#f2f8ff"/>
+    </linearGradient>
+
+    <!-- La sombra se difumina bajo la hoja plegada, sin producir un segundo borde. -->
+    <filter id="fold-soft-shadow" x="-0.25" y="-0.7" width="1.6" height="2.5" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="11"/>
+    </filter>
+    <clipPath id="paper-clip">
+      <path d="M 169,42 H 486 L 660,216 V 662 C 660,700 635,726 596,726 H 172 C 132,726 108,700 108,662 V 104 C 108,69 133,42 169,42 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Fondo transparente; canto lateral e inferior de la hoja. -->
+  <path fill="url(#paper-edge)"
+        d="M 169,42 H 486 L 660,216 V 662 C 660,700 635,726 596,726 H 172 C 132,726 108,700 108,662 V 104 C 108,69 133,42 169,42 Z"/>
+
+  <!-- Cara frontal, con el contorno superior compartido con la silueta. -->
+  <path id="face" fill="url(#paper-face)"
+        d="M 169,42 H 486 L 660,216 H 648 V 657 C 648,691 626,714 592,714 H 176 C 142,714 120,691 120,657 V 104 C 120,69 140,42 169,42 Z"/>
+  <path fill="url(#face-side-shade)"
+        d="M 169,42 H 486 L 660,216 H 648 V 657 C 648,691 626,714 592,714 H 176 C 142,714 120,691 120,657 V 104 C 120,69 140,42 169,42 Z"/>
+
+  <!-- Una única sombra blanda justifica la elevación del pliegue. -->
+  <g clip-path="url(#paper-clip)">
+    <path fill="#8d98ae" opacity="0.17" filter="url(#fold-soft-shadow)"
+          d="M 480,148 C 480,196 498,221 535,225 H 658 L 658,243 H 530 C 495,241 474,220 480,148 Z"/>
+  </g>
+
+  <!-- Pliegue de papel: vertical recta, curva inferior única y canto diagonal. -->
+  <path fill="url(#fold-white)"
+        d="M 486,42 L 660,216 H 537 C 506,216 486,196 486,166 Z"/>
+
+  <!-- Símbolo: dos cuerpos, núcleo central y seis aberturas rectangulares. -->
+  <g fill="url(#symbol-blue)">
+    <path d="M 270,288 H 349 L 366,318 V 492 H 270 C 262,492 258,488 258,480 V 300 C 258,292 262,288 270,288 Z"/>
+    <path d="M 438,288 H 504 C 512,288 516,293 516,300 V 480 C 516,488 512,492 504,492 H 420 V 318 Z"/>
+    <path d="M 363,276 H 423 L 402,315 V 492 H 384 V 315 Z"/>
+  </g>
+
+  <g fill="url(#symbol-cutouts)">
+    <path d="M 330,324 H 348 V 336 H 330 Z"/>
+    <path d="M 312,348 H 348 V 360 H 312 Z"/>
+    <path d="M 288,372 H 348 V 384 H 288 Z"/>
+    <path d="M 276,396 H 348 V 408 H 276 Z"/>
+    <path d="M 288,420 H 348 V 432 H 288 Z"/>
+    <path d="M 312,444 H 348 V 456 H 312 Z"/>
+    <path d="M 448,349.5 L 501,390.8 C 505.2,393.9 505.2,398.1 501,401.2 L 448,442.5 C 443.8,445.7 438,442.6 438,437 V 355 C 438,349.4 443.8,346.3 448,349.5 Z"/>
+  </g>
+</svg>

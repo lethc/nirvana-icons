@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title desc">
+  <title id="title">Icono de archivo ejecutable</title>
+  <desc id="desc">Hoja plegada con dos engranajes morados de tamaños y orientaciones diferentes.</desc>
+  <defs>
+    <linearGradient id="paper-edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffefe"/>
+      <stop offset="0.10" stop-color="#e7eaf3"/>
+      <stop offset="0.31" stop-color="#d8dfe9"/>
+      <stop offset="0.53" stop-color="#cbd2e1"/>
+      <stop offset="0.88" stop-color="#bbc1d1"/>
+      <stop offset="1" stop-color="#9cabc9"/>
+    </linearGradient>
+    <linearGradient id="paper-face" x1="0" y1="42" x2="0" y2="715" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fffdfd"/>
+      <stop offset="0.29" stop-color="#fafcff"/>
+      <stop offset="0.58" stop-color="#f5f9ff"/>
+      <stop offset="0.87" stop-color="#edf6ff"/>
+      <stop offset="0.93" stop-color="#edf6ff"/>
+      <stop offset="0.965" stop-color="#e5f0ff"/>
+      <stop offset="1" stop-color="#d0dff9"/>
+    </linearGradient>
+    <linearGradient id="face-side-shade" x1="120" y1="0" x2="648" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b6c4e0" stop-opacity="0.15"/>
+      <stop offset="0.025" stop-color="#c4d0e9" stop-opacity="0.10"/>
+      <stop offset="0.075" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.91" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.979" stop-color="#c8d1e3" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#a2aec7" stop-opacity="0.10"/>
+    </linearGradient>
+    <linearGradient id="fold-white" x1="510" y1="102" x2="618" y2="223" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fffefe"/>
+      <stop offset="0.63" stop-color="#fff"/>
+      <stop offset="1" stop-color="#f9fafc"/>
+    </linearGradient>
+    <linearGradient id="big-gear-purple" x1="0" y1="266" x2="0" y2="490" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a260ff"/>
+      <stop offset="0.51" stop-color="#974fff"/>
+      <stop offset="1" stop-color="#8a3ef2"/>
+    </linearGradient>
+    <linearGradient id="small-gear-purple" x1="0" y1="434" x2="0" y2="578" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9b49ff"/>
+      <stop offset="0.52" stop-color="#8937f6"/>
+      <stop offset="1" stop-color="#7429e9"/>
+    </linearGradient>
+    <filter id="fold-soft-shadow" x="-0.25" y="-0.7" width="1.6" height="2.5" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="11"/>
+    </filter>
+    <clipPath id="page-clip">
+      <path d="M169 42 H486 L660 216 V662 C660 700 635 726 596 726 H172 C132 726 108 700 108 662 V104 C108 69 133 42 169 42 Z"/>
+    </clipPath>
+  </defs>
+
+  <path fill="url(#paper-edge)" d="M169 42 H486 L660 216 V662 C660 700 635 726 596 726 H172 C132 726 108 700 108 662 V104 C108 69 133 42 169 42 Z"/>
+  <path fill="url(#paper-face)" d="M169 42 H486 L660 216 H648 V657 C648 691 626 714 592 714 H176 C142 714 120 691 120 657 V104 C120 69 140 42 169 42 Z"/>
+  <path fill="url(#face-side-shade)" d="M169 42 H486 L660 216 H648 V657 C648 691 626 714 592 714 H176 C142 714 120 691 120 657 V104 C120 69 140 42 169 42 Z"/>
+  <g clip-path="url(#page-clip)">
+    <path fill="#8d98ae" opacity="0.17" filter="url(#fold-soft-shadow)" d="M480 148 C480 196 498 221 535 225 H658 V243 H530 C495 241 474 220 480 148 Z"/>
+  </g>
+  <path fill="url(#fold-white)" d="M486 42 L660 216 H537 C506 216 486 196 486 166 Z"/>
+
+  <!-- Dos engranajes separados con dientes y cavidades de curvas continuas. -->
+  <path fill="url(#big-gear-purple)" fill-rule="evenodd" d="M302.36 266.92 Q328 300 353.64 266.92 Q373.16 268.98 388.41 281.32 Q383.15 322.85 424.68 317.59 Q437.02 332.84 439.08 352.36 Q406 378 439.08 403.64 Q437.02 423.16 424.68 438.41 Q383.15 433.15 388.41 474.68 Q373.16 487.02 353.64 489.08 Q328 456 302.36 489.08 Q282.84 487.02 267.59 474.68 Q272.85 433.15 231.32 438.41 Q218.98 423.16 216.92 403.64 Q250 378 216.92 352.36 Q218.98 332.84 231.32 317.59 Q272.85 322.85 267.59 281.32 Q282.84 268.98 302.36 266.92 Z M384.00 378 A56 56 0 1 0 272.00 378 A56 56 0 1 0 384.00 378 Z"/>
+  <path fill="url(#small-gear-purple)" fill-rule="evenodd" d="M472.73 433.23 Q482.04 458.31 504.05 443.1 Q516.49 447.01 522.51 458.59 Q511.35 482.91 537.67 487.72 Q543.71 499.29 539.77 511.73 Q514.69 521.04 529.9 543.05 Q525.99 555.49 514.41 561.51 Q490.09 550.35 485.28 576.67 Q473.71 582.71 461.27 578.77 Q451.96 553.69 429.95 568.9 Q417.51 564.99 411.49 553.41 Q422.65 529.09 396.33 524.28 Q390.29 512.71 394.23 500.27 Q419.31 490.96 404.1 468.95 Q408.01 456.51 419.59 450.49 Q443.91 461.65 448.72 435.33 Q460.29 429.29 472.73 433.23 Z M502.00 506 A35 35 0 1 0 432.00 506 A35 35 0 1 0 502.00 506 Z"/>
+</svg>

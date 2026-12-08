@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title">
+  <title id="title">CADCraft</title>
+  <defs><linearGradient id="red" x1="0" y1="100" x2="0" y2="668" gradientUnits="userSpaceOnUse"><stop stop-color="#fb675a"/><stop offset="1" stop-color="#ae2734"/></linearGradient></defs>
+  <path d="M384 102Q398 102 406 119L652 614Q661 635 644 647Q634 655 615 655H520Q504 655 498 641L454 542H314L270 641Q264 655 248 655H153Q134 655 124 647Q107 635 116 614L362 119Q370 102 384 102Z
+  M351 448H417L384 365Z" fill="url(#red)" fill-rule="evenodd"/>
+  <path d="M135 603L369 128Q377 110 385 111L357 193L166 603Z" fill="#ffc5aa" opacity=".32"/>
+</svg>

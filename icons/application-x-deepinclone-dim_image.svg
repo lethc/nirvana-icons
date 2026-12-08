@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title">
+  <title id="title">Icono de archivo DIM</title>
+  <defs>
+    <mask id="shadow-silhouette" x="108" y="42" width="552" height="498" maskUnits="userSpaceOnUse">
+      <path d="M174 42H486L660 216V540H108V108C108 68 134 42 174 42Z" fill="white"/>
+    </mask>
+    <linearGradient id="paper-edge" x1="0" y1="42" x2="0" y2="540" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fdfdff"/><stop offset="0.14" stop-color="#e9eef8"/><stop offset="0.56" stop-color="#d9e0eb"/><stop offset="1" stop-color="#c4cddc"/></linearGradient>
+    <linearGradient id="paper" x1="0" y1="54" x2="0" y2="540" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ffffff"/><stop offset="0.34" stop-color="#fbfdff"/><stop offset="0.65" stop-color="#f6fafe"/><stop offset="1" stop-color="#f1f7ff"/></linearGradient>
+    <linearGradient id="band-edge" x1="0" y1="540" x2="0" y2="726" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2e5fbd"/><stop offset="0.66" stop-color="#182caa"/><stop offset="0.86" stop-color="#182caa"/><stop offset="1" stop-color="#182caa"/></linearGradient>
+    <linearGradient id="band" x1="0" y1="540" x2="0" y2="714" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2669f5"/><stop offset="0.38" stop-color="#265df9"/><stop offset="1" stop-color="#203bea"/></linearGradient>
+    <filter id="paper-edge-softness" x="100" y="34" width="568" height="700" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="3.5"/>
+    </filter>
+    <mask id="paper-face" x="108" y="42" width="552" height="498" maskUnits="userSpaceOnUse">
+      <path d="M174 54H486L648 216V660C648 695 629 714 594 714H174C139 714 120 695 120 660V108C120 74 140 54 174 54Z" fill="white" filter="url(#paper-edge-softness)"/>
+    </mask>
+    <linearGradient id="fold-bevel" x1="486" y1="42" x2="479" y2="49" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e7edf7" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#e7edf7" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="fold-shadow" x="440" y="16" width="260" height="260" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="11"/>
+    </filter>
+    <linearGradient id="symbol" x1="0" y1="210" x2="0" y2="498" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2569f4"/><stop offset="0.34" stop-color="#255cf6"/><stop offset="0.69" stop-color="#224bf5"/><stop offset="1" stop-color="#2036e5"/></linearGradient>
+  </defs>
+  <path d="M174 42H486L660 216V540H108V108C108 68 134 42 174 42Z" fill="url(#paper-edge)"/>
+  <path d="M174 42H486L660 216V540H108V108C108 68 134 42 174 42Z" fill="url(#paper)" mask="url(#paper-face)"/>
+  <path d="M108 540H660V660C660 702 636 726 594 726H174C132 726 108 702 108 660Z" fill="url(#band-edge)"/>
+  <path d="M120 540H648V660C648 695 629 714 594 714H174C139 714 120 695 120 660Z" fill="url(#band)"/>
+  <g mask="url(#shadow-silhouette)">
+    <path d="M486 61L650 225H534A48 48 0 0 1 486 177Z" fill="#7f8491" opacity=".13" filter="url(#fold-shadow)"/>
+  </g>
+  <path d="M486 42L660 216H534A48 48 0 0 1 486 168Z" fill="#fefefe"/>
+  <path d="M486 42L660 216H534A48 48 0 0 1 486 168Z" fill="url(#fold-bevel)"/>
+  <path fill="url(#symbol)" d="M318 210H444A60 60 0 0 1 504 270V438A12 12 0 0 1 492 450H474V270A30 30 0 0 0 444 240H306V222A12 12 0 0 1 318 210Z"/>
+  <rect x="264" y="258" width="192" height="240" rx="12" fill="url(#symbol)"/>
+  <path fill="none" stroke="#f8fcff" stroke-width="18" stroke-linecap="round" d="M332 344A52.5 52.5 0 1 1 318.2 405.8"/>
+  <path fill="#f8fcff" d="M306 312L366 372H306Z"/>
+  <path fill="#fff" transform="translate(240 580) translate(0.000000,120.000000) scale(0.100000,-0.100000)" d="M380 620 l0 -460 158 0 c240 0 334 25 424 112 170 166 173 540 5 695 -98 91 -177 112 -414 113 l-173 0 0 -460z m386 287 c87 -45 126 -122 132 -258 9 -217 -73 -325 -254 -337 l-74 -5 0 313 0 313 83 -5 c46 -3 97 -12 113 -21z M1240 620 l0 -460 95 0 95 0 0 460 0 460 -95 0 -95 0 0 -460z M1620 620 l0 -460 86 0 87 0 -7 293 c-3 160 -8 312 -11 337 -4 32 10 3 49 -105 29 -82 78 -215 107 -295 l54 -145 54 0 54 0 63 170 c35 94 82 225 105 293 23 67 44 120 46 118 2 -2 -1 -57 -6 -122 -6 -66 -11 -215 -11 -331 l0 -213 85 0 85 0 0 460 0 460 -103 0 -103 0 -87 -247 c-48 -137 -94 -272 -103 -301 -17 -61 -27 -60 -43 5 -10 37 -153 443 -186 526 -6 15 -21 17 -111 17 l-104 0 0 -460z"/>
+</svg>

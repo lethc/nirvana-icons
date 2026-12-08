@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Baidu Maps</title>
+  <defs>
+    <linearGradient id="park" gradientUnits="userSpaceOnUse" x1="0.00000" y1="72.00000" x2="0.00000" y2="696.00000">
+      <stop offset="0.00000" stop-color="#d2eea0" />
+      <stop offset="0.38782" stop-color="#badd77" />
+      <stop offset="0.66987" stop-color="#a6d154" />
+      <stop offset="0.87821" stop-color="#91c637" />
+      <stop offset="1.00000" stop-color="#72ad43" />
+    </linearGradient>
+    <linearGradient id="district" gradientUnits="userSpaceOnUse" x1="0.00000" y1="72.00000" x2="0.00000" y2="518.00000">
+      <stop offset="0.00000" stop-color="#eddef4" />
+      <stop offset="0.53363" stop-color="#e4c9eb" />
+      <stop offset="1.00000" stop-color="#d0afda" />
+    </linearGradient>
+    <linearGradient id="local-road" gradientUnits="userSpaceOnUse" x1="0.00000" y1="72.00000" x2="0.00000" y2="405.00000">
+      <stop offset="0.00000" stop-color="#fdfcfd" />
+      <stop offset="1.00000" stop-color="#f3eef1" />
+    </linearGradient>
+    <linearGradient id="water" gradientUnits="userSpaceOnUse" x1="0.00000" y1="72.00000" x2="0.00000" y2="365.00000">
+      <stop offset="0.00000" stop-color="#bfe6f7" />
+      <stop offset="0.52218" stop-color="#afd8eb" />
+      <stop offset="1.00000" stop-color="#95c6de" />
+    </linearGradient>
+    <linearGradient id="greenway" gradientUnits="userSpaceOnUse" x1="0.00000" y1="475.00000" x2="0.00000" y2="696.00000">
+      <stop offset="0.00000" stop-color="#dbefb1" />
+      <stop offset="0.64706" stop-color="#d3eab0" />
+      <stop offset="1.00000" stop-color="#b3d2b0" />
+    </linearGradient>
+    <linearGradient id="avenue" gradientUnits="userSpaceOnUse" x1="0.00000" y1="72.00000" x2="0.00000" y2="696.00000">
+      <stop offset="0.00000" stop-color="#f6edc1" />
+      <stop offset="0.44551" stop-color="#f5e9b6" />
+      <stop offset="0.85417" stop-color="#eee5ad" />
+      <stop offset="1.00000" stop-color="#c3cda5" />
+    </linearGradient>
+    <linearGradient id="lateral-shade" gradientUnits="userSpaceOnUse" x1="72.00000" y1="0.00000" x2="696.00000" y2="0.00000">
+      <stop offset="0.00000" stop-color="#5b7491" stop-opacity="0.36000" />
+      <stop offset="0.04500" stop-color="#5b7491" stop-opacity="0.17000" />
+      <stop offset="0.14000" stop-color="#5b7491" stop-opacity="0.00000" />
+      <stop offset="0.86000" stop-color="#5b7491" stop-opacity="0.00000" />
+      <stop offset="0.95500" stop-color="#5b7491" stop-opacity="0.17000" />
+      <stop offset="1.00000" stop-color="#5b7491" stop-opacity="0.36000" />
+    </linearGradient>
+    <linearGradient id="lower-shade" gradientUnits="userSpaceOnUse" x1="0.00000" y1="598.00000" x2="0.00000" y2="696.00000">
+      <stop offset="0.00000" stop-color="#425f77" stop-opacity="0.00000" />
+      <stop offset="0.42000" stop-color="#425f77" stop-opacity="0.10000" />
+      <stop offset="1.00000" stop-color="#425f77" stop-opacity="0.37000" />
+    </linearGradient>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="72.00000" x2="0.00000" y2="696.00000">
+      <stop offset="0.00000" stop-color="#fff" stop-opacity="0.64000" />
+      <stop offset="0.43750" stop-color="#dee6f1" stop-opacity="0.30000" />
+      <stop offset="0.76603" stop-color="#5f7886" stop-opacity="0.23000" />
+      <stop offset="1.00000" stop-color="#4b5a64" stop-opacity="0.37000" />
+    </linearGradient>
+    <linearGradient id="pin-red" gradientUnits="userSpaceOnUse" x1="0.00000" y1="128.00000" x2="0.00000" y2="607.00000">
+      <stop offset="0.00000" stop-color="#ef3333" />
+      <stop offset="0.28601" stop-color="#ea3330" />
+      <stop offset="0.64092" stop-color="#dd2927" />
+      <stop offset="1.00000" stop-color="#c91c1c" />
+    </linearGradient>
+  </defs>
+  <g>
+    <path d="M180 72H588C652.8 72 696 115.2 696 180V588C696 652.8 652.8 696 588 696H180C115.2 696 72 652.8 72 588V180C72 115.2 115.2 72 180 72Z" fill="url(#park)" />
+    <path d="M 180 72 C 148.77486 72 122.56448 82.030663 103.78711 99.675781 L 550 518 L 695 430 L 695 163.31836 C 688.18478 107.89181 647.06545 72 588 72 L 180 72 z " fill="url(#district)" />
+    <path d="M 311.09375 72 L 696 448.0918 L 696 348.02734 L 418.02734 72 L 311.09375 72 z " fill="url(#local-road)" />
+    <path d="M 416 72 L 696 352 L 696 180 C 696 115.2 652.8 72 588 72 L 416 72 z " fill="url(#water)" />
+    <path d="M 386 400 L 107.24805 671.41797 C 125.72898 687.13743 150.64826 696 180 696 L 199 696 L 441 455 L 386 400 z " fill="url(#greenway)" />
+    <path d="M 104.0918 99.392578 C 83.714081 118.37182 72 146.25718 72 180 L 72 200.51758 L 497 573 L 384.82422 696 L 495.85938 696 L 696 480.75391 L 696 364.51367 L 550 518 L 104.0918 99.392578 z " fill="url(#avenue)" />
+    <path d="M180 72H588C652.8 72 696 115.2 696 180V588C696 652.8 652.8 696 588 696H180C115.2 696 72 652.8 72 588V180C72 115.2 115.2 72 180 72Z" fill="url(#lateral-shade)" />
+    <path d="M180 72H588C652.8 72 696 115.2 696 180V588C696 652.8 652.8 696 588 696H180C115.2 696 72 652.8 72 588V180C72 115.2 115.2 72 180 72Z" fill="url(#lower-shade)" />
+  </g>
+  <path d="M180 72H588C652.8 72 696 115.2 696 180V588C696 652.8 652.8 696 588 696H180C115.2 696 72 652.8 72 588V180C72 115.2 115.2 72 180 72ZM180 80H588C648.0 80 688 120.0 688 180V588C688 648.0 648.0 688 588 688H180C120.0 688 80 648.0 80 588V180C80 120.0 120.0 80 180 80Z" fill="url(#rim)" fill-rule="evenodd" />
+  <path d="M402 128C497 128 574 204 574 299C574 364 551 414 504 466C461 515 437 554 412 599Q402 618 392 599C368 554 345 512 299 465C252 416 229 364 229 299C229 204 306 128 402 128Z" fill="url(#pin-red)" />
+  <path d="M360 216H392V392H326C289 392 262 365 262 328C262 293 290 264 326 264H360Z M360 296H326C308 296 294 311 294 328C294 346 308 360 326 360H360Z M408 264H440V340Q440 360 460 360H488V264H520V392H460C429 392 408 370 408 340Z" fill="#fff" fill-rule="evenodd" />
+</svg>

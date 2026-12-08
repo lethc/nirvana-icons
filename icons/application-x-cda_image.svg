@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>CDA</title>
+  <defs>
+    <linearGradient id="page-rim" x1="384" y1="42" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0000000" stop-color="#fff" />
+      <stop offset="0.0964912" stop-color="#e8ecf8" />
+      <stop offset="0.1578947" stop-color="#e4e9f4" />
+      <stop offset="0.3040936" stop-color="#d9e0ec" />
+      <stop offset="0.5233918" stop-color="#ccd4e3" />
+      <stop offset="0.6695906" stop-color="#c3cbdb" />
+      <stop offset="0.8450292" stop-color="#b7bfd2" />
+      <stop offset="0.9035088" stop-color="#b0bacd" />
+      <stop offset="0.9473684" stop-color="#a5b3cd" />
+      <stop offset="0.9824561" stop-color="#a5b0ca" />
+      <stop offset="1.0000000" stop-color="#9ca9c7" />
+    </linearGradient>
+    <linearGradient id="page" x1="384" y1="42" x2="384" y2="714" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0000000" stop-color="#fff" />
+      <stop offset="0.0267857" stop-color="#fff" />
+      <stop offset="0.0863095" stop-color="#fefefe" />
+      <stop offset="0.1607143" stop-color="#fbfdff" />
+      <stop offset="0.2351190" stop-color="#fbfdff" />
+      <stop offset="0.3095238" stop-color="#fafcff" />
+      <stop offset="0.3839286" stop-color="#f7fbfe" />
+      <stop offset="0.5327381" stop-color="#f6faff" />
+      <stop offset="0.6815476" stop-color="#f3f9ff" />
+      <stop offset="0.8303571" stop-color="#f1f6ff" />
+      <stop offset="0.8601190" stop-color="#eef6ff" />
+      <stop offset="0.9196429" stop-color="#eef6ff" />
+      <stop offset="0.9494048" stop-color="#edf4ff" />
+      <stop offset="0.9642857" stop-color="#e8f1fe" />
+      <stop offset="0.9791667" stop-color="#dfeafd" />
+      <stop offset="0.9940476" stop-color="#d1e1fb" />
+      <stop offset="1.0000000" stop-color="#c9defb" />
+    </linearGradient>
+    <radialGradient id="fold-shadow" cx="538" cy="174" r="90" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78849d" stop-opacity=".11" />
+      <stop offset=".5" stop-color="#78849d" stop-opacity=".065" />
+      <stop offset="1" stop-color="#78849d" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="fold" x1="520" y1="80" x2="600" y2="216" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset="1" stop-color="#fafbfd" />
+    </linearGradient>
+    <linearGradient id="fold-bevel" x1="486" y1="42" x2="660" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" />
+      <stop offset=".22" stop-color="#fafbfd" />
+      <stop offset=".56" stop-color="#f4f6fa" />
+      <stop offset="1" stop-color="#e8edf4" />
+    </linearGradient>
+    <linearGradient id="paper-side-shading" x1="120" y1="400" x2="648" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#809be0" stop-opacity=".09" />
+      <stop offset=".015" stop-color="#809be0" stop-opacity=".025" />
+      <stop offset=".031" stop-color="#809be0" stop-opacity="0" />
+      <stop offset=".969" stop-color="#809be0" stop-opacity="0" />
+      <stop offset=".985" stop-color="#809be0" stop-opacity=".025" />
+      <stop offset="1" stop-color="#809be0" stop-opacity=".09" />
+    </linearGradient>
+    <linearGradient id="symbol" x1="0" y1="189" x2="0" y2="498" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#80ca0d"/><stop offset="0.48" stop-color="#67b607"/><stop offset="1" stop-color="#4f9f00"/></linearGradient>
+    <linearGradient id="band-rim" x1="0" y1="540" x2="0" y2="726" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#73af18"/><stop offset="1" stop-color="#3d7802"/></linearGradient>
+    <linearGradient id="band-face" x1="0" y1="540" x2="0" y2="714" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#81cb0d"/><stop offset="0.56" stop-color="#66b506"/><stop offset="1" stop-color="#53a300"/></linearGradient>
+  </defs>
+  <g id="document">
+    <path d="M174 42H486L660 216V660C660 697 634 726 594 726H174C134 726 108 697 108 660V108C108 72 133.5 42 174 42Z" fill="url(#page-rim)" />
+    <path d="M174 42H486L648 216V654C648 687.137 621.137 714 588 714H180C146.863 714 120 687.137 120 654V108C120 72 141 42 174 42Z" fill="url(#page)" />
+    <g id="paper-edge-shading" fill="url(#paper-side-shading)">
+      <path d="M174 42H180V714C146.863 714 120 687.137 120 654V108C120 72 141 42 174 42Z" fill="url(#paper-side-shading)" />
+      <path d="M588 216H648V654C648 687.137 621.137 714 588 714Z" fill="url(#paper-side-shading)" />
+    </g>
+    <path d="M448 42H486L660 216V264H534C485 264 448 220 448 174Z" fill="url(#fold-shadow)" />
+    <path id="fold-diagonal-rim" d="M486 42L660 216H534C507 216 486 195 486 168Z" fill="url(#fold-bevel)" />
+    <path id="folded-corner" d="M486 54L648 216H534C507 216 486 195 486 168Z" fill="url(#fold)" />
+  </g>
+  <path fill="url(#symbol)" fill-rule="evenodd" d="
+    M492.7 277A144 144 0 1 0 384 475
+    C381 439 415 407 456 406V308C456 289 474 277 492.7 277Z
+    M420 333A63 63 0 1 0 294 333A63 63 0 1 0 420 333Z
+    M402 333A45 45 0 1 0 312 333A45 45 0 1 0 402 333Z
+    M384 333A27 27 0 1 0 330 333A27 27 0 1 0 384 333Z
+    M248 333A112 112 0 0 1 360 221A8 8 0 0 1 360 237
+    A96 96 0 0 0 264 333A8 8 0 0 1 248 333Z
+    M474.5 428.5V307C474.5 294 494 293 494 306
+    C494 321 506 328 524 340C555 360 565 396 549 432
+    C547 438 540.5 436 543 430C557 387 538 369 492 350
+    V451C492 473 476 488 454 495C429 502 408 495 403 478
+    C398 459 414 439 436 430C450 424 463 424 474.5 428.5Z"/>
+  <path d="M108 540H660V660C660 697 634 726 594 726H174C134 726 108 697 108 660Z" fill="url(#band-rim)"/>
+  <path d="M120 540H648V654C648 687.137 621.137 714 588 714H180C146.863 714 120 687.137 120 654Z" fill="url(#band-face)"/>
+  <path fill="#fff" transform="translate(240 580) translate(0.000000,120.000000) scale(0.100000,-0.100000)" d="M632 1089 c-248 -42 -399 -312 -337 -602 29 -137 110 -245 225 -301 61 -29 72 -31 175 -31 127 0 182 18 248 83 45 44 45 47 -2 100 -43 46 -52 50 -72 25 -46 -55 -179 -79 -255 -44 -125 57 -187 269 -130 443 55 169 236 232 368 129 l26 -21 41 47 c23 27 41 55 41 63 0 19 -84 77 -136 95 -57 19 -132 25 -192 14z M1110 620 l0 -460 133 0 c72 0 162 5 199 10 240 35 362 186 363 450 0 158 -37 264 -122 346 -87 85 -193 114 -420 114 l-153 0 0 -460z m312 309 c140 -30 199 -120 199 -304 1 -122 -22 -193 -78 -247 -51 -48 -69 -56 -154 -68 -119 -17 -109 -46 -109 309 0 169 3 311 7 314 10 11 76 8 135 -4z M2116 1028 c-10 -29 -35 -107 -56 -173 -21 -66 -71 -221 -110 -345 -40 -124 -80 -252 -91 -284 -10 -33 -19 -61 -19 -63 0 -1 40 -3 89 -3 l89 0 33 120 34 120 152 0 c136 0 152 -2 156 -17 3 -10 17 -64 33 -120 l27 -103 94 0 c51 0 93 2 93 5 0 2 -4 14 -9 27 -6 13 -28 79 -50 148 -70 221 -202 633 -220 685 l-17 50 -106 3 -105 3 -17 -53z m169 -253 c20 -77 43 -161 50 -187 l14 -48 -110 0 c-81 0 -109 3 -109 13 0 6 14 62 30 122 16 61 37 139 46 175 23 96 24 98 33 80 5 -8 25 -78 46 -155z"/>
+</svg>

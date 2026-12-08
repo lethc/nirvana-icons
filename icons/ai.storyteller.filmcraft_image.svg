@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title">
+  <title id="title">FilmCraft</title>
+  <defs><linearGradient id="body" x1="0" y1="100" x2="0" y2="668" gradientUnits="userSpaceOnUse"><stop stop-color="#4b397f"/><stop offset="1" stop-color="#251b4c"/></linearGradient></defs>
+  <path d="M120 255H648V541C648 608 606 648 539 648H229C162 648 120 608 120 541Z" fill="url(#body)"/>
+  <path d="M114 230L603 109Q625 103 631 126L647 194L131 322Z" fill="#6857a3"/>
+  <path d="M168 216L227 202L294 282L235 296ZM308 181L367 167L434 247L375 261ZM448 147L507 132L574 212L515 227Z" fill="#b6a0e5" opacity=".64"/>
+  <g transform="translate(384 428) scale(1.32) translate(-384 -384)">
+<g fill="#d5bbff" transform="translate(219.155 476.698) scale(0.124177 -0.124177)">
+    <path transform="translate(0 0)" d="M188 1493H827Q1112 1493 1264.5 1366.5Q1417 1240 1417 1006Q1417 771 1264.5 644.5Q1112 518 827 518H573V0H188ZM573 1214V797H786Q898 797 959.0 851.5Q1020 906 1020 1006Q1020 1106 959.0 1160.0Q898 1214 786 1214Z" />
+    <path transform="translate(1463 0)" d="M1004 815Q957 837 910.5 847.5Q864 858 817 858Q679 858 604.5 769.5Q530 681 530 516V0H172V1120H530V936Q599 1046 688.5 1096.5Q778 1147 903 1147Q921 1147 942.0 1145.5Q963 1144 1003 1139Z" />
+  </g>
+  </g>
+</svg>

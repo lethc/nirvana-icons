@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Certificado PKIX</title>
+  <defs>
+    <linearGradient id="page-rim" x1="384" y1="42" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0000000" stop-color="#fff" />
+      <stop offset="0.0964912" stop-color="#e8ecf8" />
+      <stop offset="0.1578947" stop-color="#e4e9f4" />
+      <stop offset="0.3040936" stop-color="#d9e0ec" />
+      <stop offset="0.5233918" stop-color="#ccd4e3" />
+      <stop offset="0.6695906" stop-color="#c3cbdb" />
+      <stop offset="0.8450292" stop-color="#b7bfd2" />
+      <stop offset="0.9035088" stop-color="#b0bacd" />
+      <stop offset="0.9473684" stop-color="#a5b3cd" />
+      <stop offset="0.9824561" stop-color="#a5b0ca" />
+      <stop offset="1.0000000" stop-color="#9ca9c7" />
+    </linearGradient>
+    <linearGradient id="page" x1="384" y1="42" x2="384" y2="714" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0000000" stop-color="#fff" />
+      <stop offset="0.0267857" stop-color="#fff" />
+      <stop offset="0.0863095" stop-color="#fefefe" />
+      <stop offset="0.1607143" stop-color="#fbfdff" />
+      <stop offset="0.2351190" stop-color="#fbfdff" />
+      <stop offset="0.3095238" stop-color="#fafcff" />
+      <stop offset="0.3839286" stop-color="#f7fbfe" />
+      <stop offset="0.5327381" stop-color="#f6faff" />
+      <stop offset="0.6815476" stop-color="#f3f9ff" />
+      <stop offset="0.8303571" stop-color="#f1f6ff" />
+      <stop offset="0.8601190" stop-color="#eef6ff" />
+      <stop offset="0.9196429" stop-color="#eef6ff" />
+      <stop offset="0.9494048" stop-color="#edf4ff" />
+      <stop offset="0.9642857" stop-color="#e8f1fe" />
+      <stop offset="0.9791667" stop-color="#dfeafd" />
+      <stop offset="0.9940476" stop-color="#d1e1fb" />
+      <stop offset="1.0000000" stop-color="#c9defb" />
+    </linearGradient>
+    <radialGradient id="fold-shadow" cx="538" cy="174" r="90" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78849d" stop-opacity=".11" />
+      <stop offset=".5" stop-color="#78849d" stop-opacity=".065" />
+      <stop offset="1" stop-color="#78849d" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="fold" x1="520" y1="80" x2="600" y2="216" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset="1" stop-color="#fafbfd" />
+    </linearGradient>
+    <linearGradient id="fold-bevel" x1="486" y1="42" x2="660" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" />
+      <stop offset=".22" stop-color="#fafbfd" />
+      <stop offset=".56" stop-color="#f4f6fa" />
+      <stop offset="1" stop-color="#e8edf4" />
+    </linearGradient>
+    <linearGradient id="paper-side-shading" x1="120" y1="400" x2="648" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#809be0" stop-opacity=".09" />
+      <stop offset=".015" stop-color="#809be0" stop-opacity=".025" />
+      <stop offset=".031" stop-color="#809be0" stop-opacity="0" />
+      <stop offset=".969" stop-color="#809be0" stop-opacity="0" />
+      <stop offset=".985" stop-color="#809be0" stop-opacity=".025" />
+      <stop offset="1" stop-color="#809be0" stop-opacity=".09" />
+    </linearGradient>
+    <linearGradient id="symbol" x1="0" y1="168" x2="0" y2="504" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#00e273"/><stop offset="0.52" stop-color="#00d689"/><stop offset="1" stop-color="#00c49b"/></linearGradient>
+    <linearGradient id="band-face" x1="0" y1="540" x2="0" y2="714" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#00e373"/><stop offset="0.52" stop-color="#00d584"/><stop offset="1" stop-color="#00c69a"/></linearGradient>
+    <linearGradient id="band-rim" x1="0" y1="540" x2="0" y2="726" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0fc16a"/><stop offset="0.62" stop-color="#08a47b"/><stop offset="1" stop-color="#009777"/></linearGradient>
+  </defs>
+  <g id="document">
+    <path d="M174 42H486L660 216V660C660 697 634 726 594 726H174C134 726 108 697 108 660V108C108 72 133.5 42 174 42Z" fill="url(#page-rim)" />
+    <path d="M174 42H486L648 216V654C648 687.137 621.137 714 588 714H180C146.863 714 120 687.137 120 654V108C120 72 141 42 174 42Z" fill="url(#page)" />
+    <g id="paper-edge-shading" fill="url(#paper-side-shading)">
+      <path d="M174 42H180V714C146.863 714 120 687.137 120 654V108C120 72 141 42 174 42Z" fill="url(#paper-side-shading)" />
+      <path d="M588 216H648V654C648 687.137 621.137 714 588 714Z" fill="url(#paper-side-shading)" />
+    </g>
+    <path d="M448 42H486L660 216V264H534C485 264 448 220 448 174Z" fill="url(#fold-shadow)" />
+    <path id="fold-diagonal-rim" d="M486 42L660 216H534C507 216 486 195 486 168Z" fill="url(#fold-bevel)" />
+    <path id="folded-corner" d="M486 54L648 216H534C507 216 486 195 486 168Z" fill="url(#fold)" />
+  </g>
+  <path fill="url(#symbol)" fill-rule="evenodd" d="M341.5 195A48 48 0 0 1 426.5 195A48 48 0 0 1 489 257.5
+    A48 48 0 0 1 489 342.5A48 48 0 0 1 432 406.5V492
+    C432 502 420 508 412.5 501L384 473L355.5 501C348 508 336 502 336 492V406.5
+    A48 48 0 0 1 279 342.5A48 48 0 0 1 279 257.5A48 48 0 0 1 341.5 195Z
+    M468 300A84 84 0 1 0 300 300A84 84 0 1 0 468 300Z
+    M450 300A66 66 0 1 0 318 300A66 66 0 1 0 450 300Z"/>
+  <path d="M108 540H660V660C660 697 634 726 594 726H174C134 726 108 697 108 660Z" fill="url(#band-rim)"/>
+  <path d="M120 540H648V654C648 687.137 621.137 714 588 714H180C146.863 714 120 687.137 120 654Z" fill="url(#band-face)"/>
+  <path fill="#fff" transform="translate(224 580) translate(0.000000,120.000000) scale(0.100000,-0.100000)" d="M455 1086 c-155 -38 -280 -174 -316 -345 -17 -83 -7 -253 20 -322 69 -180 200 -271 391 -273 83 -1 102 2 151 25 52 24 139 92 139 108 0 3 -21 30 -46 58 l-45 53 -49 -34 c-153 -105 -312 -44 -366 140 -19 67 -16 229 7 279 71 159 223 211 346 119 42 -32 43 -32 91 27 49 60 49 59 20 86 -89 79 -220 109 -343 79z M960 620 l0 -460 290 0 290 0 0 80 0 80 -195 0 -195 0 0 120 0 120 160 0 160 0 0 80 0 80 -160 0 -160 0 0 105 0 105 190 0 190 0 0 75 0 75 -285 0 -285 0 0 -460z M1700 620 l0 -460 95 0 95 0 0 175 0 175 63 0 62 0 94 -175 94 -175 104 0 104 0 -12 23 c-7 12 -54 95 -106 185 -52 90 -93 165 -91 166 100 63 132 98 154 172 40 134 -10 280 -116 334 -61 32 -127 40 -332 40 l-208 0 0 -460z m427 293 c87 -41 82 -187 -8 -233 -30 -16 -59 -20 -134 -20 l-95 0 0 135 0 135 101 0 c74 0 111 -5 136 -17z M2420 1005 l0 -74 128 -3 127 -3 -3 -382 -4 -383 96 0 96 0 0 385 0 385 130 0 130 0 0 75 0 75 -350 0 -350 0 0 -75z"/>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title">
+  <title id="title">WordCraft</title>
+  <defs><linearGradient id="face-app" x1="0" y1="285" x2="0" y2="527" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#347bed" />
+      <stop offset="1" stop-color="#174cb5" />
+    </linearGradient></defs>
+  <g transform="translate(384 384) scale(1.55) translate(-384 -384)">
+<rect x="280" y="206" width="316" height="356" rx="50" fill="#367dec" />
+<path d="M280 312H596V512Q596 562 546 562H330Q280 562 280 512Z" fill="#2365cf" />
+<path d="M280 448H596V512Q596 562 546 562H330Q280 562 280 512Z" fill="#194faa" />
+<path d="M440 277H544M440 345H544M440 413H544M440 481H513" stroke="#b9ddff" stroke-width="15" stroke-linecap="round" />
+<rect x="172" y="280" width="246" height="246" rx="48" fill="url(#face-app)" />
+<g transform="translate(295 403) scale(.56) translate(-384 -384)">
+  <g fill="#fff" transform="translate(234.410 482.997) scale(0.132615 -0.132615)">
+    <path transform="translate(0 0)" d="M61 1493H430L688 408L944 1493H1315L1571 408L1829 1493H2195L1843 0H1399L1128 1135L860 0H416Z" />
+  </g>
+  </g>
+  </g>
+</svg>

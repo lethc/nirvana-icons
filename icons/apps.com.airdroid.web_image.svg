@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>AirDroid Web</title>
+  <defs>
+    <linearGradient id="green" gradientUnits="userSpaceOnUse" x1="595.00000" y1="160.00000" x2="177.00000" y2="608.00000">
+      <stop offset="0.00000" stop-color="#53c813" />
+      <stop offset="0.16667" stop-color="#47c424" />
+      <stop offset="0.33333" stop-color="#3dc032" />
+      <stop offset="0.50000" stop-color="#2ab549" />
+      <stop offset="0.66667" stop-color="#1bb25f" />
+      <stop offset="0.83333" stop-color="#14b06a" />
+      <stop offset="1.00000" stop-color="#08a473" />
+    </linearGradient>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="0.00000" y1="40.00000" x2="0.00000" y2="728.00000">
+      <stop offset="0.00000" stop-color="#84d45e" />
+      <stop offset="0.25581" stop-color="#62be61" />
+      <stop offset="0.60174" stop-color="#358b58" />
+      <stop offset="1.00000" stop-color="#045137" />
+    </linearGradient>
+    <radialGradient id="edge-shade" gradientUnits="userSpaceOnUse" cx="379.00000" cy="358.00000" r="370.00000">
+      <stop offset="0.00000" stop-color="#034c31" stop-opacity="0.00000" />
+      <stop offset="0.68000" stop-color="#034c31" stop-opacity="0.00000" />
+      <stop offset="0.87000" stop-color="#034c31" stop-opacity="0.07500" />
+      <stop offset="1.00000" stop-color="#034c31" stop-opacity="0.39000" />
+    </radialGradient>
+    <linearGradient id="outer-wings" gradientUnits="userSpaceOnUse" x1="560.00000" y1="200.00000" x2="408.00000" y2="565.00000">
+      <stop offset="0.00000" stop-color="#b6e9a5" />
+      <stop offset="0.53000" stop-color="#ace6b2" />
+      <stop offset="1.00000" stop-color="#a1dfb8" />
+    </linearGradient>
+    <linearGradient id="upper-fold" gradientUnits="userSpaceOnUse" x1="512.00000" y1="252.00000" x2="265.00000" y2="382.00000">
+      <stop offset="0.00000" stop-color="#e0f3db" />
+      <stop offset="1.00000" stop-color="#d9f2e4" />
+    </linearGradient>
+  </defs>
+  <circle cx="384" cy="384" r="344" fill="url(#rim)" />
+  <circle cx="384" cy="384" r="336" fill="url(#green)" />
+  <circle cx="384" cy="384" r="336" fill="url(#edge-shade)" />
+  <path d="M110 377L541 188Q555 183 553 198L545 233L607 212Q621 208 620 222Q620 225 616 231L511 377L619 529Q625 538 616 542Q613 543 607 541L545 520L553 553Q557 570 542 564Z" fill="url(#outer-wings)" />
+  <path d="M110 377L545 233L511 377Z" fill="url(#upper-fold)" />
+  <path d="M110 377H511L619 529Q625 538 616 542Q613 543 607 541Z" fill="#fdfdfd" />
+</svg>

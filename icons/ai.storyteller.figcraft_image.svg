@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title">
+  <title id="title">FigCraft</title>
+  <defs></defs>
+  <g transform="translate(384 384) scale(1.5) translate(-384 -384)">
+<path d="M321 203H384V323H321A60 60 0 0 1 321 203Z" fill="#f06549" />
+<path d="M384 203H447A60 60 0 0 1 447 323H384Z" fill="#ff9a85" />
+<path d="M321 323H384V443H321A60 60 0 0 1 321 323Z" fill="#ae71f8" />
+<circle cx="444" cy="383" r="60" fill="#41b8fa" />
+<path d="M321 443H384V506A60 60 0 1 1 321 443Z" fill="#45d59a" />
+  </g>
+</svg>

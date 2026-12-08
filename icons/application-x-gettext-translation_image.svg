@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title desc">
+  <title id="title">Icono de archivo de traducción Gettext</title>
+  <desc id="desc">Hoja blanca de esquina plegada con un ideograma gris azulado y la letra cirílica Ю de estilo serif.</desc>
+  <defs>
+    <linearGradient id="paper-edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffefe"/>
+      <stop offset="0.10" stop-color="#e7eaf3"/>
+      <stop offset="0.31" stop-color="#d8dfe9"/>
+      <stop offset="0.53" stop-color="#cbd2e1"/>
+      <stop offset="0.88" stop-color="#bbc1d1"/>
+      <stop offset="1" stop-color="#9cabc9"/>
+    </linearGradient>
+    <linearGradient id="paper-face" x1="0" y1="42" x2="0" y2="715" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fffdfd"/>
+      <stop offset="0.29" stop-color="#fafcff"/>
+      <stop offset="0.58" stop-color="#f5f9ff"/>
+      <stop offset="0.87" stop-color="#edf6ff"/>
+      <stop offset="0.93" stop-color="#edf6ff"/>
+      <stop offset="0.965" stop-color="#e5f0ff"/>
+      <stop offset="1" stop-color="#d0dff9"/>
+    </linearGradient>
+    <linearGradient id="face-side-shade" x1="120" y1="0" x2="648" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b6c4e0" stop-opacity="0.15"/>
+      <stop offset="0.025" stop-color="#c4d0e9" stop-opacity="0.10"/>
+      <stop offset="0.075" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.91" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.979" stop-color="#c8d1e3" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#a2aec7" stop-opacity="0.10"/>
+    </linearGradient>
+    <linearGradient id="fold-white" x1="510" y1="102" x2="618" y2="223" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fffefe"/>
+      <stop offset="0.63" stop-color="#fff"/>
+      <stop offset="1" stop-color="#f9fafc"/>
+    </linearGradient>
+    <linearGradient id="translation-blue" x1="0" y1="264" x2="0" y2="503" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8996ae"/>
+      <stop offset="0.54" stop-color="#7789a5"/>
+      <stop offset="1" stop-color="#637a99"/>
+    </linearGradient>
+    <filter id="fold-soft-shadow" x="-0.25" y="-0.7" width="1.6" height="2.5" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="11"/>
+    </filter>
+    <clipPath id="page-clip">
+      <path d="M169 42 H486 L660 216 V662 C660 700 635 726 596 726 H172 C132 726 108 700 108 662 V104 C108 69 133 42 169 42 Z"/>
+    </clipPath>
+  </defs>
+
+  <path fill="url(#paper-edge)" d="M169 42 H486 L660 216 V662 C660 700 635 726 596 726 H172 C132 726 108 700 108 662 V104 C108 69 133 42 169 42 Z"/>
+  <path fill="url(#paper-face)" d="M169 42 H486 L660 216 H648 V657 C648 691 626 714 592 714 H176 C142 714 120 691 120 657 V104 C120 69 140 42 169 42 Z"/>
+  <path fill="url(#face-side-shade)" d="M169 42 H486 L660 216 H648 V657 C648 691 626 714 592 714 H176 C142 714 120 691 120 657 V104 C120 69 140 42 169 42 Z"/>
+  <g clip-path="url(#page-clip)">
+    <path fill="#8d98ae" opacity="0.17" filter="url(#fold-soft-shadow)" d="M480 148 C480 196 498 221 535 225 H658 V243 H530 C495 241 474 220 480 148 Z"/>
+  </g>
+  <path fill="url(#fold-white)" d="M486 42 L660 216 H537 C506 216 486 196 486 166 Z"/>
+
+  <!-- Trazos del ideograma, unidos solo donde realmente se intersectan. -->
+  <g fill="url(#translation-blue)">
+    <path d="M226.8 286.8 L280 264 L298 276.5 L271.4 280.1 V377.8 C267.2 381.2 260.9 382.7 255 382.3 V282.9 Z"/>
+    <path d="M227 306 H275 L283.8 297 L298 308.6 H227 Z"/>
+    <path d="M250.4 308 H271 C259.8 336.5 242.3 354 226.7 362.8 C236.7 344.3 246.9 320.8 250.4 308 Z"/>
+    <path d="M271 323.4 C285 326.7 297.3 333.6 296 341.6 C295.3 347.4 290.4 349 285.6 344.4 C281.9 337.9 278.8 329 271 325.4 Z"/>
+    <path fill-rule="evenodd" d="M300 282.2 L315.5 288.4 H342.6 L349 282 L365 292.7 L358.3 295.5 V375.3 C354 377.6 350 379 343 379 V365.2 H315 V372.5 C311.5 377.6 305.6 379 300 379 Z M315 291 H343 V363 H315 Z"/>
+
+    <!-- Ю: serifa, puente horizontal y óvalo con contraforma integrada. -->
+    <path d="M383 408 H421 V412 C410 412 408 416 408 427 V445 H437 V458 H408 V482 C408 493 410 496 421 496 V500 H383 V496 C394 496 395 493 395 482 V426 C395 416 393 412 383 412 Z"/>
+    <path fill-rule="evenodd" d="M481.7 406 C509 406 527.5 422.4 527.5 454 C527.5 485 509 503 481.7 503 C454 503 435.6 485.2 435.6 454 C435.6 423 454 406 481.7 406 Z M481.7 410.7 C462.2 410.7 449 425.5 449 454 C449 483.5 462.2 498.1 481.7 498.1 C501.4 498.1 514 483.3 514 454 C514 425.2 501.4 410.7 481.7 410.7 Z"/>
+  </g>
+</svg>

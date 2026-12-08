@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title">
+  <title id="title">ArtCraft Launcher</title>
+  <defs><linearGradient id="box" x1="0" y1="100" x2="0" y2="668" gradientUnits="userSpaceOnUse"><stop stop-color="#ff9855"/><stop offset="1" stop-color="#da4b33"/></linearGradient></defs>
+  <path d="M116 318L384 449L652 318V531Q652 557 628 569L411 676Q384 690 357 676L140 569Q116 557 116 531Z" fill="url(#box)"/>
+  <path d="M384 450L652 318V531Q652 557 628 569L411 676Q397 683 384 683Z" fill="#af3d43" opacity=".43"/>
+  <path d="M111 300L357 177Q384 163 411 177L657 300L384 438Z" fill="#ffb773"/>
+  <path d="M384 173V345M310 273L384 347L458 273" fill="none" stroke="#7e3941" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

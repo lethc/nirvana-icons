@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Dispositivo Android</title>
+  <defs>
+    <linearGradient id="rim" x1="0" y1="30" x2="0" y2="732" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#525152"/><stop offset="0.52" stop-color="#5a5a5a"/><stop offset="1" stop-color="#5d5d5d"/></linearGradient>
+    <linearGradient id="display" x1="0" y1="54" x2="0" y2="708" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0acfff"/><stop offset="0.15" stop-color="#0abaff"/><stop offset="0.3" stop-color="#0aa4ff"/><stop offset="0.45" stop-color="#0a8eff"/><stop offset="0.567" stop-color="#0d7cff"/><stop offset="0.682" stop-color="#2464fb"/><stop offset="0.797" stop-color="#3a4cf5"/><stop offset="0.91" stop-color="#5031f0"/><stop offset="1" stop-color="#6020ec"/></linearGradient>
+  </defs>
+  <path fill="url(#rim)" d="M264 30H504C576 30 612 66 612 138V624C612 696 576 732 504 732H264C192 732 156 696 156 624V138C156 66 192 30 264 30Z"/>
+  <path fill="#000" d="M264 36H504C572 36 606 70 606 138V624C606 692 572 726 504 726H264C196 726 162 692 162 624V138C162 70 196 36 264 36Z"/>
+  <path fill="url(#display)" d="M264 54H504C560 54 588 82 588 138V624C588 680 560 708 504 708H264C208 708 180 680 180 624V138C180 82 208 54 264 54Z"/>
+  <circle cx="384" cy="90" r="18" fill="#000"/>
+</svg>

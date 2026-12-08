@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>3Depict</title>
+  <defs>
+    <linearGradient id="rim" x1="0" y1="72" x2="0" y2="696" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#f7fcff"/><stop offset="0.21" stop-color="#e6ecf1"/><stop offset="0.52" stop-color="#b8c3cb"/><stop offset="1" stop-color="#91a5b3"/></linearGradient>
+    <linearGradient id="face" x1="0" y1="80" x2="0" y2="688" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#e3effe"/><stop offset="0.08" stop-color="#e6f2fe"/><stop offset="0.47" stop-color="#e4f0fe"/><stop offset="0.84" stop-color="#e2effe"/><stop offset="0.93" stop-color="#d3e5f8"/><stop offset="1" stop-color="#bad2e8"/></linearGradient>
+    <linearGradient id="side-shade" x1="80" y1="0" x2="688" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#96b5d2" stop-opacity=".28"/>
+      <stop offset=".035" stop-color="#96b5d2" stop-opacity=".12"/>
+      <stop offset=".085" stop-color="#96b5d2" stop-opacity="0"/>
+      <stop offset=".915" stop-color="#96b5d2" stop-opacity="0"/>
+      <stop offset=".965" stop-color="#96b5d2" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#96b5d2" stop-opacity=".28"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="190" x2="0" y2="454" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ed8173"/><stop offset="0.34" stop-color="#bf3325"/><stop offset="0.53" stop-color="#ac2112"/><stop offset="1" stop-color="#9b1a0d"/></linearGradient>
+    <linearGradient id="red-gloss" x1="0" y1="190" x2="0" y2="322" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity=".84"/>
+      <stop offset=".06" stop-color="#fff" stop-opacity=".77"/>
+      <stop offset=".48" stop-color="#fff" stop-opacity=".43"/>
+      <stop offset=".82" stop-color="#fff" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="green" x1="0" y1="245" x2="0" y2="505" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#54d955"/><stop offset="0.4" stop-color="#05a506"/><stop offset="0.56" stop-color="#00ac00"/><stop offset="1" stop-color="#00d400"/></linearGradient>
+    <linearGradient id="green-gloss" x1="0" y1="243" x2="0" y2="375" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity=".84"/>
+      <stop offset=".06" stop-color="#fff" stop-opacity=".77"/>
+      <stop offset=".48" stop-color="#fff" stop-opacity=".43"/>
+      <stop offset=".82" stop-color="#fff" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="310.7" x2="0" y2="576.3" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#5a5af2"/><stop offset="0.4" stop-color="#0202a4"/><stop offset="0.62" stop-color="#0a09b6"/><stop offset="1" stop-color="#1f20dd"/></linearGradient>
+    <linearGradient id="blue-gloss" x1="0" y1="311" x2="0" y2="441" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity=".84"/>
+      <stop offset=".06" stop-color="#fff" stop-opacity=".77"/>
+      <stop offset=".48" stop-color="#fff" stop-opacity=".43"/>
+      <stop offset=".82" stop-color="#fff" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M180 72H588C658 72 696 110 696 180V588C696 658 658 696 588 696H180C110 696 72 658 72 588V180C72 110 110 72 180 72Z" fill="url(#rim)"/>
+  <path id="face" d="M180 80H588C653 80 688 115 688 180V588C688 653 653 688 588 688H180C115 688 80 653 80 588V180C80 115 115 80 180 80Z" fill="url(#face)"/>
+  <path d="M180 80H588C653 80 688 115 688 180V588C688 653 653 688 588 688H180C115 688 80 653 80 588V180C80 115 115 80 180 80Z" fill="url(#side-shade)"/>
+  <ellipse cx="481" cy="322" rx="146" ry="146" fill="#01343b"/>
+  <ellipse cx="481" cy="322" rx="130" ry="132" fill="url(#red)"/>
+  <ellipse cx="484" cy="256" rx="82" ry="66" fill="url(#red-gloss)"/>
+  <ellipse cx="287" cy="375" rx="146" ry="146" fill="#007500"/>
+  <ellipse cx="287" cy="375" rx="130" ry="130" fill="url(#green)"/>
+  <ellipse cx="290" cy="309" rx="82" ry="66" fill="url(#green-gloss)"/>
+  <ellipse cx="437.3" cy="443.5" rx="147.6" ry="148.5" fill="#000074"/>
+  <ellipse cx="437.3" cy="443.5" rx="131.8" ry="132.8" fill="url(#blue)"/>
+  <ellipse cx="437" cy="376" rx="82.5" ry="65" fill="url(#blue-gloss)"/>
+</svg>

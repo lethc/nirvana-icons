@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Gmail</title>
+  <defs>
+    <linearGradient id="rim" x1="0" y1="72" x2="0" y2="696" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#fbfcff"/><stop offset="0.21" stop-color="#e4e8ed"/><stop offset="0.52" stop-color="#b4bec8"/><stop offset="1" stop-color="#85929e"/></linearGradient>
+    <linearGradient id="face" x1="0" y1="80" x2="0" y2="688" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#ebf2fd"/><stop offset="0.08" stop-color="#ecf3fe"/><stop offset="0.48" stop-color="#e7f0ff"/><stop offset="0.84" stop-color="#e3eeff"/><stop offset="0.93" stop-color="#d5e4f7"/><stop offset="1" stop-color="#c2d5eb"/></linearGradient>
+    <linearGradient id="side-shade" x1="80" y1="0" x2="688" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a0b8d2" stop-opacity=".28"/>
+      <stop offset=".035" stop-color="#a0b8d2" stop-opacity=".12"/>
+      <stop offset=".085" stop-color="#a0b8d2" stop-opacity="0"/>
+      <stop offset=".915" stop-color="#a0b8d2" stop-opacity="0"/>
+      <stop offset=".965" stop-color="#a0b8d2" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#a0b8d2" stop-opacity=".28"/>
+    </linearGradient>
+  </defs>
+  <path d="M180 72H588C658 72 696 110 696 180V588C696 658 658 696 588 696H180C110 696 72 658 72 588V180C72 110 110 72 180 72Z" fill="url(#rim)"/>
+  <path id="face" d="M180 80H588C653 80 688 115 688 180V588C688 653 653 688 588 688H180C115 688 80 653 80 588V180C80 115 115 80 180 80Z" fill="url(#face)"/>
+  <path d="M180 80H588C653 80 688 115 688 180V588C688 653 653 688 588 688H180C115 688 80 653 80 588V180C80 115 115 80 180 80Z" fill="url(#side-shade)"/>
+  <path fill="#d04836" d="M188 216H197L384 351L571 216H580
+    A28 28 0 0 1 608 244V524A28 28 0 0 1 580 552H552V298L384 419L216 298
+    V552H188A28 28 0 0 1 160 524V244A28 28 0 0 1 188 216Z"/>
+</svg>

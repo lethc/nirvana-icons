@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title">
+  <title id="title">SolidCraft</title>
+  <defs><linearGradient id="metal" x1="0" y1="100" x2="0" y2="668" gradientUnits="userSpaceOnUse"><stop stop-color="#c7edff"/><stop offset="1" stop-color="#4c91c6"/></linearGradient></defs>
+  <path d="M384 91L635 236V528L384 673L133 528V236Z" fill="url(#metal)" stroke="#376893" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M384 383L635 236V528L384 673Z" fill="#4286bf"/>
+  <path d="M384 91L635 236L384 383L133 236Z" fill="#bfeaff"/>
+  <path d="M384 383V665M137 238L384 383L632 238" fill="none" stroke="#386d9a" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M241 326L384 242L527 326L384 411Z" fill="#f49660" stroke="#a65346" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M241 326V420L384 507V411Z" fill="#eb8257" stroke="#a65346" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M384 411L527 326V420L384 507Z" fill="#bf594b" stroke="#a65346" stroke-width="10" stroke-linejoin="round"/>
+</svg>

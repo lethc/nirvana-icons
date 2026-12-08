@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title">
+  <title id="title">GridCraft</title>
+  <defs><linearGradient id="face-app" x1="0" y1="285" x2="0" y2="527" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#20ad69" />
+      <stop offset="1" stop-color="#087641" />
+    </linearGradient></defs>
+  <g transform="translate(384 384) scale(1.55) translate(-384 -384)">
+<rect x="280" y="206" width="316" height="356" rx="50" fill="#35bd83" />
+<path d="M280 312H596V512Q596 562 546 562H330Q280 562 280 512Z" fill="#1a965e" />
+<path d="M280 448H596V512Q596 562 546 562H330Q280 562 280 512Z" fill="#127847" />
+<path d="M446 269H545V499H446ZM446 346H545M446 422H545M496 269V499" fill="none" stroke="#bcf3d2" stroke-width="13" stroke-linejoin="round" />
+<rect x="172" y="280" width="246" height="246" rx="48" fill="url(#face-app)" />
+<g transform="translate(295 403) scale(.56) translate(-384 -384)">
+  <g fill="#fff" transform="translate(265.699 496.000) scale(0.150033 -0.150033)">
+    <path transform="translate(0 0)" d="M1020 762 1538 0H1137L788 510L442 0H39L557 762L59 1493H461L788 1012L1114 1493H1518Z" />
+  </g>
+  </g>
+  </g>
+</svg>

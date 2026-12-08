@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title">
+  <title id="title">VectorCraft</title>
+  <defs><linearGradient id="body" x1="0" y1="100" x2="0" y2="668" gradientUnits="userSpaceOnUse"><stop stop-color="#784828"/><stop offset="1" stop-color="#42271d"/></linearGradient></defs>
+  <path d="M219 103H549Q665 103 665 219V549Q665 665 549 665H219Q103 665 103 549V219Q103 103 219 103Z" fill="url(#body)"/>
+  <path d="M110 241V219Q110 110 219 110H549Q640 110 654 190Q624 136 547 136H221Q140 136 110 241Z" fill="#fff" opacity=".13"/>
+  <g transform="translate(384 384) scale(1.55) translate(-384 -384)">
+<g fill="#ffb35e" transform="translate(241.131 490.519) scale(0.136913 -0.136913)">
+    <path transform="translate(0 0)" d="M1094 272H492L397 0H10L563 1493H1022L1575 0H1188ZM588 549H997L793 1143Z" />
+    <path transform="translate(1547 0)" d="M172 1120H530V0H172ZM172 1556H530V1264H172Z" />
+  </g>
+  </g>
+</svg>

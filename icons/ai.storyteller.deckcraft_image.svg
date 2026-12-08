@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title">
+  <title id="title">DeckCraft</title>
+  <defs><linearGradient id="face-app" x1="0" y1="285" x2="0" y2="527" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f3784a" />
+      <stop offset="1" stop-color="#cc4429" />
+    </linearGradient></defs>
+  <g transform="translate(376 384) scale(1.52) translate(-384 -384)">
+<circle cx="432" cy="383" r="182" fill="#ec6847" />
+<path d="M432 201A182 182 0 0 1 614 383H432Z" fill="#ffa36e" />
+<path d="M432 383H614A182 182 0 0 1 432 565Z" fill="#d94c34" />
+<path d="M474 303V421H557A118 118 0 0 0 474 303Z" fill="#ffceb1" />
+<path d="M465 459H536" stroke="#ffbc9d" stroke-width="13" stroke-linecap="round" />
+<rect x="172" y="280" width="246" height="246" rx="48" fill="url(#face-app)" />
+<g transform="translate(295 403) scale(.56) translate(-384 -384)">
+  <g fill="#fff" transform="translate(263.598 496.000) scale(0.150033 -0.150033)">
+    <path transform="translate(0 0)" d="M188 1493H827Q1112 1493 1264.5 1366.5Q1417 1240 1417 1006Q1417 771 1264.5 644.5Q1112 518 827 518H573V0H188ZM573 1214V797H786Q898 797 959.0 851.5Q1020 906 1020 1006Q1020 1106 959.0 1160.0Q898 1214 786 1214Z" />
+  </g>
+  </g>
+  </g>
+</svg>

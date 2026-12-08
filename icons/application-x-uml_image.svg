@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>UML</title>
+  <defs>
+    <linearGradient id="page-rim" x1="384" y1="42" x2="384" y2="726" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0000000" stop-color="#fff" />
+      <stop offset="0.0964912" stop-color="#e8ecf8" />
+      <stop offset="0.1578947" stop-color="#e4e9f4" />
+      <stop offset="0.3040936" stop-color="#d9e0ec" />
+      <stop offset="0.5233918" stop-color="#ccd4e3" />
+      <stop offset="0.6695906" stop-color="#c3cbdb" />
+      <stop offset="0.8450292" stop-color="#b7bfd2" />
+      <stop offset="0.9035088" stop-color="#b0bacd" />
+      <stop offset="0.9473684" stop-color="#a5b3cd" />
+      <stop offset="0.9824561" stop-color="#a5b0ca" />
+      <stop offset="1.0000000" stop-color="#9ca9c7" />
+    </linearGradient>
+    <linearGradient id="page" x1="384" y1="42" x2="384" y2="714" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0000000" stop-color="#fff" />
+      <stop offset="0.0267857" stop-color="#fff" />
+      <stop offset="0.0863095" stop-color="#fefefe" />
+      <stop offset="0.1607143" stop-color="#fbfdff" />
+      <stop offset="0.2351190" stop-color="#fbfdff" />
+      <stop offset="0.3095238" stop-color="#fafcff" />
+      <stop offset="0.3839286" stop-color="#f7fbfe" />
+      <stop offset="0.5327381" stop-color="#f6faff" />
+      <stop offset="0.6815476" stop-color="#f3f9ff" />
+      <stop offset="0.8303571" stop-color="#f1f6ff" />
+      <stop offset="0.8601190" stop-color="#eef6ff" />
+      <stop offset="0.9196429" stop-color="#eef6ff" />
+      <stop offset="0.9494048" stop-color="#edf4ff" />
+      <stop offset="0.9642857" stop-color="#e8f1fe" />
+      <stop offset="0.9791667" stop-color="#dfeafd" />
+      <stop offset="0.9940476" stop-color="#d1e1fb" />
+      <stop offset="1.0000000" stop-color="#c9defb" />
+    </linearGradient>
+    <radialGradient id="fold-shadow" cx="538" cy="174" r="90" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78849d" stop-opacity=".11" />
+      <stop offset=".5" stop-color="#78849d" stop-opacity=".065" />
+      <stop offset="1" stop-color="#78849d" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="fold" x1="520" y1="80" x2="600" y2="216" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" />
+      <stop offset="1" stop-color="#fafbfd" />
+    </linearGradient>
+    <linearGradient id="fold-bevel" x1="486" y1="42" x2="660" y2="216" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" />
+      <stop offset=".22" stop-color="#fafbfd" />
+      <stop offset=".56" stop-color="#f4f6fa" />
+      <stop offset="1" stop-color="#e8edf4" />
+    </linearGradient>
+    <linearGradient id="paper-side-shading" x1="120" y1="400" x2="648" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#809be0" stop-opacity=".09" />
+      <stop offset=".015" stop-color="#809be0" stop-opacity=".025" />
+      <stop offset=".031" stop-color="#809be0" stop-opacity="0" />
+      <stop offset=".969" stop-color="#809be0" stop-opacity="0" />
+      <stop offset=".985" stop-color="#809be0" stop-opacity=".025" />
+      <stop offset="1" stop-color="#809be0" stop-opacity=".09" />
+    </linearGradient>
+    <linearGradient id="diagram" x1="0" y1="204" x2="0" y2="492" gradientUnits="userSpaceOnUse">
+      <stop offset="0.000000" stop-color="#425ead" />
+      <stop offset="0.246528" stop-color="#3b55a5" />
+      <stop offset="0.506944" stop-color="#334a9e" />
+      <stop offset="0.756944" stop-color="#2d4197" />
+      <stop offset="1.000000" stop-color="#26388f" />
+    </linearGradient>
+    <linearGradient id="footer-face" x1="0" y1="540" x2="0" y2="714" gradientUnits="userSpaceOnUse">
+      <stop offset="0.000000" stop-color="#425ead" />
+      <stop offset="0.143678" stop-color="#3d59a8" />
+      <stop offset="0.344828" stop-color="#3952a5" />
+      <stop offset="0.632184" stop-color="#31489b" />
+      <stop offset="0.862069" stop-color="#2a3e95" />
+      <stop offset="1.000000" stop-color="#293b90" />
+    </linearGradient>
+    <linearGradient id="footer-rim" x1="0" y1="540" x2="0" y2="726" gradientUnits="userSpaceOnUse">
+      <stop offset="0.000000" stop-color="#425a98" />
+      <stop offset="0.188172" stop-color="#3c528f" />
+      <stop offset="0.483871" stop-color="#304385" />
+      <stop offset="0.698925" stop-color="#28397c" />
+      <stop offset="1.000000" stop-color="#1e2c72" />
+    </linearGradient>
+  </defs>
+  <g id="document">
+    <path d="M174 42H486L660 216V542H108V108C108 72 133.5 42 174 42Z" fill="url(#page-rim)" />
+    <path d="M174 42H486L648 216V542H120V108C120 72 141 42 174 42Z" fill="url(#page)" />
+    <g id="paper-edge-shading" fill="url(#paper-side-shading)">
+      <path d="M174 42H180V542H120V108C120 72 141 42 174 42Z" fill="url(#paper-side-shading)" />
+      <path d="M588 216H648V542H588Z" fill="url(#paper-side-shading)" />
+    </g>
+    <path d="M448 42H486L660 216V264H534C485 264 448 220 448 174Z" fill="url(#fold-shadow)" />
+    <path id="fold-diagonal-rim" d="M486 42L660 216H534C507 216 486 195 486 168Z" fill="url(#fold-bevel)" />
+    <path id="folded-corner" d="M486 54L648 216H534C507 216 486 195 486 168Z" fill="url(#fold)" />
+  </g>
+  <path d="M108 540H660V660C660 697 634 726 594 726H174C134 726 108 697 108 660Z" fill="url(#footer-rim)" id="format-band-edge" />
+  <path d="M120 540H648V654C648 687.137 621.137 714 588 714H180C146.863 714 120 687.137 120 654Z" fill="url(#footer-face)" id="format-band-face" />
+  <g transform="translate(0.000000,768.000000) scale(0.100000,-0.100000)" fill="#fff" fill-rule="evenodd">
+    <path d="M2660 1484 c0 -374 17 -465 104 -562 60 -66 120 -87 256 -87 106 0 119 2 165 27 88 48 120 87 156 188 22 62 23 82 27 388 l4 322 -86 0 -85 0 -3 -317 c-3 -316 -3 -318 -28 -367 -32 -65 -66 -88 -132 -94 -98 -8 -163 41 -187 140 -7 30 -11 156 -11 342 l0 296 -90 0 -90 0 0 -276z" />
+    <path d="M3570 1300 l0 -460 75 0 75 0 1 53 c0 28 2 111 3 182 2 131 -7 332 -19 415 -11 76 10 35 69 -135 31 -88 78 -218 104 -290 l49 -130 53 0 53 0 54 145 c29 80 76 210 104 290 47 135 81 207 64 135 -3 -16 -9 -173 -12 -347 l-5 -318 81 0 81 0 0 460 0 461 -102 -3 -101 -3 -48 -135 c-27 -74 -74 -211 -105 -303 -31 -93 -60 -165 -64 -160 -4 4 -15 33 -24 63 -10 30 -56 164 -104 297 l-87 243 -97 0 -98 0 0 -460z" />
+    <path d="M4610 1300 l0 -460 275 0 275 0 0 75 0 75 -187 2 -188 3 -3 383 -2 382 -85 0 -85 0 0 -460z" />
+  </g>
+  <path fill="url(#diagram)" fill-rule="evenodd" d="M252 204H384V288H336V342H420V312H540V396H486V462H384V492H252V408H384V444H468V396H420V360H318V288H252Z
+      M270 222H366V270H270Z M438 330H522V378H438Z M270 426H366V474H270Z" />
+</svg>

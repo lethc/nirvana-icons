@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title desc">
+  <title id="title">Icono de diagrama Dia</title>
+  <desc id="desc">Documento con monograma D y flecha integrada en gris azulado.</desc>
+  <defs>
+    <linearGradient id="paper-edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffefe"/>
+      <stop offset="0.10" stop-color="#e7eaf3"/>
+      <stop offset="0.31" stop-color="#d8dfe9"/>
+      <stop offset="0.53" stop-color="#cbd2e1"/>
+      <stop offset="0.88" stop-color="#bbc1d1"/>
+      <stop offset="1" stop-color="#9cabc9"/>
+    </linearGradient>
+    <linearGradient id="paper-face" x1="0" y1="42" x2="0" y2="715" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fffdfd"/>
+      <stop offset="0.29" stop-color="#fafcff"/>
+      <stop offset="0.58" stop-color="#f5f9ff"/>
+      <stop offset="0.87" stop-color="#edf6ff"/>
+      <stop offset="0.93" stop-color="#edf6ff"/>
+      <stop offset="0.965" stop-color="#e5f0ff"/>
+      <stop offset="1" stop-color="#d0dff9"/>
+    </linearGradient>
+    <linearGradient id="face-side-shade" x1="120" y1="0" x2="648" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b6c4e0" stop-opacity="0.15"/>
+      <stop offset="0.025" stop-color="#c4d0e9" stop-opacity="0.10"/>
+      <stop offset="0.075" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.91" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.979" stop-color="#c8d1e3" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#a2aec7" stop-opacity="0.10"/>
+    </linearGradient>
+    <linearGradient id="fold-white" x1="510" y1="102" x2="618" y2="223" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fffefe"/>
+      <stop offset="0.63" stop-color="#fff"/>
+      <stop offset="1" stop-color="#f9fafc"/>
+    </linearGradient>
+    <linearGradient id="dia-gray" x1="0" y1="270" x2="0" y2="534" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8997b3"/>
+      <stop offset="0.52" stop-color="#7487a9"/>
+      <stop offset="1" stop-color="#677b9a"/>
+    </linearGradient>
+    <filter id="fold-soft-shadow" x="-0.25" y="-0.7" width="1.6" height="2.5" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="11"/>
+    </filter>
+    <clipPath id="page-clip">
+      <path d="M169 42 H486 L660 216 V662 C660 700 635 726 596 726 H172 C132 726 108 700 108 662 V104 C108 69 133 42 169 42 Z"/>
+    </clipPath>
+  </defs>
+
+  <path fill="url(#paper-edge)" d="M169 42 H486 L660 216 V662 C660 700 635 726 596 726 H172 C132 726 108 700 108 662 V104 C108 69 133 42 169 42 Z"/>
+  <path fill="url(#paper-face)" d="M169 42 H486 L660 216 H648 V657 C648 691 626 714 592 714 H176 C142 714 120 691 120 657 V104 C120 69 140 42 169 42 Z"/>
+  <path fill="url(#face-side-shade)" d="M169 42 H486 L660 216 H648 V657 C648 691 626 714 592 714 H176 C142 714 120 691 120 657 V104 C120 69 140 42 169 42 Z"/>
+  <g clip-path="url(#page-clip)">
+    <path fill="#8d98ae" opacity="0.17" filter="url(#fold-soft-shadow)" d="M480 148 C480 196 498 221 535 225 H658 V243 H530 C495 241 474 220 480 148 Z"/>
+  </g>
+  <path fill="url(#fold-white)" d="M486 42 L660 216 H537 C506 216 486 196 486 166 Z"/>
+
+  <path fill="url(#dia-gray)" fill-rule="evenodd" d="M288 270 H403 C460 270 504 315 504 372 C504 430 460 474 403 474 H324 V510 H348 L312 534 L276 510 H300 V474 H288 V450 H300 V294 H288 Z M324 294 H403 C448 294 480 327 480 372 C480 418 448 450 403 450 H324 Z"/>
+</svg>

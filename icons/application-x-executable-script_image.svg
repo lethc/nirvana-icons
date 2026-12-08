@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title desc">
+  <title id="title">Icono de script ejecutable</title>
+  <desc id="desc">Hoja plegada con indicador de terminal y un engranaje morado.</desc>
+  <defs>
+    <linearGradient id="paper-edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffefe"/>
+      <stop offset="0.10" stop-color="#e7eaf3"/>
+      <stop offset="0.31" stop-color="#d8dfe9"/>
+      <stop offset="0.53" stop-color="#cbd2e1"/>
+      <stop offset="0.88" stop-color="#bbc1d1"/>
+      <stop offset="1" stop-color="#9cabc9"/>
+    </linearGradient>
+    <linearGradient id="paper-face" x1="0" y1="42" x2="0" y2="715" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fffdfd"/>
+      <stop offset="0.29" stop-color="#fafcff"/>
+      <stop offset="0.58" stop-color="#f5f9ff"/>
+      <stop offset="0.87" stop-color="#edf6ff"/>
+      <stop offset="0.93" stop-color="#edf6ff"/>
+      <stop offset="0.965" stop-color="#e5f0ff"/>
+      <stop offset="1" stop-color="#d0dff9"/>
+    </linearGradient>
+    <linearGradient id="face-side-shade" x1="120" y1="0" x2="648" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b6c4e0" stop-opacity="0.15"/>
+      <stop offset="0.025" stop-color="#c4d0e9" stop-opacity="0.10"/>
+      <stop offset="0.075" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.91" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="0.979" stop-color="#c8d1e3" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#a2aec7" stop-opacity="0.10"/>
+    </linearGradient>
+    <linearGradient id="fold-white" x1="510" y1="102" x2="618" y2="223" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fffefe"/>
+      <stop offset="0.63" stop-color="#fff"/>
+      <stop offset="1" stop-color="#f9fafc"/>
+    </linearGradient>
+    <linearGradient id="gear-purple" x1="0" y1="288" x2="0" y2="504" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#b19aff"/>
+      <stop offset="0.48" stop-color="#a078f3"/>
+      <stop offset="1" stop-color="#8c55e8"/>
+    </linearGradient>
+    <linearGradient id="terminal-purple" x1="0" y1="386" x2="0" y2="570" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#976ae9"/>
+      <stop offset="1" stop-color="#8050e2"/>
+    </linearGradient>
+    <filter id="fold-soft-shadow" x="-0.25" y="-0.7" width="1.6" height="2.5" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="11"/>
+    </filter>
+    <clipPath id="page-clip">
+      <path d="M169 42 H486 L660 216 V662 C660 700 635 726 596 726 H172 C132 726 108 700 108 662 V104 C108 69 133 42 169 42 Z"/>
+    </clipPath>
+  </defs>
+
+  <path fill="url(#paper-edge)" d="M169 42 H486 L660 216 V662 C660 700 635 726 596 726 H172 C132 726 108 700 108 662 V104 C108 69 133 42 169 42 Z"/>
+  <path fill="url(#paper-face)" d="M169 42 H486 L660 216 H648 V657 C648 691 626 714 592 714 H176 C142 714 120 691 120 657 V104 C120 69 140 42 169 42 Z"/>
+  <path fill="url(#face-side-shade)" d="M169 42 H486 L660 216 H648 V657 C648 691 626 714 592 714 H176 C142 714 120 691 120 657 V104 C120 69 140 42 169 42 Z"/>
+  <g clip-path="url(#page-clip)">
+    <path fill="#8d98ae" opacity="0.17" filter="url(#fold-soft-shadow)" d="M480 148 C480 196 498 221 535 225 H658 V243 H530 C495 241 474 220 480 148 Z"/>
+  </g>
+  <path fill="url(#fold-white)" d="M486 42 L660 216 H537 C506 216 486 196 486 166 Z"/>
+
+  <!-- Chevron y guion redondeados, independientes del engranaje. -->
+  <path fill="none" stroke="url(#terminal-purple)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" d="M218 396 L312 463 L218 530"/>
+  <rect x="318" y="552" width="108" height="18" rx="9" fill="url(#terminal-purple)"/>
+  <!-- Ocho escotaduras cóncavas reales y una única cavidad central. -->
+  <path fill="url(#gear-purple)" fill-rule="evenodd" d="M431.26 288.82 Q456 322 480.74 288.82 Q499.63 290.68 514.29 302.71 Q508.33 343.67 549.29 337.71 Q561.32 352.37 563.18 371.26 Q530 396 563.18 420.74 Q561.32 439.63 549.29 454.29 Q508.33 448.33 514.29 489.29 Q499.63 501.32 480.74 503.18 Q456 470 431.26 503.18 Q412.37 501.32 397.71 489.29 Q403.67 448.33 362.71 454.29 Q350.68 439.63 348.82 420.74 Q382 396 348.82 371.26 Q350.68 352.37 362.71 337.71 Q403.67 343.67 397.71 302.71 Q412.37 290.68 431.26 288.82 Z M510.00 396 A54 54 0 1 0 402.00 396 A54 54 0 1 0 510.00 396 Z"/>
+</svg>

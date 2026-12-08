@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title">
+  <title id="title">SoundCraft</title>
+  <defs><linearGradient id="purple" x1="0" y1="100" x2="0" y2="668" gradientUnits="userSpaceOnUse"><stop stop-color="#8c66c5"/><stop offset="1" stop-color="#482f78"/></linearGradient></defs>
+  <circle cx="384" cy="384" r="284" fill="url(#purple)"/>
+  <path d="M143 279A266 266 0 0 1 486 138A266 266 0 0 0 143 279Z" fill="#e1c3ff" opacity=".35"/>
+  <path d="M183 357V411M250 313V455M317 255V513M384 295V473M451 332V436M518 286V482M585 354V414"
+    fill="none" stroke="#f0ddff" stroke-width="30" stroke-linecap="round"/>
+</svg>

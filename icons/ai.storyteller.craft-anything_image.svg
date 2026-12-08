@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title">
+  <title id="title">Craft Anything</title>
+  <defs><linearGradient id="window" x1="0" y1="100" x2="0" y2="668" gradientUnits="userSpaceOnUse"><stop stop-color="#477fcb"/><stop offset="1" stop-color="#203d72"/></linearGradient></defs>
+  <path d="M168 150H600Q668 150 668 218V550Q668 618 600 618H168Q100 618 100 550V218Q100 150 168 150Z" fill="url(#window)"/>
+  <path d="M100 252H668V226Q668 150 600 150H168Q100 150 100 218Z" fill="#68a9ec"/>
+  <g fill="#edf8ff"><circle cx="166" cy="203" r="12"/><circle cx="208" cy="203" r="12"/><circle cx="250" cy="203" r="12"/></g>
+  <path d="M299 338L230 420L299 502M469 338L538 420L469 502M417 317L351 523" fill="none" stroke="#e4f3ff" stroke-width="29" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

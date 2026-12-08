@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title">
+  <title id="title">TextureCraft</title>
+  <defs><linearGradient id="body" x1="0" y1="100" x2="0" y2="668" gradientUnits="userSpaceOnUse"><stop stop-color="#518956"/><stop offset="1" stop-color="#274b36"/></linearGradient></defs>
+  <path d="M343 110Q384 85 425 110L587 204Q634 231 634 281V487Q634 537 587 564L425 658Q384 683 343 658L181 564Q134 537 134 487V281Q134 231 181 204Z" fill="url(#body)"/>
+  <path d="M143 272Q147 235 188 212L346 120Q384 98 422 120L577 211Q611 230 621 261L410 155Q384 142 358 155Z" fill="#ceffd9" opacity=".20"/>
+  <g transform="translate(384 384) scale(1.08) translate(-384 -384)">
+<g fill="#dcf7a3" transform="translate(218.393 479.722) scale(0.128228 -0.128228)">
+    <path transform="translate(0 0)" d="M188 1493H827Q1112 1493 1264.5 1366.5Q1417 1240 1417 1006Q1417 771 1264.5 644.5Q1112 518 827 518H573V0H188ZM573 1214V797H786Q898 797 959.0 851.5Q1020 906 1020 1006Q1020 1106 959.0 1160.0Q898 1214 786 1214Z" />
+    <path transform="translate(1463 0)" d="M563 1438V1120H932V864H563V389Q563 311 594.0 283.5Q625 256 717 256H901V0H594Q382 0 293.5 88.5Q205 177 205 389V864H27V1120H205V1438Z" />
+  </g>
+  </g>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768" role="img" aria-labelledby="title">
+  <title id="title">LightCraft</title>
+  <defs><linearGradient id="body" x1="0" y1="100" x2="0" y2="668" gradientUnits="userSpaceOnUse"><stop stop-color="#28678b"/><stop offset="1" stop-color="#14354e"/></linearGradient></defs>
+  <circle cx="384" cy="384" r="286" fill="url(#body)"/>
+  <path d="M130 416A257 257 0 0 1 420 130A257 257 0 0 0 130 416Z" fill="#a9ecff" opacity=".23"/>
+  <g transform="translate(384 384) scale(1.10) translate(-384 -384)">
+<g fill="#72d5ff" transform="translate(216.958 485.421) scale(0.135862 -0.135862)">
+    <path transform="translate(0 0)" d="M188 1493H573V291H1249V0H188Z" />
+    <path transform="translate(1267 0)" d="M1004 815Q957 837 910.5 847.5Q864 858 817 858Q679 858 604.5 769.5Q530 681 530 516V0H172V1120H530V936Q599 1046 688.5 1096.5Q778 1147 903 1147Q921 1147 942.0 1145.5Q963 1144 1003 1139Z" />
+  </g>
+  </g>
+</svg>
