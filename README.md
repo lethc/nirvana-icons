@@ -44,10 +44,16 @@ Ejemplos:
 sudo ./install.sh -d /usr/share/icons     # para todos los usuarios
 ```
 
-Si copias solo `install.sh` fuera del clon, descarga el release más reciente de
-GitHub (`nirvana-icons.tar.xz` y su `.sha256`) y lo instala igual; en ese caso solo
-necesita `bash`, `tar` y `curl` o `wget`. Esa vía requiere que exista un release
-publicado.
+Sin clonar nada, descarga el script y úsalo: baja el [release](https://github.com/lethc/nirvana-icons/releases/latest)
+más reciente (`nirvana-icons.tar.xz` y su `.sha256`) y lo instala igual. Solo
+necesita `bash`, `tar` y `curl` o `wget`.
+
+```bash
+curl -fsSLO https://raw.githubusercontent.com/lethc/nirvana-icons/main/install.sh
+bash install.sh              # acepta las mismas opciones, p. ej. -t dark
+```
+
+Conviene leer el script antes de ejecutarlo.
 
 El script no cambia el tema activo. Elígelo tú:
 
