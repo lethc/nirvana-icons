@@ -38,23 +38,7 @@ PAINT = {
 }
 
 
-def rect(x, y, width, height, radius):
-    """A rounded rectangle as path data, so the soft body and its outline share one shape."""
-    r = radius
-    return (f'M{x+r} {y}H{x+width-r}A{r} {r} 0 0 1 {x+width} {y+r}V{y+height-r}A{r} {r} 0 0 1 {x+width-r} {y+height}'
-            f'H{x+r}A{r} {r} 0 0 1 {x} {y+height-r}V{y+r}A{r} {r} 0 0 1 {x+r} {y}z')
-
-
-def circle(cx, cy, r):
-    return f'M{cx-r} {cy}a{r} {r} 0 1 0 {2*r} 0a{r} {r} 0 1 0 {-2*r} 0z'
-
-
-def body(path, kind='s'):
-    """A faint filled body plus its outline."""
-    return [('nf' if kind == 'n' else 'f', path), (kind, path)]
-
-
-FRAME = rect(3.5, 4.5, 17, 15, 3.5)
+from nirvana_shapes import FRAME, body, circle, rect  # noqa: F401  (the drawings use them)
 
 # name -> list of (paint, path data). Shapes keep to x, y in 3..21.
 ICONS = {
@@ -138,6 +122,26 @@ ICONS = {
     'view-split-left-right': [('f', 'M12 4.5h5A3.5 3.5 0 0 1 20.5 8v8a3.5 3.5 0 0 1-3.5 3.5h-5z'), ('s', FRAME), ('s', 'M12 4.5v15')],
     'window-new': body(FRAME) + [('s', 'M3.5 9.6h17M12 11.9v4.8M9.6 14.3h4.8')],
 }
+
+
+# The families beyond Dolphin's menus, and the names that share a drawing (nirvana_actions_more.py).
+from nirvana_actions_more import ALIASES, MORE  # noqa: E402
+
+
+def _merge():
+    for name, shapes in MORE.items():
+        ICONS.setdefault(name, shapes)
+    pending = dict(ALIASES)
+    while pending:
+        # An alias may name another alias, so resolve until nothing more can be.
+        done = [name for name, source in pending.items() if source in ICONS]
+        if not done:
+            raise KeyError('aliases of undrawn icons: ' + ', '.join(sorted(set(pending.values()) - set(ICONS))))
+        for name in done:
+            ICONS.setdefault(name, ICONS[pending.pop(name)])
+
+
+_merge()
 
 
 def svg(name, mode):

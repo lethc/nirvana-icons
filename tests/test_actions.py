@@ -52,7 +52,21 @@ class ActionIconTests(unittest.TestCase):
 
     def test_destructive_actions_use_the_negative_colour_and_the_rest_do_not(self):
         negative = {n for n in actions.ICONS if any(p in ('n', 'nf') for p, _ in actions.ICONS[n])}
-        self.assertEqual(negative, {'application-exit', 'edit-delete', 'process-stop', 'tab-close'})
+        # Drawn in red: leaving, deleting, stopping, closing, recording, failing and hanging up; the
+        # names that merely share one of those drawings (system-log-out, mail-deleted...) follow it.
+        own = negative - set(actions.ALIASES)
+        self.assertEqual(own, {'application-exit', 'edit-delete', 'process-stop', 'tab-close', 'media-record',
+                               'dialog-error', 'call-stop'})
+        for alias in negative & set(actions.ALIASES):
+            self.assertIn(actions.ALIASES[alias], negative | set(actions.ALIASES))
+
+    def test_every_alias_resolves_and_the_families_are_covered(self):
+        self.assertEqual({a for a in actions.ALIASES if a not in actions.ICONS}, set())
+        for name in ('go-down', 'document-new', 'edit-clear', 'media-playback-start', 'format-text-bold', 'zoom-in',
+                     'mail-send', 'window-close', 'help-about', 'insert-table', 'system-lock-screen', 'dialog-warning',
+                     'object-group', 'view-fullscreen'):
+            self.assertIn(name, actions.ICONS)
+        self.assertGreater(len(actions.ICONS), 300)
 
     def test_install_lists_the_scalable_directory_first_and_is_repeatable(self):
         with tempfile.TemporaryDirectory() as temporary:

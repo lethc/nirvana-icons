@@ -40,6 +40,13 @@ acciones no cambia. Los colores salen de las clases de paleta de KDE (`ColorSche
 `ColorScheme-NegativeText` para borrar, cerrar, salir y detener), de modo que una aplicación Qt puede
 recolorearlos: el tema claro usa `#232629` y `#d93a46`, el oscuro `#eeeeec` y `#ff7b72`.
 
+**Segundo conjunto.** `tools/nirvana_actions_more.py` amplía el estilo a las familias estándar que piden
+casi todas las aplicaciones (`go-*`, `document-*`, `edit-*`, `media-*`, `format-*`, `zoom-*`, `mail-*`,
+`window-*`, `help-*`, `insert-*`, `system-*`, `dialog-*`, `object-*`, `view-fullscreen`…): unos 130
+dibujos nuevos y unos 190 nombres que comparten uno (`go-next-view` es `go-next`), 377 en total con
+los de Dolphin. Quedan con los de Sevi las familias propias de una aplicación (gnumeric, kdenlive,
+labplot, rabbitvcs, las herramientas de Inkscape, los `gtk-*`) y los `-symbolic`.
+
 Los SVG terminados están versionados en `interface-icons/actions/{Light,Dark}/`: al instalar solo se
 **copian** a `actions/scalable` (copias y no enlaces, porque el repositorio puede ser un clon
 temporal que se borra después), sin dibujar nada. `ICONS` sigue siendo la fuente de los dibujos:

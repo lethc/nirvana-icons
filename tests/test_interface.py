@@ -47,7 +47,7 @@ class InterfaceTests(unittest.TestCase):
                 # The legacy fixed-size UI icons are gone; only the rounded scalable ones remain.
                 self.assertFalse((dark/'actions/16').exists())
                 self.assertTrue((dark/'actions/scalable/edit-copy.svg').is_file())
-                self.assertFalse((dark/'actions/scalable/go-jump-today.svg').exists())
+                self.assertFalse((dark/'actions/scalable/view-bank.svg').exists())  # an app-specific icon: still Sevi's
                 for name in ('edit-copy', 'go-jump-today', 'view-calendar-day'):
                     self.assertFalse((dark/'apps/16'/(name+'.png')).exists())
                     self.assertEqual((root/'Nirvana-Interface/actions/16'/(name+'.svg')).read_bytes(), sevi)
