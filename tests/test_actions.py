@@ -83,6 +83,28 @@ class ActionIconTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             actions.apply_actions('.', modes=('Sepia',))
 
+    def test_the_committed_files_are_what_the_drawings_produce(self):
+        # Run `python3 tools/nirvana_actions.py --export` after changing ICONS.
+        for mode in actions.INK:
+            folder = actions.PREBUILT/mode
+            self.assertEqual({path.stem for path in folder.glob('*.svg')}, set(actions.ICONS), mode)
+            for name in actions.ICONS:
+                self.assertEqual((folder/(name+'.svg')).read_text(), actions.svg(name, mode), mode+'/'+name)
+
+    def test_install_copies_the_committed_files_and_only_draws_without_them(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            theme = root/'themes/Nirvana-Dark'
+            theme.mkdir(parents=True)
+            (theme/'index.theme').write_text('[Icon Theme]\nName=Nirvana-Dark\nDirectories=apps/16\n')
+            prebuilt = root/'prebuilt'
+            (prebuilt/'Dark').mkdir(parents=True)
+            (prebuilt/'Dark/edit-copy.svg').write_text('<svg>copied</svg>\n')
+            actions.apply_actions(root/'themes', modes=('Dark',), prebuilt=prebuilt)
+            installed = theme/'actions/scalable'
+            self.assertEqual((installed/'edit-copy.svg').read_text(), '<svg>copied</svg>\n')
+            self.assertEqual((installed/'tab-new.svg').read_text(), actions.svg('tab-new', 'Dark'))
+
 
 if __name__ == '__main__':
     unittest.main()

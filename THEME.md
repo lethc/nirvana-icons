@@ -40,7 +40,14 @@ acciones no cambia. Los colores salen de las clases de paleta de KDE (`ColorSche
 `ColorScheme-NegativeText` para borrar, cerrar, salir y detener), de modo que una aplicación Qt puede
 recolorearlos: el tema claro usa `#232629` y `#d93a46`, el oscuro `#eeeeec` y `#ff7b72`.
 
+Los SVG terminados están versionados en `interface-icons/actions/{Light,Dark}/`: al instalar solo se
+**copian** a `actions/scalable` (copias y no enlaces, porque el repositorio puede ser un clon
+temporal que se borra después), sin dibujar nada. `ICONS` sigue siendo la fuente de los dibujos:
+tras cambiarlos, `python3 tools/nirvana_actions.py --export` reescribe esa carpeta, y un test
+comprueba que no se desincronicen. Sin la carpeta, la instalación los dibuja.
+
 ```bash
+python3 tools/nirvana_actions.py --export           # regenera interface-icons/actions desde ICONS
 python3 tools/nirvana_actions.py                    # sobre ~/.local/share/icons, ambas variantes
 python3 tools/nirvana_actions.py --mode Dark --themes DIR
 ```

@@ -159,7 +159,33 @@ def read_index(path):
     return index
 
 
-def apply_actions(themes, modes=('Light', 'Dark')):
+# The finished files, committed: installing copies them and draws nothing. `--export` rewrites them
+# from ICONS (the source of the drawings), and a test checks the two never drift apart.
+PREBUILT = Path(__file__).resolve().parent.parent/'interface-icons/actions'
+
+
+def export(destination=PREBUILT):
+    """Write every icon of both variants to destination/<Light|Dark>/<name>.svg; return the count."""
+    count = 0
+    for mode in INK:
+        folder = Path(destination)/mode
+        folder.mkdir(parents=True, exist_ok=True)
+        for stale in folder.glob('*.svg'):
+            if stale.stem not in ICONS:
+                stale.unlink()
+        for name in ICONS:
+            (folder/(name+'.svg')).write_text(svg(name, mode))
+            count += 1
+    return count
+
+
+def icon_bytes(name, mode, prebuilt=PREBUILT):
+    """The icon as installed: the committed file when there is one, else drawn from ICONS."""
+    path = Path(prebuilt)/mode/(name+'.svg')
+    return path.read_bytes() if path.is_file() else svg(name, mode).encode()
+
+
+def apply_actions(themes, modes=('Light', 'Dark'), prebuilt=PREBUILT):
     """Install the rounded icons as actions/scalable in each variant; return the count written."""
     themes = Path(themes)
     count = 0
@@ -170,7 +196,7 @@ def apply_actions(themes, modes=('Light', 'Dark')):
         if not theme.is_dir():
             continue
         for name in ICONS:
-            write_override(theme/'actions/scalable'/(name+'.svg'), svg(name, mode).encode())
+            write_override(theme/'actions/scalable'/(name+'.svg'), icon_bytes(name, mode, prebuilt))
             count += 1
         index = read_index(theme/'index.theme')
         # First in the list: on a size tie the earlier directory wins, and these must beat the
@@ -187,7 +213,11 @@ def apply_actions(themes, modes=('Light', 'Dark')):
 if __name__ == '__main__':
     import argparse
     parser = argparse.ArgumentParser(description='Install the rounded action icons into installed Nirvana themes.')
+    parser.add_argument('--export', action='store_true', help='rewrite the committed SVGs in interface-icons/actions from ICONS and stop')
     parser.add_argument('--themes', default=str(Path.home()/'.local/share/icons'), help='icon themes directory')
     parser.add_argument('--mode', choices=('Light', 'Dark'), action='append', help='variant (default: both)')
     arguments = parser.parse_args()
+    if arguments.export:
+        print(export(), 'icons exported to', PREBUILT)
+        raise SystemExit
     print(apply_actions(arguments.themes, tuple(arguments.mode or ('Light', 'Dark'))), 'icons written')
