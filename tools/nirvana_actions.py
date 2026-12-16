@@ -125,11 +125,16 @@ ICONS = {
 
 
 # The families beyond Dolphin's menus, and the names that share a drawing (nirvana_actions_more.py).
-from nirvana_actions_more import ALIASES, MORE  # noqa: E402
+from nirvana_actions_more import ALIASES as _MORE_ALIASES, MORE  # noqa: E402
+import nirvana_actions_graphics as _graphics  # noqa: E402
+
+# Every name that shares another icon's drawing, and what it shares.
+ALIASES = dict(_MORE_ALIASES)
+ALIASES.update({name: source for name, source in _graphics.ALIASES.items() if name not in ALIASES})
 
 
 def _merge():
-    for name, shapes in MORE.items():
+    for name, shapes in list(MORE.items()) + list(_graphics.MORE.items()):
         ICONS.setdefault(name, shapes)
     pending = dict(ALIASES)
     while pending:

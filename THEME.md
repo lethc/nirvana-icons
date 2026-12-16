@@ -47,6 +47,12 @@ dibujos nuevos y unos 190 nombres que comparten uno (`go-next-view` es `go-next`
 los de Dolphin. Quedan con los de Sevi las familias propias de una aplicación (gnumeric, kdenlive,
 labplot, rabbitvcs, las herramientas de Inkscape, los `gtk-*`) y los `-symbolic`.
 
+**Tercer conjunto.** `tools/nirvana_actions_graphics.py` cubre Kdenlive (`kdenlive-*`) y las herramientas de
+dibujo de Inkscape y afines: `align-*`, `distribute-*`, `draw-*`, `path-*`, `node-*`, `snap-*`,
+`transform-*`, `layer-*`, `paint-*`, `stroke-*`, `edit-table-*` y `format-border-*`. Con los anteriores
+son 757 nombres. Quedan con Sevi las familias de gnumeric, labplot, rabbitvcs, amarok, `view-*` de
+finanzas y calendario, los `gtk-*` y los `-symbolic`.
+
 Los SVG terminados están versionados en `interface-icons/actions/{Light,Dark}/`: al instalar solo se
 **copian** a `actions/scalable` (copias y no enlaces, porque el repositorio puede ser un clon
 temporal que se borra después), sin dibujar nada. `ICONS` sigue siendo la fuente de los dibujos:
