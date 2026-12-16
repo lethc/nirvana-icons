@@ -125,17 +125,24 @@ ICONS = {
 
 
 # The families beyond Dolphin's menus, and the names that share a drawing (nirvana_actions_more.py).
-from nirvana_actions_more import ALIASES as _MORE_ALIASES, MORE  # noqa: E402
+import nirvana_actions_code as _code  # noqa: E402
 import nirvana_actions_graphics as _graphics  # noqa: E402
+import nirvana_actions_more as _more  # noqa: E402
+
+# The drawing sets that follow the Dolphin one, in the order they win a name: the first to draw it keeps it.
+SETS = (_more, _graphics, _code)
 
 # Every name that shares another icon's drawing, and what it shares.
-ALIASES = dict(_MORE_ALIASES)
-ALIASES.update({name: source for name, source in _graphics.ALIASES.items() if name not in ALIASES})
+ALIASES = {}
+for _set in SETS:
+    for _name, _source in _set.ALIASES.items():
+        ALIASES.setdefault(_name, _source)
 
 
 def _merge():
-    for name, shapes in list(MORE.items()) + list(_graphics.MORE.items()):
-        ICONS.setdefault(name, shapes)
+    for module in SETS:
+        for name, shapes in module.MORE.items():
+            ICONS.setdefault(name, shapes)
     pending = dict(ALIASES)
     while pending:
         # An alias may name another alias, so resolve until nothing more can be.

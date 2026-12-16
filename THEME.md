@@ -50,7 +50,11 @@ labplot, rabbitvcs, las herramientas de Inkscape, los `gtk-*`) y los `-symbolic`
 **Tercer conjunto.** `tools/nirvana_actions_graphics.py` cubre Kdenlive (`kdenlive-*`) y las herramientas de
 dibujo de Inkscape y afines: `align-*`, `distribute-*`, `draw-*`, `path-*`, `node-*`, `snap-*`,
 `transform-*`, `layer-*`, `paint-*`, `stroke-*`, `edit-table-*` y `format-border-*`. Con los anteriores
-son 757 nombres. Quedan con Sevi las familias de gnumeric, labplot, rabbitvcs, amarok, `view-*` de
+son 757 nombres. **Cuarto conjunto.** `tools/nirvana_actions_code.py` cubre Kate y los editores de código:
+`code-*`, `quickopen-*`, `project-*`, `debug-*`, `run-build-*`, `vcs-*`, `arrow-*`, `view-history`,
+`output_win`, `data-warning`/`data-error` y los de mayúsculas y minúsculas. Son 1 660 nombres en total.
+Para saber qué nombres pide una aplicación se intercepta `QIcon::fromTheme` con un `LD_PRELOAD` que los
+anota (Kate pide `output_win` y `data-warning`, que Sevi no tiene y caían en Breeze). Quedan con Sevi las familias de gnumeric, labplot, rabbitvcs, amarok, `view-*` de
 finanzas y calendario, los `gtk-*` y los `-symbolic`.
 
 Los SVG terminados están versionados en `interface-icons/actions/{Light,Dark}/`: al instalar solo se
