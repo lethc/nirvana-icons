@@ -44,7 +44,10 @@ class InterfaceTests(unittest.TestCase):
                 index = (dark/'index.theme').read_text()
                 self.assertIn('Inherits=Nirvana-Interface,hicolor', index)
                 self.assertNotIn('Nirvana-Fallback', index)
-                self.assertFalse((dark/'actions').exists())
+                # The legacy fixed-size UI icons are gone; only the rounded scalable ones remain.
+                self.assertFalse((dark/'actions/16').exists())
+                self.assertTrue((dark/'actions/scalable/edit-copy.svg').is_file())
+                self.assertFalse((dark/'actions/scalable/go-jump-today.svg').exists())
                 for name in ('edit-copy', 'go-jump-today', 'view-calendar-day'):
                     self.assertFalse((dark/'apps/16'/(name+'.png')).exists())
                     self.assertEqual((root/'Nirvana-Interface/actions/16'/(name+'.svg')).read_bytes(), sevi)

@@ -28,6 +28,26 @@ correspondientes a un estado normal siguen en sus colecciones originales.
 Los recursos propios de aplicaciones con nombres diferentes a los estándares
 solo se usarán cuando la aplicación solicite ese nombre.
 
+## Iconos de acción redondeados
+
+Dolphin (su menú global y sus menús contextuales) pide por nombre unas sesenta acciones
+(`edit-copy`, `tab-new`, `view-filter`, `window-new`…). Las de Sevi son líneas finas y rectas, de
+estilo Breeze. `tools/nirvana_actions.py` las vuelve a dibujar con esquinas y terminaciones
+redondeadas, un cuerpo apenas teñido y un trazo de 1,6 px sobre una cuadrícula de 24, y las
+instala como `actions/scalable` en `Nirvana-Light` y `Nirvana-Dark`. Ese directorio va el primero
+en `index.theme`, así que gana a los tamaños fijos de Sevi para esos nombres; el resto de las
+acciones no cambia. Los colores salen de las clases de paleta de KDE (`ColorScheme-Text`, y
+`ColorScheme-NegativeText` para borrar, cerrar, salir y detener), de modo que una aplicación Qt puede
+recolorearlos: el tema claro usa `#232629` y `#d93a46`, el oscuro `#eeeeec` y `#ff7b72`.
+
+```bash
+python3 tools/nirvana_actions.py                    # sobre ~/.local/share/icons, ambas variantes
+python3 tools/nirvana_actions.py --mode Dark --themes DIR
+```
+
+`build_theme.py` y `install.sh` ya los incluyen. Para añadir uno, agrega su nombre y sus formas a
+`ICONS` (pinceles `s` trazo, `f` cuerpo suave, `d` relleno, `n` trazo negativo, `sd` discontinuo).
+
 ## Construir
 
 Dependencias: solo Python 3.12 o posterior (la biblioteca estándar) y, si quieres

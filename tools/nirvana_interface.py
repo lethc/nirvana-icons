@@ -185,6 +185,9 @@ def apply_interface(themes, archive=None, light_archive=None, modes=('Light', 'D
             if mode == 'Light':
                 apply_light_overlay(variant, light_archive)
             apply_places(stage, modes=(mode,))
+            # The rounded file-manager action icons, ahead of the Sevi ones of the same names.
+            from nirvana_actions import apply_actions
+            apply_actions(stage, modes=(mode,))
             (variant/'.nirvana-package').write_text('nirvana-icons 1.0.0\n')
             current = themes/('Nirvana-'+mode)
             backup = stage/'previous-variant'
