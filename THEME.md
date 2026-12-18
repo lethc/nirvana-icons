@@ -57,6 +57,26 @@ Para saber qué nombres pide una aplicación se intercepta `QIcon::fromTheme` co
 anota (Kate pide `output_win` y `data-warning`, que Sevi no tiene y caían en Breeze). Quedan con Sevi las familias de gnumeric, labplot, rabbitvcs, amarok, `view-*` de
 finanzas y calendario, los `gtk-*` y los `-symbolic`.
 
+**Quinto conjunto.** `tools/nirvana_actions_daily.py` cubre lo cotidiano que seguía con Sevi: los botones de
+dividir de Dolphin (`view-left-close` y `view-right-close`, que muestran «Cerrar» al dividir), las etiquetas
+(`tag-*`), los archivos comprimidos (`archive-*`), los usuarios (`user-*`), `preferences-*`, las carpetas de
+lugares (`folder-open-recent`, `folder-saved-search`, `folder-stash`, `folder-tag`), `network-connect`,
+`network-disconnect`, `window-shade`, `window-unshade`, `system-upgrade` y los `-symbolic` de GTK
+(`go-up/down/previous/next/left/right/home-symbolic` y `dialog-warning-symbolic`): 34 dibujos nuevos y
+20 nombres que comparten uno. GTK recolorea un icono `-symbolic` cambiando el relleno de cada
+trazado y deja los trazos como están, así que esos no se dibujan con trazo: `outline()` los convierte en formas
+rellenas (una cápsula por segmento, todas con el mismo sentido para que la regla de relleno no nulo pinte la
+unión). `dialog-warning-symbolic` compartía el triángulo con trazo y en GTK habría perdido la exclamación.
+
+Dos detalles de la instalación que hacen que los iconos nuevos se vean de verdad. Primero, un directorio de
+tamaño fijo exacto le gana a uno escalable: la variante clara conserva los tamaños fijos de Sevi, y Qt
+elegía `actions/22` (la barra de herramientas de Dolphin) por encima de `actions/scalable` por muy arriba que
+esté en `index.theme`. `replace_fixed_sizes()` pone el dibujo redondeado encima del archivo del mismo nombre de
+cada directorio fijo de acciones (el SVG escala, así que vale para todos los tamaños); lo demás no se toca y
+la variante oscura, que no tiene tamaños fijos, no cambia. Segundo, GTK y Qt dan por buena la
+`icon-theme.cache` de un tema mientras su carpeta raíz no cambie, y añadir archivos en `actions/scalable` no la
+cambia: `python3 tools/nirvana_actions.py` ahora ejecuta `gtk-update-icon-cache` (`install.sh` ya lo hacía).
+
 Los SVG terminados están versionados en `interface-icons/actions/{Light,Dark}/`: al instalar solo se
 **copian** a `actions/scalable` (copias y no enlaces, porque el repositorio puede ser un clon
 temporal que se borra después), sin dibujar nada. `ICONS` sigue siendo la fuente de los dibujos:

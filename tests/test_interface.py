@@ -6,6 +6,7 @@ import tarfile
 import unittest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]/'tools'))
+from nirvana_actions import svg
 from nirvana_interface import apply_interface
 
 
@@ -54,7 +55,10 @@ class InterfaceTests(unittest.TestCase):
                 self.assertEqual((dark/'places/48/folder-documents.png').resolve(), folder)
                 self.assertEqual((dark/'apps/48/dolphin.png').resolve(), app)
                 self.assertIn('#e8edf5', (dark/'places/scalable/user-home-symbolic.svg').read_text())
-                self.assertEqual(light.read_bytes(), light_sevi)
+                # The light overlay's fixed-size file of a redrawn name is the rounded drawing now: a directory
+                # of exactly the size asked for would otherwise hide it (Dolphin's toolbar asks for 22 px).
+                self.assertEqual(light.read_text(), svg('edit-copy', 'Light'))
+                self.assertEqual((light_source/'actions/16/edit-copy.svg').read_bytes(), light_sevi)
                 self.assertIn('Inherits=Nirvana-Interface,hicolor', (root/'Nirvana-Light/index.theme').read_text())
                 self.assertIn('#232629', (root/'Nirvana-Light/places/scalable/user-home-symbolic.svg').read_text())
                 self.assertEqual(glyph.read_bytes(), sevi)

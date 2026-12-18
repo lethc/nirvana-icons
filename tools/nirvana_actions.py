@@ -18,6 +18,8 @@ classes, so a Qt application can still recolour them to its own palette:
 import configparser
 import io
 from pathlib import Path
+import shutil
+import subprocess
 import xml.etree.ElementTree as ET
 
 from nirvana_dark import write_override
@@ -126,11 +128,12 @@ ICONS = {
 
 # The families beyond Dolphin's menus, and the names that share a drawing (nirvana_actions_more.py).
 import nirvana_actions_code as _code  # noqa: E402
+import nirvana_actions_daily as _daily  # noqa: E402
 import nirvana_actions_graphics as _graphics  # noqa: E402
 import nirvana_actions_more as _more  # noqa: E402
 
 # The drawing sets that follow the Dolphin one, in the order they win a name: the first to draw it keeps it.
-SETS = (_more, _graphics, _code)
+SETS = (_more, _graphics, _code, _daily)
 
 # Every name that shares another icon's drawing, and what it shares.
 ALIASES = {}
@@ -223,7 +226,48 @@ def apply_actions(themes, modes=('Light', 'Dark'), prebuilt=PREBUILT):
         output = io.StringIO()
         index.write(output, space_around_delimiters=False)
         write_override(theme/'index.theme', output.getvalue().encode())
+        replace_fixed_sizes(theme, mode, index, prebuilt)
     return count
+
+
+def replace_fixed_sizes(theme, mode, index, prebuilt=PREBUILT):
+    """Put the rounded drawing over the same-named Sevi file of every fixed-size actions directory.
+
+    A directory of exactly the size an application asks for beats a scalable one: Qt shows Sevi's hairline
+    icons at 22 px (Dolphin's toolbar) in the light variant, which keeps the fixed sizes of the light
+    overlay, however early `actions/scalable` is listed. The SVG scales, so one drawing fits every size.
+    The dark variant has no fixed directories and is left as it is.
+    """
+    replaced = 0
+    for section in index.sections():
+        entry = index[section]
+        if entry.get('Context', '').lower() != 'actions' or entry.get('Type', 'Threshold') == 'Scalable':
+            continue
+        folder = theme/section
+        if not folder.is_dir():
+            continue
+        for name in ICONS:
+            if (folder/(name+'.svg')).is_file():
+                write_override(folder/(name+'.svg'), icon_bytes(name, mode, prebuilt))
+                replaced += 1
+    return replaced
+
+
+def refresh_caches(themes, modes=('Light', 'Dark')):
+    """Rebuild the icon-theme.cache of each variant that has one; return the themes that could not be.
+
+    GTK, and Qt after it, trust that cache for as long as the theme's top directory is unchanged, and
+    adding files to actions/scalable does not touch it: without this the new icons are never looked up.
+    """
+    tool = shutil.which('gtk-update-icon-cache')
+    failed = []
+    for mode in modes:
+        theme = Path(themes)/('Nirvana-'+mode)
+        if not tool or not (theme/'icon-theme.cache').is_file():
+            continue
+        if subprocess.run([tool, '-f', '-t', str(theme)], capture_output=True).returncode:
+            failed.append(theme.name)
+    return failed
 
 
 if __name__ == '__main__':
@@ -236,4 +280,7 @@ if __name__ == '__main__':
     if arguments.export:
         print(export(), 'icons exported to', PREBUILT)
         raise SystemExit
-    print(apply_actions(arguments.themes, tuple(arguments.mode or ('Light', 'Dark'))), 'icons written')
+    chosen = tuple(arguments.mode or ('Light', 'Dark'))
+    print(apply_actions(arguments.themes, chosen), 'icons written')
+    for name in refresh_caches(arguments.themes, chosen):
+        print('warning: gtk-update-icon-cache failed for', name)
