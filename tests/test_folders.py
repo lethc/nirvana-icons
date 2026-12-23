@@ -1,4 +1,4 @@
-"""The coloured folders that file managers offer: one drawing, a colour each."""
+"""The folders that file managers offer: one drawing, with a colour or a symbol each."""
 from pathlib import Path
 import re
 import sys
@@ -10,6 +10,7 @@ from build_theme import ALIASES
 
 # What the "New folder" dialog of KDE asks for.
 KDE = ('red', 'yellow', 'orange', 'green', 'cyan', 'blue', 'violet', 'brown', 'grey')
+KDE_SYMBOLS = ('bookmark', 'cloud', 'development', 'games', 'mail', 'music', 'print', 'tar', 'temp', 'important')
 
 
 def without_colours(text):
@@ -45,6 +46,19 @@ class FolderTests(unittest.TestCase):
                 turn = abs((a[2]-b[2]+180) % 360-180)
                 apart = abs(a[0]-b[0]) > .1 or abs(a[1]-b[1]) > .05 or (turn > 20 and min(a[1], b[1]) > .05)
                 self.assertTrue(apart, f'{first} and {second} look alike')
+
+    def test_every_symbol_the_file_manager_offers_is_the_folder_with_its_own_shape(self):
+        original = (folders.ICONS/'folder_image.svg').read_text()
+        body = original.split('</defs>')[1].replace('</svg>', '').strip()
+        drawn = {name: (folders.ICONS/f'folder-{name}_image.svg').read_text() for name in KDE_SYMBOLS}
+        for name, text in drawn.items():
+            with self.subTest(name):
+                self.assertIn(body, text)
+                if name in folders.SYMBOLS:
+                    self.assertEqual(text, folders.marked(original, name))
+                    self.assertEqual(text.count('id="symbol"'), 1)
+        self.assertEqual(len({text.split(body)[1] for text in drawn.values()}), len(KDE_SYMBOLS))
+        self.assertLessEqual(set(folders.SYMBOLS), set(KDE_SYMBOLS))
 
     def test_the_colours_survive_a_round_trip(self):
         for value in ((.2, .4, .9), (1, 1, 1), (.05, .05, .05), (.9, .7, .1)):
