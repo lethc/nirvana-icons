@@ -216,6 +216,21 @@ Papelera y dispositivos incluyen PNG monocromos de 16, 22 y 24 píxeles
 para las filas especiales de Dolphin que no usan el icono del marcador.
 Los tamaños de 32 píxeles en adelante conservan los PNG originales en color.
 
+### Carpetas de colores
+
+Los gestores de archivos ofrecen un color para cada carpeta con nombres fijos (`folder-red`,
+`folder-green`…); el diálogo «Crear nueva carpeta» de Dolphin es un ejemplo. El paquete trae
+rojo, naranja, amarillo, verde, cian, azul, violeta, magenta, marrón, gris y negro: el mismo
+dibujo que `folder`, con otro color (`folder-blue` es un alias de la carpeta tal cual). Los SVG
+terminados están en `icons/` y se vuelven a dibujar con:
+
+```bash
+python3 tools/nirvana_folders.py
+```
+
+Los colores se cambian en OKLCH, que conserva las luces y sombras del original. En el tema claro
+sustituyen también al contorno gris de 16 px que Sevi trae como `folder-red`.
+
 ## Equivalencias de aplicaciones y exportaciones PNG
 
 `tools/nirvana_apps.py` aplica asociaciones explícitas después de componer la

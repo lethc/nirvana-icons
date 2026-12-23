@@ -34,6 +34,8 @@ ALIASES = {
  'org.gnome.Calendar':'dde-calendar','org.kde.ark':'deepin-compressor',
  'org.gnome.Loupe':'deepin-image-viewer','org.gnome.FileRoller':'deepin-compressor',
  'org.gnome.DiskUtility':'deepin-diskmanager','org.gnome.SystemMonitor':'deepin-system-monitor',
+ # The coloured folders of nirvana_folders.py: the blue one is the folder as it is drawn.
+ 'folder-blue':'folder',
 }
 
 

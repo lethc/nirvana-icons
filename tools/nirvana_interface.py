@@ -77,6 +77,7 @@ def apply_light_overlay(theme, archive=None):
     if checksum.is_file() and hashlib.sha256(archive.read_bytes()).hexdigest() != checksum.read_text().split()[0]:
         raise ValueError('SeviDDE light source checksum mismatch')
     from nirvana_dark import write_override
+    from nirvana_folders import NAMES as coloured_folders
     with tempfile.TemporaryDirectory(prefix='.sevi-light-', dir=theme.parent) as temporary:
         source = Path(temporary)
         with tarfile.open(archive) as package:
@@ -84,6 +85,9 @@ def apply_light_overlay(theme, archive=None):
         for path in source.rglob('*'):
             if path.is_symlink() and (not path.exists() or not path.resolve().is_relative_to(source)):
                 raise ValueError('Invalid light Sevi alias: '+str(path))
+            # Sevi draws folder-red as a grey outline at 16 px, which would hide the coloured folder.
+            if path.stem in coloured_folders:
+                continue
             if path.is_file() and path.suffix in ('.svg', '.png', '.xpm'):
                 destination = theme/path.relative_to(source)
                 # Linked Nirvana artwork keeps priority over an application icon of the overlay.

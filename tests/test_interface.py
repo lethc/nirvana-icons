@@ -34,6 +34,9 @@ class InterfaceTests(unittest.TestCase):
             (light_source/'actions/16').mkdir(parents=True)
             light_sevi = sevi.replace(b'<path ', b'<path fill="#222222" ')
             (light_source/'actions/16/edit-copy.svg').write_bytes(light_sevi)
+            red = put('Nirvana/places/scalable/folder-red.svg', b'<svg xmlns="http://www.w3.org/2000/svg"/>')
+            (light_source/'places/16').mkdir(parents=True)
+            (light_source/'places/16/folder-red.svg').write_bytes(light_sevi)
             (light_source/'index.theme').write_text('[Icon Theme]\nName=Sevi\n[actions/16]\nSize=16\nType=Fixed\nContext=Actions\n')
             archive = root/'light.tar'
             with tarfile.open(archive, 'w') as package:
@@ -54,6 +57,10 @@ class InterfaceTests(unittest.TestCase):
                     self.assertEqual((root/'Nirvana-Interface/actions/16'/(name+'.svg')).read_bytes(), sevi)
                 self.assertEqual((dark/'places/48/folder-documents.png').resolve(), folder)
                 self.assertEqual((dark/'apps/48/dolphin.png').resolve(), app)
+                # A coloured folder is itself at every size, not Sevi's small outline.
+                for variant in ('Nirvana-Light', 'Nirvana-Dark'):
+                    self.assertEqual((root/variant/'places/scalable/folder-red.svg').resolve(), red)
+                    self.assertFalse((root/variant/'places/16/folder-red.svg').exists())
                 self.assertIn('#e8edf5', (dark/'places/scalable/user-home-symbolic.svg').read_text())
                 # The light overlay's fixed-size file of a redrawn name is the rounded drawing now: a directory
                 # of exactly the size asked for would otherwise hide it (Dolphin's toolbar asks for 22 px).

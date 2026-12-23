@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="768" height="768" viewBox="0 0 768 768">
+  <title>Violet Folder</title>
+  <desc>Faithful native vector recreation. Continuous folder fold, smooth lighting, transparent exterior; no embedded bitmap or fonts.</desc>
+  <defs>
+    <linearGradient id="backLeaf" x1="384" y1="90" x2="384" y2="672" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9f77e3" />
+      <stop offset=".37" stop-color="#8555c9" />
+      <stop offset="1" stop-color="#6210a7" />
+    </linearGradient>
+    <linearGradient id="frontEdge" x1="384" y1="240" x2="384" y2="671" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#d1ccf3" />
+      <stop offset="0.02320185614849188" stop-color="#c4baf1" />
+      <stop offset="0.05568445475638051" stop-color="#bfb5f2" />
+      <stop offset="0.09280742459396751" stop-color="#bfb3f1" />
+      <stop offset="0.18561484918793503" stop-color="#bcaff1" />
+      <stop offset="0.37122969837587005" stop-color="#b7a6ef" />
+      <stop offset="0.6032482598607889" stop-color="#ae98ee" />
+      <stop offset="0.7888631090487239" stop-color="#a58aed" />
+      <stop offset="0.8816705336426914" stop-color="#a082ec" />
+      <stop offset="0.9234338747099768" stop-color="#986be6" />
+      <stop offset="0.951276102088167" stop-color="#9051e2" />
+      <stop offset="0.974477958236659" stop-color="#8332d7" />
+      <stop offset="0.9930394431554525" stop-color="#7d18d2" />
+      <stop offset="1.0" stop-color="#6a24b0" />
+    </linearGradient>
+    <linearGradient id="frontLeaf" x1="384" y1="228" x2="384" y2="671" gradientUnits="userSpaceOnUse">
+      <stop offset="0.0" stop-color="#cbc0ef" />
+      <stop offset="0.013544018058690745" stop-color="#c4b5ee" />
+      <stop offset="0.02708803611738149" stop-color="#b7a2ec" />
+      <stop offset="0.040632054176072234" stop-color="#ac90ec" />
+      <stop offset="0.05869074492099323" stop-color="#a689ea" />
+      <stop offset="0.08126410835214447" stop-color="#a688eb" />
+      <stop offset="0.1399548532731377" stop-color="#a585ea" />
+      <stop offset="0.27539503386004516" stop-color="#a27de9" />
+      <stop offset="0.5011286681715575" stop-color="#9c71e8" />
+      <stop offset="0.7268623024830699" stop-color="#9665e7" />
+      <stop offset="0.8397291196388262" stop-color="#915ee4" />
+      <stop offset="0.90744920993228" stop-color="#8e55e0" />
+      <stop offset="0.9345372460496614" stop-color="#8d4de0" />
+      <stop offset="0.9525959367945824" stop-color="#8b45df" />
+      <stop offset="0.9751693002257337" stop-color="#832ad9" />
+      <stop offset="0.9932279909706546" stop-color="#7d12d3" />
+      <stop offset="1.0" stop-color="#6a23af" />
+    </linearGradient>
+    <linearGradient id="frontLeftReflection" x1="102" y1="400" x2="116" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#dbdbf5" stop-opacity=".18" />
+      <stop offset="1" stop-color="#dbdbf5" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="continuousFold" x1="54" y1="648" x2="102" y2="648" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#630faa" />
+      <stop offset=".25" stop-color="#6a12b5" />
+      <stop offset=".5" stop-color="#7315c3" />
+      <stop offset=".75" stop-color="#7f23d4" />
+      <stop offset="1" stop-color="#7f23d4" />
+    </linearGradient>
+  </defs>
+  <path d="M102 90H340C367 90 390 108 403 133C410 153 428 162 450 162H630C660 162 684 186 684 216V650Q684 672 662 672H78C64.745 672 54 661.255 54 648V138Q54 90 102 90Z" fill="url(#continuousFold)" />
+  <path d="M114 90H340C367 90 390 108 403 133C410 153 428 162 450 162H630C660 162 684 186 684 216V648H90C90 654.627 84.627 660 78 660C71.373 660 66 654.627 66 648V138Q66 90 114 90Z" fill="url(#backLeaf)" />
+  <path d="M138 228H672Q714 228 714 270V630Q714 672 672 672H78C84.627 672 90 661.255 90 648V276Q90 228 138 228Z" fill="url(#continuousFold)" />
+  <path d="M150 228H678Q726 228 726 276V624Q726 672 678 672H78C91.255 672 102 661.255 102 648V276Q102 228 150 228Z" fill="url(#frontEdge)" />
+  <path d="M150 228H640Q684 228 684 272V628Q684 672 640 672H78C91.255 672 102 661.255 102 648V276Q102 228 150 228Z" fill="url(#frontLeaf)" />
+  <path d="M150 228H640Q684 228 684 272V628Q684 672 640 672H78C91.255 672 102 661.255 102 648V276Q102 228 150 228Z" fill="url(#frontLeftReflection)" />
+</svg>
