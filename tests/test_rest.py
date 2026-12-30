@@ -19,6 +19,10 @@ import nirvana_symbols as symbols
 
 
 class RestTests(unittest.TestCase):
+    def test_a_tile_declares_a_large_size(self):
+        # A dock can draw an SVG at the size it declares and stretch it: 24 px looked blurred.
+        self.assertIn('viewBox="0 0 24 24" width="768" height="768"', colour.tile('orange', colour.PLUS))
+
     def test_a_name_has_one_drawing_only(self):
         self.assertEqual(set(programs.PROGRAMS) & (set(actions.ICONS) | set(status.STATUS) | set(symbols.SYMBOLS)), set())
         self.assertEqual(set(applications.LINKS) & set(rest.TILES), set())

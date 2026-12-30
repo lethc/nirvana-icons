@@ -24,9 +24,9 @@ COLOURS = {
 MIDDLE = '#858b95'
 
 
-def document(parts, size=24, defs=()):
+def document(parts, size=24, defs=(), natural=None):
     root = ET.Element('svg', {'xmlns': 'http://www.w3.org/2000/svg', 'version': '1.1', 'viewBox': f'0 0 {size} {size}',
-                              'width': str(size), 'height': str(size)})
+                              'width': str(natural or size), 'height': str(natural or size)})
     if defs:
         ET.SubElement(root, 'defs').extend(defs)
     for attributes in parts:
@@ -59,9 +59,11 @@ def emblem(colour, shapes, width=2.4):
 
 
 def tile(colour, shapes, scale=.66, width=1.35):
+    """A settings tile. It declares the size of the Deepin applications: some launchers and docks
+    draw an SVG at the size it declares and then stretch it."""
     ground = [{'fill': 'url(#c)', 'd': rect(2.6, 2.6, 18.8, 18.8, 4.3)},
               {'fill': 'none', 'stroke': '#fff', 'stroke-opacity': '.22', 'stroke-width': '.35', 'd': rect(2.8, 2.8, 18.4, 18.4, 4.1)}]
-    return document(ground+white(small(shapes, 12, 12, scale), width), defs=[gradient(colour, 2.6, 21.4)])
+    return document(ground+white(small(shapes, 12, 12, scale), width), defs=[gradient(colour, 2.6, 21.4)], natural=768)
 
 
 # --- signs for emblems, bold enough for 8 px
