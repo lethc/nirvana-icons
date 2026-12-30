@@ -1,14 +1,61 @@
 # nirvana-icons
 
-Iconos de Deepin/Nirvana como SVG (y PNG donde todavía no hay vector), junto con los recursos Bloom y de interfaz.
+Los iconos Nirvana de Deepin 25, adaptados para usarlos en cualquier escritorio Linux: GNOME, KDE Plasma,
+Hyprland y demás. Vienen en versión clara y oscura, casi todos como SVG, y con los cursores Bloom.
+
+![Iconos de las aplicaciones de Deepin](preview/deepin.png)
+
+El arte original es de Deepin. Este repositorio lo convierte en un tema que entienden GTK y Qt, y le añade
+las carpetas de colores y los iconos de acción redondeados.
+
+- [Cómo se ve](#cómo-se-ve)
+- [Instalación](#instalación)
+- [Contenido del repositorio](#contenido-del-repositorio)
+- [Autoría y licencias](#autoría-y-licencias)
+
+## Cómo se ve
+
+Dolphin con `Nirvana-Light` y `Nirvana-Dark`:
+
+![Dolphin con el tema claro](preview/dolphin-light.png)
+
+![Dolphin con el tema oscuro](preview/dolphin-dark.png)
+
+### Aplicaciones
+
+Más de 1300 nombres de aplicaciones, entre las de Deepin y las habituales en Linux.
+
+![Firefox, Chrome, Telegram, GIMP, Blender, VS Code y otras aplicaciones](preview/apps.png)
+
+### Carpetas
+
+Once colores y carpetas con símbolo. Se eligen desde el gestor de archivos; en Dolphin, en las propiedades de
+la carpeta.
+
+![Carpetas de once colores y carpetas con símbolo](preview/folders.png)
+
+### Acciones
+
+883 nombres de acciones para menús y barras de herramientas, redibujados con trazo redondeado. Cubren Dolphin,
+Kate, Kdenlive, Inkscape y las familias estándar que piden casi todas las aplicaciones.
+
+![Iconos de acción en claro y en oscuro](preview/actions.png)
+
+### Archivos y dispositivos
+
+![Tipos de archivo, discos y dispositivos](preview/files.png)
+
+### Cursores Bloom
+
+![Cursores Bloom](preview/cursors.png)
 
 ## Instalación
 
-Instala cinco temas XDG para GTK, Qt/KDE y Quickshell: `Nirvana`, `Nirvana-Fallback`,
-`Nirvana-Interface`, `Nirvana-Light` y `Nirvana-Dark`. Los dos últimos son los que se
-eligen en el escritorio; los otros tres son la base de la que heredan. Además instala
-`Bloom`, un tema de cursores (los Xcursor originales de Deepin, con sus animaciones)
-que se elige en los ajustes de cursor, no en los de iconos.
+El instalador copia seis temas:
+
+- `Nirvana-Light` y `Nirvana-Dark`: los que se eligen en el escritorio.
+- `Nirvana`, `Nirvana-Fallback` y `Nirvana-Interface`: la base que usan los dos anteriores.
+- `Bloom`: los cursores originales de Deepin, con sus animaciones. Se elige en los ajustes de cursor.
 
 ### Requisitos
 
@@ -121,11 +168,12 @@ Más detalles de construcción, `raster/` y PKGBUILD en [THEME.md](THEME.md).
 |---|---|
 | `icons/` | Arte de Nirvana: `*_image.svg` (vectores y alias relativos). Guarda aquí los iconos nuevos. |
 | `raster/` | PNG ya hechos para los nombres que aún no tienen SVG, en los nueve tamaños (`<contexto>/<tamaño>/<nombre>.png`), y los glifos de la barra lateral de Dolphin (`glyphs/`). El constructor solo los copia. |
-| `interface-icons/` | Acciones y estados originales de Bloom en SVG, con sus alias y atribución. |
+| `interface-icons/` | Acciones redondeadas (`actions/`), acciones y estados originales de Bloom en SVG, y los iconos de interfaz de Sevi en claro y oscuro. |
 | `theme-icons/bloom/` | Iconos originales de aplicaciones, dispositivos, emblemas, tipos de archivo y carpetas/lugares, con todos sus tamaños. |
 | `cursor-icons/bloom/` | Cursores Xcursor originales, incluidas sus animaciones y alias. `install.sh` los instala como el tema de cursores `Bloom`. |
 | `component-icons/` | Imágenes de componentes Deepin (dock, controles del sistema, OSD, shell y recursos compartidos), separadas por imagen base/extra. Se conservan como referencia: el constructor ya no las lee. |
 | `reports/` | Comparación, inventarios, procedencia, variantes, hashes y recuperaciones documentadas. |
+| `preview/` | Imágenes de este README. |
 | `licenses/` | Avisos originales de los paquetes propietarios disponibles en el ISO. |
 | `tools/` | Constructor e instaladores del tema (véase `THEME.md`). |
 
@@ -146,6 +194,8 @@ La adaptación automática de color y las animaciones DCI de DTK no existen en e
 ## Autoría y licencias
 
 Los recursos originales pertenecen a Deepin/UnionTech y a sus respectivos autores. Consultar los avisos conservados en `licenses/` e `interface-icons/COPYRIGHT`. No se asigna una licencia única nueva a las distintas colecciones. Procedencia original: [deepin-desktop-theme](https://github.com/linuxdeepin/deepin-desktop-theme) y [deepin-icon-theme](https://github.com/linuxdeepin/deepin-icon-theme).
+
+Los iconos de interfaz que no se han redibujado vienen de [SeviDDE](https://github.com/lethc/SeviDDE), basado en [Sevi](https://github.com/TaylanTatli/Sevi) de Taylan Tatli, con licencia CC BY-SA 4.0. Sus archivos `AUTHORS` y `LICENSE` van dentro de `interface-icons/sevidde-dark.tar.xz`.
 
 ## Tema instalable
 
