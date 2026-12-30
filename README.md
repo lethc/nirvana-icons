@@ -6,7 +6,7 @@ Hyprland y demás. Vienen en versión clara y oscura, casi todos como SVG, y con
 ![Iconos de las aplicaciones de Deepin](preview/deepin.png)
 
 El arte original es de Deepin. Este repositorio lo convierte en un tema que entienden GTK y Qt, y le añade
-las carpetas de colores y los iconos de acción redondeados.
+las carpetas de colores y los iconos redondeados de acción y de estado.
 
 - [Cómo se ve](#cómo-se-ve)
 - [Instalación](#instalación)
@@ -40,6 +40,13 @@ la carpeta.
 Kate, Kdenlive, Inkscape y las familias estándar que piden casi todas las aplicaciones.
 
 ![Iconos de acción en claro y en oscuro](preview/actions.png)
+
+### Estados
+
+794 nombres de estado para paneles, bandejas y ajustes, con el mismo trazo: batería, redes, sonido, Bluetooth,
+brillo, avisos, seguridad y tiempo.
+
+![Iconos de estado en claro y en oscuro](preview/status.png)
 
 ### Archivos y dispositivos
 
@@ -168,7 +175,7 @@ Más detalles de construcción, `raster/` y PKGBUILD en [THEME.md](THEME.md).
 |---|---|
 | `icons/` | Arte de Nirvana: `*_image.svg` (vectores y alias relativos). Guarda aquí los iconos nuevos. |
 | `raster/` | PNG ya hechos para los nombres que aún no tienen SVG, en los nueve tamaños (`<contexto>/<tamaño>/<nombre>.png`), y los glifos de la barra lateral de Dolphin (`glyphs/`). El constructor solo los copia. |
-| `interface-icons/` | Acciones redondeadas (`actions/`), acciones y estados originales de Bloom en SVG, y los iconos de interfaz de Sevi en claro y oscuro. |
+| `interface-icons/` | Acciones (`actions/`) y estados (`status/`) redondeados, acciones y estados originales de Bloom en SVG, y los iconos de interfaz de Sevi en claro y oscuro. |
 | `theme-icons/bloom/` | Iconos originales de aplicaciones, dispositivos, emblemas, tipos de archivo y carpetas/lugares, con todos sus tamaños. |
 | `cursor-icons/bloom/` | Cursores Xcursor originales, incluidas sus animaciones y alias. `install.sh` los instala como el tema de cursores `Bloom`. |
 | `component-icons/` | Imágenes de componentes Deepin (dock, controles del sistema, OSD, shell y recursos compartidos), separadas por imagen base/extra. Se conservan como referencia: el constructor ya no las lee. |

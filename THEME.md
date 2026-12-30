@@ -92,6 +92,35 @@ python3 tools/nirvana_actions.py --mode Dark --themes DIR
 `build_theme.py` y `install.sh` ya los incluyen. Para añadir uno, agrega su nombre y sus formas a
 `ICONS` (pinceles `s` trazo, `f` cuerpo suave, `d` relleno, `n` trazo negativo, `sd` discontinuo).
 
+## Iconos de estado redondeados
+
+`tools/nirvana_status.py` lleva el mismo estilo a 794 nombres de estado con 214 dibujos: batería (once
+niveles, con y sin carga), Wi-Fi y red móvil por nivel, cable, VPN, modo avión, tráfico, Bluetooth, volumen,
+micrófono, brillo, luz nocturna, avisos, diálogos, seguridad, presencia, actualizaciones, bloqueo de
+mayúsculas, casillas, orientación y tiempo. Los de `gpm-*`, `xfpm-*`, `xfce4-*`, `nm-*`, `knemo-*` y
+`blueman-*` comparten dibujo con el nombre estándar. Quedan con Sevi unos 300: los de una aplicación concreta
+(Discord, Steam, Fcitx, Manjaro, NVIDIA…) y las baterías de ratón, teclado y teléfono.
+
+Cada dibujo se escribe una sola vez, con trazos, y sirve para el nombre normal y para el `-symbolic`. Para el
+segundo, `tools/nirvana_outline.py` convierte cada trazo en la superficie que cubre (una cápsula por recta y un
+sector de anillo por arco), porque GTK solo recolorea rellenos. Lo que no se alcanza (el resto de un nivel, algo
+apagado) va atenuado, y lo negativo lleva además la clase `error`, que GTK pinta con el color de error de su tema.
+
+A diferencia de las acciones, no se añade un directorio: `apply_status()` sustituye el archivo del mismo nombre
+en los directorios de hasta 24 px y en los simbólicos, sin tocar los de aplicaciones. Un `status/scalable`
+taparía el icono en color que algunos de estos nombres tienen a tamaño grande (`network-wired`, `blueman`). La
+variante clara guarda sus propios archivos; la oscura los toma de `Nirvana-Interface`, así que ahí van los
+oscuros. Una docena de nombres (`changes-prevent`, `dialog-error-symbolic`…) no existía en la capa clara y
+se veía casi blanca sobre blanco; ahora también tiene su versión clara.
+
+```bash
+python3 tools/nirvana_status.py --export           # regenera interface-icons/status desde los dibujos
+python3 tools/nirvana_status.py                    # sobre ~/.local/share/icons, ambas variantes
+```
+
+Para añadir uno, llama a `draw()` con las formas y los nombres (`a-{b,c}{,-symbolic}` se despliega solo). A los
+pinceles de las acciones se suman `sf` (trazo atenuado), `m` (relleno atenuado) y `dn` (relleno negativo).
+
 ## Construir
 
 Dependencias: solo Python 3.12 o posterior (la biblioteca estándar) y, si quieres

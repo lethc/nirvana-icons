@@ -159,16 +159,20 @@ def _merge():
 _merge()
 
 
-def svg(name, mode):
-    """One icon as an SVG document, with the palette classes KDE applications recolour."""
+def document(shapes, mode, paints=PAINT):
+    """A drawing as an SVG document, with the palette classes KDE applications recolour."""
     root = ET.Element('svg', {'xmlns': 'http://www.w3.org/2000/svg', 'version': '1.1', 'viewBox': '0 0 24 24',
                               'width': '24', 'height': '24'})
     style = ET.SubElement(root, 'style', {'id': 'current-color-scheme', 'type': 'text/css'})
     style.text = '.ColorScheme-Text{color:%s}.ColorScheme-NegativeText{color:%s}' % (INK[mode], NEGATIVE[mode])
-    for paint, path in ICONS[name]:
-        klass, attributes = PAINT[paint]
+    for paint, path in shapes:
+        klass, attributes = paints[paint]
         ET.SubElement(root, 'path', dict(attributes, **{'class': klass, 'd': path}))
     return ET.tostring(root, encoding='unicode')+'\n'
+
+
+def svg(name, mode):
+    return document(ICONS[name], mode)
 
 
 def read_index(path):
@@ -185,14 +189,18 @@ PREBUILT = Path(__file__).resolve().parent.parent/'interface-icons/actions'
 
 def export(destination=PREBUILT):
     """Write every icon of both variants to destination/<Light|Dark>/<name>.svg; return the count."""
+    return export_icons(destination, ICONS, svg)
+
+
+def export_icons(destination, names, svg):
     count = 0
     for mode in INK:
         folder = Path(destination)/mode
         folder.mkdir(parents=True, exist_ok=True)
         for stale in folder.glob('*.svg'):
-            if stale.stem not in ICONS:
+            if stale.stem not in names:
                 stale.unlink()
-        for name in ICONS:
+        for name in names:
             (folder/(name+'.svg')).write_text(svg(name, mode))
             count += 1
     return count

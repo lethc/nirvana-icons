@@ -143,6 +143,8 @@ def apply_interface(themes, archive=None, light_archive=None, modes=('Light', 'D
     """
     themes = Path(themes).resolve()
     interface = prepare_interface(themes, archive)
+    from nirvana_status import apply_status
+    apply_status(themes, modes=('Dark',))
     applications_dir = interface/'apps/scalable'
     for name, artwork in {
         'arduino-ide-v2': 'arduino',
@@ -221,6 +223,8 @@ def apply_interface(themes, archive=None, light_archive=None, modes=('Light', 'D
             # The rounded file-manager action icons, ahead of the Sevi ones of the same names.
             from nirvana_actions import apply_actions
             apply_actions(stage, modes=(mode,))
+            if mode == 'Light':
+                apply_status(stage, modes=(mode,), interface=interface)
             (variant/'.nirvana-package').write_text('nirvana-icons 1.0.0\n')
             current = themes/('Nirvana-'+mode)
             backup = stage/'previous-variant'
