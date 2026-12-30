@@ -226,6 +226,7 @@ La adaptación automática de color y las animaciones DCI de DTK no existen en e
 Los recursos originales pertenecen a Deepin/UnionTech y a sus respectivos autores. Consultar los avisos conservados en `licenses/` e `interface-icons/COPYRIGHT`. No se asigna una licencia única nueva a las distintas colecciones. Procedencia original: [deepin-desktop-theme](https://github.com/linuxdeepin/deepin-desktop-theme) y [deepin-icon-theme](https://github.com/linuxdeepin/deepin-icon-theme).
 
 Los iconos de interfaz (acciones, estados, símbolos, ajustes, dispositivos y emblemas) están dibujados en este repositorio, en `tools/nirvana_*.py`.
+Los de Opera GX, Developer y Beta parten del icono de Opera de Deepin (`tools/nirvana_opera.py`). Los logotipos son marcas de sus dueños.
 
 ## Tema instalable
 

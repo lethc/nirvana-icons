@@ -430,7 +430,7 @@ ORIGINALS = {
     'okular': 'org.kde.okular',
     'onlyoffice-desktopeditors': 'asc-de',
     'openshot-qt': 'openshot',
-    'opera': 'openerp-client opera-browser opera-browser-icon opera-browser-icons opera-icon opera-beta',
+    'opera': 'com.opera.Opera openerp-client opera-browser opera-browser-icon opera-browser-icons opera-icon',
     'org.deepin.foobar2000': 'deepinwine-foobar2000',
     'org.gnome.Cheese': 'cheese org.gnome.cheese',
     'org.gnome.eog': 'eog',

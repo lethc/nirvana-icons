@@ -154,6 +154,11 @@ Estos dibujos se generan al construir; no hay copias en `interface-icons/`. Tamb
 Una marca que Deepin no trae (Discord, Spotify, Zoom…) no está en ninguna lista: su logotipo no se redibuja, y el
 programa muestra el icono que instala en `hicolor`.
 
+La excepción son las otras ediciones de Opera para Linux, que `tools/nirvana_opera.py` dibuja en `icons/` a partir del
+icono de Opera: `opera-gx` es el contorno de sus mismas curvas, y `opera-developer` y `opera-beta` llevan una etiqueta,
+como los Edge de Deepin. Si `opera-gx` faltara, KDE mostraría `opera`, porque recorta el nombre por el guion antes de
+mirar en `hicolor`.
+
 ## Construir
 
 Dependencias: solo Python 3.12 o posterior (la biblioteca estándar) y, si quieres

@@ -29,7 +29,7 @@ ALIASES = {
  'kitty':'deepin-terminal','foot':'deepin-terminal','org.kde.konsole':'deepin-terminal',
  'utilities-terminal':'deepin-terminal','vscode':'com.visualstudio.code',
  'code':'com.visualstudio.code','code-oss':'com.visualstudio.code',
- 'com.microsoft.VSCode':'com.visualstudio.code','opera-gx':'opera',
+ 'com.microsoft.VSCode':'com.visualstudio.code','com.opera.opera-gx':'opera-gx',
  'org.gnome.Calculator':'deepin-calculator','accessories-calculator':'deepin-calculator',
  'org.gnome.Calendar':'dde-calendar','org.kde.ark':'deepin-compressor',
  'org.gnome.Loupe':'deepin-image-viewer','org.gnome.FileRoller':'deepin-compressor',
