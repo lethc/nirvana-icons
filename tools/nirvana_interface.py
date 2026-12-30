@@ -3,6 +3,7 @@ import configparser
 import hashlib
 import io
 from pathlib import Path
+import re
 import tarfile
 import tempfile
 
@@ -11,6 +12,28 @@ from nirvana_places import apply_places
 INTERFACE = 'Nirvana-Interface'
 CONTEXTS = {'apps': 'Applications', 'places': 'Places', 'devices': 'Devices',
             'mimetypes': 'MimeTypes'}
+
+SVG_ROOT = re.compile(rb'<svg\b[^>]*>')
+EDITOR_NAMESPACES = {b'inkscape': b'http://www.inkscape.org/namespaces/inkscape',
+                     b'sodipodi': b'http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd'}
+
+
+def repair_svg(data):
+    """Declare the namespaces that a few Sevi files use without declaring them.
+
+    GTK applications draw nothing for those files otherwise.
+    """
+    root = SVG_ROOT.search(data)
+    if root is None:
+        return data
+    missing = b''
+    if not re.search(rb'\sxmlns\s*=', root[0]):
+        missing += b' xmlns="http://www.w3.org/2000/svg"'
+    for prefix, namespace in EDITOR_NAMESPACES.items():
+        if re.search(rb'[\s<]'+prefix+rb':', data) and b'xmlns:'+prefix not in data:
+            missing += b' xmlns:'+prefix+b'="'+namespace+b'"'
+    start = root.start()+len(b'<svg')
+    return data[:start]+missing+data[start:] if missing else data
 
 
 def directory_order(directory):
@@ -56,6 +79,11 @@ def prepare_interface(themes, archive=None):
         for path in staged.rglob('*'):
             if path.is_symlink() and (not path.exists() or not path.resolve().is_relative_to(staged)):
                 raise ValueError('Invalid Sevi icon alias: '+str(path))
+            if path.suffix == '.svg' and path.is_file() and not path.is_symlink():
+                original = path.read_bytes()
+                repaired = repair_svg(original)
+                if repaired != original:
+                    path.write_bytes(repaired)
         (staged/'.nirvana-package').write_text('nirvana-icons 1.0.0\n')
         # The builder can have created an empty directory already.
         if target.exists():
@@ -93,7 +121,8 @@ def apply_light_overlay(theme, archive=None):
                 # Linked Nirvana artwork keeps priority over an application icon of the overlay.
                 if destination.is_symlink() and '/Nirvana/' in '/'+str(destination.readlink()):
                     continue
-                write_override(destination, path.read_bytes())
+                data = path.read_bytes()
+                write_override(destination, repair_svg(data) if path.suffix == '.svg' else data)
         index = read_index(theme/'index.theme')
         original = read_index(source/'index.theme')
         directories = index['Icon Theme']['Directories'].split(',')

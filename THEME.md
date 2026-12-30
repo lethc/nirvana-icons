@@ -201,7 +201,9 @@ La fuente está en `interface-icons/sevidde-dark.tar.xz` con SHA-256. Sus enlace
 externos se materializaron, sin modificar el contenido gráfico; los alias son
 relativos y locales. Incluye `LICENSE`, `AUTHORS` y procedencia. La instalación
 no depende de otro tema Sevi instalado. La variante clara superpone los recursos originales de Sevi claro guardados
-en `interface-icons/sevidde-light.tar.xz`, con SHA-256. Los directorios de
+en `interface-icons/sevidde-light.tar.xz`, con SHA-256. Al construir se declaran
+los espacios de nombres XML que faltan en unos pocos SVG de Sevi (`repair_svg`), porque sin ellos GTK no
+los dibuja. Los directorios de
 artwork compartido se conservan. Los instaladores
 actualizados también adaptan los tar binarios construidos anteriormente.
 
