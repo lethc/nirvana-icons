@@ -93,8 +93,24 @@ class StatusIconTests(unittest.TestCase):
             ends = [outline.on_circle(found, radius, angle) for angle in (first, last)]
             for end in ((3, 12), (12, 3)):
                 self.assertLess(min(hypot(end[0]-x, end[1]-y) for x, y in ends), 1e-6, path)
+        # An ellipse becomes short lines that keep its ends and its width.
+        pieces = outline.segments('M3 12a9 4 0 0 1 18 0')
+        self.assertEqual({piece[0] for piece in pieces}, {'line'})
+        self.assertAlmostEqual(pieces[0][1][0], 3)
+        self.assertAlmostEqual(pieces[-1][2][0], 21)
+        self.assertAlmostEqual(min(piece[1][1] for piece in pieces), 8, 6)
         with self.assertRaises(ValueError):
-            outline.segments('M3 12a9 4 0 0 1 9-9')
+            outline.segments('M3 12a9 4 30 0 1 9-9')
+
+    def test_dashes_and_mirrors_keep_the_shape(self):
+        pieces = outline.dashed(outline.segments('M0 5H10'), 2, 3)
+        self.assertEqual([(round(a[0], 6), round(b[0], 6)) for _, a, b in pieces], [(0, 2), (5, 7)])
+        path = 'M4 5l3 2a3 3 0 0 1 3 3H12V15C13 15 14 16 14 18z'
+        self.assertEqual([piece[0] for piece in outline.segments(outline.mirrored(path))], [piece[0] for piece in outline.segments(path)])
+        for piece, seen in zip(outline.segments(path), outline.segments(outline.mirrored(path))):
+            centre = piece[1]
+            self.assertAlmostEqual(seen[1][0], 24-centre[0], 3)
+            self.assertAlmostEqual(seen[1][1], centre[1], 3)
 
     def test_each_mode_goes_to_the_theme_that_holds_the_sevi_files(self):
         old = '<svg>sevi</svg>'

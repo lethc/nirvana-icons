@@ -68,6 +68,15 @@ def red(shapes):
     return [({'s': 'n', 'f': 'nf', 'd': 'dn', 'sf': 'n', 'm': 'dn'}.get(paint, paint), path) for paint, path in shapes]
 
 
+def plain(shapes):
+    """The same drawing without the negative colour.
+
+    GTK puts some symbolic icons on a surface that is already red (a destructive button, an error bar),
+    where a red icon would not be seen; there the shape alone has to say it.
+    """
+    return [({'n': 's', 'nf': 'f', 'dn': 'd'}.get(paint, paint), path) for paint, path in shapes]
+
+
 SLASH = [('s', 'M4.6 4.6l14.8 14.8')]
 
 
@@ -345,7 +354,7 @@ draw(off(BELL), 'notification-disabled{,'+STEPS+'}-symbolic notifications-disabl
 draw(off(BELL)+[('dn', circle(18.8, 5.2, 2.2))], 'notification-disabled-new-symbolic')
 draw(quiet(BELL), 'low-notif-symbolic')
 draw(red(BELL), 'critical-notif-symbolic')
-draw(ICONS['dialog-error'], 'dialog-error-symbolic process-error-symbolic')
+draw(plain(ICONS['dialog-error']), 'dialog-error-symbolic process-error-symbolic')
 draw(ICONS['documentinfo'], 'dialog-information-symbolic')
 draw(ICONS['help-contextual'], 'dialog-question-symbolic')
 draw(ICONS['dialog-warning'], 'gtk-dialog-warning-symbolic weather-severe-alert-symbolic weather-severe-alert')
@@ -460,9 +469,13 @@ PAINT.update({
 
 def filled(shapes):
     """The drawing as fills only: every stroke becomes the area it covers."""
-    solid = {'s': 'd', 'sf': 'm', 'n': 'ed'}
-    shapes = [({'dn': 'ed', 'nf': 'ef'}.get(paint, paint), path) for paint, path in shapes]
-    return [(solid[paint], outline_path(path, SYMBOLIC_WIDTH)) if paint in solid else (paint, path) for paint, path in shapes]
+    solid = {'s': 'd', 'sd': 'd', 'sf': 'm', 'n': 'ed'}
+    result = []
+    for paint, path in shapes:
+        if paint in solid:
+            path = outline_path(path, SYMBOLIC_WIDTH, actions.DASH if paint == 'sd' else None)
+        result.append((solid.get(paint, {'dn': 'ed', 'nf': 'ef'}.get(paint, paint)), path))
+    return result
 
 
 STATUS = {}
@@ -479,6 +492,7 @@ def svg(name, mode):
 
 # The finished files, committed like those of the actions; `--export` rewrites them.
 PREBUILT = actions.PREBUILT.parent/'status'
+HOLDER = {'Light': 'Nirvana-Light', 'Dark': 'Nirvana-Interface'}
 
 
 def export(destination=PREBUILT):
@@ -495,23 +509,19 @@ def takes_status(section, entry):
     return entry.get('Type', 'Threshold') == 'Fixed' and int(entry.get('Size', '0')) <= 24
 
 
-HOLDER = {'Light': 'Nirvana-Light', 'Dark': 'Nirvana-Interface'}
+def replace_icons(themes, modes, names, drawing, takes, interface=None):
+    """Put drawings over the Sevi files of the same names; return the count written.
 
-
-def places(theme):
-    """{(directory, name)} of the files of a theme that a drawing replaces."""
-    index = actions.read_index(theme/'index.theme')
-    return {(section, name) for section in index.sections() if section != 'Icon Theme' and takes_status(section, index[section])
-            for name in STATUS if (theme/section/(name+'.svg')).is_file()}
-
-
-def apply_status(themes, modes=('Light', 'Dark'), prebuilt=PREBUILT, interface=None):
-    """Put the drawings over the Sevi files of the same names; return the count written.
-
-    Light carries its own Sevi files, and Dark takes them from Nirvana-Interface, which is dark artwork:
-    each drawing goes to the theme that holds the file. The few names that only `interface` has are added
-    to Light too, which would otherwise show the dark drawing, almost white, on a white window.
+    `drawing(name, mode)` gives the file and `takes(section, entry)` chooses the directories. Light carries
+    its own Sevi files, and Dark takes them from Nirvana-Interface, which is dark artwork: each drawing goes
+    to the theme that holds the file. The few names that only `interface` has are added to Light too, which
+    would otherwise show the dark drawing, almost white, on a white window.
     """
+    def places(theme):
+        index = actions.read_index(theme/'index.theme')
+        return {(section, name) for section in index.sections() if section != 'Icon Theme' and takes(section, index[section])
+                for name in names if (theme/section/(name+'.svg')).is_file()}
+
     themes = Path(themes)
     interface = Path(interface or themes/HOLDER['Dark'])
     count = 0
@@ -526,28 +536,38 @@ def apply_status(themes, modes=('Light', 'Dark'), prebuilt=PREBUILT, interface=N
             own = {name for _, name in found}
             found |= {(section, name) for section, name in places(interface) if name not in own and (theme/section).is_dir()}
         for section, name in found:
-            write_override(theme/section/(name+'.svg'), icon_bytes(name, mode, prebuilt))
+            write_override(theme/section/(name+'.svg'), drawing(name, mode))
         count += len(found)
     return count
 
 
-def icon_bytes(name, mode, prebuilt=PREBUILT):
-    """The icon as installed: the committed file when there is one, else drawn here."""
-    path = Path(prebuilt)/mode/(name+'.svg')
-    return path.read_bytes() if path.is_file() else svg(name, mode).encode()
+def committed(prebuilt, svg):
+    """drawing(name, mode) for replace_icons: the committed file when there is one, else drawn."""
+    def drawing(name, mode):
+        path = Path(prebuilt)/mode/(name+'.svg')
+        return path.read_bytes() if path.is_file() else svg(name, mode).encode()
+    return drawing
 
 
-if __name__ == '__main__':
+def apply_status(themes, modes=('Light', 'Dark'), prebuilt=PREBUILT, interface=None):
+    return replace_icons(themes, modes, STATUS, committed(prebuilt, svg), takes_status, interface)
+
+
+def command_line(description, folder, export, apply):
     import argparse
-    parser = argparse.ArgumentParser(description='Install the rounded status icons into installed Nirvana themes.')
-    parser.add_argument('--export', action='store_true', help='rewrite the committed SVGs in interface-icons/status and stop')
+    parser = argparse.ArgumentParser(description=description)
+    parser.add_argument('--export', action='store_true', help='rewrite the committed SVGs in '+folder+' and stop')
     parser.add_argument('--themes', default=str(Path.home()/'.local/share/icons'), help='icon themes directory')
     parser.add_argument('--mode', choices=('Light', 'Dark'), action='append', help='variant (default: both)')
     arguments = parser.parse_args()
     if arguments.export:
-        print(export(), 'icons exported to', PREBUILT)
-        raise SystemExit
+        print(export(), 'icons exported to', folder)
+        return
     chosen = tuple(arguments.mode or ('Light', 'Dark'))
-    print(apply_status(arguments.themes, chosen), 'icons written')
+    print(apply(arguments.themes, chosen), 'icons written')
     for name in actions.refresh_caches(arguments.themes, [HOLDER[mode].removeprefix('Nirvana-') for mode in chosen]):
         print('warning: gtk-update-icon-cache failed for', name)
+
+
+if __name__ == '__main__':
+    command_line('Install the rounded status icons into installed Nirvana themes.', 'interface-icons/status', export, apply_status)

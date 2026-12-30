@@ -30,9 +30,10 @@ STROKE = 1.6
 BODY_OPACITY = .16
 LINE = {'fill': 'none', 'stroke': 'currentColor', 'stroke-width': str(STROKE),
         'stroke-linecap': 'round', 'stroke-linejoin': 'round'}
+DASH = (2.2, 2.9)
 PAINT = {
     's': ('ColorScheme-Text', LINE),
-    'sd': ('ColorScheme-Text', dict(LINE, **{'stroke-dasharray': '2.2 2.9'})),
+    'sd': ('ColorScheme-Text', dict(LINE, **{'stroke-dasharray': '%s %s' % DASH})),
     'f': ('ColorScheme-Text', {'fill': 'currentColor', 'fill-opacity': str(BODY_OPACITY), 'stroke': 'none'}),
     'd': ('ColorScheme-Text', {'fill': 'currentColor', 'stroke': 'none'}),
     'n': ('ColorScheme-NegativeText', LINE),

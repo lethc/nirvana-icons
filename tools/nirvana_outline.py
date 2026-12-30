@@ -51,9 +51,7 @@ def segments(path):
             result.append(('line', position, end))
             control = None
         elif kind == 'A':
-            arc = circular_arc(position, end, values[0], values[1], bool(values[3]), bool(values[4]))
-            if arc:
-                result.append(arc)
+            result.extend(arc_pieces(position, end, values))
             control = None
         else:
             if kind == 'Q':
@@ -99,9 +97,27 @@ def commands(path):
         raise ValueError('Incomplete path: '+path)
 
 
-def circular_arc(start, end, rx, ry, large, sweep):
-    if abs(rx-ry) > 1e-6:
-        raise ValueError('Only circular arcs can be outlined')
+def arc_pieces(start, end, values):
+    """An arc command as pieces: one arc when it is circular, short lines when it is an ellipse."""
+    rx, ry, turned, large, sweep = values[0], values[1], values[2], bool(values[3]), bool(values[4])
+    if abs(rx-ry) < 1e-6:
+        arc = circular_arc(start, end, rx, large, sweep)
+        return [arc] if arc else []
+    if turned:
+        raise ValueError('A turned ellipse cannot be outlined')
+    # A circle once its height is stretched to its width.
+    stretch = rx/ry
+    arc = circular_arc((start[0], start[1]*stretch), (end[0], end[1]*stretch), rx, large, sweep)
+    if not arc:
+        return []
+    _, centre, radius, first, last = arc
+    steps = max(2, ceil((last-first)/(pi/12)))
+    stops = [on_circle(centre, radius, first+(last-first)*step/steps) for step in range(steps+1)]
+    stops = [(x, y/stretch) for x, y in stops]
+    return [('line', a, b) for a, b in zip(stops, stops[1:])]
+
+
+def circular_arc(start, end, rx, large, sweep):
     dx, dy = end[0]-start[0], end[1]-start[1]
     chord = hypot(dx, dy)
     if chord < 1e-6:
@@ -122,11 +138,55 @@ def circular_arc(start, end, rx, ry, large, sweep):
     return 'arc', centre, radius, first, last
 
 
-def outline_path(path, width):
+def dashed(pieces, on, off):
+    """The parts of the pieces that a dash pattern leaves drawn."""
+    result = []
+    travelled = 0.
+    for piece in pieces:
+        if piece[0] == 'line':
+            length = hypot(piece[2][0]-piece[1][0], piece[2][1]-piece[1][1])
+        else:
+            length = piece[2]*(piece[4]-piece[3])
+        position = 0.
+        while length-position > 1e-6:
+            phase = travelled % (on+off)
+            step = min(length-position, (on if phase < on else on+off)-phase)
+            # A step too short to see would never end.
+            step = max(step, 1e-6)
+            if phase < on:
+                a, b = position/length, (position+step)/length
+                if piece[0] == 'line':
+                    start, end = piece[1], piece[2]
+                    result.append(('line', *(tuple(s+(e-s)*t for s, e in zip(start, end)) for t in (a, b))))
+                else:
+                    turn = piece[4]-piece[3]
+                    result.append(('arc', piece[1], piece[2], piece[3]+turn*a, piece[3]+turn*b))
+            position += step
+            travelled += step
+    return result
+
+
+def mirrored(path):
+    """The path seen in a mirror, left for right, on the 24-unit canvas."""
+    result = ''
+    for command, values in commands(path):
+        kind, edge = command.upper(), 0 if command.islower() else 24
+        if kind == 'A':
+            values = [*values[:2], -values[2], values[3], 1-values[4], edge-values[5], values[6]]
+        elif kind == 'H':
+            values = [edge-values[0]]
+        elif kind not in 'VZ':
+            values = [value if index % 2 else edge-value for index, value in enumerate(values)]
+        result += command+' '.join(f'{value:.4f}'.rstrip('0').rstrip('.') for value in values)
+    return result
+
+
+def outline_path(path, width, dash=None):
     """The area a round-capped, round-joined stroke of `width` covers, as path data."""
     half = width/2
     shapes = []
-    for piece in segments(path):
+    pieces = segments(path)
+    for piece in dashed(pieces, *dash) if dash else pieces:
         if piece[0] == 'line':
             shapes.append(capsule(piece[1], piece[2], half))
         else:

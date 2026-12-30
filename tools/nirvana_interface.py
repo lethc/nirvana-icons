@@ -144,7 +144,9 @@ def apply_interface(themes, archive=None, light_archive=None, modes=('Light', 'D
     themes = Path(themes).resolve()
     interface = prepare_interface(themes, archive)
     from nirvana_status import apply_status
+    from nirvana_symbols import apply_symbols
     apply_status(themes, modes=('Dark',))
+    apply_symbols(themes, modes=('Dark',))
     applications_dir = interface/'apps/scalable'
     for name, artwork in {
         'arduino-ide-v2': 'arduino',
@@ -225,6 +227,7 @@ def apply_interface(themes, archive=None, light_archive=None, modes=('Light', 'D
             apply_actions(stage, modes=(mode,))
             if mode == 'Light':
                 apply_status(stage, modes=(mode,), interface=interface)
+                apply_symbols(stage, modes=(mode,), interface=interface)
             (variant/'.nirvana-package').write_text('nirvana-icons 1.0.0\n')
             current = themes/('Nirvana-'+mode)
             backup = stage/'previous-variant'

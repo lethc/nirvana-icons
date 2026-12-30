@@ -121,6 +121,26 @@ python3 tools/nirvana_status.py                    # sobre ~/.local/share/icons,
 Para añadir uno, llama a `draw()` con las formas y los nombres (`a-{b,c}{,-symbolic}` se despliega solo). A los
 pinceles de las acciones se suman `sf` (trazo atenuado), `m` (relleno atenuado) y `dn` (relleno negativo).
 
+## Iconos simbólicos redondeados
+
+`tools/nirvana_symbols.py` cubre los demás nombres `-symbolic`, que son los que usan GTK 3, GTK 4 y libadwaita:
+804 nombres de acciones, dispositivos, tipos de archivo, categorías, emblemas, paneles de ajustes y aplicaciones
+genéricas. Donde la acción o el estado ya tenía dibujo se usa el mismo; el resto se dibuja ahí. Todos pasan a
+rellenos con `nirvana_outline.py`, igual que los de estado.
+
+- Los `-symbolic-rtl`, que GTK busca primero en árabe o hebreo, son el mismo dibujo en espejo, salvo los que
+  llevan números o letras.
+- Las acciones no llevan la clase `error` aunque el icono en color sea rojo (`edit-delete`): GTK ya pone fondo rojo
+  en los botones destructivos y ahí no se vería.
+- `apply_symbols()` sustituye el archivo del mismo nombre en cualquier directorio. Los símbolos originales de
+  Deepin de `tools/nirvana_places.py` (`user-home-symbolic`, `folder-music-symbolic`…) no se tocan.
+- Quedan con Sevi los de una marca o un programa concreto (Firefox, Dropbox, Transmission, los juegos de GNOME…).
+
+```bash
+python3 tools/nirvana_symbols.py --export          # regenera interface-icons/symbols desde los dibujos
+python3 tools/nirvana_symbols.py                   # sobre ~/.local/share/icons, ambas variantes
+```
+
 ## Construir
 
 Dependencias: solo Python 3.12 o posterior (la biblioteca estándar) y, si quieres
