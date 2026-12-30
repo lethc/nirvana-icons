@@ -49,10 +49,7 @@ def prepare(stage, archive=None, source=None):
     configure_file_manager(built/'Nirvana')
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     from nirvana_interface import apply_interface
-    # The SeviDDE interface sources travel inside the archive, so the
-    # installer works from any location and not only from a checkout.
-    sevi = [sources/'interface-icons'/('sevidde-'+mode+'.tar.xz') for mode in ('dark', 'light')]
-    apply_interface(built, *(path if path.is_file() else None for path in sevi))
+    apply_interface(built)
     for theme in THEMES:
         root = built/theme
         if not (root/'index.theme').is_file():

@@ -8,17 +8,16 @@ Los SVG de `icons/` se copian como vectores en `scalable/`; los PNG de `raster/`
 (ya hechos en 16, 24, 32, 48, 64, 96, 128, 256 y 512 px) se copian sin cambios. Se conservan los nombres y alias.
 Dolphin y sus identificadores de escritorio usan el original `dde-file-manager`
 (carpeta azul con documentos) en todos los tamaños.
-Los SVG originales permanecen vectoriales. Ambas variantes utilizan los SVG originales de Sevi, con trazos oscuros en
-claro y claros en oscuro, excepto
-los símbolos Deepin de la barra lateral. No se recolorean los iconos multicolor. Hay alias para Dolphin, Kitty, Code y otras aplicaciones.
+Los SVG originales permanecen vectoriales. La interfaz de ambas variantes está dibujada en este repositorio, con trazos
+oscuros en claro y claros en oscuro, excepto los símbolos Deepin de la barra lateral. No se recolorean los iconos multicolor. Hay alias para Dolphin, Kitty, Code y otras aplicaciones.
 
 La estructura utiliza cinco temas de iconos que deben instalarse juntos:
 
 - `Nirvana`: imágenes de aplicaciones, carpetas, archivos y componentes.
 - `Nirvana-Fallback`: vectores y tamaños originales de Bloom.
-- `Nirvana-Light`: artwork Nirvana, símbolos laterales Deepin e interfaz Sevi clara.
-- `Nirvana-Dark`: artwork Nirvana, símbolos laterales Deepin e interfaz Sevi.
-- `Nirvana-Interface`: snapshot autónomo de SeviDDE-dark, con autores y licencia.
+- `Nirvana-Light`: artwork Nirvana, símbolos laterales Deepin e interfaz clara.
+- `Nirvana-Dark`: artwork Nirvana, símbolos laterales Deepin e interfaz oscura, que hereda del siguiente.
+- `Nirvana-Interface`: los iconos de interfaz del oscuro y los que son a color en ambos.
 
 `hicolor` proporciona los iconos de aplicaciones no incluidos. Es un tema XDG
 estático: las animaciones y estados hover/pressed de DTK no se reproducen.
@@ -31,12 +30,10 @@ solo se usarán cuando la aplicación solicite ese nombre.
 ## Iconos de acción redondeados
 
 Dolphin (su menú global y sus menús contextuales) pide por nombre unas sesenta acciones
-(`edit-copy`, `tab-new`, `view-filter`, `window-new`…). Las de Sevi son líneas finas y rectas, de
-estilo Breeze. `tools/nirvana_actions.py` las vuelve a dibujar con esquinas y terminaciones
+(`edit-copy`, `tab-new`, `view-filter`, `window-new`…). `tools/nirvana_actions.py` las dibuja con esquinas y terminaciones
 redondeadas, un cuerpo apenas teñido y un trazo de 1,6 px sobre una cuadrícula de 24, y las
 instala como `actions/scalable` en `Nirvana-Light` y `Nirvana-Dark`. Ese directorio va el primero
-en `index.theme`, así que gana a los tamaños fijos de Sevi para esos nombres; el resto de las
-acciones no cambia. Los colores salen de las clases de paleta de KDE (`ColorScheme-Text`, y
+en `index.theme`, así que gana a los tamaños fijos para esos nombres. Los colores salen de las clases de paleta de KDE (`ColorScheme-Text`, y
 `ColorScheme-NegativeText` para borrar, cerrar, salir y detener), de modo que una aplicación Qt puede
 recolorearlos: el tema claro usa `#232629` y `#d93a46`, el oscuro `#eeeeec` y `#ff7b72`.
 
@@ -44,8 +41,7 @@ recolorearlos: el tema claro usa `#232629` y `#d93a46`, el oscuro `#eeeeec` y `#
 casi todas las aplicaciones (`go-*`, `document-*`, `edit-*`, `media-*`, `format-*`, `zoom-*`, `mail-*`,
 `window-*`, `help-*`, `insert-*`, `system-*`, `dialog-*`, `object-*`, `view-fullscreen`…): unos 130
 dibujos nuevos y unos 190 nombres que comparten uno (`go-next-view` es `go-next`), 377 en total con
-los de Dolphin. Quedan con los de Sevi las familias propias de una aplicación (gnumeric, kdenlive,
-labplot, rabbitvcs, las herramientas de Inkscape, los `gtk-*`) y los `-symbolic`.
+los de Dolphin.
 
 **Tercer conjunto.** `tools/nirvana_actions_graphics.py` cubre Kdenlive (`kdenlive-*`) y las herramientas de
 dibujo de Inkscape y afines: `align-*`, `distribute-*`, `draw-*`, `path-*`, `node-*`, `snap-*`,
@@ -54,10 +50,9 @@ son 757 nombres. **Cuarto conjunto.** `tools/nirvana_actions_code.py` cubre Kate
 `code-*`, `quickopen-*`, `project-*`, `debug-*`, `run-build-*`, `vcs-*`, `arrow-*`, `view-history`,
 `output_win`, `data-warning`/`data-error` y los de mayúsculas y minúsculas. Son 1 660 nombres en total.
 Para saber qué nombres pide una aplicación se intercepta `QIcon::fromTheme` con un `LD_PRELOAD` que los
-anota (Kate pide `output_win` y `data-warning`, que Sevi no tiene y caían en Breeze). Quedan con Sevi las familias de gnumeric, labplot, rabbitvcs, amarok, `view-*` de
-finanzas y calendario, los `gtk-*` y los `-symbolic`.
+anota (Kate pide `output_win` y `data-warning`, que caían en Breeze).
 
-**Quinto conjunto.** `tools/nirvana_actions_daily.py` cubre lo cotidiano que seguía con Sevi: los botones de
+**Quinto conjunto.** `tools/nirvana_actions_daily.py` cubre lo cotidiano que faltaba: los botones de
 dividir de Dolphin (`view-left-close` y `view-right-close`, que muestran «Cerrar» al dividir), las etiquetas
 (`tag-*`), los archivos comprimidos (`archive-*`), los usuarios (`user-*`), `preferences-*`, las carpetas de
 lugares (`folder-open-recent`, `folder-saved-search`, `folder-stash`, `folder-tag`), `network-connect`,
@@ -69,7 +64,7 @@ rellenas (una cápsula por segmento, todas con el mismo sentido para que la regl
 unión). `dialog-warning-symbolic` compartía el triángulo con trazo y en GTK habría perdido la exclamación.
 
 Dos detalles de la instalación que hacen que los iconos nuevos se vean de verdad. Primero, un directorio de
-tamaño fijo exacto le gana a uno escalable: la variante clara conserva los tamaños fijos de Sevi, y Qt
+tamaño fijo exacto le gana a uno escalable: la variante clara tiene sus propios tamaños fijos, y Qt
 elegía `actions/22` (la barra de herramientas de Dolphin) por encima de `actions/scalable` por muy arriba que
 esté en `index.theme`. `replace_fixed_sizes()` pone el dibujo redondeado encima del archivo del mismo nombre de
 cada directorio fijo de acciones (el SVG escala, así que vale para todos los tamaños); lo demás no se toca y
@@ -98,8 +93,7 @@ python3 tools/nirvana_actions.py --mode Dark --themes DIR
 niveles, con y sin carga), Wi-Fi y red móvil por nivel, cable, VPN, modo avión, tráfico, Bluetooth, volumen,
 micrófono, brillo, luz nocturna, avisos, diálogos, seguridad, presencia, actualizaciones, bloqueo de
 mayúsculas, casillas, orientación y tiempo. Los de `gpm-*`, `xfpm-*`, `xfce4-*`, `nm-*`, `knemo-*` y
-`blueman-*` comparten dibujo con el nombre estándar. Quedan con Sevi unos 300: los de una aplicación concreta
-(Discord, Steam, Fcitx, Manjaro, NVIDIA…) y las baterías de ratón, teclado y teléfono.
+`blueman-*` comparten dibujo con el nombre estándar.
 
 Cada dibujo se escribe una sola vez, con trazos, y sirve para el nombre normal y para el `-symbolic`. Para el
 segundo, `tools/nirvana_outline.py` convierte cada trazo en la superficie que cubre (una cápsula por recta y un
@@ -134,12 +128,31 @@ rellenos con `nirvana_outline.py`, igual que los de estado.
   en los botones destructivos y ahí no se vería.
 - `apply_symbols()` sustituye el archivo del mismo nombre en cualquier directorio. Los símbolos originales de
   Deepin de `tools/nirvana_places.py` (`user-home-symbolic`, `folder-music-symbolic`…) no se tocan.
-- Quedan con Sevi los de una marca o un programa concreto (Firefox, Dropbox, Transmission, los juegos de GNOME…).
 
 ```bash
 python3 tools/nirvana_symbols.py --export          # regenera interface-icons/symbols desde los dibujos
 python3 tools/nirvana_symbols.py                   # sobre ~/.local/share/icons, ambas variantes
 ```
+
+## El resto de los iconos
+
+`tools/nirvana_rest.py` pone los demás iconos, cada archivo en el sitio que le da `interface-icons/layout.json`. Usa
+cuatro listas:
+
+- `tools/nirvana_programs.py`: 2108 nombres de programas concretos, estados de bandeja, dispositivos y lugares
+  pequeños. `SAME` da un dibujo que ya existía y `ALSO` los demás nombres de cada uno. Las piezas comunes (la marca de
+  la esquina, el alfabeto de trazos) están en `tools/nirvana_parts.py`.
+- `tools/nirvana_colour.py`: emblemas, diálogos de 32 px, categorías, dispositivos grandes y animaciones de espera.
+- `tools/nirvana_originals.py`: nombres de archivos, dispositivos y lugares que enlazan al original de Deepin
+  (`gnome-mime-application-pdf` es `application-pdf`).
+- `tools/nirvana_applications.py`: aplicaciones que enlazan a un original de Deepin, el suyo o el de su oficio, y las
+  que llevan un azulejo.
+
+Estos dibujos se generan al construir; no hay copias en `interface-icons/`. También se borran los directorios que
+`index.theme` no nombra, porque nada puede mostrarlos.
+
+Una marca que Deepin no trae (Discord, Spotify, Zoom…) no está en ninguna lista: su logotipo no se redibuja, y el
+programa muestra el icono que instala en `hicolor`.
 
 ## Construir
 
@@ -242,18 +255,12 @@ python3 tools/package_sources.py --source . --stage build/source-kit \
 `tools/nirvana_interface.py` reconstruye `Nirvana-Light` y `Nirvana-Dark`: conserva los
 PNG de aplicaciones y carpetas mediante alias a `Nirvana`, descarta las capas
 antiguas de interfaz Deepin y hereda `Nirvana-Interface`. Los nombres de
-acciones/estados de Sevi tienen prioridad sobre los antiguos raster de Deepin.
-«Modificado hoy» (`go-jump-today`) y «Modificado ayer» (`view-calendar-day`)
-utilizan Sevi. La barra lateral conserva los símbolos originales de Deepin.
+acciones/estados de la interfaz tienen prioridad sobre los antiguos raster de Deepin. La barra lateral conserva los símbolos originales de Deepin.
 
-La fuente está en `interface-icons/sevidde-dark.tar.xz` con SHA-256. Sus enlaces
-externos se materializaron, sin modificar el contenido gráfico; los alias son
-relativos y locales. Incluye `LICENSE`, `AUTHORS` y procedencia. La instalación
-no depende de otro tema Sevi instalado. La variante clara superpone los recursos originales de Sevi claro guardados
-en `interface-icons/sevidde-light.tar.xz`, con SHA-256. Al construir se declaran
-los espacios de nombres XML que faltan en unos pocos SVG de Sevi (`repair_svg`), porque sin ellos GTK no
-los dibuja. Los directorios de
-artwork compartido se conservan. Los instaladores
+`interface-icons/layout.json` dice qué nombres van en cada directorio de `Nirvana-Interface` y de `Nirvana-Light`, es
+decir, a qué tamaños un icono es de un color y a cuáles es a color. Al construir se crean esos archivos vacíos y los
+módulos de dibujo los rellenan. Si alguno queda vacío, `build_theme.py` se detiene y lo nombra; para añadir un icono
+hay que darle un dibujo y ponerlo en la lista. Los directorios de artwork compartido se conservan. Los instaladores
 actualizados también adaptan los tar binarios construidos anteriormente.
 
 ## Lugares y carpetas
@@ -286,7 +293,7 @@ python3 tools/nirvana_folders.py
 ```
 
 Los colores se cambian en OKLCH, que conserva las luces y sombras del original. En el tema claro
-sustituyen también al contorno gris de 16 px que Sevi trae como `folder-red`.
+sustituyen también al contorno gris de 16 px de los temas de estilo Breeze.
 
 ## Equivalencias de aplicaciones y exportaciones PNG
 

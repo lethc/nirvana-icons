@@ -1,11 +1,10 @@
 """Rounded two-tone action icons for the file-manager menus, in both variants.
 
-The Sevi action icons that Nirvana-Interface carries are straight, hairline Breeze-like
-shapes. Dolphin's global menu and its context menus ask for about sixty of them by name
+Dolphin's global menu and its context menus ask for about sixty of them by name
 (edit-copy, tab-new, view-filter, ...). This module draws those names again on a 24 px grid
 with round caps and joins, soft rounded corners and a faint tinted body, and installs them as
 `actions/scalable` in Nirvana-Light and Nirvana-Dark. A scalable directory listed first wins
-over the fixed sizes of the same theme, and over the inherited Sevi files, for the names
+over the fixed sizes of the same theme, and over the inherited files, for the names
 drawn here; every other action icon is left as it was.
 
 Each shape names one of four paints, and the colour comes from the standard KDE palette
@@ -228,7 +227,7 @@ def apply_actions(themes, modes=('Light', 'Dark'), prebuilt=PREBUILT):
             count += 1
         index = read_index(theme/'index.theme')
         # First in the list: on a size tie the earlier directory wins, and these must beat the
-        # fixed-size Sevi files that the light overlay puts in the same theme.
+        # fixed-size files that the light overlay puts in the same theme.
         directories = [d for d in index['Icon Theme'].get('Directories', '').split(',') if d and d != 'actions/scalable']
         index['Icon Theme']['Directories'] = ','.join(['actions/scalable']+directories)
         index['actions/scalable'] = {'Size': '16', 'MinSize': '12', 'MaxSize': '512', 'Type': 'Scalable', 'Context': 'Actions'}
@@ -240,10 +239,10 @@ def apply_actions(themes, modes=('Light', 'Dark'), prebuilt=PREBUILT):
 
 
 def replace_fixed_sizes(theme, mode, index, prebuilt=PREBUILT):
-    """Put the rounded drawing over the same-named Sevi file of every fixed-size actions directory.
+    """Put the rounded drawing over the same-named file of every fixed-size actions directory.
 
-    A directory of exactly the size an application asks for beats a scalable one: Qt shows Sevi's hairline
-    icons at 22 px (Dolphin's toolbar) in the light variant, which keeps the fixed sizes of the light
+    A directory of exactly the size an application asks for beats a scalable one: Qt takes the fixed
+    ones at 22 px (Dolphin's toolbar) in the light variant, which keeps the fixed sizes of the light
     overlay, however early `actions/scalable` is listed. The SVG scales, so one drawing fits every size.
     The dark variant has no fixed directories and is left as it is.
     """

@@ -1,4 +1,4 @@
-"""The rounded status icons: complete families, recolourable by GTK, and put where the Sevi files were."""
+"""The rounded status icons: complete families, recolourable by GTK, and put where the layout says."""
 from math import hypot
 from pathlib import Path
 import sys
@@ -112,8 +112,8 @@ class StatusIconTests(unittest.TestCase):
             self.assertAlmostEqual(seen[1][0], 24-centre[0], 3)
             self.assertAlmostEqual(seen[1][1], centre[1], 3)
 
-    def test_each_mode_goes_to_the_theme_that_holds_the_sevi_files(self):
-        old = '<svg>sevi</svg>'
+    def test_each_mode_goes_to_the_theme_that_holds_the_files(self):
+        old = '<svg>old</svg>'
         icons = {'battery-full': old, 'not-drawn-here': old}
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

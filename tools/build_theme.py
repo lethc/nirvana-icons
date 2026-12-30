@@ -198,7 +198,7 @@ def build(source,output):
             path.unlink(missing_ok=True)
             link(path.with_name(target+'.png'),path)
         primary[alias]=context
-    # Bloom monochrome vectors remain in Light; Dark uses the Sevi interface layer.
+    # Bloom monochrome vectors remain in Light; Dark uses the interface layer.
     vector_cache={};mono=0
     for context in CONTEXTS:
         for f in sorted((fallback/context).rglob('*.svg')):
@@ -219,7 +219,8 @@ def build(source,output):
     theme_index(output/'Nirvana',['Nirvana-Fallback','hicolor'],True)
     for mode in ('Light','Dark'):theme_index(output/('Nirvana-'+mode),['Nirvana','Nirvana-Fallback','hicolor'])
     from nirvana_interface import apply_interface
-    interface_report=apply_interface(output, source/'interface-icons/sevidde-dark.tar.xz', source/'interface-icons/sevidde-light.tar.xz')
+    interface_report=apply_interface(output)
+    if interface_report.get('undrawn'):raise ValueError('No drawing for: '+', '.join(interface_report['undrawn'][:20]))
     shutil.copytree(source/'licenses',output/'Nirvana/licenses')
     shutil.copyfile(source/'interface-icons/COPYRIGHT',output/'Nirvana/licenses/interface-icons.COPYRIGHT')
     (output/'Nirvana/README.txt').write_text('Built from the Nirvana artwork in icons/ (SVG) and raster/ (PNG where no vector exists) and the original Bloom SVG resources.\nSelect Nirvana-Light or Nirvana-Dark. This is a static XDG icon theme.\n')

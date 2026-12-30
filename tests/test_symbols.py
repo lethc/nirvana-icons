@@ -1,4 +1,4 @@
-"""The rounded *-symbolic icons: what GTK asks for, recolourable, and put where the Sevi files were."""
+"""The rounded *-symbolic icons: what GTK asks for, recolourable, and put where the layout says."""
 from pathlib import Path
 import sys
 import tempfile
@@ -57,7 +57,7 @@ class SymbolTests(unittest.TestCase):
         return min(xs), max(xs), sum(xs)/len(xs)
 
     def test_every_copy_of_a_symbol_is_replaced_and_nothing_else(self):
-        old = '<svg>sevi</svg>'
+        old = '<svg>old</svg>'
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             for name in ('Nirvana-Light', 'Nirvana-Interface'):

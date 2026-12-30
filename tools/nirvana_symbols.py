@@ -3,7 +3,7 @@
 Toolbars, menus and side panes of GTK programs use names that end in -symbolic: actions, devices, file
 types, categories, emblems and settings panels. Most say the same as an action or a status that is already
 drawn, so they take that drawing; the rest is drawn here. As in nirvana_status.py, each drawing is written
-with strokes, turned into fills, and put over the Sevi file of the same name.
+with strokes, turned into fills, and put over the file of the same name.
 
 Two groups stay as they are: the places that have an original Deepin symbol (user-home-symbolic,
 folder-music-symbolic...) and the logos of one program or brand.
@@ -449,7 +449,7 @@ def export(destination=PREBUILT):
 
 
 def apply_symbols(themes, modes=('Light', 'Dark'), prebuilt=PREBUILT, interface=None):
-    """Put the symbols over the Sevi files of the same names; return the count written.
+    """Put the symbols over the files of the same names; return the count written.
 
     In every directory: the names say -symbolic, and a few have a copy among the applications too.
     """

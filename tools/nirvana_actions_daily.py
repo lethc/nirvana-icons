@@ -1,4 +1,4 @@
-"""The everyday action icons that the first four sets left with the Sevi artwork.
+"""The everyday action icons that the first four sets left out.
 
 Dolphin's split button ("Close" with view-left-close / view-right-close), tags, archives, users,
 preferences, the places folders (recent, saved search, stash, tag), a few system and window

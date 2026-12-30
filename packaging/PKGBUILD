@@ -5,7 +5,7 @@ pkgrel=2
 pkgdesc='Nirvana icon theme with light/dark interface icons and Bloom fallback'
 arch=('any')
 url='https://github.com/lethc/nirvana-icons'
-license=('LicenseRef-Deepin-Artwork' 'GPL-3.0-or-later' 'CC-BY-SA-4.0')
+license=('LicenseRef-Deepin-Artwork' 'GPL-3.0-or-later')
 depends=('hicolor-icon-theme')
 options=('!strip')
 source=("$pkgname-$pkgver.tar.xz")
@@ -17,6 +17,4 @@ package() {
         cp -dR --preserve=mode,timestamps "$srcdir/$theme" "$pkgdir/usr/share/icons/"
     done
     cp -dR --preserve=mode,timestamps "$srcdir/Nirvana/licenses/." "$pkgdir/usr/share/licenses/$pkgname/"
-    install -m644 "$srcdir/Nirvana-Interface/LICENSE" "$pkgdir/usr/share/licenses/$pkgname/SeviDDE-LICENSE"
-    install -m644 "$srcdir/Nirvana-Interface/AUTHORS" "$pkgdir/usr/share/licenses/$pkgname/SeviDDE-AUTHORS"
 }

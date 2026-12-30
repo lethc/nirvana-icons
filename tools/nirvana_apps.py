@@ -28,7 +28,7 @@ APP_ALIASES = {
 def apply_app_aliases(themes):
     """Link all available sizes in the shared theme and both visible variants.
 
-    Run after composing the light interface, so an inherited Sevi application
+    Run after composing the light interface, so an inherited application
     icon cannot take precedence over the selected Nirvana artwork. Links stay
     inside the installed theme set; neither desktop files nor app state change.
     """

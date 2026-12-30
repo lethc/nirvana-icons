@@ -17,8 +17,7 @@ def main():
     for directory in ('icons', 'raster', 'interface-icons/bloom', 'interface-icons/actions', 'interface-icons/status', 'interface-icons/symbols', 'theme-icons/bloom', 'licenses'):
         shutil.copytree(source/directory, stage/directory, symlinks=True)
     shutil.copyfile(source/'interface-icons/COPYRIGHT', stage/'interface-icons/COPYRIGHT')
-    for name in ('sevidde-dark.tar.xz', 'sevidde-dark.tar.xz.sha256', 'sevidde-light.tar.xz', 'sevidde-light.tar.xz.sha256'):
-        shutil.copyfile(source/'interface-icons'/name, stage/'interface-icons'/name)
+    shutil.copyfile(source/'interface-icons/layout.json', stage/'interface-icons/layout.json')
     shutil.copytree(Path(__file__).parent, stage/'tools', ignore=shutil.ignore_patterns('__pycache__'))
     (stage/'SOURCE.txt').write_text('Nirvana artwork and assets collected from Deepin 25.2 ISO. See licenses/.\n')
     args.archive.parent.mkdir(parents=True, exist_ok=True)

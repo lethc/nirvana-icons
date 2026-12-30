@@ -23,7 +23,7 @@ DOLPHIN = {
     'view-hidden', 'view-list-details', 'view-list-icons', 'view-list-tree', 'view-preview', 'view-refresh',
     'view-restore', 'view-sidetree', 'view-sort', 'view-split-left-right', 'view-visible', 'window-new',
 }
-# The everyday names the first four sets left with the Sevi artwork (the split buttons, tags, archives, users,
+# The everyday names the first four sets left out (the split buttons, tags, archives, users,
 # preferences, places folders, a few system and window actions, and the symbolic arrows GTK asks for).
 DAILY = {
     'view-left-close', 'view-right-close', 'view-presentation', 'view-split-effect', 'view-unsplit-effect',
@@ -45,7 +45,7 @@ class ActionIconTests(unittest.TestCase):
     def test_every_icon_dolphin_asks_for_is_drawn(self):
         self.assertEqual(DOLPHIN - set(actions.ICONS), set())
 
-    def test_every_everyday_icon_is_drawn_and_none_of_them_is_the_old_sevi_one(self):
+    def test_every_everyday_icon_is_drawn_and_none_of_them_is_an_older_one(self):
         self.assertEqual(DAILY - set(actions.ICONS), set())
         self.assertEqual(DAILY - (set(daily.MORE) | set(daily.ALIASES)), set())
 
@@ -140,7 +140,7 @@ class ActionIconTests(unittest.TestCase):
             actions.apply_actions(root, modes=('Light',))
             self.assertFalse(list((root/'Nirvana-Dark/actions').rglob('*.svg')))
 
-    def test_a_fixed_size_sevi_file_never_hides_a_rounded_icon(self):
+    def test_a_fixed_size_file_never_hides_a_rounded_icon(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             for mode in ('Light', 'Dark'):
@@ -150,15 +150,15 @@ class ActionIconTests(unittest.TestCase):
                 (theme/'index.theme').write_text('[Icon Theme]\nName=Nirvana-'+mode+'\nDirectories=actions/22,apps/22\n\n'
                                                  '[actions/22]\nSize=22\nType=Fixed\nContext=Actions\n\n'
                                                  '[apps/22]\nSize=22\nType=Fixed\nContext=Applications\n')
-                (theme/'actions/22/edit-copy.svg').write_text('<svg>sevi</svg>')
-                (theme/'actions/22/not-drawn-here.svg').write_text('<svg>sevi</svg>')
+                (theme/'actions/22/edit-copy.svg').write_text('<svg>old</svg>')
+                (theme/'actions/22/not-drawn-here.svg').write_text('<svg>old</svg>')
                 (theme/'apps/22/edit-copy.svg').write_text('<svg>an application</svg>')
             actions.apply_actions(root)
             for mode in ('Light', 'Dark'):
                 theme = root/('Nirvana-'+mode)
                 # The drawn name takes the rounded drawing at the fixed size too; nothing else is touched.
                 self.assertEqual((theme/'actions/22/edit-copy.svg').read_text(), actions.svg('edit-copy', mode))
-                self.assertEqual((theme/'actions/22/not-drawn-here.svg').read_text(), '<svg>sevi</svg>')
+                self.assertEqual((theme/'actions/22/not-drawn-here.svg').read_text(), '<svg>old</svg>')
                 self.assertEqual((theme/'apps/22/edit-copy.svg').read_text(), '<svg>an application</svg>')
                 # A name with no file at that size does not get a new one.
                 self.assertFalse((theme/'actions/22/tab-new.svg').exists())

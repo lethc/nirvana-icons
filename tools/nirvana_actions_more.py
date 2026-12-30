@@ -8,7 +8,7 @@ name onto a drawing that already says the same thing (go-next-view is go-next), 
 serves every spelling of it. nirvana_actions merges both into ICONS when it loads.
 
 Application-specific families (gnumeric, kdenlive, labplot, rabbitvcs, Inkscape's tools, the
-gtk-* stock names) are not here: they keep the Sevi icons.
+gtk-* stock names) are in nirvana_programs.py.
 """
 from nirvana_shapes import FRAME, body, circle, rect
 

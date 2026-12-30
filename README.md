@@ -6,7 +6,7 @@ Hyprland y demás. Vienen en versión clara y oscura, casi todos como SVG, y con
 ![Iconos de las aplicaciones de Deepin](preview/deepin.png)
 
 El arte original es de Deepin. Este repositorio lo convierte en un tema que entienden GTK y Qt, y le añade
-las carpetas de colores y los iconos redondeados de acción, de estado y simbólicos.
+las carpetas de colores y los iconos redondeados de interfaz: acciones, estados, símbolos, ajustes y emblemas.
 
 - [Cómo se ve](#cómo-se-ve)
 - [Instalación](#instalación)
@@ -23,7 +23,8 @@ Dolphin con `Nirvana-Light` y `Nirvana-Dark`:
 
 ### Aplicaciones
 
-Más de 1300 nombres de aplicaciones, entre las de Deepin y las habituales en Linux.
+Más de 1300 nombres de aplicaciones, entre las de Deepin y las habituales en Linux. Un programa que no esté entre
+ellos muestra su propio icono.
 
 ![Firefox, Chrome, Telegram, GIMP, Blender, VS Code y otras aplicaciones](preview/apps.png)
 
@@ -54,6 +55,21 @@ brillo, avisos, seguridad y tiempo.
 archivo, categorías y ajustes. GTK los pinta con el color de texto de cada ventana.
 
 ![Iconos simbólicos en claro y en oscuro](preview/symbols.png)
+
+### De programas concretos
+
+2108 nombres que solo piden algunos programas: hojas de cálculo, mapas estelares, editores de UML, contabilidad,
+gestores de paquetes, métodos de entrada y bandejas. El icono de bandeja de una marca muestra para qué sirve el
+programa, no su logotipo.
+
+![Iconos de programas concretos en claro y en oscuro](preview/programs.png)
+
+### Ajustes, dispositivos y emblemas
+
+Las páginas de ajustes, los dispositivos y los oficios sin icono de Deepin llevan un azulejo de color con el mismo
+dibujo. Los emblemas son discos de color con el signo en blanco.
+
+![Azulejos de ajustes y emblemas en claro y en oscuro](preview/tiles.png)
 
 ### Archivos y dispositivos
 
@@ -182,7 +198,7 @@ Más detalles de construcción, `raster/` y PKGBUILD en [THEME.md](THEME.md).
 |---|---|
 | `icons/` | Arte de Nirvana: `*_image.svg` (vectores y alias relativos). Guarda aquí los iconos nuevos. |
 | `raster/` | PNG ya hechos para los nombres que aún no tienen SVG, en los nueve tamaños (`<contexto>/<tamaño>/<nombre>.png`), y los glifos de la barra lateral de Dolphin (`glyphs/`). El constructor solo los copia. |
-| `interface-icons/` | Acciones (`actions/`), estados (`status/`) y símbolos (`symbols/`) redondeados, acciones y estados originales de Bloom en SVG, y los iconos de interfaz de Sevi en claro y oscuro. |
+| `interface-icons/` | Acciones (`actions/`), estados (`status/`) y símbolos (`symbols/`) redondeados, acciones y estados originales de Bloom en SVG, y `layout.json`, que dice qué nombre va en cada directorio del tema. |
 | `theme-icons/bloom/` | Iconos originales de aplicaciones, dispositivos, emblemas, tipos de archivo y carpetas/lugares, con todos sus tamaños. |
 | `cursor-icons/bloom/` | Cursores Xcursor originales, incluidas sus animaciones y alias. `install.sh` los instala como el tema de cursores `Bloom`. |
 | `component-icons/` | Imágenes de componentes Deepin (dock, controles del sistema, OSD, shell y recursos compartidos), separadas por imagen base/extra. Se conservan como referencia: el constructor ya no las lee. |
@@ -209,7 +225,7 @@ La adaptación automática de color y las animaciones DCI de DTK no existen en e
 
 Los recursos originales pertenecen a Deepin/UnionTech y a sus respectivos autores. Consultar los avisos conservados en `licenses/` e `interface-icons/COPYRIGHT`. No se asigna una licencia única nueva a las distintas colecciones. Procedencia original: [deepin-desktop-theme](https://github.com/linuxdeepin/deepin-desktop-theme) y [deepin-icon-theme](https://github.com/linuxdeepin/deepin-icon-theme).
 
-Los iconos de interfaz que no se han redibujado vienen de [SeviDDE](https://github.com/lethc/SeviDDE), basado en [Sevi](https://github.com/TaylanTatli/Sevi) de Taylan Tatli, con licencia CC BY-SA 4.0. Sus archivos `AUTHORS` y `LICENSE` van dentro de `interface-icons/sevidde-dark.tar.xz`.
+Los iconos de interfaz (acciones, estados, símbolos, ajustes, dispositivos y emblemas) están dibujados en este repositorio, en `tools/nirvana_*.py`.
 
 ## Tema instalable
 

@@ -15,7 +15,7 @@ OTHER = b'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 8 8"><circle cx="
 
 
 class BuildFixture:
-    """A minimal source tree and a build that skips the Sevi interface layer."""
+    """A minimal source tree and a build that skips the interface layer."""
     def source(self, root):
         for context in builder.CONTEXTS:
             (root/'theme-icons/bloom'/context).mkdir(parents=True)

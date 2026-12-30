@@ -8,7 +8,7 @@ shapes by nirvana_outline.py, which is all that GTK can recolour.
 Besides the paints of nirvana_actions.py there are the quiet ones, for the part of a level that is not
 reached: `sf` a pale stroke, `m` a pale solid, `dn` a solid in the negative colour.
 
-A drawing takes the place of the Sevi file of the same name, in the directory and at the size where that
+A drawing takes the place of the file of the same name, in the directory and at the size where that
 file is. Nothing is added elsewhere, because a new directory would hide the larger coloured icon that a few
 of these names also have (network-wired, blueman...).
 """
@@ -234,7 +234,7 @@ LANDSCAPE, PORTRAIT = rect(3, 6.2, 18, 11.6, 2.8), rect(6.2, 3, 11.6, 18, 2.8)
 # GNOME plays these numbered frames when a switch is turned off; they all show the final drawing.
 STEPS = ','.join(f'-{step}' for step in range(10, 100, 10))
 
-# The phases of the moon, which Sevi draws alike too.
+# The phases of the moon, all alike.
 PHASES = ','.join(f'-{degrees:03}' for degrees in range(0, 360, 10))
 
 # Each drawing with the names it takes. A name appears once in the whole table.
@@ -510,10 +510,10 @@ def takes_status(section, entry):
 
 
 def replace_icons(themes, modes, names, drawing, takes, interface=None):
-    """Put drawings over the Sevi files of the same names; return the count written.
+    """Put drawings over the files of the same names; return the count written.
 
     `drawing(name, mode)` gives the file and `takes(section, entry)` chooses the directories. Light carries
-    its own Sevi files, and Dark takes them from Nirvana-Interface, which is dark artwork: each drawing goes
+    its own files, and Dark takes them from Nirvana-Interface, which is dark artwork: each drawing goes
     to the theme that holds the file. The few names that only `interface` has are added to Light too, which
     would otherwise show the dark drawing, almost white, on a white window.
     """
